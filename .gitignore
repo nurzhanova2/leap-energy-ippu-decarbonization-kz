@@ -1,0 +1,22 @@
+# Primary source archives and extracted workbooks are retained locally.
+# Their provenance and SHA-256 hashes are documented in data/metadata/.
+data/raw/
+
+# Temporary PDF renderings used for inspection.
+tmp/
+
+# Operating-system metadata.
+.DS_Store
+
+# Python bytecode.
+scripts/__pycache__/
+
+# Local notes for AI-assisted sessions.
+.ai/
+
+# Simulated AI peer reviews (local working material).
+reviews/
+
+# LEAP area backups (binary, license data) — do not commit
+outputs/leap_energy/backups/
+*.leap

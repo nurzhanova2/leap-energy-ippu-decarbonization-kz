@@ -1,0 +1,33 @@
+series,country,metric,unit,year,value,index_first_year_100,source_rows
+"Poland, NECP 2026 with additional measures",Poland,coal generation,TWh,2025,88.2,100.0,C072-C075
+"Poland, NECP 2026 with additional measures",Poland,coal generation,TWh,2030,44.9,50.9,C072-C075
+"Poland, NECP 2026 with additional measures",Poland,coal generation,TWh,2035,13.2,15.0,C072-C075
+"Poland, NECP 2026 with additional measures",Poland,coal generation,TWh,2040,0.0,0.0,C072-C075
+"Poland, NECP 2026 with existing measures",Poland,coal generation,TWh,2025,97.7,100.0,"C095-C098, C100-C103"
+"Poland, NECP 2026 with existing measures",Poland,coal generation,TWh,2030,56.5,57.8,"C095-C098, C100-C103"
+"Poland, NECP 2026 with existing measures",Poland,coal generation,TWh,2035,38.4,39.3,"C095-C098, C100-C103"
+"Poland, NECP 2026 with existing measures",Poland,coal generation,TWh,2040,12.4,12.7,"C095-C098, C100-C103"
+"South Africa, JET IP (capacity)",South Africa,coal capacity in operation,GW,2025,39.6,100.0,C294-C296
+"South Africa, JET IP (capacity)",South Africa,coal capacity in operation,GW,2030,31.4,79.3,C294-C296
+"South Africa, JET IP (capacity)",South Africa,coal capacity in operation,GW,2035,23.5,59.3,C294-C296
+"Russia, General Scheme to 2042",Russia,coal generation,TWh,2023,165.009,100.0,C337-C339
+"Russia, General Scheme to 2042",Russia,coal generation,TWh,2036,196.902,119.3,C337-C339
+"Russia, General Scheme to 2042",Russia,coal generation,TWh,2042,164.317,99.6,C337-C339
+"Kazakhstan, Official plans (model)",Kazakhstan,coal generation,TWh,2024,69.543,100.0,"model scenario, high demand"
+"Kazakhstan, Official plans (model)",Kazakhstan,coal generation,TWh,2030,71.077,102.2,"model scenario, high demand"
+"Kazakhstan, Official plans (model)",Kazakhstan,coal generation,TWh,2035,61.374,88.3,"model scenario, high demand"
+"Kazakhstan, Official plans (model)",Kazakhstan,coal generation,TWh,2040,60.992,87.7,"model scenario, high demand"
+"Kazakhstan, Official plans (model)",Kazakhstan,coal generation,TWh,2045,59.465,85.5,"model scenario, high demand"
+"Kazakhstan, Official plans (model)",Kazakhstan,coal generation,TWh,2050,56.508,81.3,"model scenario, high demand"
+"Kazakhstan, Official plans, low demand (model)",Kazakhstan,coal generation,TWh,2024,69.543,100.0,"model scenario, low demand"
+"Kazakhstan, Official plans, low demand (model)",Kazakhstan,coal generation,TWh,2030,61.802,88.9,"model scenario, low demand"
+"Kazakhstan, Official plans, low demand (model)",Kazakhstan,coal generation,TWh,2035,48.119,69.2,"model scenario, low demand"
+"Kazakhstan, Official plans, low demand (model)",Kazakhstan,coal generation,TWh,2040,47.789,68.7,"model scenario, low demand"
+"Kazakhstan, Official plans, low demand (model)",Kazakhstan,coal generation,TWh,2045,46.079,66.3,"model scenario, low demand"
+"Kazakhstan, Official plans, low demand (model)",Kazakhstan,coal generation,TWh,2050,43.186,62.1,"model scenario, low demand"
+"Kazakhstan, Low-carbon power (model)",Kazakhstan,coal generation,TWh,2024,69.543,100.0,"model scenario, high demand"
+"Kazakhstan, Low-carbon power (model)",Kazakhstan,coal generation,TWh,2030,53.952,77.6,"model scenario, high demand"
+"Kazakhstan, Low-carbon power (model)",Kazakhstan,coal generation,TWh,2035,43.66,62.8,"model scenario, high demand"
+"Kazakhstan, Low-carbon power (model)",Kazakhstan,coal generation,TWh,2040,25.791,37.1,"model scenario, high demand"
+"Kazakhstan, Low-carbon power (model)",Kazakhstan,coal generation,TWh,2045,16.302,23.4,"model scenario, high demand"
+"Kazakhstan, Low-carbon power (model)",Kazakhstan,coal generation,TWh,2050,3.915,5.6,"model scenario, high demand"

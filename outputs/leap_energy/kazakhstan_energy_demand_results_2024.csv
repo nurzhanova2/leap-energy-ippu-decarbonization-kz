@@ -1,0 +1,82 @@
+sector,subsector,fuel,final_energy_TJ,co2_t,ch4_t,n2o_t
+Energy industries own use,Petroleum refining,Oil products,38405.8641,2246232.2518574703,115.2175923,23.04351846
+Energy industries own use,Petroleum refining,Electricity,9385.499,0.0,0.0,0.0
+Energy industries own use,Petroleum refining,Heat,11174.136,0.0,0.0,0.0
+Energy industries own use,Solid fuels and other energy industries,Oil products,5683.548,421034.9624208,17.0057439708,3.4010351232000002
+Energy industries own use,Solid fuels and other energy industries,Coal,123057.0168,11641193.78928,123.0570168,184.5855252
+Energy industries own use,Solid fuels and other energy industries,Natural gas,62099.0292,3483755.53812,62.0990292,6.209902919999999
+Energy industries own use,Solid fuels and other energy industries,Electricity,43511.648,0.0,0.0,0.0
+Energy industries own use,Solid fuels and other energy industries,Heat,19377.518,0.0,0.0,0.0
+Energy industries own use,Power and heat plants,Electricity,38572.287000000004,0.0,0.0,0.0
+Energy industries own use,Power and heat plants,Heat,17312.177,0.0,0.0,0.0
+Industry,Iron and steel,Oil products,6522.4419,471206.64037940995,19.567325699999998,3.9134651399999996
+Industry,Iron and steel,Coal,58306.1436,7914796.6160538,583.061436,87.4592154
+Industry,Iron and steel,Natural gas,4945.2291,277427.35251,4.9452291,0.49452291
+Industry,Iron and steel,Electricity,47918.42,0.0,0.0,0.0
+Industry,Iron and steel,Heat,20308.279,0.0,0.0,0.0
+Industry,Nonferrous metals,Oil products,4475.7677,401708.6550336301,13.427303100000001,2.6854606199999997
+Industry,Nonferrous metals,Biomass,92.3527,0.0,2.7705809999999995,0.3694108
+Industry,Nonferrous metals,Electricity,33659.845,0.0,0.0,0.0
+Industry,Nonferrous metals,Heat,7008.611,0.0,0.0,0.0
+Industry,Chemicals,Oil products,904.7629,2.7142886999999996,0.54285774,180.95257999999998
+Industry,Chemicals,Coal,6532.7956,696768.3803092,65.327956,9.799193400000002
+Industry,Chemicals,Natural gas,17865.9991,1002282.5495100002,17.8659991,1.78659991
+Industry,Chemicals,Biomass,1.6413,0.0,0.049239,0.0065652
+Industry,Chemicals,Electricity,13327.765,0.0,0.0,0.0
+Industry,Chemicals,Heat,6683.671,0.0,0.0,0.0
+Industry,Pulp paper and print,Oil products,201.1672,14738.877008960002,0.6035016000000001,0.12070032
+Industry,Pulp paper and print,Coal,19.6371,1886.4713945699998,0.196371,0.02945565
+Industry,Pulp paper and print,Natural gas,1100.8566,61758.05526000001,1.1008566000000002,0.11008566000000002
+Industry,Pulp paper and print,Electricity,791.986,0.0,0.0,0.0
+Industry,Pulp paper and print,Heat,817.072,0.0,0.0,0.0
+Industry,Food beverages and tobacco,Oil products,3604.7071,254122.83878225,10.8141213,2.16282426
+Industry,Food beverages and tobacco,Coal,1218.4816,118513.66325344001,12.184816000000001,1.8277224
+Industry,Food beverages and tobacco,Natural gas,8578.1044,481231.65684000007,8.5781044,0.8578104400000001
+Industry,Food beverages and tobacco,Electricity,7117.549,0.0,0.0,0.0
+Industry,Food beverages and tobacco,Heat,6409.012,0.0,0.0,0.0
+Industry,Nonmetallic minerals,Oil products,5616.610800000001,419869.1786929201,16.849832400000004,3.36996648
+Industry,Nonmetallic minerals,Coal,32951.1068,3172512.79203992,329.511068,49.42666020000001
+Industry,Nonmetallic minerals,Natural gas,8899.471600000003,499260.3567600001,8.899471600000004,0.8899471600000002
+Industry,Nonmetallic minerals,Electricity,8578.217,0.0,0.0,0.0
+Industry,Nonmetallic minerals,Heat,1899.221,0.0,0.0,0.0
+Industry,Other industry,Oil products,19967.5872,1532035.0922659202,59.90276160000001,11.980552320000001
+Industry,Other industry,Coal,4019.2438,396571.55110716005,16.286779726360002,6.028865700000001
+Industry,Other industry,Natural gas,10446.3469,586040.0610900001,12.17208340788,1.04463469
+Industry,Other industry,Biomass,1548.4531,0.0,46.453593,6.1938124
+Industry,Other industry,Electricity,42423.89,0.0,0.0,0.0
+Industry,Other industry,Heat,9894.236,0.0,0.0,0.0
+Transport,Domestic aviation,Aviation gasoline,654.308,45343.5444,0.327154,1.308616
+Transport,Domestic aviation,Jet kerosene,14692.065,1050479.709087,7.346032500000001,29.384130000000003
+Transport,Road,Gasoline,216938.3998,15389284.674212301,3634.2171549695404,425.15587592804
+Transport,Road,Diesel,77044.7434,5525356.226623081,394.63088016913997,157.72599868848005
+Transport,Road,LPG,61231.7074,3947700.0236391,1275.6401602642,94.6336037867
+Transport,Road,Electricity,149.5,0.0,0.0,0.0
+Transport,Rail,Diesel,62619.912000000004,4640135.4792,259.8726348,1790.9294832000003
+Transport,Rail,Electricity,18161.7,0.0,0.0,0.0
+Transport,Domestic navigation,Diesel,930.7040000000001,68965.16639999999,6.514928,1.8610357184000001
+Transport,Domestic navigation,Gasoline,5.1000000000000005,353.43,0.1683,0.01632
+Transport,Pipelines and other,Oil products,7495.1557,532240.00044384,402.35269974069,49.54222966143
+Transport,Pipelines and other,Natural gas,17896.54,986935.1224180001,89.73146190599999,1.786074692
+Transport,Pipelines and other,Electricity,2677.5,0.0,0.0,0.0
+Other sectors,Commercial and public services,Oil products,15805.5059,1097260.8944439301,158.055059,9.48330354
+Other sectors,Commercial and public services,Coal,11568.469500000001,1153515.230784,115.684695,17.35270425
+Other sectors,Commercial and public services,Natural gas,38358.0621,2151887.28381,191.79031050000003,3.8358062100000003
+Other sectors,Commercial and public services,Biomass,3527.8657,0.0,1058.35971,14.1114628
+Other sectors,Commercial and public services,Electricity,67118.0,0.0,0.0,0.0
+Other sectors,Commercial and public services,Heat,63597.0,0.0,0.0,0.0
+Other sectors,Residential,Oil products,53237.6096,3624837.0386838405,532.3760960000001,31.942565759999997
+Other sectors,Residential,Coal,108263.8731,10459015.509409769,32479.16193,162.39580965
+Other sectors,Residential,Natural gas,216204.9312,12129096.64032,1081.024656,21.62049312
+Other sectors,Residential,Biomass,5856.2459,0.0,1756.87377,23.4249836
+Other sectors,Residential,Electricity,59783.5,0.0,0.0,0.0
+Other sectors,Residential,Heat,197205.80000000002,0.0,0.0,0.0
+Other sectors,Agriculture forestry and fishing,Oil products,54650.6219,4045681.7030753894,857.7961613424,997.7673341526801
+Other sectors,Agriculture forestry and fishing,Coal,4959.3775000000005,477042.02578724996,1487.81325,7.43906625
+Other sectors,Agriculture forestry and fishing,Natural gas,5013.8152,281275.03272,25.069076000000003,0.50138152
+Other sectors,Agriculture forestry and fishing,Biomass,5056.4879,0.0,1516.9463700000001,20.225951600000002
+Other sectors,Agriculture forestry and fishing,Electricity,5368.5,0.0,0.0,0.0
+Other sectors,Agriculture forestry and fishing,Heat,2934.8,0.0,0.0,0.0
+Other sectors,Not specified,Oil products,50214.5854,2551277.5477105,502.14585400000004,30.128751240000003
+Other sectors,Not specified,Coal,2118.4329,200970.85682733,21.184328999999998,3.1776493500000003
+Other sectors,Not specified,Other fossil fuels,257.236,20750.3792412,2.57236,0.1543416
+Other sectors,Not specified,Biomass,3673.7019,0.0,1102.1105699999998,14.6948076
