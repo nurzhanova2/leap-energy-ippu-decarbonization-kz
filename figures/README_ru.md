@@ -20,6 +20,8 @@ English version: [README.md](README.md).
 | `figure_9_energy_combined_by_sector_2050_crt2026.png` | Энергетика: сводный сценарий против базового по группам секторов, 2050 г. | `scripts/analyze_leap_energy_scenario_summary.py` |
 | `figure_10_country_coal_share_and_intensity_2000_2025.png` | Доля угля в выработке и выбросы на кВт·ч, Казахстан и страны сравнения (Ember) | `scripts/analyze_country_comparison.py` |
 | `figure_11_country_coal_plans_index.png` | Уголь в электроэнергетике: официальные планы стран сравнения и модельные сценарии для Казахстана, изменение за период каждого плана | `scripts/analyze_country_comparison.py` |
+| `figure_12_energy_ippu_emissions_1990_2024_crt2026.png` | Выбросы энергетики и IPPU за отдельные годы 1990–2024 гг.: две панели с разными шкалами (рисунок 1 общей статьи) | `scripts/plot_article_figures.py` |
+| `figure_13_ippu_common_growth_2050_crt2026.png` | IPPU: три сценария в 2050 г. при постоянном производстве и при общем росте с энергетикой (рисунок 5 общей статьи) | `scripts/plot_article_figures.py` |
 
 Рисунки 1–5 без суффикса построены на представлении CRT 2025 и сохранены для сравнения представлений; основные — версии с суффиксом `_crt2026`. Рисунки 4–7 отражают только явно заданную границу процессных выбросов из [протокола сценариев](../docs/leap_scenarios_2023_2050.md), а не прогноз национального итога IPPU.
 

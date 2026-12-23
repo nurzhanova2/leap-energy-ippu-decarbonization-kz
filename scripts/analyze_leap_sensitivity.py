@@ -400,8 +400,8 @@ def bns_check(processes: dict) -> list[dict]:
 
 # Dataviz reference palette (light surface).
 SURFACE, INK, INK2, MUTED, GRID, AXIS = "#fcfcfb", "#0b0b0b", "#52514e", "#898781", "#e1e0d9", "#c3c2b7"
-SERIES = {"Baseline-growth": "#2a78d6", "Moderate-growth": "#eb6834", "Ambitious-growth": "#1baf7a"}
-ORDINAL = {"Literature-high": "#86b6ef", "Literature-central": "#2a78d6", "Literature-low": "#104281"}
+SERIES = {"Baseline-growth": MUTED, "Moderate-growth": "#f47230", "Ambitious-growth": "#257de0"}
+ORDINAL = {"Literature-high": "#8dbcf0", "Literature-central": "#257de0", "Literature-low": "#104281"}
 LOWER, HIGHER = "#2a78d6", "#e34948"
 SHORT = {"Baseline-growth": "Baseline", "Moderate-growth": "Moderate", "Ambitious-growth": "Ambitious",
          "Literature-low": "low", "Literature-central": "central", "Literature-high": "high"}
@@ -422,39 +422,40 @@ def style_axes(ax) -> None:
 
 
 def figure_6(results: dict, main: dict) -> None:
-    fig, axes = plt.subplots(1, 2, figsize=(12.6, 5.8), sharey=True)
+    fig, axes = plt.subplots(1, 2, figsize=(7.2, 4.5), sharey=True)
     fig.patch.set_facecolor(SURFACE)
-    panels = [("(a) Presented factors with activity growth", ["Baseline-growth", "Moderate-growth", "Ambitious-growth"], SERIES),
-              ("(b) Literature-based factors (stage 2)", ["Literature-high", "Literature-central", "Literature-low"], ORDINAL)]
-    ymax = max(max(v.values()) for v in results.values()) * 1.06
+    panels = [("(a) Factors of the main scenarios", ["Baseline-growth", "Moderate-growth", "Ambitious-growth"], SERIES),
+              ("(b) Literature-based factors", ["Literature-high", "Literature-central", "Literature-low"], ORDINAL)]
     for ax, (title, families, colors) in zip(axes, panels):
         style_axes(ax)
         for family in families:
             if family not in ("Literature-low", "Literature-high"):
                 band = [[results[(family, g)][y] for g in PLAUSIBLE] for y in YEARS]
-                ax.fill_between(YEARS, [min(b) for b in band], [max(b) for b in band], color=colors[family], alpha=0.12, linewidth=0)
+                ax.fill_between(YEARS, [min(b) for b in band], [max(b) for b in band], color=colors[family], alpha=0.16, linewidth=0)
             line = [results[(family, REFERENCE_GROWTH)][y] for y in YEARS]
-            ax.plot(YEARS, line, color=colors[family], linewidth=2, solid_capstyle="round", label=family)
-            ax.scatter([2050], [line[-1]], s=30, color=colors[family], edgecolor=SURFACE, linewidth=1.5, zorder=4)
-            ax.annotate(f"{SHORT[family]} {line[-1]:,.0f}", (2050, line[-1]), xytext=(6, 0),
-                        textcoords="offset points", va="center", fontsize=8.5, color=INK)
+            ax.plot(YEARS, line, color=colors[family], linewidth=2, solid_capstyle="round", clip_on=False)
+            ax.scatter([2050], [line[-1]], s=30, color=colors[family], edgecolor=SURFACE, linewidth=1.2, zorder=4, clip_on=False)
+            ax.annotate(f"{SHORT[family].capitalize()}\n{line[-1]:,.0f}", (2050, line[-1]), xytext=(7, 0),
+                        textcoords="offset points", va="center", fontsize=8, color=INK, annotation_clip=False)
         if families[0] == "Baseline-growth":
             for values in main.values():
-                ax.scatter([2030, 2050], [values[2030], values[2050]], s=22, color=MUTED, edgecolor=SURFACE, linewidth=1.2, zorder=5)
-            ax.scatter([], [], s=22, color=MUTED, label="Main scenarios, zero growth (2030, 2050)")
-        ax.set_title(title, loc="left", fontsize=10, color=INK)
+                ax.scatter([2030, 2050], [values[2030], values[2050]], s=24, color=INK2, edgecolor=SURFACE,
+                           linewidth=1, zorder=5, clip_on=False)
+            ax.scatter([], [], s=24, color=INK2, label="Zero growth (2030, 2050)")
+            ax.legend(frameon=False, fontsize=8, loc="lower left", labelcolor=INK2, handletextpad=0.3)
+        ax.set_title(title, loc="left", fontsize=9, color=INK)
         ax.set_xlim(BASE_YEAR, 2050)
-        ax.set_ylim(0, ymax)
+        ax.set_ylim(0, 35000)
         ax.set_xticks([2024, 2030, 2040, 2050])
-        ax.yaxis.set_major_formatter(KT)
-        ax.legend(frameon=False, fontsize=8, loc="lower left", labelcolor=INK2)
-    axes[0].set_ylabel("kt CO$_2$eq (AR5)", color=INK2, fontsize=9)
-    fig.suptitle("IPPU process emissions with activity growth, CRT 2026 inventory 2024 base, Kazakhstan, 2024–2050",
-                 x=0.06, ha="left", fontsize=11.5, color=INK)
-    fig.text(0.06, 0.015, "Lines: BNS 2012–2023 trend applied to 2030, activity constant afterwards. Bands: range across zero growth, the trend, "
-             "the official 2025–2029 forecast and 1.5%/yr to 2050 (stress test not shown). 2.A.4 is kept at f = 1.00 in both panels.",
-             fontsize=7.3, color=INK2, ha="left")
-    fig.subplots_adjust(left=0.07, right=0.90, top=0.86, bottom=0.11, wspace=0.30)
+        ax.tick_params(labelsize=8)
+        ax.yaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:,.0f}"))
+    axes[0].set_ylabel("kt CO$_2$eq (AR5)", color=INK2, fontsize=8.5)
+    fig.suptitle("IPPU process emissions with activity growth, base year 2024 from CRT 2026, Kazakhstan",
+                 x=0.02, ha="left", fontsize=10, color=INK)
+    fig.text(0.02, 0.02, "Lines: 2012–2023 trend of CRT 2026 activity data applied to 2030, activity constant afterwards. Bands: range across zero\n"
+             "growth, the trend, the official 2025–2029 forecast and 1.5%/yr to 2050 (stress test not shown). 2.A.4 is kept at f = 1.00.",
+             fontsize=7.5, color=INK2, ha="left", va="bottom", linespacing=1.4)
+    fig.subplots_adjust(left=0.10, right=0.89, top=0.86, bottom=0.18, wspace=0.34)
     fig.savefig(FIGURES / f"figure_6_leap_ippu_growth_sensitivity_2024_2050{SUFFIX}.png", dpi=300, facecolor=SURFACE)
     plt.close(fig)
 

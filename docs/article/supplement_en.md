@@ -1,0 +1,382 @@
+# Supplement
+
+Русская версия: [supplement.md](supplement.md).
+
+> **Status (23 December 2026).** Draft supplement to the joint article, following the [plan](../article_structure_en.md). Sections S1–S10 are carried over from the [IPPU manuscript](../manuscript_full_en.md); the numbers were not changed. Tables S17–S19 (country comparison) are inserted; Tables S14–S16 (Energy) are not inserted yet. Main text: [methods](02_methods_common_en.md), [Energy](03_energy_en.md), [IPPU](04_ippu_en.md).
+
+The supplement contains the full list of branches of the IPPU model, the reconciliation of inventory data with national statistics, the literature-based factors and the sensitivity analysis. All values are in kt CO2eq with AR5 GWPs unless stated otherwise.
+
+## S1. IPPU model boundary and base levels
+
+The scenario model covers 15 process-emission branches of mineral, metal and chemical industry (Table S1). In 2024, these branches account for 22,088.3 of 25,789.9 kt CO2eq of total IPPU emissions (85.6%). The excluded 3,701.5 kt CO2eq are F-gases (2.F), non-energy products from fuels and solvent use (2.D), lead (2.C.5), CH4 from sinter, PFCs from aluminium and other product use (2.G). Industrial fuel combustion belongs to the Energy sector of the inventory and is outside the boundary, except for the flows that the inventory itself counts in IPPU (Section 2.2 of the main text). F-gases are excluded because they follow a different logic. Their emissions arise mainly from leakage from the bank of refrigerants and other fluorinated gases in equipment in use and at disposal, rather than from a production process (IPCC, 2006, Vol. 3, Ch. 7); their phase-down is governed by the Kigali Amendment to the Montreal Protocol; and modelling them requires a stock model of equipment and refrigerant banks rather than activity × intensity by process. They are left to a separate model.
+
+**Table S1. Model boundary in 2024, kt CO2eq (AR5 GWP100).**
+
+| Branch | IPCC code | Gas | 2024 | Share of boundary |
+|---|---|---|---:|---:|
+| Pig iron | 2.C.1.b | CO2 | 5,614.6 | 25.4% |
+| Cement clinker | 2.A.1 | CO2 | 4,459.9 | 20.2% |
+| Other process uses of carbonates | 2.A.4 | CO2 | 3,917.5 | 17.7% |
+| Ferroalloys | 2.C.2 | CO2 | 3,760.9 | 17.0% |
+| Ferroalloys | 2.C.2 | CH4 | 1.0 | 0.0% |
+| Sinter | 2.C.1.d | CO2 | 1,223.7 | 5.5% |
+| Lime | 2.A.2 | CO2 | 744.2 | 3.4% |
+| Steel | 2.C.1.a | CO2 | 531.4 | 2.4% |
+| Ammonia | 2.B.1 | CO2 | 485.5 | 2.2% |
+| Aluminium | 2.C.3 | CO2 | 426.5 | 1.9% |
+| Pellets | 2.C.1.e | CO2 | 363.8 | 1.6% |
+| Zinc | 2.C.6 | CO2 | 275.9 | 1.2% |
+| Nitric acid | 2.B.2 | N2O | 160.3 | 0.7% |
+| Glass | 2.A.3 | CO2 | 103.5 | 0.5% |
+| Calcium carbide | 2.B.5 | CO2 | 19.9 | 0.1% |
+| **Included, total** | | | **22,088.3** | **100%** |
+| *Excluded:* F-gases | 2.F | HFC, PFC | 3,098.7 | |
+| *Excluded:* non-energy products from fuels and solvent use | 2.D | CO2 | 528.2 | |
+| *Excluded:* lead | 2.C.5 | CO2 | 58.1 | |
+| *Excluded:* CH4 from sinter | 2.C.1.d | CH4 | 10.6 | |
+| *Excluded:* PFCs from aluminium | 2.C.3 | PFC | 3.1 | |
+| *Excluded:* other product use | 2.G | various | 2.7 | |
+| *Excluded, total* | | | *3,701.5* | |
+
+Source: CRT 2026, Tables 2(I) and 2(I).A–H (Republic of Kazakhstan, 2026a); authors' calculations. The excluded components do not sum exactly to the total because of rounding.
+
+**Base levels.** The base year of the model is 2024, and the branch values equal the CRT 2026 data for 2024 (CRT 2026 base). A second base level is kept for comparison: the CRT 2025 values for 2023 as an approximation for 2024 (CRT 2025 base; Table S2). All results of the article except this comparison refer to the CRT 2026 base.
+
+**Table S2. Base levels of the model, kt CO2eq (AR5 GWP100).**
+
+| Base level | 2024 value | Content | Use |
+|---|---:|---|---|
+| CRT 2025 base | 23,551.9 | CRT 2025 values for 2023, used for 2024 | comparison of base levels (Section S9) |
+| CRT 2026 base | 22,088.3 | CRT 2026 values for 2024 | this article |
+
+Source: CRT 2025 and CRT 2026, Tables 2(I).A–H (Republic of Kazakhstan, 2025a, 2026a); authors' calculations.
+
+The CRT 2026 base is 1,463.6 kt (6.2%) lower. Two effects combine: the recalculation of 2023 in CRT 2026 lowers the boundary by 2,975.6 kt, from 23,551.9 to 20,576.3 kt, and the change from 2023 to 2024 raises it by 1,512.0 kt (7.3%).
+
+## S2. Inventory submissions and method of comparison
+
+The study uses Kazakhstan's 2026 greenhouse-gas inventory submission to the UNFCCC: the Common Reporting Tables (CRT 2026; Republic of Kazakhstan, 2026a), which cover 1990–2024, and the National Inventory Document (NID 2026; Republic of Kazakhstan, 2026b). Total IPPU emissions by category are taken from CRT Table 2(I), and emissions and activity data by subcategory from Tables 2(I).A–H. Two previous reporting cycles are used only to quantify recalculations: the 2023 submission in the Common Reporting Format (CRF 2023, 1990–2021; Republic of Kazakhstan, 2023) and the first CRT submission (CRT 2025, 1990–2023; Republic of Kazakhstan, 2025a). All three submissions are compared for the common years 1990–2021, and CRT 2025 and CRT 2026 also for 2022–2023. The methodological references for the included categories are the 2006 IPCC Guidelines (IPCC, 2006) and the 2019 Refinement (IPCC, 2019).
+
+All aggregate values are in kt CO2eq with 100-year global warming potentials (GWP100) from the IPCC Fifth Assessment Report: CO2 = 1, CH4 = 28 and N2O = 265 (Myhre et al., 2013, Table 8.7, p. 714). These are the values that Parties use for reporting under the enhanced transparency framework (UNFCCC, 2019, decision 18/CMA.1, annex, para. 37). Both CRT 2025 and CRT 2026 use AR5 GWPs, so differences between them are recalculations rather than metric effects. CRF 2023 uses GWPs from the Fourth Assessment Report (AR4): CH4 = 25, N2O = 298 and SF6 = 22,800 (Forster et al., 2007, Table 2.14, p. 212). Its CO2eq totals by category were recalculated from the reported gas components (CRF Table 2(I)s1) with these values; HFCs and PFCs are reported only in CO2eq and were taken as reported. A CRF–CRT difference in CO2eq therefore combines recalculation and the change of GWPs. CO2 does not depend on the GWP set, so the comparison of CRF 2023 with CRT 2025 is made primarily for CO2 and, to compare the same categories, for the sum of mineral, chemical and metal industry (2.A–2.C), the categories for which CRF Table 2(I)s1 reports subcategories. CO2eq differences are shown alongside, with this caveat.
+
+Activity data from the inventory are compared with physical production statistics of the Bureau of National Statistics (BNS, 2022–2026). A numerical difference is treated as a data discrepancy only after the product, unit, geography, technological stream and plant-versus-national boundary are confirmed to be the same. The process-level methods are taken from NID 2025 (Republic of Kazakhstan, 2025b). The comparison year is 2021: for the seven compared processes, the 2021 activity data in CRT 2026 are identical to those in CRT 2025.
+
+## S3. Other process uses of carbonates (2.A.4)
+
+Category 2.A.4 is the third-largest branch of the boundary (Table S1), and almost all of it is subcategory 2.A.4.d, use of limestone and dolomite (Table S3). The inventory estimates 2.A.4.d as domestic sales of limestone and dolomite net of their use in metallurgy, calcium carbide and clinker production; the end use of the residual is not identified (NID 2025, pp. 167–170). In CRT 2026, the use in glass production was added to the deducted quantities (NID 2026, pp. 203–207), whereas lime production (2.A.2) is still not among them (NID 2026, Table 4.6, p. 204).
+
+**Table S3. Composition of category 2.A.4 in 2024.**
+
+| Subcategory | Activity data, kt | Implied factor, t CO2/t | CO2, kt | Share of 2.A.4 |
+|---|---:|---:|---:|---:|
+| 2.A.4.a Ceramics | 689.1 | 0.0484 | 33.4 | 0.9% |
+| 2.A.4.b Other uses of soda ash | 176.6 | 0.4150 | 73.3 | 1.9% |
+| 2.A.4.c Non-metallurgical magnesia | NO | NO | NO | — |
+| 2.A.4.d Use of limestone and dolomite | 7,631.5 | 0.4994 | 3,810.9 | 97.3% |
+| **2.A.4 total** | | | **3,917.5** | **100%** |
+
+Source: CRT 2026, Table 2(I).A–H (Republic of Kazakhstan, 2026a); authors' calculations. NO: not occurring.
+
+Three features of 2.A.4.d matter for the scenarios. First, no specific abatement lever can be attached to consumers that are not identified. Second, the residual may overlap with lime production; the upper bound of this overlap is the 2.A.2 emission of 744.2 kt, or 19.5% of 2.A.4.d in 2024 (an author estimate). Third, the CRT 2026 activity data for 2.A.4.d (7,426.2 kt in 2023 and 7,631.5 kt in 2024) are lower than the limestone and dolomite totals in NID 2026 (8,653.5 and 8,857.2 kt; Table 4.7, p. 205), while the emissions agree. The resulting implied factors, 0.519 and 0.499 t CO2/t, exceed the dolomite factor of 0.477 t CO2/t, which is possible only if part of the activity data is missing in the CRT. This observation requires clarification with the inventory compilers.
+
+The main scenarios therefore keep the whole of category 2.A.4 (LEAP branch 349) at f = 1.00 in Moderate and Ambitious, as in the literature-based factor sets (Section S4). For 2.A.4.a+b (106.6 kt CO2, 0.5% of the base), no lever was found in the literature (Table S4); for 2.A.4.d, no lever can be attached to unidentified consumers. The emissive share of 2.A.4.d is s = 1.00. The sensitivity analysis adds three variants: the mineral-group factors of Table 2 of the main text for the whole of 2.A.4; for 2.A.4.d, the lower bound s = 0.80, which removes the full possible overlap with lime; and the 2022–2024 mean (3,645.8 kt) instead of the 2024 value as the base.
+
+## S4. Literature-based factors
+
+To test the factors of Table 2 of the main text, low, central and high values of f2030 and f2050 were derived for each process from published pathways (Table S4). A factor multiplies emissions at constant activity, so literature values were converted to intensity multipliers: f equals the ratio of the target intensity to the base intensity, one minus the share of near-zero-emission production, or one minus the percentage reduction. Values that include lower demand were not used, because activity is varied separately (Section S5). The low value is the deepest intensity reduction supported by the literature; the central value is a reference scenario where one exists and otherwise the midpoint of low and high; the high value is the least ambitious evidence or a documented Kazakhstan constraint. For carbon capture and storage (CCS), Holtz et al. (2025) conclude that, given the time needed to explore storage sites and to plan and build pipelines, CCS cannot be expected for iron and steel production within the next 10–15 years (p. 37); storage-site exploration in Kazakhstan is at an early stage (p. 35), and no detailed planning exists for a large-scale CCS infrastructure connecting industrial sites to storage sites (p. 41). This constraint sets the high 2030 values for iron and steel. No Kazakhstan-specific source on CCS timing was found for cement, lime or ammonia; applying the same constraint to their high 2030 values (and, through the midpoint, to the central 2030 values of lime and ammonia) is an author assumption, based on the fact that the reasons given by Holtz et al. (2025) are not specific to metals. The constraint is applied only to the literature-based factors, not to the factors of Table 2 of the main text.
+
+In 2030, the central value rests on a reference scenario for 6 processes (57.1% of the base), on a midpoint for 5 processes (23.3%) and on an author assumption for 5 processes (19.5%). In 2050, the corresponding figures are 8 processes (60.1%), 3 processes (20.4%) and 5 processes (19.5%).
+
+**Table S4. Literature-based remaining-emissions factors (low / central / high).**
+
+| Process | f2030 | f2050 | Basis of the central value | Main sources |
+|---|---|---|---|---|
+| Cement clinker (2.A.1) | 0.84 / 0.97 / 1.00 | 0.06 / 0.71 / 0.85 | reference scenario | IEA (2023, p. 96); IEA and Cement Sustainability Initiative (2018, Table 2); high: author assumption (clinker ratio from BNS data, CCS timing after Holtz et al., 2025, p. 37) |
+| Lime (2.A.2) | 0.90 / 0.95 / 1.00 | 0.10 / 0.53 / 0.95 | midpoint | European Lime Association (2023, pp. 18–19); high: author assumption (CCS timing after Holtz et al., 2025, p. 37) |
+| Glass (2.A.3) | 0.70 / 0.85 / 1.00 | 0.30 / 0.60 / 1.00 | author assumption | not found |
+| 2.A.4.a+b and 2.A.4.d | 1.00 / 1.00 / 1.00 | 1.00 / 1.00 / 1.00 | author assumption | not found |
+| Pig iron, steel, sinter, pellets (2.C.1) | 0.79 / 1.00 / 1.00 | 0.11 / 0.38 / 0.83 | reference scenario | IEA (2020, pp. 43, 73, 97); Menzies et al. (2024, pp. 17, 49) |
+| Ferroalloys (2.C.2) | 0.60 / 0.80 / 1.00 | 0.50 / 0.75 / 1.00 | midpoint | Jayakumari et al. (2026, p. 2); Holtz et al. (2025, p. 35) |
+| Aluminium (2.C.3) | 0.93 / 1.00 / 1.00 | 0.04 / 0.73 / 0.99 | reference scenario | IEA (2023, p. 95); Menzies et al. (2024, pp. 17, 49) |
+| Zinc (2.C.6) | 0.75 / 0.90 / 1.00 | 0.35 / 0.65 / 1.00 | author assumption | not found |
+| Ammonia (2.B.1) | 0.97 / 0.99 / 1.00 | 0.05 / 0.30 / 1.00 | midpoint (2030); reference scenario (2050) | IEA (2021, p. 10); Holtz et al. (2025, p. 41) |
+| Nitric acid (2.B.2) | 0.02 / 0.51 / 1.00 | 0.02 / 0.37 / 1.00 | midpoint (2030); reference scenario (2050) | European Commission (2007, Table 3.14, p. 140); NID 2025 (p. 175) |
+| Calcium carbide (2.B.5) | 0.70 / 0.90 / 1.00 | 0.30 / 0.65 / 1.00 | author assumption | not found |
+
+Source: `data/metadata/leap_sensitivity_factors.csv` and `data/metadata/scenario_levers_literature.csv` (entries L01–L36, with page or table for every value). Where no literature was found, low equals the Ambitious factor, central the Moderate factor and high 1.00.
+
+Compared with these ranges, the 2030 factors of Table 2 of the main text assume more reduction than the literature supports for lime, aluminium and ammonia in both scenarios, and for cement clinker and, marginally, iron and steel in Ambitious. In 2050, only the Ambitious factor for ferroalloys (0.35) lies outside the range. For 2.A.4, the factors of Table 2 of the main text and of the literature sets coincide (f = 1.00).
+
+## S5. Production growth and sensitivity analysis: method
+
+In the sensitivity runs, the emissions of each branch equal activity × intensity × f(t), and for 2.A.4.d they are also multiplied by s. Activity is the CRT 2026 activity in 2024 multiplied by a growth index; intensity is the 2024 ratio of emissions to activity and is held constant; f(t) follows the `Interp()` rule of Section 2.8 of the main text. For 2.A.4.a+b, whose two activity series have different units, CO2 is used as the activity proxy. For 2.A.4.d, CO2 is used as the activity proxy as a forced measure, because the CRT 2026 activity data are inconsistent with the emissions (Section S3). With zero growth and the factors of Table 2 of the main text, the method reproduces the main scenarios to within 0.001 kt.
+
+Five growth variants are used (Table S5). Four of them are referred to below as plausible; the fifth is a stress test. This label is an author choice: Table S7 compares the variants with historical growth, and Section S10 shows how the result changes with faster growth. The official forecast of the Ministry of National Economy gives growth of sector value added, not of physical output, and the mapping of sectors to processes (Table S6) is an author assumption, so this variant is closer to an upper estimate. The stress test corresponds to about 3% per year of physical output for 26 years, which the value-added forecast does not support; it shows only the condition under which the conclusion that the factors outweigh growth stops holding. The trend of glass is set to zero: since 2022 the series includes flat glass from a single new plant, which makes up about three quarters of glass CO2 in 2024 (78.7 of 103.5 kt, derived from NID 2026, pp. 197–198), so the log-linear trend measures the plant's entry rather than growth. The trend is applied only to 2030, because extrapolating it to 2050 would multiply clinker activity 3.3-fold.
+
+**Relation to the common-growth calculation.** The names of the variants apply to this analysis only. In the calculation with growth in common with Energy (Section 2.6 of the main text), production grows on average by 1.9% per year under low demand and by 3.0% under high demand, that is, faster than 1.5% per year and, under high demand, at about the rate of the stress test. That calculation answers a different question: what happens to process emissions if output grows together with energy use.
+
+**Table S5. Activity-growth variants after 2024.**
+
+| Variant | Rule | Source |
+|---|---|---|
+| Zero | activity constant at the 2024 level | main scenarios |
+| Trend to 2030 | log-linear trend of CRT 2026 activity data for 2012–2023 (the clinker series is homogeneous from 2012, Table S7), applied in 2025–2030 and constant afterwards; zero for glass | CRT 2026 (Republic of Kazakhstan, 2026a) |
+| Official 2025–2029 | sector rates in 2025–2029, constant afterwards: manufacturing 5.8%, mining 2.9% (pellets), construction 9.3% (2.A.4.d) per year | Ministry of National Economy of the Republic of Kazakhstan (2024, pp. 14–15) |
+| 1.5% per year to 2050 | 1.5% per year for all branches in 2025–2050 | author assumption (compared with history in Table S7) |
+| Stress test | half the official sector rates (2.9%, 1.45% and 4.65% per year) in 2025–2050 | stress test, not a projection |
+
+Average annual growth rates by branch for each variant are in `data/processed/leap_ippu_sensitivity_growth_rates_crt2026.csv`.
+
+Table S6 shows how the sectors of the official forecast are assigned to the branches. Most branches belong to manufacturing; the two exceptions are pellets, which BNS reports among mining products, and 2.A.4.d, whose growth NID attributes to construction. The forecast refers to the value added of whole sectors, and no historical comparison of sector value added with the physical output of the branches was made.
+
+**Table S6. Assignment of the sectors of the official 2025–2029 forecast to model branches.**
+
+| Branches | Sector of the forecast (% per year, 2025–2029) | Basis of the assignment |
+|---|---|---|
+| Cement clinker, lime, glass, ceramics and soda ash use (2.A.1–2.A.3, 2.A.4.a+b) | manufacturing (5.8) | manufacture of non-metallic mineral products; national output data (NID 2025, pp. 157, 160, 163) |
+| Limestone and dolomite use (2.A.4.d) | construction (9.3) | NID attributes the growth of 2.A.4.d to construction (NID 2025, p. 170); the end use is not identified, so the assignment is an author assumption |
+| Pig iron, steel, sinter (2.C.1.a, b, d) | manufacturing (5.8) | integrated iron and steel plant (NID 2025, pp. 181–185) |
+| Pellets (2.C.1.e) | mining (2.9) | reported among mining products in the BNS physical-production series (BNS, 2022–2026) |
+| Ferroalloys, aluminium, zinc (2.C.2, 2.C.3, 2.C.6) | manufacturing (5.8) | basic metals plants (NID 2025, pp. 190, 193–195, 200) |
+| Ammonia, nitric acid, calcium carbide (2.B.1, 2.B.2, 2.B.5) | manufacturing (5.8) | chemical plants (NID 2025, pp. 172–177) |
+
+Source: Ministry of National Economy of the Republic of Kazakhstan (2024, pp. 14–15); `data/metadata/leap_growth_variants.csv`; authors' assignment.
+
+Table S7 compares the growth variants with history. The window is 2012–2024, because the CRT 2026 clinker series is not homogeneous before 2012: it doubles from 2,026.4 kt in 2011 to 4,411.3 kt in 2012, and earlier values such as 675.0 kt in 2005 are implausibly low. NID 2026 names BNS as the source of clinker output for the whole series, does not document a change of coverage and describes 2009–2012 as a downturn (pp. 189, 191–193), so the break is not explained. In 2012–2024, activity grew fastest for cement clinker (5.6% per year), with six new dry-process lines commissioned in 2010–2017 (NID 2026, p. 192), for ammonia (5.8%) and nitric acid (5.4%), produced at a single plant that restarted production in 2006 (NID 2026, pp. 208–209), and for ferroalloys (2.4%); the other branches with output data grew by at most 1.4% per year or declined. An index of physical output weighted by the 2024 emissions of these branches grew by 2.2% per year (log-linear trend 1.8%). The index leaves out 2.A.4, whose activity proxy is the CO2 of a sales residual rather than physical output, and holds glass constant because of the 2022 break. The uniform 1.5% per year to 2050 is therefore below the historical growth of physical output; it is not an upper bound of plausible growth.
+
+**Table S7. Activity growth by branch, 2012–2024 (CRT 2026).**
+
+| Branch | Weight in the 2024 base, % | Activity 2012, kt | Activity 2024, kt | Compound growth, % per year | Log-linear trend, % per year | In the index |
+|---|---:|---:|---:|---:|---:|---|
+| Pig iron (2.C.1.b) | 25.4 | 2,707.0 | 3,179.8 | 1.4 | 0.4 | yes |
+| Cement clinker (2.A.1) | 20.2 | 4,411.3 | 8,471.4 | 5.6 | 4.4 | yes |
+| Limestone and dolomite use (2.A.4.d), CO2 proxy | 17.3 | 1,183.8 | 3,810.9 | 10.2 | 5.1 | no |
+| Ferroalloys (2.C.2) | 17.0 | 1,724.1 | 2,292.8 | 2.4 | 2.5 | yes |
+| Sinter (2.C.1.d) | 5.5 | 5,092.0 | 5,432.8 | 0.5 | 0.3 | yes |
+| Lime (2.A.2) | 3.4 | 908.2 | 970.9 | 0.6 | 0.4 | yes |
+| Steel (2.C.1.a) | 2.4 | 3,775.8 | 4,113.5 | 0.7 | 0.2 | yes |
+| Ammonia (2.B.1) | 2.2 | 101.5 | 199.2 | 5.8 | 5.8 | yes |
+| Aluminium (2.C.3) | 1.9 | 248.9 | 264.5 | 0.5 | 1.1 | yes |
+| Pellets (2.C.1.e) | 1.6 | 7,143.8 | 5,799.2 | −1.7 | −0.4 | yes |
+| Zinc (2.C.6) | 1.2 | 106.0 | 75.4 | −2.8 | −0.5 | yes |
+| Nitric acid (2.B.2) | 0.7 | 139.7 | 263.0 | 5.4 | 4.4 | yes |
+| Ceramics and soda ash use (2.A.4.a+b), CO2 proxy | 0.5 | 185.3 | 106.6 | −4.5 | −1.8 | no |
+| Glass (2.A.3) | 0.5 | 112.7 | 702.4 | 16.5 | 16.8 | zero growth |
+| Calcium carbide (2.B.5) | 0.1 | 27.1 | 23.1 | −1.3 | 1.0 | yes |
+| **Physical-output index (branches with output data)** | 82.3 | 0.7682 | 1.0000 | 2.2 | 1.8 | — |
+
+Source: CRT 2026, Tables 2(I).A–H (Republic of Kazakhstan, 2026a); NID 2026 (Republic of Kazakhstan, 2026b); `data/processed/leap_ippu_historical_activity_growth_2012_2024_crt2026.csv`; authors' calculations. Activity is product output in kt, except for 2.A.4, where CO2 is used as the activity proxy. The index sums the activity of the branches in the index relative to 2024, weighted by their shares of the 2024 base renormalised to 100%; the weight shown is their combined share of the base.
+
+Six factor sets are combined with each growth variant: the factors of the three main scenarios ("Baseline-growth", "Moderate-growth" and "Ambitious-growth") and the literature low, central and high factors. The reference case for one-at-a-time analysis combines the literature central factors, the trend to 2030, f = 1.00 for 2.A.4, s = 1.00 for 2.A.4.d, and the 2024 base value. To compare the two sources of uncertainty, the range of 2050 emissions across growth variants (with central factors) is set against the range across factor sets (with the trend).
+
+## S6. IPPU emissions in 1990–2024 by category
+
+Figure S1 shows the series described in Section 3.1 of the main text. The series is the official inventory trajectory, not a direct measure of physical output: changes reflect output, technology, product composition, data sources and inventory methods.
+
+![Figure S1](../../figures/figure_1_ippu_total_emissions_1990_2024_crt2026.png)
+
+*Figure S1. Total IPPU emissions of Kazakhstan, 1990–2024, kt CO2eq (AR5 GWP100). Source: CRT 2026, Table 2(I) (Republic of Kazakhstan, 2026a); authors' calculations.*
+
+Metal industry (2.C) remained the largest category, but its share fell from 76.3% in 1990 to 47.6% in 2024, when it emitted 12,269.5 kt CO2eq (Figure S2). The share of mineral industry (2.A) rose from 16.1% to 35.8% (9,225.0 kt CO2eq in 2024). F-gases (2.F), absent in 1990 and above 1% of the total from 1998, reached 12.0% in 2024 (3,098.7 kt CO2eq). Chemical industry (2.B) fell from 7.6% to 2.6% (665.7 kt CO2eq), and non-energy products from fuels and solvent use (2.D) accounted for 2.0% (528.2 kt CO2eq). A model of Kazakhstan's IPPU emissions therefore needs separate mineral, metal and F-gas branches.
+
+![Figure S2](../../figures/figure_2_ippu_category_composition_1990_2024_crt2026.png)
+
+*Figure S2. Composition of Kazakhstan's IPPU emissions by IPCC category, 1990–2024, kt CO2eq (AR5 GWP100). Source: CRT 2026, Table 2(I) (Republic of Kazakhstan, 2026a); authors' calculations.*
+
+## S7. Recalculations across three reporting cycles
+
+Table S8 compares total IPPU emissions in the three submissions for selected common years. Between CRF 2023 and CRT 2025, CO2 emissions from mineral, chemical and metal industry (2.A–2.C) differ by less than 0.3% in 27 of the 32 years. The larger differences, in 2012–2015 (−0.59% to −3.72%) and 2021 (−1.94%), come from two categories: other process uses of carbonates (2.A.4), whose limestone and dolomite residual was recalculated for the whole series with new data from metallurgical plants and clinker producers (NID 2025, pp. 167–168, 171), and ferroalloys (2.C.2) in 2012–2015. In 2021, the change in 2.A.4 (−468.1 kt CO2) is slightly larger than the total difference (−464.2 kt CO2); in 2015, 2.A.4 accounts for −695.4 of −875.8 kt CO2.
+
+**Table S8. Total IPPU emissions in three reporting cycles, selected years, 1990–2021.**
+
+| Year | CRF 2023, kt CO2eq (AR4) | CRT 2025, kt CO2eq (AR5) | CRT 2026, kt CO2eq (AR5) | CRT 2025 vs CRF 2023: CO2eq | CRT 2025 vs CRF 2023: CO2, 2.A–2.C | CRT 2026 vs CRT 2025: CO2eq | CRT 2026 vs CRT 2025: CO2, 2.A–2.C |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 1990 | 22,737.4 | 22,741.3 | 18,018.3 | +0.02% | 0.00% | −20.77% | −20.80% |
+| 1996 | 12,257.2 | 12,257.8 | 7,705.1 | 0.00% | 0.00% | −37.14% | −37.19% |
+| 2000 | 17,341.3 | 17,329.5 | 11,921.0 | −0.07% | 0.00% | −31.21% | −31.71% |
+| 2005 | 20,853.7 | 20,823.6 | 16,305.4 | −0.14% | +0.01% | −21.70% | −22.40% |
+| 2010 | 20,182.9 | 20,107.7 | 16,883.7 | −0.37% | +0.06% | −16.03% | −17.75% |
+| 2015 | 25,774.8 | 24,772.3 | 20,904.3 | −3.89% | −3.72% | −15.61% | −17.18% |
+| 2020 | 27,031.4 | 26,999.5 | 23,105.0 | −0.12% | +0.06% | −14.42% | −16.26% |
+| 2021 | 27,083.9 | 26,553.7 | 22,562.7 | −1.96% | −1.94% | −15.03% | −17.13% |
+
+Source: CRF 2023, Table 2(I)s1; CRT 2025 and CRT 2026, Table 2(I) (Republic of Kazakhstan, 2023, 2025a, 2026a); authors' calculations; `data/processed/inventory_submissions_ippu_comparison_1990_2021_crt2026.csv`. CRF 2023 CO2eq is recalculated from gas components with AR4 GWPs, so CO2eq differences between CRF 2023 and CRT 2025 combine recalculation and the change of GWPs; CO2 differences do not depend on GWPs.
+
+For 2020 and 2021, a like-for-like comparison gives small differences. In CO2 for the same categories (2.A–2.C), CRT 2025 differs from CRF 2023 by +13.4 kt (+0.06%) in 2020 and −464.2 kt (−1.94%) in 2021. For total IPPU CO2, the differences are +211.7 kt (+0.87%) and −297.1 kt (−1.23%); they also include the remaining categories (2.D–2.H), whose CO2 is 198.3 and 167.1 kt higher in CRT 2025. For total CO2eq, the differences are −31.9 kt (−0.12%) and −530.3 kt (−1.96%). Their non-CO2 part (−243.6 and −233.2 kt CO2eq) is largely a metric effect: N2O emissions by mass are identical in the two submissions (0.657 kt in 2020 and 0.769 kt in 2021), and HFCs are 8.8% and 7.7% lower in CO2eq, which is of the size expected from the change of GWPs (for HFC-134a, 1,430 in AR4 and 1,300 in AR5, or −9.1%; Forster et al., 2007, Table 2.14, p. 212; Myhre et al., 2013, Table 8.7, p. 714) but cannot be separated from recalculation without species-level data.
+
+The step from CRT 2025 to CRT 2026 is of a different order. CRT 2026 reports lower total IPPU emissions than CRT 2025 in every year of 1990–2023 (Figure S3): by 4,723.0 kt CO2eq (20.8%) in 1990, by 7,325.0 kt CO2eq (44.8%) in 1998, the largest relative difference, and by 2,890.4 kt CO2eq (10.8%) in 2023. Because both submissions use AR5 GWPs, the differences are recalculations. In 2023, the change is concentrated in metal industry (−2,609.2 kt CO2eq) and mineral industry (−512.3 kt CO2eq), partly offset by chemical industry (+131.6 kt CO2eq) and F-gases (+99.5 kt CO2eq). The sinter recalculation accounts for 94.1% of the difference in 1990, 96.3% in 1996 and 85.2% in 2023. Table S9 lists the main subcategory recalculations and the reasons given in NID 2026.
+
+![Figure S3](../../figures/figure_3_crt_2025_vs_crt_2026_total_ippu_comparison_crt2026.png)
+
+*Figure S3. Recalculation of total IPPU emissions between the CRT 2025 and CRT 2026 submissions, 1990–2023, % of CRT 2025. Upper panel: total CO2eq (AR5 GWP100 in both submissions); lower panel: CO2. Source: CRT 2025 and CRT 2026, Table 2(I) (Republic of Kazakhstan, 2025a, 2026a); authors' calculations.*
+
+**Table S9. Main subcategory recalculations, CRT 2025 → CRT 2026, kt CO2eq (AR5 GWP100).**
+
+| Subcategory | 2023 | 1990 | Reason (NID 2026) |
+|---|---|---|---|
+| 2.C.1.d Sinter | 3,548.4 → 1,085.7 (−2,462.7) | 6,916.7 → 2,473.7 (−4,443.0) | whole series recalculated in response to review recommendations to avoid double counting: coke-oven and blast-furnace gas recalculated with density and calorific value; limestone used for sintering added (pp. 226–230) |
+| 2.C.1.b Pig iron | 5,041.0 → 4,901.0 (−140.0) | 7,919.1 → 7,653.7 (−265.4) | limestone CO2 moved from pig iron to sinter (p. 221; p. 229) |
+| 2.A.4.d Limestone and dolomite use | 4,400.0 → 3,855.5 (−544.5) | 341.5 → 341.5 | limestone and dolomite used in glass production added to the deducted uses (pp. 203–207) |
+| 2.B.1 Ammonia | 326.0 → 457.6 (+131.6) | 995.5 → 1,095.7 (+100.2) | all natural gas used at the ammonia plant allocated to IPPU and removed from 1.A.2.c (pp. 209–210) |
+| 2.A.3 Glass | 24.5 → 97.8 (+73.4) | 0 → 0 | flat glass from a plant operating since October 2022 added (pp. 197–199) |
+| 2.A.4.a Ceramics | 73.5 → 32.4 (−41.2) | 7.1 → 3.1 (−4.0) | factor of 0.44 t CO2/t carbonate applied and the series recalculated (p. 200) |
+
+Source: CRT 2025 and CRT 2026, Tables 2(I).A–H (Republic of Kazakhstan, 2025a, 2026a); NID 2026 (Republic of Kazakhstan, 2026b); authors' calculations.
+
+The recalculations change the historical narrative. For the same years, growth from the 1996 minimum to 2023 is 118.4% in CRT 2025 and 210.0% in CRT 2026, because the recalculation lowers 1996 by 37.1% and 2023 by 10.8%. Within the model boundary, the 2023 value falls from 23,551.9 to 20,576.3 kt CO2eq (−12.6%).
+
+## S8. Comparability of activity data with national statistics
+
+Agreement between BNS and inventory activity data depends on whether the two indicators have the same product definition and boundary (Table S10). Clinker, lime, crude steel and total ferroalloy output agree exactly in 2021. This agreement is expected, because the inventory takes these activity data from BNS (NID 2025, pp. 157, 160, 184, 190); it confirms the provenance and boundary of the data, not their accuracy. Two large apparent differences compare different populations. For zinc, BNS reports total unwrought zinc, whereas the inventory reports zinc produced from Waelz cakes in Waelz kilns at one plant (NID 2025, p. 200). For pig iron, the inventory uses integrated-plant data with coke, limestone and carbon-balance inputs (NID 2025, pp. 179–184), so the 11.8% difference is not an established inconsistency. For primary aluminium, the published BNS long series combines aluminium and aluminium oxide, so no valid comparison is possible (NID 2025, pp. 194–195).
+
+**Table S10. Comparability of BNS and inventory activity data, 2021, Mt.**
+
+| Process | BNS | CRT 2026 | Status | Interpretation |
+|---|---:|---:|---|---|
+| Clinker, 2.A.1 | 7.295700 | 7.295700 | direct | same national clinker output (NID 2025, p. 157); Portland cement (12.312700 Mt) is not a substitute |
+| Lime, 2.A.2 | 0.933623 | 0.933623 | direct as aggregate | same BNS aggregate; the inventory splits it 85/15 between high-calcium and dolomitic lime (NID 2025, p. 160) |
+| Pig iron, 2.C.1.b | 3.623764 | 3.195305 | not direct | national output versus integrated-plant input |
+| Crude steel, 2.C.1.a | 4.526071 | 4.526071 | direct as output | emissions also need carbon-balance parameters |
+| Ferroalloys, 2.C.2 | 2.070038 | 2.070038 | direct as total output | alloy mix and reductant data remain necessary (NID 2025, pp. 190–191) |
+| Primary aluminium, 2.C.3 | — | — | no valid comparison | BNS long series combines aluminium and alumina |
+| Zinc, 2.C.6 | 0.300886 | 0.081861 | not direct | national total versus Waelz-kiln stream |
+
+Source: BNS physical-production statistics for 2021 (BNS, 2022–2026); CRT 2026, Table 2(I).A–H (Republic of Kazakhstan, 2026a); NID 2025 (Republic of Kazakhstan, 2025b); authors' calculations. The 2021 values in CRT 2026 are identical to those in CRT 2025.
+
+For 2024, the revised BNS series give the same year-on-year change as CRT 2026 for lime, pellets, ferroalloys and aluminium. For clinker the BNS bulletin index is 4.4 percentage points lower, because CRT 2026 uses a later BNS edition of 8,471.4 kt (NID 2026, p. 191) instead of the 8,106.3 kt published in the bulletin of January 2025.
+
+## S9. Main scenarios: pathways, the 2.A.4 variant and two bases
+
+Figure S4 shows the pathways of the three scenarios with constant production; the values are in Table 5 of the main text.
+
+![Figure S4](../../figures/figure_4_leap_ippu_scenario_pathways_2024_2050_crt2026.png)
+
+*Figure S4. Included IPPU process emissions under the main scenarios, Kazakhstan, 2024–2050, kt CO2eq (AR5 GWP100). The Baseline is constant by construction. Source: CRT 2026 base; authors' calculations with the LEAP expressions.*
+
+By group, the metal industry gives the largest avoided emissions in both scenarios and both years: 4,269.2 of 6,625.2 kt CO2eq in Moderate and 7,928.5 of 12,109.7 kt CO2eq in Ambitious in 2050, and 1,219.8 of 2,082.5 kt CO2eq in Moderate 2030 (Figure 4 of the main text). The mineral industry avoids 796.1 kt CO2eq in Moderate 2030 and 2,123.0 kt CO2eq in 2050, from clinker, lime and glass only. These shares follow from the base values and the factors and do not indicate that any technology is more feasible.
+
+If the mineral-group factors of Table 2 of the main text are also applied to 2.A.4 (sensitivity variant), Moderate reaches 19,418 and 13,896 kt CO2eq and Ambitious 16,072 and 7,236 kt CO2eq in 2030 and 2050. Category 2.A.4 then supplies 22.0% and 19.1% of the avoided emissions in Moderate and 19.5% and 18.5% in Ambitious, almost all of it from 2.A.4.d (`data/processed/leap_ippu_2a4_mineral_variant_crt2026.csv`).
+
+The base itself depends on the reporting cycle (Section S1). On the CRT 2025 base, with the same factors and 2.A.4 at f = 1.00, Moderate gives 21,397 and 16,645 kt CO2eq and Ambitious 18,520 and 10,917 kt CO2eq in 2030 and 2050 (Table S11). The CRT 2026 base lowers the mitigation scenarios by 6.5–8.6% (939–1,391 kt CO2eq). This difference combines the recalculation of 2023 and the change from 2023 to 2024, so it indicates, rather than measures, the uncertainty that a change of reporting cycle carries into the results.
+
+**Table S11. Main scenarios on the two base levels, kt CO2eq (AR5 GWP100).**
+
+| Scenario | 2030: CRT 2025 base | 2030: CRT 2026 base | 2030: difference | 2050: CRT 2025 base | 2050: CRT 2026 base | 2050: difference |
+|---|---:|---:|---:|---:|---:|---:|
+| Baseline | 23,552 | 22,088 | −1,464 (−6.2%) | 23,552 | 22,088 | −1,464 (−6.2%) |
+| Moderate mitigation | 21,397 | 20,006 | −1,391 (−6.5%) | 16,645 | 15,463 | −1,182 (−7.1%) |
+| Ambitious mitigation | 18,520 | 17,247 | −1,273 (−6.9%) | 10,917 | 9,979 | −939 (−8.6%) |
+
+Source: `data/processed/leap_ippu_scenario_results_2024_2050.csv` (CRT 2025 base) and `leap_ippu_scenario_results_2024_2050_crt2026.csv`; `data/processed/leap_ippu_scenarios_two_bases_2030_2050_crt2026.csv`; authors' calculations. In the first of these files, 2.A.4 has the mineral-group factors; here it is set to f = 1.00 for a like-for-like comparison.
+
+## S10. Sensitivity analysis: results
+
+At constant activity, the literature central factors give 21,036 kt CO2eq in 2030 and 14,009 kt CO2eq in 2050 (Table S12). In 2030 this is higher than Moderate (20,006 kt CO2eq), so the presented factors assume earlier reductions than the literature supports. In 2050 it is 1,454 kt CO2eq lower than Moderate (15,463 kt CO2eq), and the branches contribute differently: compared with Moderate, the literature central factors go deeper for iron and steel (−2,088.0 kt CO2eq), ammonia (−169.9 kt CO2eq) and lime (−52.1 kt CO2eq), and less deep for cement clinker (+490.6 kt CO2eq) and ferroalloys (+376.2 kt CO2eq); 2.A.4 is at f = 1.00 in both (`data/processed/leap_ippu_presented_vs_literature_by_branch_crt2026.csv`). The literature low factors give 7,169 kt CO2eq in 2050, 2,809 kt CO2eq below Ambitious (9,979 kt CO2eq), mainly through iron and steel (−1,856.0 kt CO2eq) and cement clinker (−1,070.4 kt CO2eq).
+
+**Table S12. Included emissions by factor set and growth variant, kt CO2eq (AR5 GWP100).**
+
+| Case, 2030 | Zero | Trend to 2030 | Official 2025–2029 | 1.5% per year | Stress test |
+|---|---:|---:|---:|---:|---:|
+| Baseline-growth | 22,088 | 25,771 | 30,112 | 24,152 | 26,668 |
+| Moderate-growth | 20,006 | 23,371 | 27,357 | 21,875 | 24,199 |
+| Ambitious-growth | 17,247 | 20,227 | 23,709 | 18,859 | 20,929 |
+| Literature low | 17,864 | 20,994 | 24,525 | 19,533 | 21,661 |
+| Literature central | 21,036 | 24,528 | 28,717 | 23,002 | 25,419 |
+| Literature high | 22,088 | 25,771 | 30,112 | 24,152 | 26,668 |
+
+| Case, 2050 | Zero | Trend to 2030 | Official 2025–2029 | 1.5% per year | Stress test |
+|---|---:|---:|---:|---:|---:|
+| Baseline-growth | 22,088 | 25,771 | 30,112 | 32,530 | 50,621 |
+| Moderate-growth | 15,463 | 18,213 | 21,351 | 22,773 | 36,773 |
+| Ambitious-growth | 9,979 | 11,975 | 14,099 | 14,696 | 25,311 |
+| Literature low | 7,169 | 8,794 | 10,390 | 10,558 | 19,460 |
+| Literature central | 14,009 | 16,835 | 19,440 | 20,631 | 33,779 |
+| Literature high | 20,063 | 23,514 | 27,438 | 29,547 | 46,403 |
+
+Source: `data/processed/leap_ippu_sensitivity_summary_2030_2050_crt2026.csv`; authors' calculations. "-growth" cases use the factors of the main scenarios (2.A.4 at f = 1.00); with zero growth they equal Table 5 of the main text.
+
+![Figure S5](../../figures/figure_6_leap_ippu_growth_sensitivity_2024_2050_crt2026.png)
+
+*Figure S5. Included IPPU process emissions with activity growth, Kazakhstan, 2024–2050, kt CO2eq (AR5 GWP100). (a) Factors of the main scenarios; (b) literature-based factors. Lines: trend to 2030; bands: range across the four plausible growth variants (the stress test is not shown); grey dots: main scenarios with zero growth; 2.A.4 at f = 1.00 in both panels. Source: CRT 2026 base (Republic of Kazakhstan, 2026a); Ministry of National Economy of the Republic of Kazakhstan (2024); literature factors (Table S4); authors' calculations.*
+
+In 2050, the factors matter more than activity growth under all plausible growth variants (Table S13). Across factor sets, 2050 emissions span 14,720 kt CO2eq. Across growth variants, they span 5,431 kt CO2eq if growth stops by 2030 and 6,622 kt CO2eq if activity grows by 1.5% per year to 2050; the factors therefore matter about 2.2–2.7 times more than growth, provided that activity grows by no more than 1.5% per year. The ratio depends on the assumed rate: with a uniform 2.0% per year it is 1.6, with the 2012–2024 rate of the physical-output index (2.2% per year, Table S7) it is 1.4, and at 2.8% per year growth and factors have the same effect. In the stress test, growth spans 19,770 kt CO2eq. In 2030, growth matters more than the factors: 7,681 against 4,776 kt CO2eq.
+
+The ratio of 2.2–2.7 does not apply to the calculation with growth in common with Energy (Section 3.5 of the main text): the rate of 1.9% per year under low demand lies between the 1.5% and 2.0% variants, and 3.0% under high demand is above the point of equality at 2.8%.
+
+**Table S13. Ranges of 2050 emissions from growth and from factors, kt CO2eq (AR5 GWP100).**
+
+| Growth variants compared | Range from growth (central factors) | Range from factors (trend) | Factors / growth |
+|---|---:|---:|---:|
+| Growth stops by 2030 (zero, trend, official) | 5,431 (14,009–19,440) | 14,720 (8,794–23,514) | 2.7 |
+| Plausible (adds 1.5% per year to 2050) | 6,622 (14,009–20,631) | 14,720 (8,794–23,514) | 2.2 |
+| Uniform 2.0% per year to 2050 instead of 1.5% | 9,434 (14,009–23,443) | 14,720 (8,794–23,514) | 1.6 |
+| Uniform 2.2% per year to 2050 (2012–2024 physical-output index, Table S7) | 10,659 (14,009–24,668) | 14,720 (8,794–23,514) | 1.4 |
+| Uniform 2.8% per year to 2050 (break-even) | 14,714 (14,009–28,723) | 14,720 (8,794–23,514) | 1.0 |
+| Stress test (adds half the official rates to 2050) | 19,770 (14,009–33,779) | 14,720 (8,794–23,514) | 0.7 |
+
+Source: `data/processed/leap_ippu_sensitivity_decomposition_crt2026.csv` and `leap_ippu_factor_growth_ratio_by_rate_crt2026.csv`; authors' calculations. In the uniform-rate rows, the rate replaces 1.5% per year in the plausible set.
+
+Among single assumptions (Figure S6), the stress test has the largest effect on the 2050 reference case of 16,835 kt CO2eq (16,944 kt CO2eq), followed by the factors of all processes together (14,720 kt CO2eq) and plausible growth (6,622 kt CO2eq). Among individual processes, the iron-and-steel factor has the largest effect (5,654 kt CO2eq), ahead of cement clinker (4,634 kt CO2eq). Applying the Ambitious mineral-group factors to 2.A.4 lowers the reference by 3,597 kt CO2eq, and the lower bound s = 0.80 for 2.A.4.d by 1,009 kt CO2eq.
+
+![Figure S6](../../figures/figure_7_leap_ippu_tornado_2050_crt2026.png)
+
+*Figure S6. Effect of one assumption at a time on included IPPU process emissions in 2050, kt CO2eq (AR5 GWP100). Reference: literature central factors, trend to 2030, 2.A.4 with f = 1.00, 2.A.4.d with s = 1.00 (16,835 kt CO2eq). The stress test is shown as a separate bar. Source: as for Figure S5; `data/processed/leap_ippu_sensitivity_tornado_2050_crt2026.csv`.*
+
+## S11. Energy and the country comparison
+
+> **Place for Tables S14–S16** (sources are given in the [article plan](../article_structure_en.md), Section 4):
+>
+> - S14: parameters of the Official plans scenario;
+> - S15: difference from the Baseline and cumulative difference;
+> - S16: Combined by sector group.
+
+**Table S17. Energy and emission indicators today.**
+
+| Country | Coal share of generation, % (2025) | Emissions per kWh, g CO2eq (2025) | Wind and solar share, % (2025) | GHG per person excluding land use, t CO2eq (2024) | Primary energy per unit of GDP, kWh per dollar (2022) |
+|---|---:|---:|---:|---:|---:|
+| Kazakhstan | 58.2 | 812 | 5.9 | 15.7 | 1.63 |
+| Poland | 50.6 | 591 | 25.2 | 8.1 | 0.96 |
+| South Africa | 81.3 | 699 | 12.7 | 7.9 | 1.86 |
+| Russia | 17.7 | 447 | 0.6 | 15.4 | 2.31 |
+| Azerbaijan | 0.0 | 631 | 1.9 | 4.7 | 1.20 |
+| Uzbekistan | 6.6 | 997 | 12.4 | 4.6 | 1.51 |
+| Kyrgyzstan | 5.6 | 80 | 0.6 | 2.2 | 1.66 |
+| World | 33.1 | 459 | 17.4 | 5.4 | 1.30 |
+
+Source: Ember (2026), first three columns; Our World in Data (2026a), emissions per person; Our World in Data (2026b), energy per unit of GDP (international dollars at 2011 prices). The values do not equal national inventories. The Ember value for Uzbekistan (997 g) looks too high for its generation mix and is given as in the source.
+
+**Table S18. Changes in 2000–2025.**
+
+| Country | Coal share of generation, %: 2000 → 2015 → 2025 | Coal generation, TWh: 2000 → 2015 → 2025 | Emissions per kWh, g CO2eq: 2000 → 2015 → 2025 | GHG per person, t CO2eq: 2000 → 2024 |
+|---|---|---|---|---|
+| Kazakhstan | 69.5 → 70.4 → 58.2 | 35.9 → 64.5 → 72.5 | 781 → 835 → 812 | 10.7 → 15.7 |
+| Poland | 94.9 → 79.4 → 50.6 | 135.9 → 130.5 → 87.3 | 955 → 826 → 591 | 10.1 → 8.1 |
+| South Africa | 93.1 → 90.9 → 81.3 | 196.1 → 227.3 → 197.5 | 799 → 791 → 699 | 9.4 → 7.9 |
+| Russia | 20.0 → 14.9 → 17.7 | 175.6 → 158.6 → 211.2 | 470 → 444 → 447 | 11.8 → 15.4 |
+| Azerbaijan | 0.0 → 0.0 → 0.0 | 0.0 → 0.0 → 0.0 | 618 → 664 → 631 | 4.2 → 4.7 |
+| Uzbekistan | 4.1 → 3.4 → 6.6 | 1.9 → 1.9 → 5.7 | 1,104 → 1,112 → 997 | 5.8 → 4.6 |
+| Kyrgyzstan | 5.2 → 13.3 → 5.6 | 0.8 → 1.7 → 0.7 | 102 → 154 → 80 | 1.3 → 2.2 |
+| World | 38.1 → 38.8 → 33.1 | 5,841.1 → 9,335.7 → 10,596.8 | 528 → 534 → 459 | 4.8 → 5.4 |
+
+Source: as for Table S17. Emissions per person exclude land use.
+
+**Table S19. Coal in electricity generation: plans of the countries and model scenarios for Kazakhstan.**
+
+| Country, document or scenario | Indicator | Values by year | Change over the period | Source |
+|---|---|---|---:|---|
+| Poland, scenario with additional measures | generation, TWh | 88.2 (2025) → 44.9 (2030) → 13.2 (2035) → 0.0 (2040) | −100% | Ministerstwo Energii (2026, Annex 1, p. 71) |
+| Poland, scenario with existing measures | generation, TWh | 97.7 (2025) → 56.5 (2030) → 38.4 (2035) → 12.4 (2040) | −87% | Ministerstwo Energii (2026, Annex 2, p. 69) |
+| South Africa, investment plan, Eskom plants | capacity, GW | 39.6 (2025) → 31.4 (2030) → 23.5 (2035) | −41% | The Presidency (2022, p. 183) |
+| Russia, General Scheme | generation, billion kWh | 165.0 (2023) → 196.9 (2036) → 164.3 (2042) | −0.4% | Government of the Russian Federation (2024, p. 30) |
+| Uzbekistan, 2020 concept | generation, billion kWh | 4 (2019) → 10 (2030) | +150% | Ministry of Energy (2020, p. 19) |
+| Uzbekistan, 2020 concept | capacity, GW | 2.5 (2019) → 1.7 (2030) | −32% | Ministry of Energy (2020, pp. 17–18) |
+| Kazakhstan, Official plans, low demand | generation, TWh | 69.5 (2024) → 61.8 (2030) → 47.8 (2040) → 43.2 (2050) | −38% | model |
+| Kazakhstan, Official plans, high demand | generation, TWh | 69.5 (2024) → 71.1 (2030) → 61.0 (2040) → 56.5 (2050) | −19% | model |
+| Kazakhstan, Low-carbon power, low demand | generation, TWh | 69.5 (2024) → 60.2 (2030) → 21.0 (2040) → 3.0 (2050) | −96% | model |
+| Kazakhstan, Low-carbon power, high demand | generation, TWh | 69.5 (2024) → 69.2 (2030) → 25.8 (2040) → 3.9 (2050) | −94% | model |
+
+Source: documents named in the table (PDF pages); `data/processed/leap_energy_scenario_energy_2024_2050_crt2026.csv`; authors' calculations. The Kazakhstan rows are exploratory scenarios, not official plans. The Polish values for scenarios are gross generation; those with existing measures add hard coal and lignite. Indicators, periods and plant coverage differ, so only the change within each row is comparable. The Russian scheme gives 165.0 billion kWh of coal generation in 2023, against 215.1 TWh in Ember. The later South African plan (Department of Electricity and Energy, 2025, p. 21) shows about 27 GW of Eskom coal capacity in 2035, read from a chart. Kyrgyzstan plans to replace the coal-fired CHP-1 in Bishkek without giving a date (Kyrgyz Republic, 2025, p. 90); Azerbaijan has no coal generation.
+
+## References for the supplement
+
+Entry keys in [references.bib](../references.bib): `kazakhstan2023crf`, `kazakhstan2025crt`, `kazakhstan2025nid`, `kazakhstan2026crt`, `kazakhstan2026nid`, `ipcc2006guidelines`, `ipcc2019refinement`, `unfccc2019decision18cma1`, `myhre2013anthropogenic`, `forster2007changes`, `bns2025industrial`, `mne2024forecast`, `holtz2025dekame`, `menzies2024whitepaper`, `iea2018cement`, `iea2020steel`, `iea2021ammonia`, `iea2023nze`, `eula2023pathway`, `jrc2007lvicaaf`, `jayakumari2026agglomerates`, `ember2026yearly`, `owid2026co2`, `owid2026energy`, `poland2026necp`, `southafrica2022jetip`, `southafrica2025irp`, `russia2024scheme`, `uzbekistan2020concept`, `kyrgyzstan2025ndc`.

@@ -20,6 +20,8 @@
 | `figure_9_energy_combined_by_sector_2050_crt2026.png` | Energy sector: Combined scenario against the baseline by sector group, 2050 | `scripts/analyze_leap_energy_scenario_summary.py` |
 | `figure_10_country_coal_share_and_intensity_2000_2025.png` | Coal share of generation and emissions per kWh, Kazakhstan and comparison countries (Ember) | `scripts/analyze_country_comparison.py` |
 | `figure_11_country_coal_plans_index.png` | Coal in power: official plans of comparison countries and model scenarios for Kazakhstan, change over each plan period | `scripts/analyze_country_comparison.py` |
+| `figure_12_energy_ippu_emissions_1990_2024_crt2026.png` | Energy and IPPU emissions in selected years 1990–2024: two panels with different scales (Figure 1 of the joint article) | `scripts/plot_article_figures.py` |
+| `figure_13_ippu_common_growth_2050_crt2026.png` | IPPU: three scenarios in 2050 with constant production and with common growth with Energy (Figure 5 of the joint article) | `scripts/plot_article_figures.py` |
 
 Figures 1–5 without a suffix use the CRT 2025 submission and are kept for the comparison of submissions; the versions with the suffix `_crt2026` are the main ones. Figures 4–7 cover only the explicit process-emissions boundary described in [the scenario protocol](../docs/leap_scenarios_2023_2050_en.md); they are not national-total IPPU projections.
 

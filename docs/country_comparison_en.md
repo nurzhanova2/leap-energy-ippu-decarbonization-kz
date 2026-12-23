@@ -22,9 +22,9 @@ The summary tables and figures are built by `scripts/analyze_country_comparison.
 |---|---:|---:|---:|---:|---:|
 | Kazakhstan | 58.2 | 812 | 5.9 | 15.7 | 1.63 |
 | Poland | 50.6 | 591 | 25.2 | 8.1 | 0.96 |
-| South Africa | 81.4 | 699 | 12.7 | 7.9 | 1.86 |
-| Russia | 17.7 | 447 | 0.6 | 15.5 | 2.31 |
-| Azerbaijan | 0.0 | 631 | 1.9 | 4.8 | 1.20 |
+| South Africa | 81.3 | 699 | 12.7 | 7.9 | 1.86 |
+| Russia | 17.7 | 447 | 0.6 | 15.4 | 2.31 |
+| Azerbaijan | 0.0 | 631 | 1.9 | 4.7 | 1.20 |
 | Uzbekistan | 6.6 | 997 | 12.4 | 4.6 | 1.51 |
 | Kyrgyzstan | 5.6 | 80 | 0.6 | 2.2 | 1.66 |
 | World | 33.1 | 459 | 17.4 | 5.4 | 1.30 |
@@ -41,7 +41,7 @@ Sources: the first three columns — Ember; emissions per capita — OWID CO2; e
 |---|---|---|---|
 | Kazakhstan | 69.5 → 70.4 → 58.2 | 64.5 → 72.5 | 781 → 812 |
 | Poland | 94.9 → 79.4 → 50.6 | 130.5 → 87.3 | 955 → 591 |
-| South Africa | 93.1 → 90.9 → 81.4 | 227.3 → 197.5 | 799 → 699 |
+| South Africa | 93.1 → 90.9 → 81.3 | 227.3 → 197.5 | 799 → 699 |
 | Russia | 20.0 → 14.9 → 17.7 | 158.6 → 211.2 | 470 → 447 |
 | World | 38.1 → 38.8 → 33.1 | 9,335.7 → 10,596.8 | 528 → 459 |
 
@@ -71,8 +71,8 @@ None of the reviewed documents of the seven countries sets a date for ending coa
 
 | Country | What the plan says | Rows |
 |---|---|---|
-| Poland | coal generation 88.2 TWh in 2025, 44.9 in 2030, 13.2 in 2035, 0 in 2040 (scenario with additional measures); 97.7 → 56.5 → 38.4 → 12.4 (with existing measures). The plan sets no phase-out date; coal mining ends in 2049 | C072–C075, C095–C103, C070, C148 |
-| South Africa | Eskom coal capacity in operation: 39.6 GW in 2025, 31.4 in 2030, 23.5 in 2035; no new coal is planned to 2042 | C294–C296, C250 |
+| Poland | coal generation 88.2 TWh in 2025, 44.9 in 2030, 13.2 in 2035, 0 in 2040 (scenario with additional measures); 97.7 → 56.5 → 38.4 → 12.4 (with existing measures). The plan sets no phase-out date; mining of thermal hard coal ends in 2049 at the latest (main plan document, pp. 13 and 124) | C072–C075, C095–C103, C070, C148 |
+| South Africa | Eskom coal capacity in operation: 39.6 GW in 2025, 31.4 in 2030, 23.5 in 2035 (2022 investment plan, JET IP). The later IRP 2025 (p. 21) shows slower retirement: about 27 GW in 2035, read off a chart. No new coal is planned to 2042 | C294–C296, C250 |
 | Russia | coal generation 165.0 billion kWh in 2023, 196.9 in 2036, 164.3 in 2042; share 14.3% → 11.2% | C334–C339 |
 | Uzbekistan | coal plant capacity falls from 2.5 GW (2019) to 1.7 GW (2030), while generation rises to 10 billion kWh | C405, C406, C412 |
 | Kyrgyzstan | replacement of the coal-fired Bishkek CHP-1; no date | C453 |
@@ -90,7 +90,7 @@ See [figure 11](../figures/figure_11_country_coal_plans_index.png).
 
 ## What follows
 
-- **Kazakhstan's official plans are closer to Russia's than to Poland's.** In the official-plans scenario coal generation falls by 19–38% by 2050. Poland plans such a fall within five years (by 42–49% by 2030), South Africa within ten (capacity by 41% by 2035).
+- **Kazakhstan's official plans are closer to Russia's than to Poland's.** In the official-plans scenario coal generation falls by 19–38% by 2050. Poland plans such a fall within five years (by 42–49% by 2030), South Africa within ten (capacity by 41% by 2035 under the 2022 plan).
 - **The coal share falls, the volume hardly does.** In the official-plans scenario the coal share falls from 58.6% to 21.9% by 2050, but generation grows 1.7–2.2 times, and absolute coal generation stays at 43–57 TWh. The same happened in 2000–2025.
 - **A trajectory comparable with Poland's exists in the model** — the low-carbon power scenario (after Zhakiyev et al. 2023). It reaches the level of the Polish plan ten years later: 37% of the starting level in 2040 against 13–0% for Poland.
 - **Kazakhstan's 2060 strategy requires more than the sector plans deliver.** The 2050 target is 95.4 Mt net for the whole economy, while in the official-plans scenario the energy sector alone gives 381–459 Mt.
@@ -102,7 +102,7 @@ See [figure 11](../figures/figure_11_country_coal_plans_index.png).
 - The Kazakhstan lines are results of exploratory scenarios, not official documents. The official-plans scenario contains author assumptions (see the protocol).
 - Uzbekistan's NDC 3.0 and Azerbaijan's 2023 NDC were not obtained. The texts of Russia's NDCs were not seen; its targets come from decrees.
 - "Not in the documents reviewed" means only that: absence in the collected files, not absence of a commitment. For example, the EU-wide target for Poland is not covered here.
-- Six values of South Africa's IRP 2025 are read off charts; they are not used in this document.
+- Six values of South Africa's IRP 2025 are read off charts and do not enter the calculation. The approximate 2035 value (about 27 GW) in the table of plans is also read off a chart; Figure 11 shows the 2022 JET IP series.
 - Ember data use lifecycle emission factors and differ from OWID for Kazakhstan (coal generation in 2025: 72.5 and 67.1 TWh).
 
 ## Reproducibility

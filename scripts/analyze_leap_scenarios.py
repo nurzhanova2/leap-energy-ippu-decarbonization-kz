@@ -26,7 +26,6 @@ FIGURES = Path("figures")
 VERSION = selected_version()
 SUFFIX = VERSIONS[VERSION]["suffix"]
 PARAMETERS = Path(f"data/metadata/leap_scenario_parameters{SUFFIX}.csv")
-TAG = "" if VERSION == "crt2025" else " (CRT 2026 inventory 2024 base)"
 
 # Base values in tonnes of gas and 2030/2050 factors, shared with
 # scripts/fill_leap_import_template.py. In the LEAP import workbook the CH4
@@ -72,6 +71,80 @@ def write_csv(path: Path, rows: list[dict]) -> None:
         writer.writerows(rows)
 
 
+def figures_crt2026(years: list[int], totals: dict, group_totals: dict) -> None:
+    """Figures 4 and 5 for the CRT 2026 base in the common project palette."""
+    blue, orange, grey = "#257de0", "#f47230", "#898781"
+    surface, ink, ink2, grid, axis = "#fcfcfb", "#0b0b0b", "#52514e", "#e1e0d9", "#c3c2b7"
+    thousands = plt.FuncFormatter(lambda v, _: f"{v:,.0f}")
+
+    def style_axes(ax) -> None:
+        ax.set_facecolor(surface)
+        ax.grid(axis="y", color=grid, linewidth=0.6)
+        ax.grid(axis="x", visible=False)
+        for side in ("top", "right"):
+            ax.spines[side].set_visible(False)
+        for side in ("left", "bottom"):
+            ax.spines[side].set_color(axis)
+            ax.spines[side].set_linewidth(0.8)
+        ax.tick_params(colors=ink2, labelsize=8, length=0)
+        ax.yaxis.set_major_formatter(thousands)
+        ax.set_axisbelow(True)
+
+    # Figure 4: each line is named at its end, so no legend covers the Baseline.
+    fig, ax = plt.subplots(figsize=(7.2, 4.0))
+    fig.patch.set_facecolor(surface)
+    style_axes(ax)
+    for scenario, color in (("Baseline", grey), ("Moderate mitigation", orange), ("Ambitious mitigation", blue)):
+        line = totals[scenario]
+        ax.plot(years, line, color=color, linewidth=2, solid_capstyle="round", clip_on=False)
+        for year in (2030, 2050):
+            ax.scatter(year, line[years.index(year)], s=30, color=color, edgecolor=surface, linewidth=1.2,
+                       zorder=4, clip_on=False)
+        ax.annotate(f"{scenario.split()[0]}\n{line[-1]:,.0f}", (2050, line[-1]), xytext=(8, 0),
+                    textcoords="offset points", va="center", fontsize=8, color=ink, annotation_clip=False)
+    ax.set_xlim(2024, 2050)
+    ax.set_xticks([2024, 2030, 2040, 2050])
+    ax.set_ylim(0, 25000)
+    ax.set_ylabel("kt CO$_2$eq (AR5)", color=ink2, fontsize=8.5)
+    fig.suptitle("IPPU process emissions in three scenarios with constant production, Kazakhstan", x=0.02, ha="left",
+                 fontsize=10, color=ink)
+    fig.text(0.02, 0.02, "15 branches of the IPPU model; base year 2024 from CRT 2026. Exploratory scenarios, not forecasts.",
+             fontsize=7.5, color=ink2, ha="left")
+    fig.subplots_adjust(left=0.11, right=0.87, top=0.89, bottom=0.14)
+    fig.savefig(FIGURES / f"figure_4_leap_ippu_scenario_pathways_2024_2050{SUFFIX}.png", dpi=300, facecolor=surface)
+    plt.close(fig)
+
+    # Figure 5: avoided emissions by process group.
+    fig, axes = plt.subplots(1, 2, figsize=(7.2, 4.1), sharey=True)
+    fig.patch.set_facecolor(surface)
+    for ax, scenario in zip(axes, ("Moderate mitigation", "Ambitious mitigation")):
+        style_axes(ax)
+        for x, year in enumerate((2030, 2050)):
+            i, bottom = years.index(year), 0.0
+            for group, color in (("Mineral industry", blue), ("Metal industry", orange), ("Chemical industry", grey)):
+                avoided = group_totals["Baseline"][group][i] - group_totals[scenario][group][i]
+                ax.bar(x, avoided, bottom=bottom, width=0.56, color=color,
+                       label=group if x == 0 else None)
+                if bottom:
+                    ax.plot([x - 0.28, x + 0.28], [bottom, bottom], color=surface, linewidth=0.5, solid_capstyle="butt")
+                bottom += avoided
+            ax.text(x, bottom + 170, f"{bottom:,.0f}", ha="center", va="bottom", fontsize=8, color=ink)
+        ax.set_xticks((0, 1), ("2030", "2050"))
+        ax.set_xlim(-0.5, 1.5)
+        ax.set_ylim(0, 14000)
+        ax.set_title(scenario.split()[0], loc="left", fontsize=9, color=ink)
+    axes[0].set_ylabel("Avoided emissions vs. Baseline,\nkt CO$_2$eq (AR5)", color=ink2, fontsize=8.5)
+    axes[0].legend(facecolor=surface, edgecolor="none", framealpha=1, fontsize=8, loc="upper left", labelcolor=ink2,
+                   reverse=True)
+    fig.suptitle("Avoided IPPU process emissions by process group with constant production, Kazakhstan", x=0.02,
+                 ha="left", fontsize=10, color=ink)
+    fig.text(0.02, 0.02, "15 branches of the IPPU model; base year 2024 from CRT 2026. Numbers above the bars are totals.",
+             fontsize=7.5, color=ink2, ha="left")
+    fig.tight_layout(rect=(0, 0.05, 1, 0.98), w_pad=2)
+    fig.savefig(FIGURES / f"figure_5_leap_ippu_avoided_emissions_2024_2050{SUFFIX}.png", dpi=300, facecolor=surface)
+    plt.close(fig)
+
+
 def main() -> None:
     PROCESSED.mkdir(exist_ok=True)
     FIGURES.mkdir(exist_ok=True)
@@ -102,6 +175,12 @@ def main() -> None:
 
     write_csv(PROCESSED / f"leap_ippu_scenario_results_2024_2050{SUFFIX}.csv", detail_rows)
 
+    if VERSION == "crt2026":
+        figures_crt2026(years, totals, group_totals)
+        print("Wrote scenario table and figures.")
+        return
+
+    # Figures of the CRT 2025 base are kept exactly as first published.
     plt.style.use("seaborn-v0_8-whitegrid")
     colors = {"Baseline": "#455A64", "Moderate mitigation": "#F57C00", "Ambitious mitigation": "#00796B"}
     fig, ax = plt.subplots(figsize=(9.8, 5.7), layout="constrained")
@@ -111,13 +190,13 @@ def main() -> None:
             idx = years.index(year)
             ax.scatter(year, totals[scenario][idx], color=colors[scenario], s=24, zorder=3)
     ax.axvline(2024, color="#616161", linewidth=0.9, linestyle="--")
-    ax.text(2024.15, max(totals["Baseline"]) * 1.012, "calibration year" if VERSION == "crt2025" else "inventory base year",
+    ax.text(2024.15, max(totals["Baseline"]) * 1.012, "calibration year",
             fontsize=8, color="#424242")
     ax.set_xlim(2024, 2050)
     ax.set_ylim(bottom=0)
     ax.set_xlabel("Year")
     ax.set_ylabel("kt CO$_2$eq (AR5)")
-    ax.set_title(f"LEAP IPPU scenario pathways, Kazakhstan, 2024–2050{TAG}")
+    ax.set_title("LEAP IPPU scenario pathways, Kazakhstan, 2024–2050")
     ax.legend(frameon=False, loc="upper right")
     fig.savefig(FIGURES / f"figure_4_leap_ippu_scenario_pathways_2024_2050{SUFFIX}.png", dpi=300)
     plt.close(fig)
@@ -145,7 +224,7 @@ def main() -> None:
     handles, labels = axes[0].get_legend_handles_labels()
     fig.supxlabel("Year", y=0.105)
     fig.legend(handles, labels, ncol=3, frameon=False, loc="lower center", bbox_to_anchor=(0.5, 0.005))
-    fig.suptitle(f"Avoided IPPU process emissions by group{TAG}")
+    fig.suptitle("Avoided IPPU process emissions by group")
     fig.subplots_adjust(left=0.10, right=0.98, top=0.86, bottom=0.22, wspace=0.02)
     fig.savefig(FIGURES / f"figure_5_leap_ippu_avoided_emissions_2024_2050{SUFFIX}.png", dpi=300)
     plt.close(fig)

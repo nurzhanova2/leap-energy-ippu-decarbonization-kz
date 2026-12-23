@@ -63,7 +63,7 @@ The values exclude F-gases, aluminium PFCs, several minor IPPU sources and indus
 
 ### Country comparison
 
-In 2025 coal supplied 58.2% of Kazakhstan's electricity (Poland 50.6%, South Africa 81.4%, world 33.1%). In the Official plans scenario Kazakhstan's coal generation falls by 19–38% by 2050; Poland plans a 42–49% fall by 2030. Details: [country comparison](docs/country_comparison_en.md).
+In 2025 coal supplied 58.2% of Kazakhstan's electricity (Poland 50.6%, South Africa 81.3%, world 33.1%). In the Official plans scenario Kazakhstan's coal generation falls by 19–38% by 2050; Poland plans a 42–49% fall by 2030. Details: [country comparison](docs/country_comparison_en.md).
 
 ## Navigate the project
 
@@ -128,6 +128,9 @@ python scripts/analyze_leap_ippu_common_growth.py
 python scripts/extract_country_comparison.py
 python scripts/analyze_country_comparison.py
 
+# New figures of the joint article
+python scripts/plot_article_figures.py
+
 # Numbers of the IPPU manuscript against the CSV files
 python scripts/check_manuscript_numbers.py
 ```
@@ -145,7 +148,7 @@ IPPU files with the suffix `_crt2026` use the CRT 2026 inventory and are the mai
 │   ├── processed/    # reproducible CSV extractions, comparisons and scenario results
 │   └── metadata/     # source registry, parameters, literature values and crosswalks
 ├── docs/             # bilingual documentation, protocols, manuscript draft and references.bib
-├── figures/          # Figures 1–11 and index
+├── figures/          # Figures 1–13 and index
 ├── outputs/          # LEAP exchange files
 ├── scripts/          # extraction, comparison, scenarios and quality control
 ├── research_design_ru.md

@@ -78,14 +78,14 @@ Author assumptions: the start year of the nuclear plant (2035); reading "alterna
 
 ### Low-carbon power
 
-Generation shares are taken from the carbon-neutrality scenario of Zhakiyev et al. (2023), Table 3. In 2050: coal 1.5%, gas 32.6%, nuclear 26.1%, wind 15.4%, solar 13.1%, hydro 6.9%, hydrogen 4.4%.
+Generation shares are taken from the carbon-neutrality scenario of Zhakiyev et al. (2023), Table 3. In 2050: coal 1.5%, gas 32.7%, nuclear 26.2%, wind 15.4%, solar 13.1%, hydro 6.9%, hydrogen 4.4%.
 
 In the source, nuclear power supplies 10.2% of generation as early as 2030. Here its output starts in 2035, as in the official plans scenario, at a share of 11.4% (interpolated between 2030 and 2040 of the source). Until then coal covers its share: 46.2% of generation in 2030 instead of 36.0% in the source. The start year and the replacement by coal are author assumptions. The same applies in the Combined scenario. The rule was introduced on 23 December 2026; values from 2035 onwards do not depend on it. Because the whole capacity starts in one year, emissions drop in a step in 2035.
 
 ### Efficiency
 
 - **Buildings.** 2% of the stock is retrofitted each year starting in 2023 (World Bank 2022, N305), each retrofit saving 50% (IEA 2022 puts the potential "above 50% on average", K352).
-- **Industry and energy industries.** Energy use falls by 22% over 2022–2060 (World Bank 2022, N300); the same yearly rate is applied to 2050.
+- **Industry and energy industries.** Energy use falls by 22% over 2022–2060 (World Bank 2022, N300); the same yearly rate is applied to 2050. In the model the measure acts only on fuels and heat; it does not reduce electricity use.
 - **Road transport.** The share of electricity in energy use is taken from the IEA NZE 2023 scenario (N084–N086) shifted by ten years: 8% in 2040, 22% in 2045. The shift is an author assumption. An electric vehicle uses 0.33 of the energy of the fuel it replaces (author assumption). In 2050, 66.3% of motor fuel is replaced.
 
 Transport electrification raises generation: 308.8 billion kWh in 2050 against 258.0 in the baseline under high demand.

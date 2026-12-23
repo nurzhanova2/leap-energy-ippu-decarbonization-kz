@@ -20,7 +20,7 @@ The calculation was performed in Python with the formulas of the model. The Ener
 
 ## 2.4. Energy scenarios
 
-The scenarios are exploratory: they show the consequences of explicit assumptions and are not a forecast, a least-cost pathway or an assessment of NDC implementation. The Energy (7) and IPPU (3) scenarios form separate sets because energy measures do not act on process emissions. Each of the seven scenarios (Table 2) is calculated under high and low demand.
+The scenarios are exploratory: they show the consequences of explicit assumptions and are not a forecast, a least-cost pathway or an assessment of NDC implementation. The Energy (7) and IPPU (3) scenarios form separate sets because they concern different emission sources: in the model, energy measures are not applied to the IPPU branches. Each of the seven scenarios (Table 2) is calculated under high and low demand.
 
 **Table 2. Energy scenarios.**
 
@@ -55,7 +55,7 @@ Source: model parameters; population is the medium variant (United Nations, 2024
 **The other scenarios** also rest on author assumptions.
 
 - In Coal to gas, the growth of the gas share to 2035 is continued at the same pace to 2050 and applied to heat. The source refers to electrification of decentralised heating by 2040; replacing its coal with gas is our assumption.
-- Low-carbon power transfers the shares, not the volumes, of generation. In 2050 these are 32.6% gas, 26.1% nuclear, 15.4% wind, 13.1% solar, 6.9% hydropower, 4.4% hydrogen and 1.5% coal. In the source, nuclear power already operates in 2030; we start its output in 2035, as in Official plans, and coal covers its share until then. Both choices are author assumptions and also apply in Combined.
+- Low-carbon power transfers the shares, not the volumes, of generation. In 2050 these are 32.7% gas, 26.2% nuclear, 15.4% wind, 13.1% solar, 6.9% hydropower, 4.4% hydrogen and 1.5% coal. In the source, nuclear power already operates in 2030; we start its output in 2035, as in Official plans, and coal covers its share until then. Both choices are author assumptions and also apply in Combined.
 - In Efficiency, 2% of buildings are retrofitted each year, saving 50% of fuel and heat. Fuel and heat use in industry falls at the rate that gives 22% over 2022–2060; the measure is not applied to electricity. Electrification of road transport follows the global IEA scenario with a delay of ten years, and by 2050 replaces 66.3% of motor fuel.
 - In Methane, fugitive methane from coal mining and from oil and gas falls by 42% by 2035. The target is cited from IEA (2026, pp. 61–62), where it refers to energy and waste; Kazakhstan's presentation to the UNFCCC limits the same target to the oil and gas sector (Republic of Kazakhstan, 2025, slide 7). The text of the NDC itself has not been checked, so applying the target to coal is an author assumption. By 2050, 25% of methane remains in oil and gas and 50% in coal mining. This is a global technical potential (IEA, 2026, p. 8), and reaching it by 2050 is also an assumption. The 2050 values do not depend on the 2035 target.
 
