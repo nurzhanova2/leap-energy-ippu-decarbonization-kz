@@ -18,11 +18,11 @@ high demand,Coal to gas,2040,403427.5,39.1,-34556.3,-265614.3
 high demand,Coal to gas,2045,435568.0,50.2,-47368.5,-476065.1
 high demand,Coal to gas,2050,470400.0,62.2,-62657.6,-757916.6
 high demand,Low-carbon power,2024,289997.7,0.0,0.0,0
-high demand,Low-carbon power,2030,323658.4,11.6,-27564.1,-90236.0
-high demand,Low-carbon power,2035,353292.9,21.8,-44544.3,-278172.2
-high demand,Low-carbon power,2040,374551.9,29.2,-63431.8,-556328.8
-high demand,Low-carbon power,2045,397834.2,37.2,-85102.3,-937233.8
-high demand,Low-carbon power,2050,421747.1,45.4,-111310.5,-1439937.0
+high demand,Low-carbon power,2030,336001.3,15.9,-15221.1,-49869.1
+high demand,Low-carbon power,2035,353292.9,21.8,-44544.3,-180067.7
+high demand,Low-carbon power,2040,374551.9,29.2,-63431.8,-458224.3
+high demand,Low-carbon power,2045,397834.2,37.2,-85102.3,-839129.2
+high demand,Low-carbon power,2050,421747.1,45.4,-111310.5,-1341832.4
 high demand,Efficiency,2024,289997.7,0.0,0.0,0
 high demand,Efficiency,2030,341512.2,17.8,-9710.2,-32722.1
 high demand,Efficiency,2035,379011.4,30.7,-18825.8,-107933.8
@@ -36,11 +36,11 @@ high demand,Methane,2040,420306.2,44.9,-17677.6,-166033.7
 high demand,Methane,2045,461878.0,59.3,-21058.5,-264540.3
 high demand,Methane,2050,508498.6,75.3,-24558.9,-380307.3
 high demand,Combined,2024,289997.7,0.0,0.0,0
-high demand,Combined,2030,300312.8,3.6,-50909.7,-169530.5
-high demand,Combined,2035,308540.0,6.4,-89297.2,-537390.6
-high demand,Combined,2040,309491.0,6.7,-128492.8,-1099305.5
-high demand,Combined,2045,305123.1,5.2,-177813.4,-1886270.1
-high demand,Combined,2050,296829.6,2.4,-236227.9,-2946876.6
+high demand,Combined,2030,312830.8,7.9,-38391.6,-128736.0
+high demand,Combined,2035,308540.0,6.4,-89297.2,-437733.5
+high demand,Combined,2040,309491.0,6.7,-128492.8,-999648.3
+high demand,Combined,2045,305123.1,5.2,-177813.4,-1786612.9
+high demand,Combined,2050,296829.6,2.4,-236227.9,-2847219.4
 low demand,Baseline,2024,289997.7,0.0,0.0,0
 low demand,Baseline,2030,327226.3,12.8,0.0,0.0
 low demand,Baseline,2035,355960.1,22.7,0.0,0.0
@@ -60,11 +60,11 @@ low demand,Coal to gas,2040,351883.6,21.3,-30491.1,-239610.9
 low demand,Coal to gas,2045,369041.3,27.3,-40560.3,-421777.1
 low demand,Coal to gas,2050,385970.7,33.1,-51876.1,-658025.2
 low demand,Low-carbon power,2024,289997.7,0.0,0.0,0
-low demand,Low-carbon power,2030,303259.3,4.6,-23967.0,-82124.4
-low demand,Low-carbon power,2035,319313.1,10.1,-36647.0,-239102.2
-low demand,Low-carbon power,2040,330837.3,14.1,-51537.4,-466039.4
-low demand,Low-carbon power,2045,342266.7,18.0,-67335.0,-770279.1
-low demand,Low-carbon power,2050,352777.9,21.6,-85068.9,-1159333.9
+low demand,Low-carbon power,2030,313991.5,8.3,-13234.8,-45387.0
+low demand,Low-carbon power,2035,319313.1,10.1,-36647.0,-153889.6
+low demand,Low-carbon power,2040,330837.3,14.1,-51537.4,-380826.7
+low demand,Low-carbon power,2045,342266.7,18.0,-67335.0,-685066.4
+low demand,Low-carbon power,2050,352777.9,21.6,-85068.9,-1074121.2
 low demand,Efficiency,2024,289997.7,0.0,0.0,0
 low demand,Efficiency,2030,317890.5,9.6,-9335.8,-31781.3
 low demand,Efficiency,2035,338380.1,16.7,-17579.9,-102740.3
@@ -78,8 +78,8 @@ low demand,Methane,2040,365300.5,26.0,-17074.3,-161477.1
 low demand,Methane,2045,389376.8,34.3,-20224.8,-256284.2
 low demand,Methane,2050,414426.5,42.9,-23420.3,-366978.9
 low demand,Combined,2024,289997.7,0.0,0.0,0
-low demand,Combined,2030,280607.4,-3.2,-46618.9,-159696.5
-low demand,Combined,2035,276848.5,-4.5,-79111.5,-488753.3
-low demand,Combined,2040,270363.5,-6.8,-112011.2,-981453.9
-low demand,Combined,2045,258886.3,-10.7,-150715.4,-1655370.3
-low demand,Combined,2050,244155.7,-15.8,-193691.1,-2535684.0
+low demand,Combined,2030,291505.9,0.5,-35720.4,-122551.8
+low demand,Combined,2035,276848.5,-4.5,-79111.5,-402090.8
+low demand,Combined,2040,270363.5,-6.8,-112011.2,-894791.3
+low demand,Combined,2045,258886.3,-10.7,-150715.4,-1568707.8
+low demand,Combined,2050,244155.7,-15.8,-193691.1,-2449021.5

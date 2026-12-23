@@ -14,7 +14,8 @@ Scenarios
 2 Official plans     baseline demand; power mix from official documents
 3 Coal to gas        gas replaces coal in power, heat and buildings
 4 Low-carbon power   generation mix of the carbon-neutral scenario of
-                     Zhakiyev et al. (2023)
+                     Zhakiyev et al. (2023); nuclear output starts in 2035,
+                     as in scenario 2, and coal covers its share before that
 5 Efficiency         building retrofits, efficiency, road electrification
 6 Methane            abatement of fugitive methane
 7 Combined           3 (buildings and heat), 4, 5 and 6 together
@@ -52,6 +53,7 @@ BASE_YEAR, LAST_YEAR = 2024, 2050
 POINTS = [2025, 2026, 2027, 2028, 2029, 2030, 2032, 2035, 2040, 2045, 2050]
 GDP_GROWTH_AFTER_2035 = 3.0      # % per year, author assumption
 NUCLEAR_HOURS = 8760
+NUCLEAR_FIRST_YEAR = 2035          # year of the 2.4 GW plan (K197); start in that year is an author assumption
 EV_ENERGY_RATIO = 0.33           # electricity per unit of motor fuel replaced, author assumption
 SCENARIOS = ["Baseline", "Official plans", "Coal to gas", "Low-carbon power", "Efficiency", "Methane", "Combined"]
 
@@ -230,11 +232,11 @@ def official_plans(scenario):
             "The RES line of the Ministry balance (K205) is not used: it is unclear whether it covers new plants only")
         add(scenario, "process_share", f"{E}\\{name}", LAST_YEAR, (alternative_2050 - hydro - nuclear) * part, "K048",
             "50% alternative sources by 2050 read as wind + solar + hydro + nuclear (author reading)")
-    for year in (2035, LAST_YEAR):
+    for year in (NUCLEAR_FIRST_YEAR, LAST_YEAR):
         add(scenario, "process_share", f"{E}\\Nuclear", year, nuclear, "K197; N285",
             "2.4 GW at capacity factor 0.9 over the generation of 2035 (derived); first year 2035 is an author assumption")
         add(scenario, "process_share", f"{E}\\Hydro", year, hydro, "K297", "Energy Balance to 2035 as cited by IEA (2022)")
-    add(scenario, "process_share", f"{E}\\Nuclear", 2034, 0.0, "author assumption", "no nuclear output before 2035")
+    add(scenario, "process_share", f"{E}\\Nuclear", NUCLEAR_FIRST_YEAR - 1, 0.0, "author assumption", "no nuclear output before 2035")
 
 
 def coal_to_gas_power(scenario):
@@ -263,9 +265,29 @@ def low_carbon_power(scenario):
     table = {"Coal": (168, 169, 170), "Natural gas": (180, 181, 182), "Nuclear": (216, 217, 218),
              "Solar": (228, 229, 230), "Wind": (240, 241, 242), "Hydrogen": (264, 265, 266)}
     hydro = ((192, 204), (193, 205), (194, 206))
+    share = {(name, year): 100 * N(f"N{ids[position]}") / N(f"N{276 + position}")
+             for name, ids in table.items() for position, year in enumerate((2030, 2040, 2050))}
+
+    def on_source_path(name, year):              # linear between the 2030 and 2040 columns
+        return share[(name, 2030)] + (year - 2030) / 10 * (share[(name, 2040)] - share[(name, 2030)])
+
+    # The source has nuclear output in 2030; no plant can run by then, so it starts in the year of the
+    # official plan and coal covers the missing share until then (author assumption).
+    first = NUCLEAR_FIRST_YEAR
+    delay = "nuclear output starts in 2035 as in Official plans, coal covers its share before that (author assumption)"
+    add(scenario, "process_share", f"{E}\\Nuclear", first - 1, 0.0, "author assumption", delay)
+    add(scenario, "process_share", f"{E}\\Nuclear", first, on_source_path("Nuclear", first),
+        "N216, N217, N276, N277; author assumption", f"interpolated between 2030 and 2040 of the source; {delay}")
+    for year in (2030, first - 1):
+        add(scenario, "process_share", f"{E}\\Coal", year, on_source_path("Coal", year) + on_source_path("Nuclear", year),
+            "N168, N169, N216, N217, N276, N277; author assumption", f"coal and nuclear shares of the source together; {delay}")
+    add(scenario, "process_share", f"{E}\\Coal", first, on_source_path("Coal", first),
+        "N168, N169, N276, N277", "interpolated between 2030 and 2040 of the source")
     for position, year in enumerate((2030, 2040, 2050)):
         total = N(f"N{276 + position}")
         for name, ids in table.items():
+            if year < first and name in ("Nuclear", "Coal"):
+                continue                         # set above
             add(scenario, "process_share", f"{E}\\{name}", year, 100 * N(f"N{ids[position]}") / total,
                 f"N{ids[position]}, N{276 + position}", "Zhakiyev et al. (2023), Table 3, carbon-neutral scenario: share of generation")
         large, small = hydro[position]

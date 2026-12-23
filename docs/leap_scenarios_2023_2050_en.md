@@ -268,6 +268,56 @@ Within the factors:
 
 Limitations: the growth mapping, the trend horizon and the 1.5% variant are author assumptions, and the official rates refer to value added. The CRT 2026 base is reported data for 2024, so no proxy or index is involved.
 
+## Common growth with Energy
+
+This section was added on 23 December 2026. It is a separate calculation for the joint article; the three main scenarios and the LEAP import workbook were not changed.
+
+**Purpose.** In the main IPPU scenarios production is constant, while in the [Energy scenarios](leap_energy_scenarios_2024_2050_en.md) industry grows. To compare the sectors, both calculations must start from the same growth.
+
+**Method.** Branch emissions = 2024 value × production index × f(t). The 2024 values and the factors are those of the main scenarios (f = 1.00 for 2.A.4). The index is taken from the Energy model, where it is the same for all industries: 1.281 in 2030, 1.689 in 2040 and 2.150 in 2050 under high demand; 1.175, 1.408 and 1.648 under low demand. It is interpolated linearly between the given years. The calculation was done in Python; these variants have not been entered in LEAP.
+
+Included process emissions, kt CO2eq (AR5 GWP100); the change from 2024 (22,088) is in brackets:
+
+**2030**
+
+| Factors | 2024 production | Low demand | High demand |
+|---|---:|---:|---:|
+| Baseline | 22,088 | 25,959 (+17.5%) | 28,290 (+28.1%) |
+| Moderate | 20,006 | 23,511 (+6.4%) | 25,623 (+16.0%) |
+| Ambitious | 17,247 | 20,269 (−8.2%) | 22,089 (0.0%) |
+
+**2040**
+
+| Factors | 2024 production | Low demand | High demand |
+|---|---:|---:|---:|
+| Baseline | 22,088 | 31,100 (+40.8%) | 37,317 (+68.9%) |
+| Moderate | 17,735 | 24,970 (+13.0%) | 29,961 (+35.6%) |
+| Ambitious | 13,613 | 19,167 (−13.2%) | 22,998 (+4.1%) |
+
+**2050**
+
+| Factors | 2024 production | Low demand | High demand |
+|---|---:|---:|---:|
+| Baseline | 22,088 | 36,403 (+64.8%) | 47,499 (+115.0%) |
+| Moderate | 15,463 | 25,484 (+15.4%) | 33,252 (+50.5%) |
+| Ambitious | 9,979 | 16,445 (−25.5%) | 21,458 (−2.9%) |
+
+**What follows from the results**
+
+- **Baseline.** Without reductions, emissions grow with production: 1.6 times under low demand and 2.2 times under high demand by 2050.
+- **Moderate.** Production growth outweighs the reduction in both variants: in 2050 emissions are 15.4% and 50.5% above the 2024 level.
+- **Ambitious.** Under low demand emissions in 2050 are 25.5% lower. Under high demand they hardly change: the maximum is 23,146 kt in 2037, and in 2050 they are 2.9% below 2024.
+- **Growth threshold.** With the Moderate factors, 2050 emissions equal the 2024 level if production grows by 1.4% per year; with the Ambitious factors, by 3.1% per year. The Energy indices correspond to 1.9% and 3.0% per year.
+
+**Limitations**
+
+- The index describes the growth of industrial energy use. Applying it to the physical output of all 15 branches is an author assumption. For 2.A.4, CO2 serves as the activity indicator.
+- The historical growth of physical output in 2012–2024 (2.2% per year) lies between the two variants, but the rates of individual branches differ widely.
+- Both variants are above the uniform 1.5% per year, the fastest long-term growth among the "plausible" variants of the sensitivity analysis. The conclusion that the factors matter 2.2–2.7 times more than growth therefore does not apply to this calculation.
+- The IPPU and Energy totals are not added up: the sectors have different coverage, and the links between them (electricity and hydrogen for metallurgy, coke use) are not calculated.
+
+To reproduce: `python scripts/analyze_leap_ippu_common_growth.py`, after the main scenarios and the Energy parameters. The script stops if an index of 1 does not reproduce the main scenarios. Files: `data/processed/leap_ippu_common_growth_results_2024_2050_crt2026.csv` (by year and branch) and `leap_ippu_common_growth_summary_2024_2050_crt2026.csv` (totals).
+
 ## Article-safe wording
 
 Use: “Under exploratory LEAP scenarios with a 2024 base year (2023 inventory proxy), included IPPU branches decline to 20,715–17,157 kt CO2eq in 2030 and 14,827–7,736 kt CO2eq in 2050, relative to a flat 23,552 kt CO2eq baseline.”

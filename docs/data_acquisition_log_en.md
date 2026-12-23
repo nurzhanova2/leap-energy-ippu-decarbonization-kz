@@ -154,7 +154,7 @@ Limitations:
 ### Energy sector scenarios (22 Dec 2026)
 
 - Lever tables: `data/metadata/energy_scenario_levers_kz.csv` (362 values from 17 Kazakhstan documents; 46 checked against the page image, 153 taken from the text layer only, 163 from HTML or DOCX text) and `data/metadata/energy_scenario_levers_international.csv` (321 values from 16 international sources and earlier models; 258 checked against the page image, 53 text layer, 7 abstract only, 3 web page text). The tables were compiled by hand; there is no script. Raw files are in `data/raw/official/energy_policy/` and `data/raw/literature/`.
-- `scripts/build_leap_energy_scenario_parameters.py` → `data/metadata/leap_energy_scenario_parameters.csv`: 5,902 parameter rows for 14 scenarios (seven scenarios under the high-demand and low-demand variants); each row names its basis. 2,820 rows have an author assumption in their basis.
+- `scripts/build_leap_energy_scenario_parameters.py` → `data/metadata/leap_energy_scenario_parameters.csv`: 5,914 parameter rows for 14 scenarios (seven scenarios under the high-demand and low-demand variants); each row names its basis. 2,836 rows have an author assumption in their basis.
 - `scripts/analyze_leap_energy_scenarios.py` → `data/processed/leap_energy_scenario_results_2024_2050_crt2026.csv` and `leap_energy_scenario_energy_2024_2050_crt2026.csv`. The calculation is done in Python with the model's formulas; the scenarios have not been entered in LEAP.
 - `scripts/analyze_leap_energy_scenario_summary.py` → `leap_energy_scenario_summary_2024_2050_crt2026.csv`, `leap_energy_scenario_by_sector_2024_2050_crt2026.csv`, figures 8 and 9.
 - Checks: the scenario with no parameters gives 289,997.7 kt CO2eq in every year; all 14 scenarios give the same value in 2024; the protocol tables were checked against the CSVs and the numbers of the Russian and English versions match.
@@ -165,3 +165,9 @@ Limitations:
 - `scripts/analyze_country_comparison.py` → `data/processed/country_comparison_summary.csv` (selected indicators for eight areas in reference years), `data/processed/country_coal_plans_index.csv` (coal in power in the official plans of Poland, South Africa and Russia and in the model scenarios for Kazakhstan; values as in the source and an index from the first year of the series), figures 10 and 11.
 - The text of the section is [Country comparison](country_comparison_en.md). Table numbers were checked against the CSVs; the numbers of the Russian and English versions match.
 - The plan series use different quantities (generation or capacity) and different start years; the Kazakhstan lines are results of exploratory scenarios, not official plans.
+
+### IPPU under common growth with Energy (23 December 2026)
+
+- `scripts/analyze_leap_ippu_common_growth.py` → `data/processed/leap_ippu_common_growth_results_2024_2050_crt2026.csv` and `leap_ippu_common_growth_summary_2024_2050_crt2026.csv`: the three IPPU scenarios with the industry index of the Energy model, high and low demand. No new source data; the calculation was done in Python.
+- Checks: an index of 1 reproduces the main scenarios; the totals match a calculation through the sensitivity-analysis code within rounding; the index equals the growth of industrial emissions in the Energy baseline.
+- Assumptions and limitations are in the [IPPU scenario protocol](leap_scenarios_2023_2050_en.md#common-growth-with-energy).

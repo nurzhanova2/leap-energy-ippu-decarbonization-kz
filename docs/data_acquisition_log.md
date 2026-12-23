@@ -214,7 +214,7 @@ English version: [data_acquisition_log_en.md](data_acquisition_log_en.md).
 ### Сценарии сектора «Энергетика» (22.12.2026)
 
 - Таблицы рычагов: `data/metadata/energy_scenario_levers_kz.csv` (362 значения из 17 документов Казахстана; 46 сверены с изображением страницы, 153 взяты только из текстового слоя, 163 — из текста HTML или DOCX) и `data/metadata/energy_scenario_levers_international.csv` (321 значение из 16 международных источников и прежних моделей; 258 сверены с изображением страницы, 53 — текстовый слой, 7 — только аннотация, 3 — текст веб-страницы). Таблицы собраны вручную, скрипта нет. Исходные файлы — в `data/raw/official/energy_policy/` и `data/raw/literature/`.
-- `scripts/build_leap_energy_scenario_parameters.py` → `data/metadata/leap_energy_scenario_parameters.csv`: 5 902 строки параметров для 14 сценариев (семь сценариев в вариантах высокого и низкого спроса); у каждой строки указано основание. 2 820 строк содержат в основании допущение автора.
+- `scripts/build_leap_energy_scenario_parameters.py` → `data/metadata/leap_energy_scenario_parameters.csv`: 5 914 строк параметров для 14 сценариев (семь сценариев в вариантах высокого и низкого спроса); у каждой строки указано основание. 2 836 строк содержат в основании допущение автора.
 - `scripts/analyze_leap_energy_scenarios.py` → `data/processed/leap_energy_scenario_results_2024_2050_crt2026.csv` и `leap_energy_scenario_energy_2024_2050_crt2026.csv`. Расчёт выполнен в Python по формулам модели; в LEAP сценарии не вводились.
 - `scripts/analyze_leap_energy_scenario_summary.py` → `leap_energy_scenario_summary_2024_2050_crt2026.csv`, `leap_energy_scenario_by_sector_2024_2050_crt2026.csv`, рисунки 8 и 9.
 - Проверки: сценарий без параметров даёт 289 997.7 кт CO2-экв. во все годы; все 14 сценариев дают то же значение в 2024 г.; таблицы протокола сверены с CSV, числа русской и английской версий совпадают.
@@ -225,3 +225,9 @@ English version: [data_acquisition_log_en.md](data_acquisition_log_en.md).
 - `scripts/analyze_country_comparison.py` → `data/processed/country_comparison_summary.csv` (выбранные показатели по восьми территориям в опорные годы), `data/processed/country_coal_plans_index.csv` (уголь в электроэнергетике в официальных планах Польши, ЮАР и России и в модельных сценариях для Казахстана; значения как в источнике и индекс от первого года ряда), рисунки 10 и 11.
 - Текст раздела — [Сравнение стран](country_comparison.md). Числа таблиц сверены с CSV; числа русской и английской версий совпадают.
 - Ряды планов используют разные величины (выработка или мощность) и разные начальные годы; линии Казахстана — результаты исследовательских сценариев, а не официальные планы.
+
+### IPPU при общем росте с энергетикой (23.12.2026)
+
+- `scripts/analyze_leap_ippu_common_growth.py` → `data/processed/leap_ippu_common_growth_results_2024_2050_crt2026.csv` и `leap_ippu_common_growth_summary_2024_2050_crt2026.csv`: три сценария IPPU при индексе промышленности из энергетической модели, высокий и низкий спрос. Новых исходных данных нет; расчёт выполнен в Python.
+- Проверки: при индексе 1 воспроизведены основные сценарии; итоги совпали с расчётом через код анализа чувствительности в пределах округления; индекс совпадает с ростом выбросов промышленности в базовом сценарии энергетики.
+- Допущения и ограничения — в [протоколе сценариев IPPU](leap_scenarios_2023_2050.md#общий-рост-с-энергетикой).

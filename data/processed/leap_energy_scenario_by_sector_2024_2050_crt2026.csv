@@ -151,13 +151,13 @@ high demand,Low-carbon power,2024,Transport,33033.1,0.0
 high demand,Low-carbon power,2024,Buildings and other sectors,39753.4,0.0
 high demand,Low-carbon power,2024,Fugitive: coal,10643.8,0.0
 high demand,Low-carbon power,2024,Fugitive: oil and gas,28600.7,0.0
-high demand,Low-carbon power,2030,Electricity generation,59113.9,-26413.6
+high demand,Low-carbon power,2030,Electricity generation,70937.5,-14590.0
 high demand,Low-carbon power,2030,Heat production,86100.1,0.0
 high demand,Low-carbon power,2030,Energy industries own use,22872.5,0.0
 high demand,Low-carbon power,2030,Industry,23611.4,0.0
 high demand,Low-carbon power,2030,Transport,42307.2,0.0
 high demand,Low-carbon power,2030,Buildings and other sectors,45124.0,0.0
-high demand,Low-carbon power,2030,Fugitive: coal,10960.6,-1150.4
+high demand,Low-carbon power,2030,Fugitive: coal,11479.9,-631.1
 high demand,Low-carbon power,2030,Fugitive: oil and gas,33568.7,0.0
 high demand,Low-carbon power,2035,Electricity generation,59778.8,-42458.7
 high demand,Low-carbon power,2035,Heat production,95624.9,0.0
@@ -295,13 +295,13 @@ high demand,Combined,2024,Transport,33033.1,0.0
 high demand,Combined,2024,Buildings and other sectors,39753.4,0.0
 high demand,Combined,2024,Fugitive: coal,10643.8,0.0
 high demand,Combined,2024,Fugitive: oil and gas,28600.7,0.0
-high demand,Combined,2030,Electricity generation,60522.4,-25005.1
+high demand,Combined,2030,Electricity generation,72627.8,-12899.8
 high demand,Combined,2030,Heat production,78098.8,-8001.3
 high demand,Combined,2030,Energy industries own use,22047.3,-825.2
 high demand,Combined,2030,Industry,22759.6,-851.8
 high demand,Combined,2030,Transport,39784.0,-2523.1
 high demand,Combined,2030,Buildings and other sectors,40473.6,-4650.4
-high demand,Combined,2030,Fugitive: coal,8357.0,-3754.0
+high demand,Combined,2030,Fugitive: coal,8769.7,-3341.3
 high demand,Combined,2030,Fugitive: oil and gas,28270.0,-5298.7
 high demand,Combined,2035,Electricity generation,62332.9,-39904.5
 high demand,Combined,2035,Heat production,80257.4,-15367.5
@@ -487,13 +487,13 @@ low demand,Low-carbon power,2024,Transport,33033.1,0.0
 low demand,Low-carbon power,2024,Buildings and other sectors,39753.4,0.0
 low demand,Low-carbon power,2024,Fugitive: coal,10643.8,0.0
 low demand,Low-carbon power,2024,Fugitive: oil and gas,28600.7,0.0
-low demand,Low-carbon power,2030,Electricity generation,51399.6,-22966.7
+low demand,Low-carbon power,2030,Electricity generation,61680.3,-12686.0
 low demand,Low-carbon power,2030,Heat production,82522.1,0.0
 low demand,Low-carbon power,2030,Energy industries own use,20987.9,0.0
 low demand,Low-carbon power,2030,Industry,21666.0,0.0
 low demand,Low-carbon power,2030,Transport,38821.3,0.0
 low demand,Low-carbon power,2030,Buildings and other sectors,43807.7,0.0
-low demand,Low-carbon power,2030,Fugitive: coal,10485.9,-1000.3
+low demand,Low-carbon power,2030,Fugitive: coal,10937.4,-548.8
 low demand,Low-carbon power,2030,Fugitive: oil and gas,33568.7,0.0
 low demand,Low-carbon power,2035,Electricity generation,49180.5,-34931.1
 low demand,Low-carbon power,2035,Heat production,88978.4,0.0
@@ -631,13 +631,13 @@ low demand,Combined,2024,Transport,33033.1,0.0
 low demand,Combined,2024,Buildings and other sectors,39753.4,0.0
 low demand,Combined,2024,Fugitive: coal,10643.8,0.0
 low demand,Combined,2024,Fugitive: oil and gas,28600.7,0.0
-low demand,Combined,2030,Electricity generation,52692.1,-21674.2
+low demand,Combined,2030,Electricity generation,63231.3,-11135.1
 low demand,Combined,2030,Heat production,74810.0,-7712.1
 low demand,Combined,2030,Energy industries own use,20230.7,-757.2
 low demand,Combined,2030,Industry,20884.3,-781.7
 low demand,Combined,2030,Transport,36506.0,-2315.3
 low demand,Combined,2030,Buildings and other sectors,39209.1,-4598.7
-low demand,Combined,2030,Fugitive: coal,8005.1,-3481.1
+low demand,Combined,2030,Fugitive: coal,8364.4,-3121.8
 low demand,Combined,2030,Fugitive: oil and gas,28270.0,-5298.7
 low demand,Combined,2035,Electricity generation,51400.3,-32711.3
 low demand,Combined,2035,Heat production,74558.9,-14419.4

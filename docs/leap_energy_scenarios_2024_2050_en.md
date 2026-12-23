@@ -80,6 +80,8 @@ Author assumptions: the start year of the nuclear plant (2035); reading "alterna
 
 Generation shares are taken from the carbon-neutrality scenario of Zhakiyev et al. (2023), Table 3. In 2050: coal 1.5%, gas 32.6%, nuclear 26.1%, wind 15.4%, solar 13.1%, hydro 6.9%, hydrogen 4.4%.
 
+In the source, nuclear power supplies 10.2% of generation as early as 2030. Here its output starts in 2035, as in the official plans scenario, at a share of 11.4% (interpolated between 2030 and 2040 of the source). Until then coal covers its share: 46.2% of generation in 2030 instead of 36.0% in the source. The start year and the replacement by coal are author assumptions. The same applies in the Combined scenario. The rule was introduced on 23 December 2026; values from 2035 onwards do not depend on it. Because the whole capacity starts in one year, emissions drop in a step in 2035.
+
 ### Efficiency
 
 - **Buildings.** 2% of the stock is retrofitted each year starting in 2023 (World Bank 2022, N305), each retrofit saving 50% (IEA 2022 puts the potential "above 50% on average", K352).
@@ -102,10 +104,10 @@ Energy sector emissions, Mt CO2eq. In 2024 — 290.0 Mt in all scenarios.
 | Baseline | 351.2 | 327.2 | 438.0 | 382.4 | 533.1 | 437.8 |
 | Official plans | 339.8 | 317.3 | 393.5 | 344.8 | 458.7 | 381.0 |
 | Coal to gas | 340.8 | 317.5 | 403.4 | 351.9 | 470.4 | 386.0 |
-| Low-carbon power | 323.7 | 303.3 | 374.6 | 330.8 | 421.7 | 352.8 |
+| Low-carbon power | 336.0 | 314.0 | 374.6 | 330.8 | 421.7 | 352.8 |
 | Efficiency | 341.5 | 317.9 | 408.7 | 355.6 | 474.4 | 387.2 |
 | Methane | 343.6 | 319.8 | 420.3 | 365.3 | 508.5 | 414.4 |
-| Combined | 300.3 | 280.6 | 309.5 | 270.4 | 296.8 | 244.2 |
+| Combined | 312.8 | 291.5 | 309.5 | 270.4 | 296.8 | 244.2 |
 
 Difference from the baseline of the same demand variant in 2050 and cumulative difference over 2025–2050, Mt CO2eq:
 
@@ -113,10 +115,10 @@ Difference from the baseline of the same demand variant in 2050 and cumulative d
 |---|---:|---:|---:|---:|
 | Official plans | −74.3 | −56.8 | −930.1 | −761.6 |
 | Coal to gas | −62.7 | −51.9 | −757.9 | −658.0 |
-| Low-carbon power | −111.3 | −85.1 | −1,439.9 | −1,159.3 |
+| Low-carbon power | −111.3 | −85.1 | −1,341.8 | −1,074.1 |
 | Efficiency | −58.7 | −50.6 | −681.3 | −612.8 |
 | Methane | −24.6 | −23.4 | −380.3 | −367.0 |
-| Combined | −236.2 | −193.7 | −2,946.9 | −2,535.7 |
+| Combined | −236.2 | −193.7 | −2,847.2 | −2,449.0 |
 
 The Combined scenario by sector group in 2050, Mt CO2eq:
 
@@ -144,7 +146,7 @@ The effects of the single scenarios cannot be added up. The Combined scenario is
 ## Limitations
 
 - The level of emissions is determined by the demand-growth assumption. The low-demand variant rests on one series from one article, whose model is built differently.
-- 2,820 of the 5,902 parameter rows have an author assumption in their basis; the main ones are listed above.
+- 2,836 of the 5,914 parameter rows have an author assumption in their basis; the main ones are listed above.
 - There are no capacities, no load curve and no limits on RES integration: generation shares are set from outside.
 - There are no costs and no optimisation.
 - There are no refining or coking modules; own use of the energy industries grows with GDP.
@@ -164,7 +166,7 @@ python3 scripts/analyze_leap_energy_scenario_summary.py
 |---|---|
 | `data/metadata/energy_scenario_levers_kz.csv` | 362 values from Kazakhstan documents (K001–K362) |
 | `data/metadata/energy_scenario_levers_international.csv` | 321 values from international sources and earlier models (N001–N321) |
-| `data/metadata/leap_energy_scenario_parameters.csv` | 5,902 parameter rows; each names its basis |
+| `data/metadata/leap_energy_scenario_parameters.csv` | 5,914 parameter rows; each names its basis |
 | `data/processed/leap_energy_scenario_results_2024_2050_crt2026.csv` | emissions by scenario, year and branch |
 | `data/processed/leap_energy_scenario_energy_2024_2050_crt2026.csv` | energy: final use, output, plant fuel input |
 | `data/processed/leap_energy_scenario_summary_2024_2050_crt2026.csv` | totals by scenario and reporting year |

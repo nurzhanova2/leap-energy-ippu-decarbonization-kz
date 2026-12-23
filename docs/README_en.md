@@ -4,6 +4,8 @@
 
 | Document | Purpose |
 |---|---|
+| [Structure of the joint article](article_structure_en.md) | proposal: sections, combining the IPPU and Energy scenarios, order of figures and tables, questions for the co-authors, order of writing |
+| [Energy: article section](article/03_energy_en.md) | draft of Sections 2.3, 2.4 and 3.2–3.4: model, seven scenarios, results |
 | [Data acquisition log](data_acquisition_log_en.md) | acquired files, hashes, extraction and quality control |
 | [NID/NIR methodology review](process_methodology_review_en.md) | process boundaries, activity data and BNS–UNFCCC comparability status |
 | [Structure of the energy part of the LEAP model](leap_energy_model_structure_en.md) | which branches to create in LEAP, base-year 2024 values, order of work |

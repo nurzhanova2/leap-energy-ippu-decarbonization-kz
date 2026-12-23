@@ -26,7 +26,7 @@ series,country,metric,unit,year,value,index_first_year_100,source_rows
 "Kazakhstan, Official plans, low demand (model)",Kazakhstan,coal generation,TWh,2045,46.079,66.3,"model scenario, low demand"
 "Kazakhstan, Official plans, low demand (model)",Kazakhstan,coal generation,TWh,2050,43.186,62.1,"model scenario, low demand"
 "Kazakhstan, Low-carbon power (model)",Kazakhstan,coal generation,TWh,2024,69.543,100.0,"model scenario, high demand"
-"Kazakhstan, Low-carbon power (model)",Kazakhstan,coal generation,TWh,2030,53.952,77.6,"model scenario, high demand"
+"Kazakhstan, Low-carbon power (model)",Kazakhstan,coal generation,TWh,2030,69.182,99.5,"model scenario, high demand"
 "Kazakhstan, Low-carbon power (model)",Kazakhstan,coal generation,TWh,2035,43.66,62.8,"model scenario, high demand"
 "Kazakhstan, Low-carbon power (model)",Kazakhstan,coal generation,TWh,2040,25.791,37.1,"model scenario, high demand"
 "Kazakhstan, Low-carbon power (model)",Kazakhstan,coal generation,TWh,2045,16.302,23.4,"model scenario, high demand"

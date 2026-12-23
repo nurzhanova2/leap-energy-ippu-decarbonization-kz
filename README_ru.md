@@ -44,10 +44,10 @@ Astana IT University, Астана, Казахстан
 | Baseline | 351 223 | 533 058 | 327 226 | 437 847 |
 | Official plans | 339 757 | 458 709 | 317 257 | 381 026 |
 | Coal to gas | 340 824 | 470 400 | 317 549 | 385 971 |
-| Low-carbon power | 323 658 | 421 747 | 303 259 | 352 778 |
+| Low-carbon power | 336 001 | 421 747 | 313 992 | 352 778 |
 | Efficiency | 341 512 | 474 358 | 317 891 | 387 244 |
 | Methane | 343 628 | 508 499 | 319 771 | 414 427 |
-| Combined | 300 313 | 296 830 | 280 607 | 244 156 |
+| Combined | 312 831 | 296 830 | 291 506 | 244 156 |
 
 Допущения, источники и ограничения: [протокол сценариев энергетики](docs/leap_energy_scenarios_2024_2050.md).
 
@@ -120,6 +120,9 @@ python scripts/build_leap_energy_branch_plan.py 2024 --inventory crt2026
 python scripts/build_leap_energy_scenario_parameters.py
 python scripts/analyze_leap_energy_scenarios.py
 python scripts/analyze_leap_energy_scenario_summary.py
+
+# IPPU при том же росте промышленности, что в энергетике
+python scripts/analyze_leap_ippu_common_growth.py
 
 # Сравнение стран
 python scripts/extract_country_comparison.py

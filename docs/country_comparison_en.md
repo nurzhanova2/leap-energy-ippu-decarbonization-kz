@@ -84,7 +84,7 @@ Kazakhstan in the model scenarios (coal generation, 2024 = 69.5 TWh):
 |---|---:|---:|---:|---:|
 | Official plans, high demand | 71.1 | 61.0 | 56.5 | −19% |
 | Official plans, low demand | 61.8 | 47.8 | 43.2 | −38% |
-| Low-carbon power, high demand | 54.0 | 25.8 | 3.9 | −94% |
+| Low-carbon power, high demand | 69.2 | 25.8 | 3.9 | −94% |
 
 See [figure 11](../figures/figure_11_country_coal_plans_index.png).
 
