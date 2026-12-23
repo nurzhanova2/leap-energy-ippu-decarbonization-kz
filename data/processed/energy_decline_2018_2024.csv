@@ -1,0 +1,1507 @@
+block,source,year,item,value,unit
+raw_check,CRT 2026,2010,largest category difference,0.0,Mt CO2eq
+raw_check,CRT 2026,2010,largest 1.A.5 fuel difference,0.0,TJ
+raw_check,CRT 2026,2011,largest category difference,0.0,Mt CO2eq
+raw_check,CRT 2026,2011,largest 1.A.5 fuel difference,0.0,TJ
+raw_check,CRT 2026,2012,largest category difference,0.0,Mt CO2eq
+raw_check,CRT 2026,2012,largest 1.A.5 fuel difference,0.0,TJ
+raw_check,CRT 2026,2013,largest category difference,0.0,Mt CO2eq
+raw_check,CRT 2026,2013,largest 1.A.5 fuel difference,0.0,TJ
+raw_check,CRT 2026,2014,largest category difference,0.0,Mt CO2eq
+raw_check,CRT 2026,2014,largest 1.A.5 fuel difference,0.0,TJ
+raw_check,CRT 2026,2015,largest category difference,0.0,Mt CO2eq
+raw_check,CRT 2026,2015,largest 1.A.5 fuel difference,0.0,TJ
+raw_check,CRT 2026,2016,largest category difference,0.0,Mt CO2eq
+raw_check,CRT 2026,2016,largest 1.A.5 fuel difference,0.0,TJ
+raw_check,CRT 2026,2017,largest category difference,0.0,Mt CO2eq
+raw_check,CRT 2026,2017,largest 1.A.5 fuel difference,0.0,TJ
+raw_check,CRT 2026,2018,largest category difference,0.0,Mt CO2eq
+raw_check,CRT 2026,2018,largest 1.A.5 fuel difference,0.0,TJ
+raw_check,CRT 2026,2019,largest category difference,0.0,Mt CO2eq
+raw_check,CRT 2026,2019,largest 1.A.5 fuel difference,0.0,TJ
+raw_check,CRT 2026,2020,largest category difference,0.0,Mt CO2eq
+raw_check,CRT 2026,2020,largest 1.A.5 fuel difference,0.0,TJ
+raw_check,CRT 2026,2021,largest category difference,0.0,Mt CO2eq
+raw_check,CRT 2026,2021,largest 1.A.5 fuel difference,0.0,TJ
+raw_check,CRT 2026,2022,largest category difference,0.0,Mt CO2eq
+raw_check,CRT 2026,2022,largest 1.A.5 fuel difference,0.0,TJ
+raw_check,CRT 2026,2023,largest category difference,0.0,Mt CO2eq
+raw_check,CRT 2026,2023,largest 1.A.5 fuel difference,0.0,TJ
+raw_check,CRT 2026,2024,largest category difference,0.0,Mt CO2eq
+raw_check,CRT 2026,2024,largest 1.A.5 fuel difference,0.0,TJ
+emissions,CRF 2023,2010,1,260.8267,Mt CO2eq
+emissions,CRF 2023,2010,1.A.1,103.7139,Mt CO2eq
+emissions,CRF 2023,2010,1.A.2,28.7011,Mt CO2eq
+emissions,CRF 2023,2010,1.A.3,21.6479,Mt CO2eq
+emissions,CRF 2023,2010,1.A.4,15.2937,Mt CO2eq
+emissions,CRF 2023,2010,1.A.5,48.5494,Mt CO2eq
+emissions,CRF 2023,2010,1.B,42.9207,Mt CO2eq
+emissions,CRF 2023,2011,1,251.8122,Mt CO2eq
+emissions,CRF 2023,2011,1.A.1,104.8582,Mt CO2eq
+emissions,CRF 2023,2011,1.A.2,29.5882,Mt CO2eq
+emissions,CRF 2023,2011,1.A.3,22.2921,Mt CO2eq
+emissions,CRF 2023,2011,1.A.4,18.3378,Mt CO2eq
+emissions,CRF 2023,2011,1.A.5,32.0999,Mt CO2eq
+emissions,CRF 2023,2011,1.B,44.636,Mt CO2eq
+emissions,CRF 2023,2012,1,257.778,Mt CO2eq
+emissions,CRF 2023,2012,1.A.1,110.8521,Mt CO2eq
+emissions,CRF 2023,2012,1.A.2,29.5587,Mt CO2eq
+emissions,CRF 2023,2012,1.A.3,25.0793,Mt CO2eq
+emissions,CRF 2023,2012,1.A.4,15.7511,Mt CO2eq
+emissions,CRF 2023,2012,1.A.5,33.0983,Mt CO2eq
+emissions,CRF 2023,2012,1.B,43.4385,Mt CO2eq
+emissions,CRF 2023,2013,1,264.8408,Mt CO2eq
+emissions,CRF 2023,2013,1.A.1,115.4772,Mt CO2eq
+emissions,CRF 2023,2013,1.A.2,27.4941,Mt CO2eq
+emissions,CRF 2023,2013,1.A.3,23.2527,Mt CO2eq
+emissions,CRF 2023,2013,1.A.4,14.1384,Mt CO2eq
+emissions,CRF 2023,2013,1.A.5,39.2951,Mt CO2eq
+emissions,CRF 2023,2013,1.B,45.1834,Mt CO2eq
+emissions,CRF 2023,2014,1,284.3721,Mt CO2eq
+emissions,CRF 2023,2014,1.A.1,114.5087,Mt CO2eq
+emissions,CRF 2023,2014,1.A.2,34.905,Mt CO2eq
+emissions,CRF 2023,2014,1.A.3,24.3901,Mt CO2eq
+emissions,CRF 2023,2014,1.A.4,25.7403,Mt CO2eq
+emissions,CRF 2023,2014,1.A.5,40.4693,Mt CO2eq
+emissions,CRF 2023,2014,1.B,44.3588,Mt CO2eq
+emissions,CRF 2023,2015,1,285.8599,Mt CO2eq
+emissions,CRF 2023,2015,1.A.1,108.1119,Mt CO2eq
+emissions,CRF 2023,2015,1.A.2,37.1986,Mt CO2eq
+emissions,CRF 2023,2015,1.A.3,22.0135,Mt CO2eq
+emissions,CRF 2023,2015,1.A.4,27.5556,Mt CO2eq
+emissions,CRF 2023,2015,1.A.5,48.4668,Mt CO2eq
+emissions,CRF 2023,2015,1.B,42.5135,Mt CO2eq
+emissions,CRF 2023,2016,1,285.2555,Mt CO2eq
+emissions,CRF 2023,2016,1.A.1,111.2293,Mt CO2eq
+emissions,CRF 2023,2016,1.A.2,36.2373,Mt CO2eq
+emissions,CRF 2023,2016,1.A.3,23.1684,Mt CO2eq
+emissions,CRF 2023,2016,1.A.4,27.3045,Mt CO2eq
+emissions,CRF 2023,2016,1.A.5,47.4643,Mt CO2eq
+emissions,CRF 2023,2016,1.B,39.8518,Mt CO2eq
+emissions,CRF 2023,2017,1,302.9258,Mt CO2eq
+emissions,CRF 2023,2017,1.A.1,118.4293,Mt CO2eq
+emissions,CRF 2023,2017,1.A.2,36.907,Mt CO2eq
+emissions,CRF 2023,2017,1.A.3,24.5848,Mt CO2eq
+emissions,CRF 2023,2017,1.A.4,30.6051,Mt CO2eq
+emissions,CRF 2023,2017,1.A.5,50.4859,Mt CO2eq
+emissions,CRF 2023,2017,1.B,41.9137,Mt CO2eq
+emissions,CRF 2023,2018,1,319.5673,Mt CO2eq
+emissions,CRF 2023,2018,1.A.1,125.1889,Mt CO2eq
+emissions,CRF 2023,2018,1.A.2,35.911,Mt CO2eq
+emissions,CRF 2023,2018,1.A.3,26.403,Mt CO2eq
+emissions,CRF 2023,2018,1.A.4,31.6179,Mt CO2eq
+emissions,CRF 2023,2018,1.A.5,57.2165,Mt CO2eq
+emissions,CRF 2023,2018,1.B,43.2301,Mt CO2eq
+emissions,CRF 2023,2019,1,285.7162,Mt CO2eq
+emissions,CRF 2023,2019,1.A.1,123.4963,Mt CO2eq
+emissions,CRF 2023,2019,1.A.2,25.5434,Mt CO2eq
+emissions,CRF 2023,2019,1.A.3,26.8707,Mt CO2eq
+emissions,CRF 2023,2019,1.A.4,40.2133,Mt CO2eq
+emissions,CRF 2023,2019,1.A.5,28.8983,Mt CO2eq
+emissions,CRF 2023,2019,1.B,40.6943,Mt CO2eq
+emissions,CRF 2023,2020,1,262.6163,Mt CO2eq
+emissions,CRF 2023,2020,1.A.1,124.2699,Mt CO2eq
+emissions,CRF 2023,2020,1.A.2,26.3208,Mt CO2eq
+emissions,CRF 2023,2020,1.A.3,19.3184,Mt CO2eq
+emissions,CRF 2023,2020,1.A.4,32.5728,Mt CO2eq
+emissions,CRF 2023,2020,1.A.5,22.2769,Mt CO2eq
+emissions,CRF 2023,2020,1.B,37.8575,Mt CO2eq
+emissions,CRF 2023,2021,1,265.3595,Mt CO2eq
+emissions,CRF 2023,2021,1.A.1,126.5917,Mt CO2eq
+emissions,CRF 2023,2021,1.A.2,24.2827,Mt CO2eq
+emissions,CRF 2023,2021,1.A.3,25.1422,Mt CO2eq
+emissions,CRF 2023,2021,1.A.4,43.1112,Mt CO2eq
+emissions,CRF 2023,2021,1.A.5,2.2785,Mt CO2eq
+emissions,CRF 2023,2021,1.B,43.9532,Mt CO2eq
+emissions,CRT 2025,2010,1,257.8078,Mt CO2eq
+emissions,CRT 2025,2010,1.A.1,103.7139,Mt CO2eq
+emissions,CRT 2025,2010,1.A.1.a,87.1887,Mt CO2eq
+emissions,CRT 2025,2010,1.A.1.b,5.7455,Mt CO2eq
+emissions,CRT 2025,2010,1.A.1.c,10.7796,Mt CO2eq
+emissions,CRT 2025,2010,1.A.2,28.0092,Mt CO2eq
+emissions,CRT 2025,2010,1.A.2.a,7.794,Mt CO2eq
+emissions,CRT 2025,2010,1.A.2.b,11.2124,Mt CO2eq
+emissions,CRT 2025,2010,1.A.3,21.2815,Mt CO2eq
+emissions,CRT 2025,2010,1.A.4,15.2937,Mt CO2eq
+emissions,CRT 2025,2010,1.A.4.a,5.1506,Mt CO2eq
+emissions,CRT 2025,2010,1.A.4.b,8.3341,Mt CO2eq
+emissions,CRT 2025,2010,1.A.4.c,1.809,Mt CO2eq
+emissions,CRT 2025,2010,1.A.5,48.5494,Mt CO2eq
+emissions,CRT 2025,2010,1.B,40.9601,Mt CO2eq
+emissions,CRT 2025,2011,1,248.8873,Mt CO2eq
+emissions,CRT 2025,2011,1.A.1,104.8582,Mt CO2eq
+emissions,CRT 2025,2011,1.A.1.a,89.7218,Mt CO2eq
+emissions,CRT 2025,2011,1.A.1.b,4.7155,Mt CO2eq
+emissions,CRT 2025,2011,1.A.1.c,10.4209,Mt CO2eq
+emissions,CRT 2025,2011,1.A.2,28.8217,Mt CO2eq
+emissions,CRT 2025,2011,1.A.2.a,7.7678,Mt CO2eq
+emissions,CRT 2025,2011,1.A.2.b,11.4695,Mt CO2eq
+emissions,CRT 2025,2011,1.A.3,22.161,Mt CO2eq
+emissions,CRT 2025,2011,1.A.4,18.3378,Mt CO2eq
+emissions,CRT 2025,2011,1.A.4.a,4.8786,Mt CO2eq
+emissions,CRT 2025,2011,1.A.4.b,11.5652,Mt CO2eq
+emissions,CRT 2025,2011,1.A.4.c,1.894,Mt CO2eq
+emissions,CRT 2025,2011,1.A.5,32.0999,Mt CO2eq
+emissions,CRT 2025,2011,1.B,42.6088,Mt CO2eq
+emissions,CRT 2025,2012,1,254.6971,Mt CO2eq
+emissions,CRT 2025,2012,1.A.1,110.8521,Mt CO2eq
+emissions,CRT 2025,2012,1.A.1.a,96.3033,Mt CO2eq
+emissions,CRT 2025,2012,1.A.1.b,4.6153,Mt CO2eq
+emissions,CRT 2025,2012,1.A.1.c,9.9335,Mt CO2eq
+emissions,CRT 2025,2012,1.A.2,28.7675,Mt CO2eq
+emissions,CRT 2025,2012,1.A.2.a,8.9048,Mt CO2eq
+emissions,CRT 2025,2012,1.A.2.b,10.5143,Mt CO2eq
+emissions,CRT 2025,2012,1.A.3,24.8481,Mt CO2eq
+emissions,CRT 2025,2012,1.A.4,15.7511,Mt CO2eq
+emissions,CRT 2025,2012,1.A.4.a,4.5291,Mt CO2eq
+emissions,CRT 2025,2012,1.A.4.b,9.0982,Mt CO2eq
+emissions,CRT 2025,2012,1.A.4.c,2.1239,Mt CO2eq
+emissions,CRT 2025,2012,1.A.5,33.0983,Mt CO2eq
+emissions,CRT 2025,2012,1.B,41.3801,Mt CO2eq
+emissions,CRT 2025,2013,1,261.201,Mt CO2eq
+emissions,CRT 2025,2013,1.A.1,115.4772,Mt CO2eq
+emissions,CRT 2025,2013,1.A.1.a,96.1054,Mt CO2eq
+emissions,CRT 2025,2013,1.A.1.b,4.9023,Mt CO2eq
+emissions,CRT 2025,2013,1.A.1.c,14.4694,Mt CO2eq
+emissions,CRT 2025,2013,1.A.2,26.3181,Mt CO2eq
+emissions,CRT 2025,2013,1.A.2.a,8.4084,Mt CO2eq
+emissions,CRT 2025,2013,1.A.2.b,8.1267,Mt CO2eq
+emissions,CRT 2025,2013,1.A.3,23.1132,Mt CO2eq
+emissions,CRT 2025,2013,1.A.4,14.1384,Mt CO2eq
+emissions,CRT 2025,2013,1.A.4.a,5.0806,Mt CO2eq
+emissions,CRT 2025,2013,1.A.4.b,7.1805,Mt CO2eq
+emissions,CRT 2025,2013,1.A.4.c,1.8773,Mt CO2eq
+emissions,CRT 2025,2013,1.A.5,39.2951,Mt CO2eq
+emissions,CRT 2025,2013,1.B,42.8591,Mt CO2eq
+emissions,CRT 2025,2014,1,307.5816,Mt CO2eq
+emissions,CRT 2025,2014,1.A.1,140.3329,Mt CO2eq
+emissions,CRT 2025,2014,1.A.1.a,99.8047,Mt CO2eq
+emissions,CRT 2025,2014,1.A.1.b,4.4534,Mt CO2eq
+emissions,CRT 2025,2014,1.A.1.c,36.0748,Mt CO2eq
+emissions,CRT 2025,2014,1.A.2,33.6578,Mt CO2eq
+emissions,CRT 2025,2014,1.A.2.a,16.7539,Mt CO2eq
+emissions,CRT 2025,2014,1.A.2.b,7.0512,Mt CO2eq
+emissions,CRT 2025,2014,1.A.3,24.2706,Mt CO2eq
+emissions,CRT 2025,2014,1.A.4,25.7403,Mt CO2eq
+emissions,CRT 2025,2014,1.A.4.a,5.5436,Mt CO2eq
+emissions,CRT 2025,2014,1.A.4.b,18.4297,Mt CO2eq
+emissions,CRT 2025,2014,1.A.4.c,1.767,Mt CO2eq
+emissions,CRT 2025,2014,1.A.5,40.4693,Mt CO2eq
+emissions,CRT 2025,2014,1.B,43.1109,Mt CO2eq
+emissions,CRT 2025,2015,1,308.6178,Mt CO2eq
+emissions,CRT 2025,2015,1.A.1,133.1137,Mt CO2eq
+emissions,CRT 2025,2015,1.A.1.a,92.6863,Mt CO2eq
+emissions,CRT 2025,2015,1.A.1.b,3.1336,Mt CO2eq
+emissions,CRT 2025,2015,1.A.1.c,37.2938,Mt CO2eq
+emissions,CRT 2025,2015,1.A.2,36.2287,Mt CO2eq
+emissions,CRT 2025,2015,1.A.2.a,18.6513,Mt CO2eq
+emissions,CRT 2025,2015,1.A.2.b,7.303,Mt CO2eq
+emissions,CRT 2025,2015,1.A.3,22.0681,Mt CO2eq
+emissions,CRT 2025,2015,1.A.4,27.5556,Mt CO2eq
+emissions,CRT 2025,2015,1.A.4.a,5.6471,Mt CO2eq
+emissions,CRT 2025,2015,1.A.4.b,20.3686,Mt CO2eq
+emissions,CRT 2025,2015,1.A.4.c,1.5398,Mt CO2eq
+emissions,CRT 2025,2015,1.A.5,48.4668,Mt CO2eq
+emissions,CRT 2025,2015,1.B,41.1849,Mt CO2eq
+emissions,CRT 2025,2016,1,307.4319,Mt CO2eq
+emissions,CRT 2025,2016,1.A.1,135.979,Mt CO2eq
+emissions,CRT 2025,2016,1.A.1.a,93.7393,Mt CO2eq
+emissions,CRT 2025,2016,1.A.1.b,3.9872,Mt CO2eq
+emissions,CRT 2025,2016,1.A.1.c,38.2525,Mt CO2eq
+emissions,CRT 2025,2016,1.A.2,35.1476,Mt CO2eq
+emissions,CRT 2025,2016,1.A.2.a,19.5008,Mt CO2eq
+emissions,CRT 2025,2016,1.A.2.b,7.7285,Mt CO2eq
+emissions,CRT 2025,2016,1.A.3,23.0573,Mt CO2eq
+emissions,CRT 2025,2016,1.A.4,27.331,Mt CO2eq
+emissions,CRT 2025,2016,1.A.4.a,4.645,Mt CO2eq
+emissions,CRT 2025,2016,1.A.4.b,20.9981,Mt CO2eq
+emissions,CRT 2025,2016,1.A.4.c,1.6879,Mt CO2eq
+emissions,CRT 2025,2016,1.A.5,47.4643,Mt CO2eq
+emissions,CRT 2025,2016,1.B,38.4529,Mt CO2eq
+emissions,CRT 2025,2017,1,325.1216,Mt CO2eq
+emissions,CRT 2025,2017,1.A.1,143.3663,Mt CO2eq
+emissions,CRT 2025,2017,1.A.1.a,102.7068,Mt CO2eq
+emissions,CRT 2025,2017,1.A.1.b,4.9847,Mt CO2eq
+emissions,CRT 2025,2017,1.A.1.c,35.6748,Mt CO2eq
+emissions,CRT 2025,2017,1.A.2,35.8026,Mt CO2eq
+emissions,CRT 2025,2017,1.A.2.a,19.9141,Mt CO2eq
+emissions,CRT 2025,2017,1.A.2.b,7.6008,Mt CO2eq
+emissions,CRT 2025,2017,1.A.3,24.5048,Mt CO2eq
+emissions,CRT 2025,2017,1.A.4,30.6335,Mt CO2eq
+emissions,CRT 2025,2017,1.A.4.a,4.2768,Mt CO2eq
+emissions,CRT 2025,2017,1.A.4.b,24.6624,Mt CO2eq
+emissions,CRT 2025,2017,1.A.4.c,1.6943,Mt CO2eq
+emissions,CRT 2025,2017,1.A.5,50.4859,Mt CO2eq
+emissions,CRT 2025,2017,1.B,40.3285,Mt CO2eq
+emissions,CRT 2025,2018,1,339.6834,Mt CO2eq
+emissions,CRT 2025,2018,1.A.1,148.1252,Mt CO2eq
+emissions,CRT 2025,2018,1.A.1.a,109.5497,Mt CO2eq
+emissions,CRT 2025,2018,1.A.1.b,4.5595,Mt CO2eq
+emissions,CRT 2025,2018,1.A.1.c,34.0161,Mt CO2eq
+emissions,CRT 2025,2018,1.A.2,34.8386,Mt CO2eq
+emissions,CRT 2025,2018,1.A.2.a,19.6302,Mt CO2eq
+emissions,CRT 2025,2018,1.A.2.b,7.6162,Mt CO2eq
+emissions,CRT 2025,2018,1.A.3,26.3339,Mt CO2eq
+emissions,CRT 2025,2018,1.A.4,31.6471,Mt CO2eq
+emissions,CRT 2025,2018,1.A.4.a,3.9672,Mt CO2eq
+emissions,CRT 2025,2018,1.A.4.b,25.9206,Mt CO2eq
+emissions,CRT 2025,2018,1.A.4.c,1.7593,Mt CO2eq
+emissions,CRT 2025,2018,1.A.5,57.2165,Mt CO2eq
+emissions,CRT 2025,2018,1.B,41.5222,Mt CO2eq
+emissions,CRT 2025,2019,1,304.6348,Mt CO2eq
+emissions,CRT 2025,2019,1.A.1,144.4736,Mt CO2eq
+emissions,CRT 2025,2019,1.A.1.a,110.3078,Mt CO2eq
+emissions,CRT 2025,2019,1.A.1.b,4.2012,Mt CO2eq
+emissions,CRT 2025,2019,1.A.1.c,29.9646,Mt CO2eq
+emissions,CRT 2025,2019,1.A.2,24.778,Mt CO2eq
+emissions,CRT 2025,2019,1.A.2.a,9.8869,Mt CO2eq
+emissions,CRT 2025,2019,1.A.2.b,7.7332,Mt CO2eq
+emissions,CRT 2025,2019,1.A.3,26.7666,Mt CO2eq
+emissions,CRT 2025,2019,1.A.4,40.2447,Mt CO2eq
+emissions,CRT 2025,2019,1.A.4.a,3.9728,Mt CO2eq
+emissions,CRT 2025,2019,1.A.4.b,34.5058,Mt CO2eq
+emissions,CRT 2025,2019,1.A.4.c,1.7661,Mt CO2eq
+emissions,CRT 2025,2019,1.A.5,28.8983,Mt CO2eq
+emissions,CRT 2025,2019,1.B,39.4735,Mt CO2eq
+emissions,CRT 2025,2020,1,287.9525,Mt CO2eq
+emissions,CRT 2025,2020,1.A.1,144.3249,Mt CO2eq
+emissions,CRT 2025,2020,1.A.1.a,110.8715,Mt CO2eq
+emissions,CRT 2025,2020,1.A.1.b,3.7247,Mt CO2eq
+emissions,CRT 2025,2020,1.A.1.c,29.7287,Mt CO2eq
+emissions,CRT 2025,2020,1.A.2,25.5384,Mt CO2eq
+emissions,CRT 2025,2020,1.A.2.a,10.3002,Mt CO2eq
+emissions,CRT 2025,2020,1.A.2.b,7.7956,Mt CO2eq
+emissions,CRT 2025,2020,1.A.3,18.8483,Mt CO2eq
+emissions,CRT 2025,2020,1.A.4,40.2247,Mt CO2eq
+emissions,CRT 2025,2020,1.A.4.a,3.9315,Mt CO2eq
+emissions,CRT 2025,2020,1.A.4.b,26.5051,Mt CO2eq
+emissions,CRT 2025,2020,1.A.4.c,9.7882,Mt CO2eq
+emissions,CRT 2025,2020,1.A.5,22.2769,Mt CO2eq
+emissions,CRT 2025,2020,1.B,36.7393,Mt CO2eq
+emissions,CRT 2025,2021,1,247.6853,Mt CO2eq
+emissions,CRT 2025,2021,1.A.1,121.1999,Mt CO2eq
+emissions,CRT 2025,2021,1.A.1.a,113.1457,Mt CO2eq
+emissions,CRT 2025,2021,1.A.1.b,1.9171,Mt CO2eq
+emissions,CRT 2025,2021,1.A.1.c,6.137,Mt CO2eq
+emissions,CRT 2025,2021,1.A.2,41.5735,Mt CO2eq
+emissions,CRT 2025,2021,1.A.2.a,9.5865,Mt CO2eq
+emissions,CRT 2025,2021,1.A.2.b,8.2887,Mt CO2eq
+emissions,CRT 2025,2021,1.A.3,25.7095,Mt CO2eq
+emissions,CRT 2025,2021,1.A.4,20.7928,Mt CO2eq
+emissions,CRT 2025,2021,1.A.4.a,6.4855,Mt CO2eq
+emissions,CRT 2025,2021,1.A.4.b,6.5058,Mt CO2eq
+emissions,CRT 2025,2021,1.A.4.c,7.8015,Mt CO2eq
+emissions,CRT 2025,2021,1.A.5,2.3105,Mt CO2eq
+emissions,CRT 2025,2021,1.B,36.0991,Mt CO2eq
+emissions,CRT 2025,2022,1,277.6377,Mt CO2eq
+emissions,CRT 2025,2022,1.A.1,126.0778,Mt CO2eq
+emissions,CRT 2025,2022,1.A.1.a,116.7149,Mt CO2eq
+emissions,CRT 2025,2022,1.A.1.b,2.7101,Mt CO2eq
+emissions,CRT 2025,2022,1.A.1.c,6.6528,Mt CO2eq
+emissions,CRT 2025,2022,1.A.2,28.1601,Mt CO2eq
+emissions,CRT 2025,2022,1.A.2.a,10.1044,Mt CO2eq
+emissions,CRT 2025,2022,1.A.2.b,7.6891,Mt CO2eq
+emissions,CRT 2025,2022,1.A.3,27.4105,Mt CO2eq
+emissions,CRT 2025,2022,1.A.4,45.0606,Mt CO2eq
+emissions,CRT 2025,2022,1.A.4.a,9.2317,Mt CO2eq
+emissions,CRT 2025,2022,1.A.4.b,29.0948,Mt CO2eq
+emissions,CRT 2025,2022,1.A.4.c,6.7341,Mt CO2eq
+emissions,CRT 2025,2022,1.A.5,13.1521,Mt CO2eq
+emissions,CRT 2025,2022,1.B,37.7767,Mt CO2eq
+emissions,CRT 2025,2023,1,278.5372,Mt CO2eq
+emissions,CRT 2025,2023,1.A.1,140.3274,Mt CO2eq
+emissions,CRT 2025,2023,1.A.1.a,131.9211,Mt CO2eq
+emissions,CRT 2025,2023,1.A.1.b,2.0796,Mt CO2eq
+emissions,CRT 2025,2023,1.A.1.c,6.3267,Mt CO2eq
+emissions,CRT 2025,2023,1.A.2,23.2201,Mt CO2eq
+emissions,CRT 2025,2023,1.A.2.a,6.9257,Mt CO2eq
+emissions,CRT 2025,2023,1.A.2.b,5.7258,Mt CO2eq
+emissions,CRT 2025,2023,1.A.3,27.4793,Mt CO2eq
+emissions,CRT 2025,2023,1.A.4,40.2362,Mt CO2eq
+emissions,CRT 2025,2023,1.A.4.a,7.6744,Mt CO2eq
+emissions,CRT 2025,2023,1.A.4.b,27.3542,Mt CO2eq
+emissions,CRT 2025,2023,1.A.4.c,5.2076,Mt CO2eq
+emissions,CRT 2025,2023,1.A.5,9.3055,Mt CO2eq
+emissions,CRT 2025,2023,1.B,37.9688,Mt CO2eq
+emissions,CRT 2026,2010,1,280.7986,Mt CO2eq
+emissions,CRT 2026,2010,1.A.1,103.7278,Mt CO2eq
+emissions,CRT 2026,2010,1.A.1.a,87.1883,Mt CO2eq
+emissions,CRT 2026,2010,1.A.1.b,5.7456,Mt CO2eq
+emissions,CRT 2026,2010,1.A.1.c,10.7939,Mt CO2eq
+emissions,CRT 2026,2010,1.A.2,36.7174,Mt CO2eq
+emissions,CRT 2026,2010,1.A.2.a,15.0359,Mt CO2eq
+emissions,CRT 2026,2010,1.A.2.b,11.9355,Mt CO2eq
+emissions,CRT 2026,2010,1.A.3,20.9049,Mt CO2eq
+emissions,CRT 2026,2010,1.A.4,22.4687,Mt CO2eq
+emissions,CRT 2026,2010,1.A.4.a,5.1875,Mt CO2eq
+emissions,CRT 2026,2010,1.A.4.b,15.4722,Mt CO2eq
+emissions,CRT 2026,2010,1.A.4.c,1.809,Mt CO2eq
+emissions,CRT 2026,2010,1.A.5,56.0195,Mt CO2eq
+emissions,CRT 2026,2010,1.B,40.9601,Mt CO2eq
+emissions,CRT 2026,2011,1,274.3377,Mt CO2eq
+emissions,CRT 2026,2011,1.A.1,104.8678,Mt CO2eq
+emissions,CRT 2026,2011,1.A.1.a,89.7218,Mt CO2eq
+emissions,CRT 2026,2011,1.A.1.b,4.7156,Mt CO2eq
+emissions,CRT 2026,2011,1.A.1.c,10.4305,Mt CO2eq
+emissions,CRT 2026,2011,1.A.2,38.2544,Mt CO2eq
+emissions,CRT 2026,2011,1.A.2.a,15.9132,Mt CO2eq
+emissions,CRT 2026,2011,1.A.2.b,12.2791,Mt CO2eq
+emissions,CRT 2026,2011,1.A.3,21.1923,Mt CO2eq
+emissions,CRT 2026,2011,1.A.4,27.5674,Mt CO2eq
+emissions,CRT 2026,2011,1.A.4.a,5.6062,Mt CO2eq
+emissions,CRT 2026,2011,1.A.4.b,20.0672,Mt CO2eq
+emissions,CRT 2026,2011,1.A.4.c,1.894,Mt CO2eq
+emissions,CRT 2026,2011,1.A.5,39.847,Mt CO2eq
+emissions,CRT 2026,2011,1.B,42.6088,Mt CO2eq
+emissions,CRT 2026,2012,1,281.1984,Mt CO2eq
+emissions,CRT 2026,2012,1.A.1,110.8617,Mt CO2eq
+emissions,CRT 2026,2012,1.A.1.a,96.3035,Mt CO2eq
+emissions,CRT 2026,2012,1.A.1.b,4.6151,Mt CO2eq
+emissions,CRT 2026,2012,1.A.1.c,9.943,Mt CO2eq
+emissions,CRT 2026,2012,1.A.2,37.5536,Mt CO2eq
+emissions,CRT 2026,2012,1.A.2.a,16.4617,Mt CO2eq
+emissions,CRT 2026,2012,1.A.2.b,11.2508,Mt CO2eq
+emissions,CRT 2026,2012,1.A.3,23.4926,Mt CO2eq
+emissions,CRT 2026,2012,1.A.4,27.6264,Mt CO2eq
+emissions,CRT 2026,2012,1.A.4.a,4.6536,Mt CO2eq
+emissions,CRT 2026,2012,1.A.4.b,20.8489,Mt CO2eq
+emissions,CRT 2026,2012,1.A.4.c,2.1238,Mt CO2eq
+emissions,CRT 2026,2012,1.A.5,40.2841,Mt CO2eq
+emissions,CRT 2026,2012,1.B,41.3801,Mt CO2eq
+emissions,CRT 2026,2013,1,290.0106,Mt CO2eq
+emissions,CRT 2026,2013,1.A.1,115.497,Mt CO2eq
+emissions,CRT 2026,2013,1.A.1.a,96.1054,Mt CO2eq
+emissions,CRT 2026,2013,1.A.1.b,4.9023,Mt CO2eq
+emissions,CRT 2026,2013,1.A.1.c,14.4892,Mt CO2eq
+emissions,CRT 2026,2013,1.A.2,34.9932,Mt CO2eq
+emissions,CRT 2026,2013,1.A.2.a,15.9964,Mt CO2eq
+emissions,CRT 2026,2013,1.A.2.b,8.8096,Mt CO2eq
+emissions,CRT 2026,2013,1.A.3,21.9705,Mt CO2eq
+emissions,CRT 2026,2013,1.A.4,27.5272,Mt CO2eq
+emissions,CRT 2026,2013,1.A.4.a,5.3279,Mt CO2eq
+emissions,CRT 2026,2013,1.A.4.b,20.3219,Mt CO2eq
+emissions,CRT 2026,2013,1.A.4.c,1.8773,Mt CO2eq
+emissions,CRT 2026,2013,1.A.5,47.1638,Mt CO2eq
+emissions,CRT 2026,2013,1.B,42.8591,Mt CO2eq
+emissions,CRT 2026,2014,1,358.2868,Mt CO2eq
+emissions,CRT 2026,2014,1.A.1,142.6758,Mt CO2eq
+emissions,CRT 2026,2014,1.A.1.a,99.8049,Mt CO2eq
+emissions,CRT 2026,2014,1.A.1.b,4.4534,Mt CO2eq
+emissions,CRT 2026,2014,1.A.1.c,38.4174,Mt CO2eq
+emissions,CRT 2026,2014,1.A.2,59.3793,Mt CO2eq
+emissions,CRT 2026,2014,1.A.2.a,25.4558,Mt CO2eq
+emissions,CRT 2026,2014,1.A.2.b,8.022,Mt CO2eq
+emissions,CRT 2026,2014,1.A.3,23.1361,Mt CO2eq
+emissions,CRT 2026,2014,1.A.4,40.5112,Mt CO2eq
+emissions,CRT 2026,2014,1.A.4.a,5.6444,Mt CO2eq
+emissions,CRT 2026,2014,1.A.4.b,33.0855,Mt CO2eq
+emissions,CRT 2026,2014,1.A.4.c,1.7812,Mt CO2eq
+emissions,CRT 2026,2014,1.A.5,49.4736,Mt CO2eq
+emissions,CRT 2026,2014,1.B,43.1109,Mt CO2eq
+emissions,CRT 2026,2015,1,344.9513,Mt CO2eq
+emissions,CRT 2026,2015,1.A.1,116.7685,Mt CO2eq
+emissions,CRT 2026,2015,1.A.1.a,92.6863,Mt CO2eq
+emissions,CRT 2026,2015,1.A.1.b,3.1335,Mt CO2eq
+emissions,CRT 2026,2015,1.A.1.c,20.9486,Mt CO2eq
+emissions,CRT 2026,2015,1.A.2,60.6863,Mt CO2eq
+emissions,CRT 2026,2015,1.A.2.a,42.5112,Mt CO2eq
+emissions,CRT 2026,2015,1.A.2.b,7.9824,Mt CO2eq
+emissions,CRT 2026,2015,1.A.3,20.8949,Mt CO2eq
+emissions,CRT 2026,2015,1.A.4,42.8985,Mt CO2eq
+emissions,CRT 2026,2015,1.A.4.a,5.7142,Mt CO2eq
+emissions,CRT 2026,2015,1.A.4.b,35.6406,Mt CO2eq
+emissions,CRT 2026,2015,1.A.4.c,1.5437,Mt CO2eq
+emissions,CRT 2026,2015,1.A.5,62.5181,Mt CO2eq
+emissions,CRT 2026,2015,1.B,41.1849,Mt CO2eq
+emissions,CRT 2026,2016,1,341.6883,Mt CO2eq
+emissions,CRT 2026,2016,1.A.1,120.4627,Mt CO2eq
+emissions,CRT 2026,2016,1.A.1.a,93.7396,Mt CO2eq
+emissions,CRT 2026,2016,1.A.1.b,3.9872,Mt CO2eq
+emissions,CRT 2026,2016,1.A.1.c,22.7359,Mt CO2eq
+emissions,CRT 2026,2016,1.A.2,57.0107,Mt CO2eq
+emissions,CRT 2026,2016,1.A.2.a,40.4321,Mt CO2eq
+emissions,CRT 2026,2016,1.A.2.b,8.3445,Mt CO2eq
+emissions,CRT 2026,2016,1.A.3,22.1719,Mt CO2eq
+emissions,CRT 2026,2016,1.A.4,41.1672,Mt CO2eq
+emissions,CRT 2026,2016,1.A.4.a,4.7019,Mt CO2eq
+emissions,CRT 2026,2016,1.A.4.b,34.7736,Mt CO2eq
+emissions,CRT 2026,2016,1.A.4.c,1.6917,Mt CO2eq
+emissions,CRT 2026,2016,1.A.5,62.423,Mt CO2eq
+emissions,CRT 2026,2016,1.B,38.4529,Mt CO2eq
+emissions,CRT 2026,2017,1,350.2623,Mt CO2eq
+emissions,CRT 2026,2017,1.A.1,127.939,Mt CO2eq
+emissions,CRT 2026,2017,1.A.1.a,102.7069,Mt CO2eq
+emissions,CRT 2026,2017,1.A.1.b,4.9849,Mt CO2eq
+emissions,CRT 2026,2017,1.A.1.c,20.2472,Mt CO2eq
+emissions,CRT 2026,2017,1.A.2,46.2944,Mt CO2eq
+emissions,CRT 2026,2017,1.A.2.a,29.3454,Mt CO2eq
+emissions,CRT 2026,2017,1.A.2.b,8.2956,Mt CO2eq
+emissions,CRT 2026,2017,1.A.3,24.3555,Mt CO2eq
+emissions,CRT 2026,2017,1.A.4,45.1571,Mt CO2eq
+emissions,CRT 2026,2017,1.A.4.a,4.304,Mt CO2eq
+emissions,CRT 2026,2017,1.A.4.b,39.1553,Mt CO2eq
+emissions,CRT 2026,2017,1.A.4.c,1.6978,Mt CO2eq
+emissions,CRT 2026,2017,1.A.5,66.1877,Mt CO2eq
+emissions,CRT 2026,2017,1.B,40.3285,Mt CO2eq
+emissions,CRT 2026,2018,1,366.092,Mt CO2eq
+emissions,CRT 2026,2018,1.A.1,134.2743,Mt CO2eq
+emissions,CRT 2026,2018,1.A.1.a,109.5498,Mt CO2eq
+emissions,CRT 2026,2018,1.A.1.b,4.5594,Mt CO2eq
+emissions,CRT 2026,2018,1.A.1.c,20.165,Mt CO2eq
+emissions,CRT 2026,2018,1.A.2,44.678,Mt CO2eq
+emissions,CRT 2026,2018,1.A.2.a,28.3139,Mt CO2eq
+emissions,CRT 2026,2018,1.A.2.b,8.3467,Mt CO2eq
+emissions,CRT 2026,2018,1.A.3,26.6803,Mt CO2eq
+emissions,CRT 2026,2018,1.A.4,46.3178,Mt CO2eq
+emissions,CRT 2026,2018,1.A.4.a,4.0233,Mt CO2eq
+emissions,CRT 2026,2018,1.A.4.b,40.5279,Mt CO2eq
+emissions,CRT 2026,2018,1.A.4.c,1.7665,Mt CO2eq
+emissions,CRT 2026,2018,1.A.5,72.6195,Mt CO2eq
+emissions,CRT 2026,2018,1.B,41.5222,Mt CO2eq
+emissions,CRT 2026,2019,1,316.6736,Mt CO2eq
+emissions,CRT 2026,2019,1.A.1,131.3459,Mt CO2eq
+emissions,CRT 2026,2019,1.A.1.a,110.314,Mt CO2eq
+emissions,CRT 2026,2019,1.A.1.b,4.2013,Mt CO2eq
+emissions,CRT 2026,2019,1.A.1.c,16.8307,Mt CO2eq
+emissions,CRT 2026,2019,1.A.2,33.8847,Mt CO2eq
+emissions,CRT 2026,2019,1.A.2.a,17.8657,Mt CO2eq
+emissions,CRT 2026,2019,1.A.2.b,8.3807,Mt CO2eq
+emissions,CRT 2026,2019,1.A.3,26.9556,Mt CO2eq
+emissions,CRT 2026,2019,1.A.4,56.1154,Mt CO2eq
+emissions,CRT 2026,2019,1.A.4.a,4.1695,Mt CO2eq
+emissions,CRT 2026,2019,1.A.4.b,50.1775,Mt CO2eq
+emissions,CRT 2026,2019,1.A.4.c,1.7684,Mt CO2eq
+emissions,CRT 2026,2019,1.A.5,28.8984,Mt CO2eq
+emissions,CRT 2026,2019,1.B,39.4735,Mt CO2eq
+emissions,CRT 2026,2020,1,299.8866,Mt CO2eq
+emissions,CRT 2026,2020,1.A.1,131.0857,Mt CO2eq
+emissions,CRT 2026,2020,1.A.1.a,110.8714,Mt CO2eq
+emissions,CRT 2026,2020,1.A.1.b,3.7248,Mt CO2eq
+emissions,CRT 2026,2020,1.A.1.c,16.4896,Mt CO2eq
+emissions,CRT 2026,2020,1.A.2,34.3881,Mt CO2eq
+emissions,CRT 2026,2020,1.A.2.a,17.9721,Mt CO2eq
+emissions,CRT 2026,2020,1.A.2.b,8.4389,Mt CO2eq
+emissions,CRT 2026,2020,1.A.3,19.3404,Mt CO2eq
+emissions,CRT 2026,2020,1.A.4,56.0562,Mt CO2eq
+emissions,CRT 2026,2020,1.A.4.a,4.12,Mt CO2eq
+emissions,CRT 2026,2020,1.A.4.b,42.1437,Mt CO2eq
+emissions,CRT 2026,2020,1.A.4.c,9.7925,Mt CO2eq
+emissions,CRT 2026,2020,1.A.5,22.2769,Mt CO2eq
+emissions,CRT 2026,2020,1.B,36.7393,Mt CO2eq
+emissions,CRT 2026,2021,1,258.2254,Mt CO2eq
+emissions,CRT 2026,2021,1.A.1,121.2452,Mt CO2eq
+emissions,CRT 2026,2021,1.A.1.a,113.1457,Mt CO2eq
+emissions,CRT 2026,2021,1.A.1.b,1.9171,Mt CO2eq
+emissions,CRT 2026,2021,1.A.1.c,6.1824,Mt CO2eq
+emissions,CRT 2026,2021,1.A.2,51.4129,Mt CO2eq
+emissions,CRT 2026,2021,1.A.2.a,18.73,Mt CO2eq
+emissions,CRT 2026,2021,1.A.2.b,8.983,Mt CO2eq
+emissions,CRT 2026,2021,1.A.3,26.3648,Mt CO2eq
+emissions,CRT 2026,2021,1.A.4,20.7928,Mt CO2eq
+emissions,CRT 2026,2021,1.A.4.a,6.4855,Mt CO2eq
+emissions,CRT 2026,2021,1.A.4.b,6.5058,Mt CO2eq
+emissions,CRT 2026,2021,1.A.4.c,7.8015,Mt CO2eq
+emissions,CRT 2026,2021,1.A.5,2.3105,Mt CO2eq
+emissions,CRT 2026,2021,1.B,36.0991,Mt CO2eq
+emissions,CRT 2026,2022,1,293.1113,Mt CO2eq
+emissions,CRT 2026,2022,1.A.1,138.6097,Mt CO2eq
+emissions,CRT 2026,2022,1.A.1.a,116.7154,Mt CO2eq
+emissions,CRT 2026,2022,1.A.1.b,10.3344,Mt CO2eq
+emissions,CRT 2026,2022,1.A.1.c,11.5598,Mt CO2eq
+emissions,CRT 2026,2022,1.A.2,30.6388,Mt CO2eq
+emissions,CRT 2026,2022,1.A.2.a,11.5333,Mt CO2eq
+emissions,CRT 2026,2022,1.A.2.b,8.6567,Mt CO2eq
+emissions,CRT 2026,2022,1.A.3,27.6716,Mt CO2eq
+emissions,CRT 2026,2022,1.A.4,45.2588,Mt CO2eq
+emissions,CRT 2026,2022,1.A.4.a,9.3726,Mt CO2eq
+emissions,CRT 2026,2022,1.A.4.b,29.095,Mt CO2eq
+emissions,CRT 2026,2022,1.A.4.c,6.7912,Mt CO2eq
+emissions,CRT 2026,2022,1.A.5,13.1533,Mt CO2eq
+emissions,CRT 2026,2022,1.B,37.7792,Mt CO2eq
+emissions,CRT 2026,2023,1,297.8944,Mt CO2eq
+emissions,CRT 2026,2023,1.A.1,155.2632,Mt CO2eq
+emissions,CRT 2026,2023,1.A.1.a,131.921,Mt CO2eq
+emissions,CRT 2026,2023,1.A.1.b,8.0719,Mt CO2eq
+emissions,CRT 2026,2023,1.A.1.c,15.2703,Mt CO2eq
+emissions,CRT 2026,2023,1.A.2,25.4153,Mt CO2eq
+emissions,CRT 2026,2023,1.A.2.a,8.3191,Mt CO2eq
+emissions,CRT 2026,2023,1.A.2.b,6.6537,Mt CO2eq
+emissions,CRT 2026,2023,1.A.3,29.6349,Mt CO2eq
+emissions,CRT 2026,2023,1.A.4,40.2894,Mt CO2eq
+emissions,CRT 2026,2023,1.A.4.a,7.6745,Mt CO2eq
+emissions,CRT 2026,2023,1.A.4.b,27.3542,Mt CO2eq
+emissions,CRT 2026,2023,1.A.4.c,5.2607,Mt CO2eq
+emissions,CRT 2026,2023,1.A.5,9.3056,Mt CO2eq
+emissions,CRT 2026,2023,1.B,37.986,Mt CO2eq
+emissions,CRT 2026,2024,1,290.0565,Mt CO2eq
+emissions,CRT 2026,2024,1.A.1,159.5827,Mt CO2eq
+emissions,CRT 2026,2024,1.A.1.a,141.6725,Mt CO2eq
+emissions,CRT 2026,2024,1.A.1.b,2.2556,Mt CO2eq
+emissions,CRT 2026,2024,1.A.1.c,15.6546,Mt CO2eq
+emissions,CRT 2026,2024,1.A.2,18.4357,Mt CO2eq
+emissions,CRT 2026,2024,1.A.2.a,8.7048,Mt CO2eq
+emissions,CRT 2026,2024,1.A.2.b,0.403,Mt CO2eq
+emissions,CRT 2026,2024,1.A.3,33.0331,Mt CO2eq
+emissions,CRT 2026,2024,1.A.4,36.9221,Mt CO2eq
+emissions,CRT 2026,2024,1.A.4.a,4.4572,Mt CO2eq
+emissions,CRT 2026,2024,1.A.4.b,27.2802,Mt CO2eq
+emissions,CRT 2026,2024,1.A.4.c,5.1847,Mt CO2eq
+emissions,CRT 2026,2024,1.A.5,2.8313,Mt CO2eq
+emissions,CRT 2026,2024,1.B,39.2516,Mt CO2eq
+liquid_1A5,CRT 2026,2010,consumption,236.1971,PJ
+liquid_1A5,CRT 2026,2010,implied emission factor,104.9303,t CO2/TJ
+liquid_1A5,CRT 2025,2010,consumption,236.0625,PJ
+liquid_1A5,CRT 2025,2010,implied emission factor,73.3445,t CO2/TJ
+liquid_1A5,author calculation,2010,CO2 above the CRT 2025 factor,7.4605,Mt CO2
+liquid_1A5,CRT 2026,2011,consumption,76.8906,PJ
+liquid_1A5,CRT 2026,2011,implied emission factor,176.623,t CO2/TJ
+liquid_1A5,CRT 2025,2011,consumption,76.806,PJ
+liquid_1A5,CRT 2025,2011,implied emission factor,75.9499,t CO2/TJ
+liquid_1A5,author calculation,2011,CO2 above the CRT 2025 factor,7.7408,Mt CO2
+liquid_1A5,CRT 2026,2012,consumption,31.535,PJ
+liquid_1A5,CRT 2026,2012,implied emission factor,299.9238,t CO2/TJ
+liquid_1A5,CRT 2025,2012,consumption,31.3973,PJ
+liquid_1A5,CRT 2025,2012,implied emission factor,72.3865,t CO2/TJ
+liquid_1A5,author calculation,2012,CO2 above the CRT 2025 factor,7.1754,Mt CO2
+liquid_1A5,CRT 2026,2013,consumption,139.095,PJ
+liquid_1A5,CRT 2026,2013,implied emission factor,129.4723,t CO2/TJ
+liquid_1A5,CRT 2025,2013,consumption,138.7261,PJ
+liquid_1A5,CRT 2025,2013,implied emission factor,73.0986,t CO2/TJ
+liquid_1A5,author calculation,2013,CO2 above the CRT 2025 factor,7.8413,Mt CO2
+liquid_1A5,CRT 2026,2014,consumption,45.816,PJ
+liquid_1A5,CRT 2026,2014,implied emission factor,267.9768,t CO2/TJ
+liquid_1A5,CRT 2025,2014,consumption,45.4019,PJ
+liquid_1A5,CRT 2025,2014,implied emission factor,72.1362,t CO2/TJ
+liquid_1A5,author calculation,2014,CO2 above the CRT 2025 factor,8.9726,Mt CO2
+liquid_1A5,CRT 2026,2015,consumption,39.1487,PJ
+liquid_1A5,CRT 2026,2015,implied emission factor,430.9429,t CO2/TJ
+liquid_1A5,CRT 2025,2015,consumption,39.8684,PJ
+liquid_1A5,CRT 2025,2015,implied emission factor,71.9654,t CO2/TJ
+liquid_1A5,author calculation,2015,CO2 above the CRT 2025 factor,14.0535,Mt CO2
+liquid_1A5,CRT 2026,2016,consumption,68.6655,PJ
+liquid_1A5,CRT 2026,2016,implied emission factor,289.5199,t CO2/TJ
+liquid_1A5,CRT 2025,2016,consumption,68.941,PJ
+liquid_1A5,CRT 2025,2016,implied emission factor,71.613,t CO2/TJ
+liquid_1A5,author calculation,2016,CO2 above the CRT 2025 factor,14.9627,Mt CO2
+liquid_1A5,CRT 2026,2017,consumption,63.061,PJ
+liquid_1A5,CRT 2026,2017,implied emission factor,322.76,t CO2/TJ
+liquid_1A5,CRT 2025,2017,consumption,65.6498,PJ
+liquid_1A5,CRT 2025,2017,implied emission factor,73.6764,t CO2/TJ
+liquid_1A5,author calculation,2017,CO2 above the CRT 2025 factor,15.7075,Mt CO2
+liquid_1A5,CRT 2026,2018,consumption,101.4297,PJ
+liquid_1A5,CRT 2026,2018,implied emission factor,224.5952,t CO2/TJ
+liquid_1A5,CRT 2025,2018,consumption,107.0812,PJ
+liquid_1A5,CRT 2025,2018,implied emission factor,72.7208,t CO2/TJ
+liquid_1A5,author calculation,2018,CO2 above the CRT 2025 factor,15.4046,Mt CO2
+liquid_1A5,CRT 2026,2019,consumption,90.0855,PJ
+liquid_1A5,CRT 2026,2019,implied emission factor,71.4705,t CO2/TJ
+liquid_1A5,CRT 2025,2019,consumption,93.2602,PJ
+liquid_1A5,CRT 2025,2019,implied emission factor,71.5339,t CO2/TJ
+liquid_1A5,author calculation,2019,CO2 above the CRT 2025 factor,-0.0057,Mt CO2
+liquid_1A5,CRT 2026,2020,consumption,95.1316,PJ
+liquid_1A5,CRT 2026,2020,implied emission factor,72.7363,t CO2/TJ
+liquid_1A5,CRT 2025,2020,consumption,101.1001,PJ
+liquid_1A5,CRT 2025,2020,implied emission factor,72.7715,t CO2/TJ
+liquid_1A5,author calculation,2020,CO2 above the CRT 2025 factor,-0.0034,Mt CO2
+liquid_1A5,CRT 2026,2021,consumption,21.7268,PJ
+liquid_1A5,CRT 2026,2021,implied emission factor,76.8226,t CO2/TJ
+liquid_1A5,CRT 2025,2021,consumption,21.7268,PJ
+liquid_1A5,CRT 2025,2021,implied emission factor,76.8226,t CO2/TJ
+liquid_1A5,author calculation,2021,CO2 above the CRT 2025 factor,0.0,Mt CO2
+liquid_1A5,CRT 2026,2022,consumption,96.5343,PJ
+liquid_1A5,CRT 2026,2022,implied emission factor,75.1587,t CO2/TJ
+liquid_1A5,CRT 2025,2022,consumption,97.8808,PJ
+liquid_1A5,CRT 2025,2022,implied emission factor,75.2345,t CO2/TJ
+liquid_1A5,author calculation,2022,CO2 above the CRT 2025 factor,-0.0073,Mt CO2
+liquid_1A5,CRT 2026,2023,consumption,71.9233,PJ
+liquid_1A5,CRT 2026,2023,implied emission factor,72.8464,t CO2/TJ
+liquid_1A5,CRT 2025,2023,consumption,71.9233,PJ
+liquid_1A5,CRT 2025,2023,implied emission factor,72.8464,t CO2/TJ
+liquid_1A5,author calculation,2023,CO2 above the CRT 2025 factor,-0.0,Mt CO2
+liquid_1A5,CRT 2026,2024,consumption,50.2146,PJ
+liquid_1A5,CRT 2026,2024,implied emission factor,50.8075,t CO2/TJ
+residential,CRT 2026 minus CRT 2025,2010,liquid fuel added to 1.A.4.b,100.8831,PJ
+residential,CRT 2026 minus CRT 2025,2010,CO2 added to 1.A.4.b,7.0942,Mt CO2
+residential,CRT 2026 minus CRT 2025,2011,liquid fuel added to 1.A.4.b,119.501,PJ
+residential,CRT 2026 minus CRT 2025,2011,CO2 added to 1.A.4.b,8.4499,Mt CO2
+residential,CRT 2026 minus CRT 2025,2012,liquid fuel added to 1.A.4.b,165.0482,PJ
+residential,CRT 2026 minus CRT 2025,2012,CO2 added to 1.A.4.b,11.6782,Mt CO2
+residential,CRT 2026 minus CRT 2025,2013,liquid fuel added to 1.A.4.b,184.7577,PJ
+residential,CRT 2026 minus CRT 2025,2013,CO2 added to 1.A.4.b,13.0602,Mt CO2
+residential,CRT 2026 minus CRT 2025,2014,liquid fuel added to 1.A.4.b,206.1737,PJ
+residential,CRT 2026 minus CRT 2025,2014,CO2 added to 1.A.4.b,14.5651,Mt CO2
+residential,CRT 2026 minus CRT 2025,2015,liquid fuel added to 1.A.4.b,214.0131,PJ
+residential,CRT 2026 minus CRT 2025,2015,CO2 added to 1.A.4.b,15.1771,Mt CO2
+residential,CRT 2026 minus CRT 2025,2016,liquid fuel added to 1.A.4.b,193.4736,PJ
+residential,CRT 2026 minus CRT 2025,2016,CO2 added to 1.A.4.b,13.6896,Mt CO2
+residential,CRT 2026 minus CRT 2025,2017,liquid fuel added to 1.A.4.b,203.6673,PJ
+residential,CRT 2026 minus CRT 2025,2017,CO2 added to 1.A.4.b,14.4034,Mt CO2
+residential,CRT 2026 minus CRT 2025,2018,liquid fuel added to 1.A.4.b,205.1279,PJ
+residential,CRT 2026 minus CRT 2025,2018,CO2 added to 1.A.4.b,14.5172,Mt CO2
+residential,CRT 2026 minus CRT 2025,2019,liquid fuel added to 1.A.4.b,220.1429,PJ
+residential,CRT 2026 minus CRT 2025,2019,CO2 added to 1.A.4.b,15.5748,Mt CO2
+residential,CRT 2026 minus CRT 2025,2020,liquid fuel added to 1.A.4.b,219.6997,PJ
+residential,CRT 2026 minus CRT 2025,2020,CO2 added to 1.A.4.b,15.5422,Mt CO2
+residential,CRT 2026 minus CRT 2025,2021,liquid fuel added to 1.A.4.b,0.0,PJ
+residential,CRT 2026 minus CRT 2025,2021,CO2 added to 1.A.4.b,-0.0,Mt CO2
+residential,CRT 2026 minus CRT 2025,2022,liquid fuel added to 1.A.4.b,-0.0,PJ
+residential,CRT 2026 minus CRT 2025,2022,CO2 added to 1.A.4.b,-0.0,Mt CO2
+residential,CRT 2026 minus CRT 2025,2023,liquid fuel added to 1.A.4.b,-0.0,PJ
+residential,CRT 2026 minus CRT 2025,2023,CO2 added to 1.A.4.b,0.0,Mt CO2
+residential,BNS balance,2015,petrol supplied to population,141.4332,PJ
+residential,BNS balance,2015,diesel supplied to population,72.5817,PJ
+residential,BNS balance,2015,petrol and diesel supplied to population,214.0149,PJ
+residential,BNS balance,2015,"petrol, all domestic uses",206.2214,PJ
+residential,CRT 2026,2015,petrol in road transport,148.979,PJ
+residential,author calculation,2015,"petrol counted twice, at least",84.1908,PJ
+residential,BNS balance,2016,petrol supplied to population,134.3277,PJ
+residential,BNS balance,2016,diesel supplied to population,59.1458,PJ
+residential,BNS balance,2016,petrol and diesel supplied to population,193.4736,PJ
+residential,BNS balance,2016,"petrol, all domestic uses",197.8262,PJ
+residential,CRT 2026,2016,petrol in road transport,160.0464,PJ
+residential,author calculation,2016,"petrol counted twice, at least",96.5479,PJ
+residential,BNS balance,2017,petrol supplied to population,142.9883,PJ
+residential,BNS balance,2017,diesel supplied to population,60.679,PJ
+residential,BNS balance,2017,petrol and diesel supplied to population,203.6673,PJ
+residential,BNS balance,2017,"petrol, all domestic uses",195.7773,PJ
+residential,CRT 2026,2017,petrol in road transport,175.5451,PJ
+residential,author calculation,2017,"petrol counted twice, at least",122.7561,PJ
+residential,BNS balance,2018,petrol supplied to population,141.8084,PJ
+residential,BNS balance,2018,diesel supplied to population,63.3195,PJ
+residential,BNS balance,2018,petrol and diesel supplied to population,205.1279,PJ
+residential,BNS balance,2018,"petrol, all domestic uses",207.2551,PJ
+residential,CRT 2026,2018,petrol in road transport,187.2131,PJ
+residential,author calculation,2018,"petrol counted twice, at least",121.7664,PJ
+residential,BNS balance,2019,petrol supplied to population,153.2354,PJ
+residential,BNS balance,2019,diesel supplied to population,66.9076,PJ
+residential,BNS balance,2019,petrol and diesel supplied to population,220.1429,PJ
+residential,BNS balance,2019,"petrol, all domestic uses",202.0255,PJ
+residential,CRT 2026,2019,petrol in road transport,183.425,PJ
+residential,author calculation,2019,"petrol counted twice, at least",134.6349,PJ
+residential,BNS balance,2020,petrol supplied to population,153.2009,PJ
+residential,BNS balance,2020,diesel supplied to population,66.4988,PJ
+residential,BNS balance,2020,petrol and diesel supplied to population,219.6997,PJ
+residential,BNS balance,2020,"petrol, all domestic uses",232.7534,PJ
+residential,CRT 2026,2020,petrol in road transport,137.978,PJ
+residential,author calculation,2020,"petrol counted twice, at least",58.4255,PJ
+gas_1A5,CRT 2026,2010,gas in 1.A.5,179.458,PJ
+gas_1A5,CRT 2026,2010,CO2 from gas in 1.A.5,10.0676,Mt CO2
+gas_1A5,CRT 2026,2011,gas in 1.A.5,263.6691,PJ
+gas_1A5,CRT 2026,2011,CO2 from gas in 1.A.5,14.7918,Mt CO2
+gas_1A5,CRT 2026,2012,gas in 1.A.5,174.5125,PJ
+gas_1A5,CRT 2026,2012,CO2 from gas in 1.A.5,9.7902,Mt CO2
+gas_1A5,CRT 2026,2013,gas in 1.A.5,200.8319,PJ
+gas_1A5,CRT 2026,2013,CO2 from gas in 1.A.5,11.2667,Mt CO2
+gas_1A5,CRT 2026,2014,gas in 1.A.5,236.165,PJ
+gas_1A5,CRT 2026,2014,CO2 from gas in 1.A.5,13.2489,Mt CO2
+gas_1A5,CRT 2026,2015,gas in 1.A.5,388.2575,PJ
+gas_1A5,CRT 2026,2015,CO2 from gas in 1.A.5,21.7812,Mt CO2
+gas_1A5,BNS balance,2015,associated_gas: output,23761.8,mln m3
+gas_1A5,BNS balance,2015,associated_gas: processing,15725.9345,mln m3
+gas_1A5,BNS balance,2015,associated_gas: other,3420.3949,mln m3
+gas_1A5,BNS balance,2015,associated_gas: header says commercial output,0.0,0/1
+gas_1A5,BNS balance,2015,stripped_gas: output,9000.6168,mln m3
+gas_1A5,BNS balance,2015,stripped_gas: processing,0.0,mln m3
+gas_1A5,BNS balance,2015,stripped_gas: other,7203.157,mln m3
+gas_1A5,BNS balance,2015,stripped_gas: header says commercial output,0.0,0/1
+gas_1A5,author calculation,2015,both rows at 34.78 TJ/mln m3,369.4871,PJ
+gas_1A5,CRT 2026,2016,gas in 1.A.5,432.1702,PJ
+gas_1A5,CRT 2026,2016,CO2 from gas in 1.A.5,24.2448,Mt CO2
+gas_1A5,BNS balance,2016,associated_gas: output,25049.1,mln m3
+gas_1A5,BNS balance,2016,associated_gas: processing,15987.3721,mln m3
+gas_1A5,BNS balance,2016,associated_gas: other,4307.1593,mln m3
+gas_1A5,BNS balance,2016,associated_gas: header says commercial output,0.0,0/1
+gas_1A5,BNS balance,2016,stripped_gas: output,9338.8799,mln m3
+gas_1A5,BNS balance,2016,stripped_gas: processing,0.0,mln m3
+gas_1A5,BNS balance,2016,stripped_gas: other,7668.8651,mln m3
+gas_1A5,BNS balance,2016,stripped_gas: header says commercial output,0.0,0/1
+gas_1A5,author calculation,2016,both rows at 34.78 TJ/mln m3,416.5261,PJ
+gas_1A5,CRT 2026,2017,gas in 1.A.5,575.4917,PJ
+gas_1A5,CRT 2026,2017,CO2 from gas in 1.A.5,32.2851,Mt CO2
+gas_1A5,BNS balance,2017,associated_gas: output,30051.3,mln m3
+gas_1A5,BNS balance,2017,associated_gas: processing,16847.6448,mln m3
+gas_1A5,BNS balance,2017,associated_gas: other,7783.9183,mln m3
+gas_1A5,BNS balance,2017,associated_gas: header says commercial output,0.0,0/1
+gas_1A5,BNS balance,2017,stripped_gas: output,9733.2767,mln m3
+gas_1A5,BNS balance,2017,stripped_gas: processing,0.0,mln m3
+gas_1A5,BNS balance,2017,stripped_gas: other,8049.8787,mln m3
+gas_1A5,BNS balance,2017,stripped_gas: header says commercial output,0.0,0/1
+gas_1A5,author calculation,2017,both rows at 34.78 TJ/mln m3,550.6995,PJ
+gas_1A5,CRT 2026,2018,gas in 1.A.5,647.8368,PJ
+gas_1A5,CRT 2026,2018,CO2 from gas in 1.A.5,36.3436,Mt CO2
+gas_1A5,BNS balance,2018,associated_gas: output,32785.3,mln m3
+gas_1A5,BNS balance,2018,associated_gas: processing,16673.6508,mln m3
+gas_1A5,BNS balance,2018,associated_gas: other,10643.8715,mln m3
+gas_1A5,BNS balance,2018,associated_gas: header says commercial output,0.0,0/1
+gas_1A5,BNS balance,2018,stripped_gas: output,9623.579,mln m3
+gas_1A5,BNS balance,2018,stripped_gas: processing,0.0,mln m3
+gas_1A5,BNS balance,2018,stripped_gas: other,7897.0772,mln m3
+gas_1A5,BNS balance,2018,stripped_gas: header says commercial output,0.0,0/1
+gas_1A5,author calculation,2018,both rows at 34.78 TJ/mln m3,644.8542,PJ
+gas_1A5,CRT 2026,2019,gas in 1.A.5,249.6349,PJ
+gas_1A5,CRT 2026,2019,CO2 from gas in 1.A.5,14.0045,Mt CO2
+gas_1A5,BNS balance,2019,associated_gas: output,20606.4,mln m3
+gas_1A5,BNS balance,2019,associated_gas: processing,0.0,mln m3
+gas_1A5,BNS balance,2019,associated_gas: other,7116.0061,mln m3
+gas_1A5,BNS balance,2019,associated_gas: header says commercial output,1.0,0/1
+gas_1A5,BNS balance,2019,stripped_gas: output,0.0,mln m3
+gas_1A5,BNS balance,2019,stripped_gas: processing,0.0,mln m3
+gas_1A5,BNS balance,2019,stripped_gas: other,0.0,mln m3
+gas_1A5,BNS balance,2019,stripped_gas: header says commercial output,0.0,0/1
+gas_1A5,author calculation,2019,both rows at 34.78 TJ/mln m3,247.4947,PJ
+gas_1A5,CRT 2026,2020,gas in 1.A.5,2.0452,PJ
+gas_1A5,CRT 2026,2020,CO2 from gas in 1.A.5,0.1147,Mt CO2
+gas_1A5,BNS balance,2020,associated_gas: output,18424.3,mln m3
+gas_1A5,BNS balance,2020,associated_gas: processing,15956.551,mln m3
+gas_1A5,BNS balance,2020,associated_gas: other,0.0,mln m3
+gas_1A5,BNS balance,2020,associated_gas: header says commercial output,1.0,0/1
+gas_1A5,BNS balance,2020,stripped_gas: output,0.0,mln m3
+gas_1A5,BNS balance,2020,stripped_gas: processing,0.0,mln m3
+gas_1A5,BNS balance,2020,stripped_gas: other,0.0,mln m3
+gas_1A5,BNS balance,2020,stripped_gas: header says commercial output,0.0,0/1
+gas_1A5,author calculation,2020,both rows at 34.78 TJ/mln m3,0.0,PJ
+gas_1A5,CRT 2026,2021,gas in 1.A.5,2.5374,PJ
+gas_1A5,CRT 2026,2021,CO2 from gas in 1.A.5,0.1423,Mt CO2
+gas_1A5,CRT 2026,2022,gas in 1.A.5,23.8355,PJ
+gas_1A5,CRT 2026,2022,CO2 from gas in 1.A.5,1.3372,Mt CO2
+gas_1A5,CRT 2026,2023,gas in 1.A.5,20.8264,PJ
+gas_1A5,CRT 2026,2023,CO2 from gas in 1.A.5,1.1684,Mt CO2
+gas_1A5,CRT 2026,2024,gas in 1.A.5,0.0,PJ
+gas_1A5,CRT 2026,2024,CO2 from gas in 1.A.5,0.0,Mt CO2
+gas_balance,CRT 2026,2010,1.A.1,302.322,PJ
+gas_balance,CRT 2026,2010,1.A.2,43.5596,PJ
+gas_balance,CRT 2026,2010,1.A.3,0.0,PJ
+gas_balance,CRT 2026,2010,1.A.4,64.2363,PJ
+gas_balance,CRT 2026,2010,1.A.5,179.458,PJ
+gas_balance,CRT 2026,2010,sectoral approach,589.5759,PJ
+gas_balance,CRT 2026,2010,reference approach,704.1594,PJ
+gas_balance,CRT 2026,2011,1.A.1,297.3594,PJ
+gas_balance,CRT 2026,2011,1.A.2,41.457,PJ
+gas_balance,CRT 2026,2011,1.A.3,29.9157,PJ
+gas_balance,CRT 2026,2011,1.A.4,60.0747,PJ
+gas_balance,CRT 2026,2011,1.A.5,263.6691,PJ
+gas_balance,CRT 2026,2011,sectoral approach,692.4759,PJ
+gas_balance,CRT 2026,2011,reference approach,856.3779,PJ
+gas_balance,CRT 2026,2012,1.A.1,324.6019,PJ
+gas_balance,CRT 2026,2012,1.A.2,46.7076,PJ
+gas_balance,CRT 2026,2012,1.A.3,25.9338,PJ
+gas_balance,CRT 2026,2012,1.A.4,49.4924,PJ
+gas_balance,CRT 2026,2012,1.A.5,174.5125,PJ
+gas_balance,CRT 2026,2012,sectoral approach,621.2483,PJ
+gas_balance,CRT 2026,2012,reference approach,751.6149,PJ
+gas_balance,CRT 2026,2013,1.A.1,253.9685,PJ
+gas_balance,CRT 2026,2013,1.A.2,51.2777,PJ
+gas_balance,CRT 2026,2013,1.A.3,13.8159,PJ
+gas_balance,CRT 2026,2013,1.A.4,41.0026,PJ
+gas_balance,CRT 2026,2013,1.A.5,200.8319,PJ
+gas_balance,CRT 2026,2013,sectoral approach,560.8966,PJ
+gas_balance,CRT 2026,2013,reference approach,695.7005,PJ
+gas_balance,CRT 2026,2014,1.A.1,351.6532,PJ
+gas_balance,CRT 2026,2014,1.A.2,49.2889,PJ
+gas_balance,CRT 2026,2014,1.A.3,10.535,PJ
+gas_balance,CRT 2026,2014,1.A.4,132.436,PJ
+gas_balance,CRT 2026,2014,1.A.5,236.165,PJ
+gas_balance,CRT 2026,2014,sectoral approach,780.0781,PJ
+gas_balance,CRT 2026,2014,reference approach,851.8933,PJ
+gas_balance,CRT 2026,2015,1.A.1,348.7729,PJ
+gas_balance,CRT 2026,2015,1.A.2,47.9159,PJ
+gas_balance,CRT 2026,2015,1.A.3,11.3542,PJ
+gas_balance,CRT 2026,2015,1.A.4,139.7297,PJ
+gas_balance,CRT 2026,2015,1.A.5,388.2575,PJ
+gas_balance,CRT 2026,2015,sectoral approach,936.0302,PJ
+gas_balance,CRT 2026,2015,reference approach,999.58,PJ
+gas_balance,CRT 2026,2016,1.A.1,349.5986,PJ
+gas_balance,CRT 2026,2016,1.A.2,48.5137,PJ
+gas_balance,CRT 2026,2016,1.A.3,11.3166,PJ
+gas_balance,CRT 2026,2016,1.A.4,137.8027,PJ
+gas_balance,CRT 2026,2016,1.A.5,432.1702,PJ
+gas_balance,CRT 2026,2016,sectoral approach,979.4018,PJ
+gas_balance,CRT 2026,2016,reference approach,1085.7742,PJ
+gas_balance,CRT 2026,2017,1.A.1,361.5582,PJ
+gas_balance,CRT 2026,2017,1.A.2,52.3167,PJ
+gas_balance,CRT 2026,2017,1.A.3,11.5529,PJ
+gas_balance,CRT 2026,2017,1.A.4,122.7398,PJ
+gas_balance,CRT 2026,2017,1.A.5,575.4917,PJ
+gas_balance,CRT 2026,2017,sectoral approach,1123.6593,PJ
+gas_balance,CRT 2026,2017,reference approach,1093.8734,PJ
+gas_balance,CRT 2026,2018,1.A.1,374.2136,PJ
+gas_balance,CRT 2026,2018,1.A.2,56.217,PJ
+gas_balance,CRT 2026,2018,1.A.3,22.6049,PJ
+gas_balance,CRT 2026,2018,1.A.4,128.6891,PJ
+gas_balance,CRT 2026,2018,1.A.5,647.8368,PJ
+gas_balance,CRT 2026,2018,sectoral approach,1229.5614,PJ
+gas_balance,CRT 2026,2018,reference approach,1148.6293,PJ
+gas_balance,CRT 2026,2019,1.A.1,329.8967,PJ
+gas_balance,CRT 2026,2019,1.A.2,35.3229,PJ
+gas_balance,CRT 2026,2019,1.A.3,20.1898,PJ
+gas_balance,CRT 2026,2019,1.A.4,264.6698,PJ
+gas_balance,CRT 2026,2019,1.A.5,249.6349,PJ
+gas_balance,CRT 2026,2019,sectoral approach,899.7141,PJ
+gas_balance,CRT 2026,2019,reference approach,793.5087,PJ
+gas_balance,CRT 2026,2020,1.A.1,359.1981,PJ
+gas_balance,CRT 2026,2020,1.A.2,49.6013,PJ
+gas_balance,CRT 2026,2020,1.A.3,19.8159,PJ
+gas_balance,CRT 2026,2020,1.A.4,152.5874,PJ
+gas_balance,CRT 2026,2020,1.A.5,2.0452,PJ
+gas_balance,CRT 2026,2020,sectoral approach,583.2479,PJ
+gas_balance,CRT 2026,2020,reference approach,763.0624,PJ
+gas_balance,CRT 2026,2021,1.A.1,25.1519,PJ
+gas_balance,CRT 2026,2021,1.A.2,123.0649,PJ
+gas_balance,CRT 2026,2021,1.A.3,29.3936,PJ
+gas_balance,CRT 2026,2021,1.A.4,71.964,PJ
+gas_balance,CRT 2026,2021,1.A.5,2.5374,PJ
+gas_balance,CRT 2026,2021,sectoral approach,252.1117,PJ
+gas_balance,CRT 2026,2021,reference approach,648.0818,PJ
+gas_balance,CRT 2026,2022,1.A.1,391.8759,PJ
+gas_balance,CRT 2026,2022,1.A.2,43.5297,PJ
+gas_balance,CRT 2026,2022,1.A.3,18.2595,PJ
+gas_balance,CRT 2026,2022,1.A.4,202.1109,PJ
+gas_balance,CRT 2026,2022,1.A.5,23.8355,PJ
+gas_balance,CRT 2026,2022,sectoral approach,679.6115,PJ
+gas_balance,CRT 2026,2022,reference approach,731.7503,PJ
+gas_balance,CRT 2026,2023,1.A.1,493.8845,PJ
+gas_balance,CRT 2026,2023,1.A.2,38.7696,PJ
+gas_balance,CRT 2026,2023,1.A.3,17.5291,PJ
+gas_balance,CRT 2026,2023,1.A.4,201.8901,PJ
+gas_balance,CRT 2026,2023,1.A.5,20.8264,PJ
+gas_balance,CRT 2026,2023,sectoral approach,772.8997,PJ
+gas_balance,CRT 2026,2023,reference approach,772.4339,PJ
+gas_balance,CRT 2026,2024,1.A.1,533.5731,PJ
+gas_balance,CRT 2026,2024,1.A.2,51.836,PJ
+gas_balance,CRT 2026,2024,1.A.3,17.8965,PJ
+gas_balance,CRT 2026,2024,1.A.4,259.5768,PJ
+gas_balance,CRT 2026,2024,1.A.5,0.0,PJ
+gas_balance,CRT 2026,2024,sectoral approach,862.8824,PJ
+gas_balance,CRT 2026,2024,reference approach,881.4512,PJ
+gas_balance,BNS balance,2021,input: Transformation Sector - Inputs,393.1323,PJ
+gas_balance,BNS balance,2021,own: Consumption in Energy Sector (Own Use),72.5441,PJ
+gas_balance,BNS balance,2021,final: Final energy consumption,264.9297,PJ
+gas_balance,BNS balance,2021,"input, own use and final energy use",730.6061,PJ
+gas_balance,BNS balance,2022,input: Transformation Sector - Login,366.5144,PJ
+gas_balance,BNS balance,2022,own: Consumption in the energy sector (own needs),62.7237,PJ
+gas_balance,BNS balance,2022,final: Final energy consumption,262.7854,PJ
+gas_balance,BNS balance,2022,"input, own use and final energy use",692.0235,PJ
+gas_balance,BNS balance,2023,input: Transformation Sector - Login,430.2552,PJ
+gas_balance,BNS balance,2023,own: Consumption in the energy sector (own needs),63.6293,PJ
+gas_balance,BNS balance,2023,final: Final energy consumption,255.9197,PJ
+gas_balance,BNS balance,2023,"input, own use and final energy use",749.8042,PJ
+gas_balance,BNS balance,2024,input: Transformation Sector - Login,471.474,PJ
+gas_balance,BNS balance,2024,own: Consumption in the energy sector (own needs),107.3738,PJ
+gas_balance,BNS balance,2024,final: Final energy consumption,325.564,PJ
+gas_balance,BNS balance,2024,"input, own use and final energy use",904.4117,PJ
+approaches,CRT 2026,2010,Liquid: reference approach,45.9427,Mt CO2
+approaches,CRT 2026,2010,Liquid: sectoral approach,64.7919,Mt CO2
+approaches,CRT 2026,2010,Liquid: sectoral minus reference,18.8493,Mt CO2
+approaches,CRT 2026,2010,Solid: reference approach,136.1825,Mt CO2
+approaches,CRT 2026,2010,Solid: sectoral approach,138.3337,Mt CO2
+approaches,CRT 2026,2010,Solid: sectoral minus reference,2.1512,Mt CO2
+approaches,CRT 2026,2010,Gaseous: reference approach,38.1606,Mt CO2
+approaches,CRT 2026,2010,Gaseous: sectoral approach,34.725,Mt CO2
+approaches,CRT 2026,2010,Gaseous: sectoral minus reference,-3.4357,Mt CO2
+approaches,CRT 2026,2010,Total: reference approach,220.2858,Mt CO2
+approaches,CRT 2026,2010,Total: sectoral approach,237.8506,Mt CO2
+approaches,CRT 2026,2010,Total: sectoral minus reference,17.5647,Mt CO2
+approaches,CRT 2026,2011,Liquid: reference approach,36.3765,Mt CO2
+approaches,CRT 2026,2011,Liquid: sectoral approach,54.5194,Mt CO2
+approaches,CRT 2026,2011,Liquid: sectoral minus reference,18.1429,Mt CO2
+approaches,CRT 2026,2011,Solid: reference approach,139.3228,Mt CO2
+approaches,CRT 2026,2011,Solid: sectoral approach,136.2288,Mt CO2
+approaches,CRT 2026,2011,Solid: sectoral minus reference,-3.0939,Mt CO2
+approaches,CRT 2026,2011,Gaseous: reference approach,46.9762,Mt CO2
+approaches,CRT 2026,2011,Gaseous: sectoral approach,38.8194,Mt CO2
+approaches,CRT 2026,2011,Gaseous: sectoral minus reference,-8.1568,Mt CO2
+approaches,CRT 2026,2011,Total: reference approach,222.6754,Mt CO2
+approaches,CRT 2026,2011,Total: sectoral approach,229.5676,Mt CO2
+approaches,CRT 2026,2011,Total: sectoral minus reference,6.8922,Mt CO2
+approaches,CRT 2026,2012,Liquid: reference approach,32.5605,Mt CO2
+approaches,CRT 2026,2012,Liquid: sectoral approach,55.9297,Mt CO2
+approaches,CRT 2026,2012,Liquid: sectoral minus reference,23.3693,Mt CO2
+approaches,CRT 2026,2012,Solid: reference approach,149.5341,Mt CO2
+approaches,CRT 2026,2012,Solid: sectoral approach,146.9856,Mt CO2
+approaches,CRT 2026,2012,Solid: sectoral minus reference,-2.5485,Mt CO2
+approaches,CRT 2026,2012,Gaseous: reference approach,40.2747,Mt CO2
+approaches,CRT 2026,2012,Gaseous: sectoral approach,34.8273,Mt CO2
+approaches,CRT 2026,2012,Gaseous: sectoral minus reference,-5.4474,Mt CO2
+approaches,CRT 2026,2012,Total: reference approach,222.3693,Mt CO2
+approaches,CRT 2026,2012,Total: sectoral approach,237.7427,Mt CO2
+approaches,CRT 2026,2012,Total: sectoral minus reference,15.3734,Mt CO2
+approaches,CRT 2026,2013,Liquid: reference approach,38.3019,Mt CO2
+approaches,CRT 2026,2013,Liquid: sectoral approach,68.5915,Mt CO2
+approaches,CRT 2026,2013,Liquid: sectoral minus reference,30.2895,Mt CO2
+approaches,CRT 2026,2013,Solid: reference approach,148.5903,Mt CO2
+approaches,CRT 2026,2013,Solid: sectoral approach,145.0558,Mt CO2
+approaches,CRT 2026,2013,Solid: sectoral minus reference,-3.5346,Mt CO2
+approaches,CRT 2026,2013,Gaseous: reference approach,37.2838,Mt CO2
+approaches,CRT 2026,2013,Gaseous: sectoral approach,31.4531,Mt CO2
+approaches,CRT 2026,2013,Gaseous: sectoral minus reference,-5.8306,Mt CO2
+approaches,CRT 2026,2013,Total: reference approach,224.176,Mt CO2
+approaches,CRT 2026,2013,Total: sectoral approach,245.1004,Mt CO2
+approaches,CRT 2026,2013,Total: sectoral minus reference,20.9243,Mt CO2
+approaches,CRT 2026,2014,Liquid: reference approach,28.084,Mt CO2
+approaches,CRT 2026,2014,Liquid: sectoral approach,61.4865,Mt CO2
+approaches,CRT 2026,2014,Liquid: sectoral minus reference,33.4025,Mt CO2
+approaches,CRT 2026,2014,Solid: reference approach,154.2143,Mt CO2
+approaches,CRT 2026,2014,Solid: sectoral approach,206.8701,Mt CO2
+approaches,CRT 2026,2014,Solid: sectoral minus reference,52.6558,Mt CO2
+approaches,CRT 2026,2014,Gaseous: reference approach,46.7461,Mt CO2
+approaches,CRT 2026,2014,Gaseous: sectoral approach,43.7523,Mt CO2
+approaches,CRT 2026,2014,Gaseous: sectoral minus reference,-2.9938,Mt CO2
+approaches,CRT 2026,2014,Total: reference approach,229.0444,Mt CO2
+approaches,CRT 2026,2014,Total: sectoral approach,312.123,Mt CO2
+approaches,CRT 2026,2014,Total: sectoral minus reference,83.0786,Mt CO2
+approaches,CRT 2026,2015,Liquid: reference approach,30.8183,Mt CO2
+approaches,CRT 2026,2015,Liquid: sectoral approach,68.072,Mt CO2
+approaches,CRT 2026,2015,Liquid: sectoral minus reference,37.2537,Mt CO2
+approaches,CRT 2026,2015,Solid: reference approach,136.3698,Mt CO2
+approaches,CRT 2026,2015,Solid: sectoral approach,180.3249,Mt CO2
+approaches,CRT 2026,2015,Solid: sectoral minus reference,43.9551,Mt CO2
+approaches,CRT 2026,2015,Gaseous: reference approach,55.0356,Mt CO2
+approaches,CRT 2026,2015,Gaseous: sectoral approach,52.5005,Mt CO2
+approaches,CRT 2026,2015,Gaseous: sectoral minus reference,-2.5352,Mt CO2
+approaches,CRT 2026,2015,Total: reference approach,222.2237,Mt CO2
+approaches,CRT 2026,2015,Total: sectoral approach,300.9468,Mt CO2
+approaches,CRT 2026,2015,Total: sectoral minus reference,78.7231,Mt CO2
+approaches,CRT 2026,2016,Liquid: reference approach,32.6039,Mt CO2
+approaches,CRT 2026,2016,Liquid: sectoral approach,69.0187,Mt CO2
+approaches,CRT 2026,2016,Liquid: sectoral minus reference,36.4147,Mt CO2
+approaches,CRT 2026,2016,Solid: reference approach,139.8524,Mt CO2
+approaches,CRT 2026,2016,Solid: sectoral approach,176.3576,Mt CO2
+approaches,CRT 2026,2016,Solid: sectoral minus reference,36.5052,Mt CO2
+approaches,CRT 2026,2016,Gaseous: reference approach,59.4605,Mt CO2
+approaches,CRT 2026,2016,Gaseous: sectoral approach,54.9337,Mt CO2
+approaches,CRT 2026,2016,Gaseous: sectoral minus reference,-4.5269,Mt CO2
+approaches,CRT 2026,2016,Total: reference approach,231.9168,Mt CO2
+approaches,CRT 2026,2016,Total: sectoral approach,300.3255,Mt CO2
+approaches,CRT 2026,2016,Total: sectoral minus reference,68.4087,Mt CO2
+approaches,CRT 2026,2017,Liquid: reference approach,35.7637,Mt CO2
+approaches,CRT 2026,2017,Liquid: sectoral approach,73.0605,Mt CO2
+approaches,CRT 2026,2017,Liquid: sectoral minus reference,37.2968,Mt CO2
+approaches,CRT 2026,2017,Solid: reference approach,151.2038,Mt CO2
+approaches,CRT 2026,2017,Solid: sectoral approach,170.4521,Mt CO2
+approaches,CRT 2026,2017,Solid: sectoral minus reference,19.2484,Mt CO2
+approaches,CRT 2026,2017,Gaseous: reference approach,59.9485,Mt CO2
+approaches,CRT 2026,2017,Gaseous: sectoral approach,63.0263,Mt CO2
+approaches,CRT 2026,2017,Gaseous: sectoral minus reference,3.0778,Mt CO2
+approaches,CRT 2026,2017,Total: reference approach,246.9159,Mt CO2
+approaches,CRT 2026,2017,Total: sectoral approach,306.7248,Mt CO2
+approaches,CRT 2026,2017,Total: sectoral minus reference,59.8089,Mt CO2
+approaches,CRT 2026,2018,Liquid: reference approach,48.5619,Mt CO2
+approaches,CRT 2026,2018,Liquid: sectoral approach,76.9789,Mt CO2
+approaches,CRT 2026,2018,Liquid: sectoral minus reference,28.417,Mt CO2
+approaches,CRT 2026,2018,Solid: reference approach,164.0367,Mt CO2
+approaches,CRT 2026,2018,Solid: sectoral approach,174.9122,Mt CO2
+approaches,CRT 2026,2018,Solid: sectoral minus reference,10.8755,Mt CO2
+approaches,CRT 2026,2018,Gaseous: reference approach,63.1362,Mt CO2
+approaches,CRT 2026,2018,Gaseous: sectoral approach,68.9568,Mt CO2
+approaches,CRT 2026,2018,Gaseous: sectoral minus reference,5.8206,Mt CO2
+approaches,CRT 2026,2018,Total: reference approach,275.7349,Mt CO2
+approaches,CRT 2026,2018,Total: sectoral approach,321.2571,Mt CO2
+approaches,CRT 2026,2018,Total: sectoral minus reference,45.5223,Mt CO2
+approaches,CRT 2026,2019,Liquid: reference approach,45.8041,Mt CO2
+approaches,CRT 2026,2019,Liquid: sectoral approach,62.6673,Mt CO2
+approaches,CRT 2026,2019,Liquid: sectoral minus reference,16.8632,Mt CO2
+approaches,CRT 2026,2019,Solid: reference approach,167.1916,Mt CO2
+approaches,CRT 2026,2019,Solid: sectoral approach,160.6471,Mt CO2
+approaches,CRT 2026,2019,Solid: sectoral minus reference,-6.5445,Mt CO2
+approaches,CRT 2026,2019,Gaseous: reference approach,43.4274,Mt CO2
+approaches,CRT 2026,2019,Gaseous: sectoral approach,50.4547,Mt CO2
+approaches,CRT 2026,2019,Gaseous: sectoral minus reference,7.0273,Mt CO2
+approaches,CRT 2026,2019,Total: reference approach,256.4231,Mt CO2
+approaches,CRT 2026,2019,Total: sectoral approach,274.002,Mt CO2
+approaches,CRT 2026,2019,Total: sectoral minus reference,17.5788,Mt CO2
+approaches,CRT 2026,2020,Liquid: reference approach,27.7322,Mt CO2
+approaches,CRT 2026,2020,Liquid: sectoral approach,61.4626,Mt CO2
+approaches,CRT 2026,2020,Liquid: sectoral minus reference,33.7304,Mt CO2
+approaches,CRT 2026,2020,Solid: reference approach,158.0919,Mt CO2
+approaches,CRT 2026,2020,Solid: sectoral approach,164.7401,Mt CO2
+approaches,CRT 2026,2020,Solid: sectoral minus reference,6.6482,Mt CO2
+approaches,CRT 2026,2020,Gaseous: reference approach,41.0107,Mt CO2
+approaches,CRT 2026,2020,Gaseous: sectoral approach,32.7013,Mt CO2
+approaches,CRT 2026,2020,Gaseous: sectoral minus reference,-8.3094,Mt CO2
+approaches,CRT 2026,2020,Total: reference approach,226.8348,Mt CO2
+approaches,CRT 2026,2020,Total: sectoral approach,259.3994,Mt CO2
+approaches,CRT 2026,2020,Total: sectoral minus reference,32.5646,Mt CO2
+approaches,CRT 2026,2021,Liquid: reference approach,29.3968,Mt CO2
+approaches,CRT 2026,2021,Liquid: sectoral approach,61.0939,Mt CO2
+approaches,CRT 2026,2021,Liquid: sectoral minus reference,31.6971,Mt CO2
+approaches,CRT 2026,2021,Solid: reference approach,145.0817,Mt CO2
+approaches,CRT 2026,2021,Solid: sectoral approach,135.1057,Mt CO2
+approaches,CRT 2026,2021,Solid: sectoral minus reference,-9.976,Mt CO2
+approaches,CRT 2026,2021,Gaseous: reference approach,34.3183,Mt CO2
+approaches,CRT 2026,2021,Gaseous: sectoral approach,23.6204,Mt CO2
+approaches,CRT 2026,2021,Gaseous: sectoral minus reference,-10.6979,Mt CO2
+approaches,CRT 2026,2021,Total: reference approach,208.7969,Mt CO2
+approaches,CRT 2026,2021,Total: sectoral approach,219.8201,Mt CO2
+approaches,CRT 2026,2021,Total: sectoral minus reference,11.0232,Mt CO2
+approaches,CRT 2026,2022,Liquid: reference approach,41.5675,Mt CO2
+approaches,CRT 2026,2022,Liquid: sectoral approach,58.0177,Mt CO2
+approaches,CRT 2026,2022,Liquid: sectoral minus reference,16.4502,Mt CO2
+approaches,CRT 2026,2022,Solid: reference approach,153.7333,Mt CO2
+approaches,CRT 2026,2022,Solid: sectoral approach,155.312,Mt CO2
+approaches,CRT 2026,2022,Solid: sectoral minus reference,1.5788,Mt CO2
+approaches,CRT 2026,2022,Gaseous: reference approach,40.2807,Mt CO2
+approaches,CRT 2026,2022,Gaseous: sectoral approach,38.1088,Mt CO2
+approaches,CRT 2026,2022,Gaseous: sectoral minus reference,-2.1719,Mt CO2
+approaches,CRT 2026,2022,Total: reference approach,235.5815,Mt CO2
+approaches,CRT 2026,2022,Total: sectoral approach,252.0024,Mt CO2
+approaches,CRT 2026,2022,Total: sectoral minus reference,16.4209,Mt CO2
+approaches,CRT 2026,2023,Liquid: reference approach,45.0161,Mt CO2
+approaches,CRT 2026,2023,Liquid: sectoral approach,54.6382,Mt CO2
+approaches,CRT 2026,2023,Liquid: sectoral minus reference,9.6221,Mt CO2
+approaches,CRT 2026,2023,Solid: reference approach,148.023,Mt CO2
+approaches,CRT 2026,2023,Solid: sectoral approach,158.376,Mt CO2
+approaches,CRT 2026,2023,Solid: sectoral minus reference,10.353,Mt CO2
+approaches,CRT 2026,2023,Gaseous: reference approach,42.9465,Mt CO2
+approaches,CRT 2026,2023,Gaseous: sectoral approach,43.343,Mt CO2
+approaches,CRT 2026,2023,Gaseous: sectoral minus reference,0.3964,Mt CO2
+approaches,CRT 2026,2023,Total: reference approach,235.9856,Mt CO2
+approaches,CRT 2026,2023,Total: sectoral approach,256.4004,Mt CO2
+approaches,CRT 2026,2023,Total: sectoral minus reference,20.4148,Mt CO2
+approaches,CRT 2026,2024,Liquid: reference approach,46.8882,Mt CO2
+approaches,CRT 2026,2024,Liquid: sectoral approach,50.649,Mt CO2
+approaches,CRT 2026,2024,Liquid: sectoral minus reference,3.7608,Mt CO2
+approaches,CRT 2026,2024,Solid: reference approach,148.5071,Mt CO2
+approaches,CRT 2026,2024,Solid: sectoral approach,148.5076,Mt CO2
+approaches,CRT 2026,2024,Solid: sectoral minus reference,0.0005,Mt CO2
+approaches,CRT 2026,2024,Gaseous: reference approach,48.975,Mt CO2
+approaches,CRT 2026,2024,Gaseous: sectoral approach,48.3906,Mt CO2
+approaches,CRT 2026,2024,Gaseous: sectoral minus reference,-0.5844,Mt CO2
+approaches,CRT 2026,2024,Total: reference approach,244.3704,Mt CO2
+approaches,CRT 2026,2024,Total: sectoral approach,247.5681,Mt CO2
+approaches,CRT 2026,2024,Total: sectoral minus reference,3.1977,Mt CO2
+primary,"BNS balance, IEA format",2014,coal,1550.589,PJ
+primary,"BNS balance, IEA format",2014,crude oil,782.6239,PJ
+primary,"BNS balance, IEA format",2014,oil products,-254.0575,PJ
+primary,"BNS balance, IEA format",2014,gas,621.098,PJ
+primary,"BNS balance, IEA format",2014,fossil fuels,2700.2534,PJ
+primary,"BNS balance, IEA format",2015,coal,1144.8215,PJ
+primary,"BNS balance, IEA format",2015,crude oil,775.9754,PJ
+primary,"BNS balance, IEA format",2015,oil products,-109.5776,PJ
+primary,"BNS balance, IEA format",2015,gas,444.1085,PJ
+primary,"BNS balance, IEA format",2015,fossil fuels,2255.3277,PJ
+primary,"BNS balance, IEA format",2016,coal,1336.4291,PJ
+primary,"BNS balance, IEA format",2016,crude oil,793.4967,PJ
+primary,"BNS balance, IEA format",2016,oil products,-91.4232,PJ
+primary,"BNS balance, IEA format",2016,gas,599.174,PJ
+primary,"BNS balance, IEA format",2016,fossil fuels,2637.6766,PJ
+primary,"BNS balance, IEA format",2017,coal,1465.6304,PJ
+primary,"BNS balance, IEA format",2017,crude oil,774.2664,PJ
+primary,"BNS balance, IEA format",2017,oil products,-130.8555,PJ
+primary,"BNS balance, IEA format",2017,gas,586.1833,PJ
+primary,"BNS balance, IEA format",2017,fossil fuels,2695.2245,PJ
+primary,"BNS balance, IEA format",2018,coal,1524.3183,PJ
+primary,"BNS balance, IEA format",2018,crude oil,950.5729,PJ
+primary,"BNS balance, IEA format",2018,oil products,-180.3943,PJ
+primary,"BNS balance, IEA format",2018,gas,779.7337,PJ
+primary,"BNS balance, IEA format",2018,fossil fuels,3074.2305,PJ
+primary,"BNS balance, IEA format",2019,coal,1443.3105,PJ
+primary,"BNS balance, IEA format",2019,crude oil,951.6137,PJ
+primary,"BNS balance, IEA format",2019,oil products,-216.7569,PJ
+primary,"BNS balance, IEA format",2019,gas,842.4826,PJ
+primary,"BNS balance, IEA format",2019,fossil fuels,3020.6499,PJ
+primary,"BNS balance, IEA format",2020,coal,1365.4316,PJ
+primary,"BNS balance, IEA format",2020,crude oil,715.3225,PJ
+primary,"BNS balance, IEA format",2020,oil products,-216.2102,PJ
+primary,"BNS balance, IEA format",2020,gas,844.6181,PJ
+primary,"BNS balance, IEA format",2020,fossil fuels,2709.1621,PJ
+primary,"BNS balance, IEA format",2021,coal,1403.9596,PJ
+primary,"BNS balance, IEA format",2021,crude oil,860.3037,PJ
+primary,"BNS balance, IEA format",2021,oil products,-143.7747,PJ
+primary,"BNS balance, IEA format",2021,gas,710.3325,PJ
+primary,"BNS balance, IEA format",2021,fossil fuels,2830.8211,PJ
+primary,"BNS balance, IEA format",2022,coal,1492.6438,PJ
+primary,"BNS balance, IEA format",2022,crude oil,853.5523,PJ
+primary,"BNS balance, IEA format",2022,oil products,-216.784,PJ
+primary,"BNS balance, IEA format",2022,gas,756.5208,PJ
+primary,"BNS balance, IEA format",2022,fossil fuels,2885.9329,PJ
+primary,"BNS balance, IEA format",2023,coal,1526.2558,PJ
+primary,"BNS balance, IEA format",2023,crude oil,826.4685,PJ
+primary,"BNS balance, IEA format",2023,oil products,-133.3024,PJ
+primary,"BNS balance, IEA format",2023,gas,826.4445,PJ
+primary,"BNS balance, IEA format",2023,fossil fuels,3045.8664,PJ
+start_year,author calculation,2010,reported: level,280.7986,Mt
+start_year,author calculation,2010,reported: change to 2024,9.2579,Mt
+start_year,author calculation,2010,"reported: change to 2024, %",3.297,%
+start_year,author calculation,2011,reported: level,274.3377,Mt
+start_year,author calculation,2011,reported: change to 2024,15.7188,Mt
+start_year,author calculation,2011,"reported: change to 2024, %",5.7297,%
+start_year,author calculation,2012,reported: level,281.1984,Mt
+start_year,author calculation,2012,reported: change to 2024,8.858,Mt
+start_year,author calculation,2012,"reported: change to 2024, %",3.1501,%
+start_year,author calculation,2013,reported: level,290.0106,Mt
+start_year,author calculation,2013,reported: change to 2024,0.0459,Mt
+start_year,author calculation,2013,"reported: change to 2024, %",0.0158,%
+start_year,author calculation,2014,reported: level,358.2868,Mt
+start_year,author calculation,2014,reported: change to 2024,-68.2303,Mt
+start_year,author calculation,2014,"reported: change to 2024, %",-19.0435,%
+start_year,author calculation,2015,reported: level,344.9513,Mt
+start_year,author calculation,2015,reported: change to 2024,-54.8948,Mt
+start_year,author calculation,2015,"reported: change to 2024, %",-15.9138,%
+start_year,author calculation,2016,reported: level,341.6883,Mt
+start_year,author calculation,2016,reported: change to 2024,-51.6319,Mt
+start_year,author calculation,2016,"reported: change to 2024, %",-15.1108,%
+start_year,author calculation,2017,reported: level,350.2623,Mt
+start_year,author calculation,2017,reported: change to 2024,-60.2058,Mt
+start_year,author calculation,2017,"reported: change to 2024, %",-17.1888,%
+start_year,author calculation,2018,reported: level,366.092,Mt
+start_year,author calculation,2018,reported: change to 2024,-76.0356,Mt
+start_year,author calculation,2018,"reported: change to 2024, %",-20.7695,%
+start_year,author calculation,2019,reported: level,316.6736,Mt
+start_year,author calculation,2019,reported: change to 2024,-26.6172,Mt
+start_year,author calculation,2019,"reported: change to 2024, %",-8.4052,%
+start_year,author calculation,2020,reported: level,299.8866,Mt
+start_year,author calculation,2020,reported: change to 2024,-9.8302,Mt
+start_year,author calculation,2020,"reported: change to 2024, %",-3.278,%
+start_year,author calculation,2021,reported: level,258.2254,Mt
+start_year,author calculation,2021,reported: change to 2024,31.8311,Mt
+start_year,author calculation,2021,"reported: change to 2024, %",12.3268,%
+start_year,author calculation,2022,reported: level,293.1113,Mt
+start_year,author calculation,2022,reported: change to 2024,-3.0548,Mt
+start_year,author calculation,2022,"reported: change to 2024, %",-1.0422,%
+start_year,author calculation,2023,reported: level,297.8944,Mt
+start_year,author calculation,2023,reported: change to 2024,-7.8379,Mt
+start_year,author calculation,2023,"reported: change to 2024, %",-2.6311,%
+start_year,author calculation,2024,reported: level,290.0565,Mt
+start_year,author calculation,2024,reported: change to 2024,0.0,Mt
+start_year,author calculation,2024,"reported: change to 2024, %",0.0,%
+start_year,author calculation,2010,without 1.A.5: level,224.779,Mt
+start_year,author calculation,2010,without 1.A.5: change to 2024,62.4461,Mt
+start_year,author calculation,2010,"without 1.A.5: change to 2024, %",27.7811,%
+start_year,author calculation,2011,without 1.A.5: level,234.4907,Mt
+start_year,author calculation,2011,without 1.A.5: change to 2024,52.7345,Mt
+start_year,author calculation,2011,"without 1.A.5: change to 2024, %",22.4889,%
+start_year,author calculation,2012,without 1.A.5: level,240.9144,Mt
+start_year,author calculation,2012,without 1.A.5: change to 2024,46.3107,Mt
+start_year,author calculation,2012,"without 1.A.5: change to 2024, %",19.2229,%
+start_year,author calculation,2013,without 1.A.5: level,242.8468,Mt
+start_year,author calculation,2013,without 1.A.5: change to 2024,44.3783,Mt
+start_year,author calculation,2013,"without 1.A.5: change to 2024, %",18.2742,%
+start_year,author calculation,2014,without 1.A.5: level,308.8132,Mt
+start_year,author calculation,2014,without 1.A.5: change to 2024,-21.5881,Mt
+start_year,author calculation,2014,"without 1.A.5: change to 2024, %",-6.9907,%
+start_year,author calculation,2015,without 1.A.5: level,282.4332,Mt
+start_year,author calculation,2015,without 1.A.5: change to 2024,4.792,Mt
+start_year,author calculation,2015,"without 1.A.5: change to 2024, %",1.6967,%
+start_year,author calculation,2016,without 1.A.5: level,279.2653,Mt
+start_year,author calculation,2016,without 1.A.5: change to 2024,7.9598,Mt
+start_year,author calculation,2016,"without 1.A.5: change to 2024, %",2.8503,%
+start_year,author calculation,2017,without 1.A.5: level,284.0745,Mt
+start_year,author calculation,2017,without 1.A.5: change to 2024,3.1506,Mt
+start_year,author calculation,2017,"without 1.A.5: change to 2024, %",1.1091,%
+start_year,author calculation,2018,without 1.A.5: level,293.4725,Mt
+start_year,author calculation,2018,without 1.A.5: change to 2024,-6.2473,Mt
+start_year,author calculation,2018,"without 1.A.5: change to 2024, %",-2.1288,%
+start_year,author calculation,2019,without 1.A.5: level,287.7752,Mt
+start_year,author calculation,2019,without 1.A.5: change to 2024,-0.5501,Mt
+start_year,author calculation,2019,"without 1.A.5: change to 2024, %",-0.1911,%
+start_year,author calculation,2020,without 1.A.5: level,277.6097,Mt
+start_year,author calculation,2020,without 1.A.5: change to 2024,9.6154,Mt
+start_year,author calculation,2020,"without 1.A.5: change to 2024, %",3.4636,%
+start_year,author calculation,2021,without 1.A.5: level,255.9149,Mt
+start_year,author calculation,2021,without 1.A.5: change to 2024,31.3103,Mt
+start_year,author calculation,2021,"without 1.A.5: change to 2024, %",12.2346,%
+start_year,author calculation,2022,without 1.A.5: level,279.958,Mt
+start_year,author calculation,2022,without 1.A.5: change to 2024,7.2671,Mt
+start_year,author calculation,2022,"without 1.A.5: change to 2024, %",2.5958,%
+start_year,author calculation,2023,without 1.A.5: level,288.5888,Mt
+start_year,author calculation,2023,without 1.A.5: change to 2024,-1.3636,Mt
+start_year,author calculation,2023,"without 1.A.5: change to 2024, %",-0.4725,%
+start_year,author calculation,2024,without 1.A.5: level,287.2251,Mt
+start_year,author calculation,2024,without 1.A.5: change to 2024,0.0,Mt
+start_year,author calculation,2024,"without 1.A.5: change to 2024, %",0.0,%
+start_year,author calculation,2010,less excess CO2 of liquid 1.A.5 and residential motor fuel: level,266.2439,Mt
+start_year,author calculation,2010,less excess CO2 of liquid 1.A.5 and residential motor fuel: change to 2024,23.8125,Mt
+start_year,author calculation,2010,"less excess CO2 of liquid 1.A.5 and residential motor fuel: change to 2024, %",8.9439,%
+start_year,author calculation,2011,less excess CO2 of liquid 1.A.5 and residential motor fuel: level,258.1471,Mt
+start_year,author calculation,2011,less excess CO2 of liquid 1.A.5 and residential motor fuel: change to 2024,31.9094,Mt
+start_year,author calculation,2011,"less excess CO2 of liquid 1.A.5 and residential motor fuel: change to 2024, %",12.3609,%
+start_year,author calculation,2012,less excess CO2 of liquid 1.A.5 and residential motor fuel: level,262.3448,Mt
+start_year,author calculation,2012,less excess CO2 of liquid 1.A.5 and residential motor fuel: change to 2024,27.7117,Mt
+start_year,author calculation,2012,"less excess CO2 of liquid 1.A.5 and residential motor fuel: change to 2024, %",10.5631,%
+start_year,author calculation,2013,less excess CO2 of liquid 1.A.5 and residential motor fuel: level,269.1091,Mt
+start_year,author calculation,2013,less excess CO2 of liquid 1.A.5 and residential motor fuel: change to 2024,20.9474,Mt
+start_year,author calculation,2013,"less excess CO2 of liquid 1.A.5 and residential motor fuel: change to 2024, %",7.784,%
+start_year,author calculation,2014,less excess CO2 of liquid 1.A.5 and residential motor fuel: level,334.7491,Mt
+start_year,author calculation,2014,less excess CO2 of liquid 1.A.5 and residential motor fuel: change to 2024,-44.6926,Mt
+start_year,author calculation,2014,"less excess CO2 of liquid 1.A.5 and residential motor fuel: change to 2024, %",-13.3511,%
+start_year,author calculation,2015,less excess CO2 of liquid 1.A.5 and residential motor fuel: level,315.7207,Mt
+start_year,author calculation,2015,less excess CO2 of liquid 1.A.5 and residential motor fuel: change to 2024,-25.6642,Mt
+start_year,author calculation,2015,"less excess CO2 of liquid 1.A.5 and residential motor fuel: change to 2024, %",-8.1288,%
+start_year,author calculation,2016,less excess CO2 of liquid 1.A.5 and residential motor fuel: level,313.036,Mt
+start_year,author calculation,2016,less excess CO2 of liquid 1.A.5 and residential motor fuel: change to 2024,-22.9795,Mt
+start_year,author calculation,2016,"less excess CO2 of liquid 1.A.5 and residential motor fuel: change to 2024, %",-7.3409,%
+start_year,author calculation,2017,less excess CO2 of liquid 1.A.5 and residential motor fuel: level,320.1514,Mt
+start_year,author calculation,2017,less excess CO2 of liquid 1.A.5 and residential motor fuel: change to 2024,-30.0949,Mt
+start_year,author calculation,2017,"less excess CO2 of liquid 1.A.5 and residential motor fuel: change to 2024, %",-9.4002,%
+start_year,author calculation,2018,less excess CO2 of liquid 1.A.5 and residential motor fuel: level,336.1703,Mt
+start_year,author calculation,2018,less excess CO2 of liquid 1.A.5 and residential motor fuel: change to 2024,-46.1138,Mt
+start_year,author calculation,2018,"less excess CO2 of liquid 1.A.5 and residential motor fuel: change to 2024, %",-13.7174,%
+start_year,author calculation,2019,less excess CO2 of liquid 1.A.5 and residential motor fuel: level,301.0988,Mt
+start_year,author calculation,2019,less excess CO2 of liquid 1.A.5 and residential motor fuel: change to 2024,-11.0423,Mt
+start_year,author calculation,2019,"less excess CO2 of liquid 1.A.5 and residential motor fuel: change to 2024, %",-3.6673,%
+start_year,author calculation,2020,less excess CO2 of liquid 1.A.5 and residential motor fuel: level,284.3445,Mt
+start_year,author calculation,2020,less excess CO2 of liquid 1.A.5 and residential motor fuel: change to 2024,5.712,Mt
+start_year,author calculation,2020,"less excess CO2 of liquid 1.A.5 and residential motor fuel: change to 2024, %",2.0088,%
+start_year,author calculation,2021,less excess CO2 of liquid 1.A.5 and residential motor fuel: level,258.2254,Mt
+start_year,author calculation,2021,less excess CO2 of liquid 1.A.5 and residential motor fuel: change to 2024,31.8311,Mt
+start_year,author calculation,2021,"less excess CO2 of liquid 1.A.5 and residential motor fuel: change to 2024, %",12.3268,%
+start_year,author calculation,2022,less excess CO2 of liquid 1.A.5 and residential motor fuel: level,293.1113,Mt
+start_year,author calculation,2022,less excess CO2 of liquid 1.A.5 and residential motor fuel: change to 2024,-3.0548,Mt
+start_year,author calculation,2022,"less excess CO2 of liquid 1.A.5 and residential motor fuel: change to 2024, %",-1.0422,%
+start_year,author calculation,2023,less excess CO2 of liquid 1.A.5 and residential motor fuel: level,297.8944,Mt
+start_year,author calculation,2023,less excess CO2 of liquid 1.A.5 and residential motor fuel: change to 2024,-7.8379,Mt
+start_year,author calculation,2023,"less excess CO2 of liquid 1.A.5 and residential motor fuel: change to 2024, %",-2.6311,%
+start_year,author calculation,2024,less excess CO2 of liquid 1.A.5 and residential motor fuel: level,290.0565,Mt
+start_year,author calculation,2024,less excess CO2 of liquid 1.A.5 and residential motor fuel: change to 2024,0.0,Mt
+start_year,author calculation,2024,"less excess CO2 of liquid 1.A.5 and residential motor fuel: change to 2024, %",0.0,%
+start_year,author calculation,2010,without 1.A.5 and residential motor fuel: level,217.6849,Mt
+start_year,author calculation,2010,without 1.A.5 and residential motor fuel: change to 2024,69.5403,Mt
+start_year,author calculation,2010,"without 1.A.5 and residential motor fuel: change to 2024, %",31.9454,%
+start_year,author calculation,2011,without 1.A.5 and residential motor fuel: level,226.0408,Mt
+start_year,author calculation,2011,without 1.A.5 and residential motor fuel: change to 2024,61.1843,Mt
+start_year,author calculation,2011,"without 1.A.5 and residential motor fuel: change to 2024, %",27.0678,%
+start_year,author calculation,2012,without 1.A.5 and residential motor fuel: level,229.2362,Mt
+start_year,author calculation,2012,without 1.A.5 and residential motor fuel: change to 2024,57.989,Mt
+start_year,author calculation,2012,"without 1.A.5 and residential motor fuel: change to 2024, %",25.2966,%
+start_year,author calculation,2013,without 1.A.5 and residential motor fuel: level,229.7866,Mt
+start_year,author calculation,2013,without 1.A.5 and residential motor fuel: change to 2024,57.4386,Mt
+start_year,author calculation,2013,"without 1.A.5 and residential motor fuel: change to 2024, %",24.9965,%
+start_year,author calculation,2014,without 1.A.5 and residential motor fuel: level,294.2482,Mt
+start_year,author calculation,2014,without 1.A.5 and residential motor fuel: change to 2024,-7.023,Mt
+start_year,author calculation,2014,"without 1.A.5 and residential motor fuel: change to 2024, %",-2.3868,%
+start_year,author calculation,2015,without 1.A.5 and residential motor fuel: level,267.2561,Mt
+start_year,author calculation,2015,without 1.A.5 and residential motor fuel: change to 2024,19.969,Mt
+start_year,author calculation,2015,"without 1.A.5 and residential motor fuel: change to 2024, %",7.4719,%
+start_year,author calculation,2016,without 1.A.5 and residential motor fuel: level,265.5757,Mt
+start_year,author calculation,2016,without 1.A.5 and residential motor fuel: change to 2024,21.6494,Mt
+start_year,author calculation,2016,"without 1.A.5 and residential motor fuel: change to 2024, %",8.1519,%
+start_year,author calculation,2017,without 1.A.5 and residential motor fuel: level,269.6712,Mt
+start_year,author calculation,2017,without 1.A.5 and residential motor fuel: change to 2024,17.554,Mt
+start_year,author calculation,2017,"without 1.A.5 and residential motor fuel: change to 2024, %",6.5094,%
+start_year,author calculation,2018,without 1.A.5 and residential motor fuel: level,278.9553,Mt
+start_year,author calculation,2018,without 1.A.5 and residential motor fuel: change to 2024,8.2698,Mt
+start_year,author calculation,2018,"without 1.A.5 and residential motor fuel: change to 2024, %",2.9646,%
+start_year,author calculation,2019,without 1.A.5 and residential motor fuel: level,272.2004,Mt
+start_year,author calculation,2019,without 1.A.5 and residential motor fuel: change to 2024,15.0248,Mt
+start_year,author calculation,2019,"without 1.A.5 and residential motor fuel: change to 2024, %",5.5197,%
+start_year,author calculation,2020,without 1.A.5 and residential motor fuel: level,262.0676,Mt
+start_year,author calculation,2020,without 1.A.5 and residential motor fuel: change to 2024,25.1576,Mt
+start_year,author calculation,2020,"without 1.A.5 and residential motor fuel: change to 2024, %",9.5996,%
+start_year,author calculation,2021,without 1.A.5 and residential motor fuel: level,255.9149,Mt
+start_year,author calculation,2021,without 1.A.5 and residential motor fuel: change to 2024,31.3103,Mt
+start_year,author calculation,2021,"without 1.A.5 and residential motor fuel: change to 2024, %",12.2346,%
+start_year,author calculation,2022,without 1.A.5 and residential motor fuel: level,279.958,Mt
+start_year,author calculation,2022,without 1.A.5 and residential motor fuel: change to 2024,7.2671,Mt
+start_year,author calculation,2022,"without 1.A.5 and residential motor fuel: change to 2024, %",2.5958,%
+start_year,author calculation,2023,without 1.A.5 and residential motor fuel: level,288.5888,Mt
+start_year,author calculation,2023,without 1.A.5 and residential motor fuel: change to 2024,-1.3636,Mt
+start_year,author calculation,2023,"without 1.A.5 and residential motor fuel: change to 2024, %",-0.4725,%
+start_year,author calculation,2024,without 1.A.5 and residential motor fuel: level,287.2251,Mt
+start_year,author calculation,2024,without 1.A.5 and residential motor fuel: change to 2024,0.0,Mt
+start_year,author calculation,2024,"without 1.A.5 and residential motor fuel: change to 2024, %",0.0,%
+start_year,author calculation,2010,"reference approach, CO2: level",220.2858,Mt
+start_year,author calculation,2010,"reference approach, CO2: change to 2024",24.0846,Mt
+start_year,author calculation,2010,"reference approach, CO2: change to 2024, %",10.9333,%
+start_year,author calculation,2011,"reference approach, CO2: level",222.6754,Mt
+start_year,author calculation,2011,"reference approach, CO2: change to 2024",21.695,Mt
+start_year,author calculation,2011,"reference approach, CO2: change to 2024, %",9.7429,%
+start_year,author calculation,2012,"reference approach, CO2: level",222.3693,Mt
+start_year,author calculation,2012,"reference approach, CO2: change to 2024",22.0011,Mt
+start_year,author calculation,2012,"reference approach, CO2: change to 2024, %",9.8939,%
+start_year,author calculation,2013,"reference approach, CO2: level",224.176,Mt
+start_year,author calculation,2013,"reference approach, CO2: change to 2024",20.1944,Mt
+start_year,author calculation,2013,"reference approach, CO2: change to 2024, %",9.0083,%
+start_year,author calculation,2014,"reference approach, CO2: level",229.0444,Mt
+start_year,author calculation,2014,"reference approach, CO2: change to 2024",15.326,Mt
+start_year,author calculation,2014,"reference approach, CO2: change to 2024, %",6.6913,%
+start_year,author calculation,2015,"reference approach, CO2: level",222.2237,Mt
+start_year,author calculation,2015,"reference approach, CO2: change to 2024",22.1467,Mt
+start_year,author calculation,2015,"reference approach, CO2: change to 2024, %",9.9659,%
+start_year,author calculation,2016,"reference approach, CO2: level",231.9168,Mt
+start_year,author calculation,2016,"reference approach, CO2: change to 2024",12.4536,Mt
+start_year,author calculation,2016,"reference approach, CO2: change to 2024, %",5.3698,%
+start_year,author calculation,2017,"reference approach, CO2: level",246.9159,Mt
+start_year,author calculation,2017,"reference approach, CO2: change to 2024",-2.5455,Mt
+start_year,author calculation,2017,"reference approach, CO2: change to 2024, %",-1.0309,%
+start_year,author calculation,2018,"reference approach, CO2: level",275.7349,Mt
+start_year,author calculation,2018,"reference approach, CO2: change to 2024",-31.3645,Mt
+start_year,author calculation,2018,"reference approach, CO2: change to 2024, %",-11.3749,%
+start_year,author calculation,2019,"reference approach, CO2: level",256.4231,Mt
+start_year,author calculation,2019,"reference approach, CO2: change to 2024",-12.0528,Mt
+start_year,author calculation,2019,"reference approach, CO2: change to 2024, %",-4.7003,%
+start_year,author calculation,2020,"reference approach, CO2: level",226.8348,Mt
+start_year,author calculation,2020,"reference approach, CO2: change to 2024",17.5356,Mt
+start_year,author calculation,2020,"reference approach, CO2: change to 2024, %",7.7306,%
+start_year,author calculation,2021,"reference approach, CO2: level",208.7969,Mt
+start_year,author calculation,2021,"reference approach, CO2: change to 2024",35.5735,Mt
+start_year,author calculation,2021,"reference approach, CO2: change to 2024, %",17.0374,%
+start_year,author calculation,2022,"reference approach, CO2: level",235.5815,Mt
+start_year,author calculation,2022,"reference approach, CO2: change to 2024",8.7889,Mt
+start_year,author calculation,2022,"reference approach, CO2: change to 2024, %",3.7307,%
+start_year,author calculation,2023,"reference approach, CO2: level",235.9856,Mt
+start_year,author calculation,2023,"reference approach, CO2: change to 2024",8.3848,Mt
+start_year,author calculation,2023,"reference approach, CO2: change to 2024, %",3.5531,%
+start_year,author calculation,2024,"reference approach, CO2: level",244.3704,Mt
+start_year,author calculation,2024,"reference approach, CO2: change to 2024",0.0,Mt
+start_year,author calculation,2024,"reference approach, CO2: change to 2024, %",0.0,%
+decomposition,author calculation,2024,2018-2024: excess CO2 of liquid fuel in 1.A.5,-15.4046,Mt CO2eq
+decomposition,author calculation,2024,2018-2024: motor fuel added to 1.A.4.b,-14.5172,Mt CO2eq
+decomposition,author calculation,2024,2018-2024: remaining change of 1.A.5,-54.3836,Mt CO2eq
+decomposition,author calculation,2024,2018-2024: all other categories,8.2698,Mt CO2eq
+decomposition,author calculation,2024,2018-2024: total,-76.0356,Mt CO2eq
+decomposition,CRT 2026,2024,2018-2024: 1,-76.0356,Mt CO2eq
+decomposition,CRT 2026,2024,2018-2024: 1.A.1,25.3084,Mt CO2eq
+decomposition,CRT 2026,2024,2018-2024: 1.A.1.a,32.1227,Mt CO2eq
+decomposition,CRT 2026,2024,2018-2024: 1.A.1.b,-2.3038,Mt CO2eq
+decomposition,CRT 2026,2024,2018-2024: 1.A.1.c,-4.5104,Mt CO2eq
+decomposition,CRT 2026,2024,2018-2024: 1.A.2,-26.2424,Mt CO2eq
+decomposition,CRT 2026,2024,2018-2024: 1.A.2.a,-19.6091,Mt CO2eq
+decomposition,CRT 2026,2024,2018-2024: 1.A.2.b,-7.9437,Mt CO2eq
+decomposition,CRT 2026,2024,2018-2024: 1.A.3,6.3528,Mt CO2eq
+decomposition,CRT 2026,2024,2018-2024: 1.A.4,-9.3957,Mt CO2eq
+decomposition,CRT 2026,2024,2018-2024: 1.A.4.a,0.4339,Mt CO2eq
+decomposition,CRT 2026,2024,2018-2024: 1.A.4.b,-13.2478,Mt CO2eq
+decomposition,CRT 2026,2024,2018-2024: 1.A.4.c,3.4182,Mt CO2eq
+decomposition,CRT 2026,2024,2018-2024: 1.A.5,-69.7882,Mt CO2eq
+decomposition,CRT 2026,2024,2018-2024: 1.B,-2.2706,Mt CO2eq
+decomposition,CRT 2026,2024,"2018-2024: 1.A.5, CO2 of liquid fuels",-20.2293,Mt CO2
+decomposition,CRT 2026,2024,"2018-2024: 1.A.5, CO2 of solid fuels",-12.6401,Mt CO2
+decomposition,CRT 2026,2024,"2018-2024: 1.A.5, CO2 of gaseous fuels",-36.3436,Mt CO2
+comparability,CRT 2026,2010,gas in 1.A.1.a,166.4065,PJ
+comparability,CRT 2026,2010,solid fuel in 1.A.1.a,795.9918,PJ
+comparability,CRT 2026,2010,solid fuel in 1.A.1.b,0.2061,PJ
+comparability,CRT 2026,2010,CO2 of solid fuel in 1.A.1.b,0.0198,Mt CO2
+comparability,CRT 2026,2010,solid fuel in 1.A.2.a,148.7188,PJ
+comparability,CRT 2026,2010,solid fuel in 1.A.2.b,114.1191,PJ
+comparability,CRT 2026,2011,gas in 1.A.1.a,145.7834,PJ
+comparability,CRT 2026,2011,solid fuel in 1.A.1.a,832.5952,PJ
+comparability,CRT 2026,2011,solid fuel in 1.A.1.b,1.2445,PJ
+comparability,CRT 2026,2011,CO2 of solid fuel in 1.A.1.b,0.1196,Mt CO2
+comparability,CRT 2026,2011,solid fuel in 1.A.2.a,159.6501,PJ
+comparability,CRT 2026,2011,solid fuel in 1.A.2.b,117.1758,PJ
+comparability,CRT 2026,2012,gas in 1.A.1.a,181.3679,PJ
+comparability,CRT 2026,2012,solid fuel in 1.A.1.a,873.9149,PJ
+comparability,CRT 2026,2012,solid fuel in 1.A.1.b,1.2201,PJ
+comparability,CRT 2026,2012,CO2 of solid fuel in 1.A.1.b,0.1174,Mt CO2
+comparability,CRT 2026,2012,solid fuel in 1.A.2.a,157.7375,PJ
+comparability,CRT 2026,2012,solid fuel in 1.A.2.b,107.943,PJ
+comparability,CRT 2026,2013,gas in 1.A.1.a,99.8317,PJ
+comparability,CRT 2026,2013,solid fuel in 1.A.1.a,926.0398,PJ
+comparability,CRT 2026,2013,solid fuel in 1.A.1.b,1.2596,PJ
+comparability,CRT 2026,2013,CO2 of solid fuel in 1.A.1.b,0.121,Mt CO2
+comparability,CRT 2026,2013,solid fuel in 1.A.2.a,150.8057,PJ
+comparability,CRT 2026,2013,solid fuel in 1.A.2.b,82.1022,PJ
+comparability,CRT 2026,2014,gas in 1.A.1.a,211.1236,PJ
+comparability,CRT 2026,2014,solid fuel in 1.A.1.a,899.3941,PJ
+comparability,CRT 2026,2014,solid fuel in 1.A.1.b,0.0656,PJ
+comparability,CRT 2026,2014,CO2 of solid fuel in 1.A.1.b,0.007,Mt CO2
+comparability,CRT 2026,2014,solid fuel in 1.A.2.a,250.884,PJ
+comparability,CRT 2026,2014,solid fuel in 1.A.2.b,75.0986,PJ
+comparability,CRT 2026,2015,gas in 1.A.1.a,208.0264,PJ
+comparability,CRT 2026,2015,solid fuel in 1.A.1.a,822.4084,PJ
+comparability,CRT 2026,2015,solid fuel in 1.A.1.b,0.0063,PJ
+comparability,CRT 2026,2015,CO2 of solid fuel in 1.A.1.b,0.0006,Mt CO2
+comparability,CRT 2026,2015,solid fuel in 1.A.2.a,428.6348,PJ
+comparability,CRT 2026,2015,solid fuel in 1.A.2.b,74.4085,PJ
+comparability,CRT 2026,2016,gas in 1.A.1.a,214.2584,PJ
+comparability,CRT 2026,2016,solid fuel in 1.A.1.a,830.9175,PJ
+comparability,CRT 2026,2016,solid fuel in 1.A.1.b,0.0058,PJ
+comparability,CRT 2026,2016,CO2 of solid fuel in 1.A.1.b,0.0006,Mt CO2
+comparability,CRT 2026,2016,solid fuel in 1.A.2.a,408.688,PJ
+comparability,CRT 2026,2016,solid fuel in 1.A.2.b,78.3077,PJ
+comparability,CRT 2026,2017,gas in 1.A.1.a,221.0749,PJ
+comparability,CRT 2026,2017,solid fuel in 1.A.1.a,927.2965,PJ
+comparability,CRT 2026,2017,solid fuel in 1.A.1.b,0.0079,PJ
+comparability,CRT 2026,2017,CO2 of solid fuel in 1.A.1.b,0.0008,Mt CO2
+comparability,CRT 2026,2017,solid fuel in 1.A.2.a,288.8029,PJ
+comparability,CRT 2026,2017,solid fuel in 1.A.2.b,76.9131,PJ
+comparability,CRT 2026,2018,gas in 1.A.1.a,225.5953,PJ
+comparability,CRT 2026,2018,solid fuel in 1.A.1.a,995.5183,PJ
+comparability,CRT 2026,2018,solid fuel in 1.A.1.b,0.019,PJ
+comparability,CRT 2026,2018,CO2 of solid fuel in 1.A.1.b,0.0018,Mt CO2
+comparability,CRT 2026,2018,solid fuel in 1.A.2.a,278.759,PJ
+comparability,CRT 2026,2018,solid fuel in 1.A.2.b,77.3832,PJ
+comparability,CRT 2026,2019,gas in 1.A.1.a,228.7281,PJ
+comparability,CRT 2026,2019,solid fuel in 1.A.1.a,1003.8088,PJ
+comparability,CRT 2026,2019,solid fuel in 1.A.1.b,0.4217,PJ
+comparability,CRT 2026,2019,CO2 of solid fuel in 1.A.1.b,0.0438,Mt CO2
+comparability,CRT 2026,2019,solid fuel in 1.A.2.a,171.1746,PJ
+comparability,CRT 2026,2019,solid fuel in 1.A.2.b,77.9651,PJ
+comparability,CRT 2026,2020,gas in 1.A.1.a,240.7141,PJ
+comparability,CRT 2026,2020,solid fuel in 1.A.1.a,1002.5377,PJ
+comparability,CRT 2026,2020,solid fuel in 1.A.1.b,0.094,PJ
+comparability,CRT 2026,2020,CO2 of solid fuel in 1.A.1.b,0.0092,Mt CO2
+comparability,CRT 2026,2020,solid fuel in 1.A.2.a,167.9343,PJ
+comparability,CRT 2026,2020,solid fuel in 1.A.2.b,78.0606,PJ
+comparability,CRT 2026,2021,gas in 1.A.1.a,16.0207,PJ
+comparability,CRT 2026,2021,solid fuel in 1.A.1.a,1010.4396,PJ
+comparability,CRT 2026,2021,solid fuel in 1.A.1.b,0.0,PJ
+comparability,CRT 2026,2021,CO2 of solid fuel in 1.A.1.b,0.0,Mt CO2
+comparability,CRT 2026,2021,solid fuel in 1.A.2.a,40.7126,PJ
+comparability,CRT 2026,2021,solid fuel in 1.A.2.b,80.2207,PJ
+comparability,CRT 2026,2022,gas in 1.A.1.a,366.515,PJ
+comparability,CRT 2026,2022,solid fuel in 1.A.1.a,960.498,PJ
+comparability,CRT 2026,2022,solid fuel in 1.A.1.b,77.7794,PJ
+comparability,CRT 2026,2022,CO2 of solid fuel in 1.A.1.b,7.5717,Mt CO2
+comparability,CRT 2026,2022,solid fuel in 1.A.2.a,81.2096,PJ
+comparability,CRT 2026,2022,solid fuel in 1.A.2.b,77.7794,PJ
+comparability,CRT 2026,2023,gas in 1.A.1.a,430.2552,PJ
+comparability,CRT 2026,2023,solid fuel in 1.A.1.a,1091.9177,PJ
+comparability,CRT 2026,2023,solid fuel in 1.A.1.b,60.9542,PJ
+comparability,CRT 2026,2023,CO2 of solid fuel in 1.A.1.b,5.9511,Mt CO2
+comparability,CRT 2026,2023,solid fuel in 1.A.2.a,53.1747,PJ
+comparability,CRT 2026,2023,solid fuel in 1.A.2.b,60.9542,PJ
+comparability,CRT 2026,2024,gas in 1.A.1.a,471.474,PJ
+comparability,CRT 2026,2024,solid fuel in 1.A.1.a,1168.5989,PJ
+comparability,CRT 2026,2024,solid fuel in 1.A.1.b,0.0,PJ
+comparability,CRT 2026,2024,CO2 of solid fuel in 1.A.1.b,0.0,Mt CO2
+comparability,CRT 2026,2024,solid fuel in 1.A.2.a,58.3061,PJ
+comparability,CRT 2026,2024,solid fuel in 1.A.2.b,0.0,PJ
+comparability,BNS balance,2015,natural_gas for power and heat,182.2005,PJ
+comparability,BNS balance,2015,associated_gas for power and heat,78.5064,PJ
+comparability,BNS balance,2015,stripped_gas for power and heat,26.2058,PJ
+comparability,BNS balance,2016,natural_gas for power and heat,192.6268,PJ
+comparability,BNS balance,2016,associated_gas for power and heat,81.3325,PJ
+comparability,BNS balance,2016,stripped_gas for power and heat,22.5751,PJ
+comparability,BNS balance,2017,natural_gas for power and heat,187.5839,PJ
+comparability,BNS balance,2017,associated_gas for power and heat,102.3615,PJ
+comparability,BNS balance,2017,stripped_gas for power and heat,23.3502,PJ
+comparability,BNS balance,2018,natural_gas for power and heat,200.9038,PJ
+comparability,BNS balance,2018,associated_gas for power and heat,95.734,PJ
+comparability,BNS balance,2018,stripped_gas for power and heat,25.5624,PJ
+comparability,BNS balance,2019,natural_gas for power and heat,225.6686,PJ
+comparability,BNS balance,2019,associated_gas for power and heat,50.8432,PJ
+comparability,BNS balance,2019,stripped_gas for power and heat,0.0,PJ
+comparability,BNS balance,2020,natural_gas for power and heat,231.6615,PJ
+comparability,BNS balance,2020,associated_gas for power and heat,91.2451,PJ
+comparability,BNS balance,2020,stripped_gas for power and heat,0.0,PJ
+comparability,CRT 2026,2010,Steel production,4344.8,kt
+comparability,CRT 2026,2010,Pig iron production,2893.883,kt
+comparability,CRT 2026,2011,Steel production,4811.5,kt
+comparability,CRT 2026,2011,Pig iron production,3141.17,kt
+comparability,CRT 2026,2012,Steel production,3775.8,kt
+comparability,CRT 2026,2012,Pig iron production,2707.009,kt
+comparability,CRT 2026,2013,Steel production,3503.4,kt
+comparability,CRT 2026,2013,Pig iron production,2622.744,kt
+comparability,CRT 2026,2014,Steel production,4014.9,kt
+comparability,CRT 2026,2014,Pig iron production,3184.78,kt
+comparability,CRT 2026,2015,Steel production,3902.6,kt
+comparability,CRT 2026,2015,Pig iron production,3233.671,kt
+comparability,CRT 2026,2016,Steel production,4264.114,kt
+comparability,CRT 2026,2016,Pig iron production,3595.089,kt
+comparability,CRT 2026,2017,Steel production,4657.0,kt
+comparability,CRT 2026,2017,Pig iron production,3766.322,kt
+comparability,CRT 2026,2018,Steel production,4006.0,kt
+comparability,CRT 2026,2018,Pig iron production,3153.569,kt
+comparability,CRT 2026,2019,Steel production,4130.601,kt
+comparability,CRT 2026,2019,Pig iron production,3165.135,kt
+comparability,CRT 2026,2020,Steel production,4009.4,kt
+comparability,CRT 2026,2020,Pig iron production,3101.633,kt
+comparability,CRT 2026,2021,Steel production,4526.071,kt
+comparability,CRT 2026,2021,Pig iron production,3195.305,kt
+comparability,CRT 2026,2022,Steel production,3370.999,kt
+comparability,CRT 2026,2022,Pig iron production,3136.952,kt
+comparability,CRT 2026,2023,Steel production,3813.7,kt
+comparability,CRT 2026,2023,Pig iron production,2756.64,kt
+comparability,CRT 2026,2024,Steel production,4113.462,kt
+comparability,CRT 2026,2024,Pig iron production,3179.754,kt

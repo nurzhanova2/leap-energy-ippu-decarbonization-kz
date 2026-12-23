@@ -1,0 +1,1047 @@
+block,demand_variant,year,method,item,other_sectors_mt,value,unit
+combined,low demand,2040,,Electricity generation,,47.7435,Mt CO2eq
+combined,low demand,2040,,Heat production,,73.1676,Mt CO2eq
+combined,low demand,2040,,Energy industries own use,,22.7258,Mt CO2eq
+combined,low demand,2040,,Industry,,23.4600,Mt CO2eq
+combined,low demand,2040,,Transport,,39.1135,Mt CO2eq
+combined,low demand,2040,,Buildings and other sectors,,37.3604,Mt CO2eq
+combined,low demand,2040,,Fugitive: coal,,5.4824,Mt CO2eq
+combined,low demand,2040,,Fugitive: oil and gas,,21.3102,Mt CO2eq
+combined,low demand,2040,,Total,,270.3635,Mt CO2eq
+gap,low demand,2040,,level left for Energy,0,238.3000,Mt CO2eq
+gap,low demand,2040,,gap of Combined,0,32.0635,Mt CO2eq
+gap,low demand,2040,,extra cut needed relative to Combined,0,11.8594,%
+rate,low demand,2040,,average change per year from 2024 to the level,0,-1.2196,% per year
+gap,low demand,2040,,level left for Energy,20,218.3000,Mt CO2eq
+gap,low demand,2040,,gap of Combined,20,52.0635,Mt CO2eq
+gap,low demand,2040,,extra cut needed relative to Combined,20,19.2569,%
+rate,low demand,2040,,average change per year from 2024 to the level,20,-1.7594,% per year
+gap,low demand,2040,,level left for Energy,40,198.3000,Mt CO2eq
+gap,low demand,2040,,gap of Combined,40,72.0635,Mt CO2eq
+gap,low demand,2040,,extra cut needed relative to Combined,40,26.6543,%
+rate,low demand,2040,,average change per year from 2024 to the level,40,-2.3476,% per year
+gap,low demand,2040,,level left for Energy,60,178.3000,Mt CO2eq
+gap,low demand,2040,,gap of Combined,60,92.0635,Mt CO2eq
+gap,low demand,2040,,extra cut needed relative to Combined,60,34.0518,%
+rate,low demand,2040,,average change per year from 2024 to the level,60,-2.9943,% per year
+rate,low demand,2040,,average change per year from 2024 in Combined,,-0.4372,% per year
+full removal,low demand,2040,clean carrier,Electricity generation,,222.1915,Mt CO2eq left
+full removal,low demand,2040,clean carrier,Heat production,,196.0789,Mt CO2eq left
+full removal,low demand,2040,clean carrier,Energy industries own use,,247.2636,Mt CO2eq left
+full removal,low demand,2040,clean carrier,Industry,,246.5902,Mt CO2eq left
+full removal,low demand,2040,clean carrier,Transport,,231.2500,Mt CO2eq left
+full removal,low demand,2040,clean carrier,Buildings and other sectors,,232.9793,Mt CO2eq left
+full removal,low demand,2040,clean carrier,Fugitive: coal,,264.8811,Mt CO2eq left
+full removal,low demand,2040,clean carrier,Fugitive: oil and gas,,249.0533,Mt CO2eq left
+full removal,low demand,2040,clean carrier,Electricity generation + Heat production,,147.9069,Mt CO2eq left
+full removal,low demand,2040,clean carrier,Electricity generation + Energy industries own use,,199.0916,Mt CO2eq left
+full removal,low demand,2040,clean carrier,Electricity generation + Industry,,198.4182,Mt CO2eq left
+full removal,low demand,2040,clean carrier,Electricity generation + Transport,,183.0780,Mt CO2eq left
+full removal,low demand,2040,clean carrier,Electricity generation + Buildings and other sectors,,184.8073,Mt CO2eq left
+full removal,low demand,2040,clean carrier,Electricity generation + Fugitive: coal,,217.1376,Mt CO2eq left
+full removal,low demand,2040,clean carrier,Electricity generation + Fugitive: oil and gas,,200.8814,Mt CO2eq left
+full removal,low demand,2040,clean carrier,Heat production + Energy industries own use,,172.9790,Mt CO2eq left
+full removal,low demand,2040,clean carrier,Heat production + Industry,,172.3056,Mt CO2eq left
+full removal,low demand,2040,clean carrier,Heat production + Transport,,156.9654,Mt CO2eq left
+full removal,low demand,2040,clean carrier,Heat production + Buildings and other sectors,,158.6947,Mt CO2eq left
+full removal,low demand,2040,clean carrier,Heat production + Fugitive: coal,,191.7135,Mt CO2eq left
+full removal,low demand,2040,clean carrier,Heat production + Fugitive: oil and gas,,174.7687,Mt CO2eq left
+full removal,low demand,2040,clean carrier,Energy industries own use + Industry,,223.4902,Mt CO2eq left
+full removal,low demand,2040,clean carrier,Energy industries own use + Transport,,208.1500,Mt CO2eq left
+full removal,low demand,2040,clean carrier,Energy industries own use + Buildings and other sectors,,209.8793,Mt CO2eq left
+full removal,low demand,2040,clean carrier,Energy industries own use + Fugitive: coal,,242.1553,Mt CO2eq left
+full removal,low demand,2040,clean carrier,Energy industries own use + Fugitive: oil and gas,,225.9534,Mt CO2eq left
+full removal,low demand,2040,clean carrier,Industry + Transport,,207.4767,Mt CO2eq left
+full removal,low demand,2040,clean carrier,Industry + Buildings and other sectors,,209.2059,Mt CO2eq left
+full removal,low demand,2040,clean carrier,Industry + Fugitive: coal,,241.4211,Mt CO2eq left
+full removal,low demand,2040,clean carrier,Industry + Fugitive: oil and gas,,225.2800,Mt CO2eq left
+full removal,low demand,2040,clean carrier,Transport + Buildings and other sectors,,193.8657,Mt CO2eq left
+full removal,low demand,2040,clean carrier,Transport + Fugitive: coal,,225.7676,Mt CO2eq left
+full removal,low demand,2040,clean carrier,Transport + Fugitive: oil and gas,,209.9398,Mt CO2eq left
+full removal,low demand,2040,clean carrier,Buildings and other sectors + Fugitive: coal,,227.5206,Mt CO2eq left
+full removal,low demand,2040,clean carrier,Buildings and other sectors + Fugitive: oil and gas,,211.6691,Mt CO2eq left
+full removal,low demand,2040,clean carrier,Fugitive: coal + Fugitive: oil and gas,,243.5709,Mt CO2eq left
+uniform cut,low demand,2040,clean carrier,all groups,0,11.7727,% beyond Combined
+limited groups,low demand,2040,clean carrier,industry and fugitive emissions cut by at most 0%,0,14.4395,% beyond Combined in the other groups
+"limited groups, others removed fully",low demand,2040,clean carrier,industry and fugitive emissions cut by at most 0%,,48.3092,Mt CO2eq left
+limited groups,low demand,2040,clean carrier,industry and fugitive emissions cut by at most 25%,0,11.7727,% beyond Combined in the other groups
+"limited groups, others removed fully",low demand,2040,clean carrier,industry and fugitive emissions cut by at most 25%,,36.1731,Mt CO2eq left
+limited groups,low demand,2040,clean carrier,industry and fugitive emissions cut by at most 50%,0,11.7727,% beyond Combined in the other groups
+"limited groups, others removed fully",low demand,2040,clean carrier,industry and fugitive emissions cut by at most 50%,,24.0763,Mt CO2eq left
+limited groups,low demand,2040,clean carrier,industry and fugitive emissions cut by at most 75%,0,11.7727,% beyond Combined in the other groups
+"limited groups, others removed fully",low demand,2040,clean carrier,industry and fugitive emissions cut by at most 75%,,12.0185,Mt CO2eq left
+uniform cut,low demand,2040,clean carrier,all groups,20,19.1277,% beyond Combined
+limited groups,low demand,2040,clean carrier,industry and fugitive emissions cut by at most 0%,20,23.4463,% beyond Combined in the other groups
+limited groups,low demand,2040,clean carrier,industry and fugitive emissions cut by at most 25%,20,19.1277,% beyond Combined in the other groups
+limited groups,low demand,2040,clean carrier,industry and fugitive emissions cut by at most 50%,20,19.1277,% beyond Combined in the other groups
+limited groups,low demand,2040,clean carrier,industry and fugitive emissions cut by at most 75%,20,19.1277,% beyond Combined in the other groups
+uniform cut,low demand,2040,clean carrier,all groups,40,26.4918,% beyond Combined
+limited groups,low demand,2040,clean carrier,industry and fugitive emissions cut by at most 0%,40,32.4531,% beyond Combined in the other groups
+limited groups,low demand,2040,clean carrier,industry and fugitive emissions cut by at most 25%,40,26.8277,% beyond Combined in the other groups
+limited groups,low demand,2040,clean carrier,industry and fugitive emissions cut by at most 50%,40,26.4918,% beyond Combined in the other groups
+limited groups,low demand,2040,clean carrier,industry and fugitive emissions cut by at most 75%,40,26.4918,% beyond Combined in the other groups
+uniform cut,low demand,2040,clean carrier,all groups,60,33.8648,% beyond Combined
+limited groups,low demand,2040,clean carrier,industry and fugitive emissions cut by at most 0%,60,41.4599,% beyond Combined in the other groups
+limited groups,low demand,2040,clean carrier,industry and fugitive emissions cut by at most 25%,60,35.8542,% beyond Combined in the other groups
+limited groups,low demand,2040,clean carrier,industry and fugitive emissions cut by at most 50%,60,33.8648,% beyond Combined in the other groups
+limited groups,low demand,2040,clean carrier,industry and fugitive emissions cut by at most 75%,60,33.8648,% beyond Combined in the other groups
+full removal,low demand,2040,electrification,Electricity generation,,222.1915,Mt CO2eq left
+full removal,low demand,2040,electrification,Heat production,,207.1868,Mt CO2eq left
+full removal,low demand,2040,electrification,Energy industries own use,,271.6960,Mt CO2eq left
+full removal,low demand,2040,electrification,Industry,,267.6732,Mt CO2eq left
+full removal,low demand,2040,electrification,Transport,,246.2487,Mt CO2eq left
+full removal,low demand,2040,electrification,Buildings and other sectors,,250.4776,Mt CO2eq left
+full removal,low demand,2040,electrification,Fugitive: coal,,264.8811,Mt CO2eq left
+full removal,low demand,2040,electrification,Fugitive: oil and gas,,249.0533,Mt CO2eq left
+full removal,low demand,2040,electrification,Electricity generation + Heat production,,147.9069,Mt CO2eq left
+full removal,low demand,2040,electrification,Electricity generation + Energy industries own use,,199.0916,Mt CO2eq left
+full removal,low demand,2040,electrification,Electricity generation + Industry,,198.4182,Mt CO2eq left
+full removal,low demand,2040,electrification,Electricity generation + Transport,,183.0780,Mt CO2eq left
+full removal,low demand,2040,electrification,Electricity generation + Buildings and other sectors,,184.8073,Mt CO2eq left
+full removal,low demand,2040,electrification,Electricity generation + Fugitive: coal,,217.1376,Mt CO2eq left
+full removal,low demand,2040,electrification,Electricity generation + Fugitive: oil and gas,,200.8814,Mt CO2eq left
+full removal,low demand,2040,electrification,Heat production + Energy industries own use,,208.5193,Mt CO2eq left
+full removal,low demand,2040,electrification,Heat production + Industry,,204.4965,Mt CO2eq left
+full removal,low demand,2040,electrification,Heat production + Transport,,183.0720,Mt CO2eq left
+full removal,low demand,2040,electrification,Heat production + Buildings and other sectors,,187.3009,Mt CO2eq left
+full removal,low demand,2040,electrification,Heat production + Fugitive: coal,,202.7226,Mt CO2eq left
+full removal,low demand,2040,electrification,Heat production + Fugitive: oil and gas,,185.8766,Mt CO2eq left
+full removal,low demand,2040,electrification,Energy industries own use + Industry,,269.0057,Mt CO2eq left
+full removal,low demand,2040,electrification,Energy industries own use + Transport,,247.5812,Mt CO2eq left
+full removal,low demand,2040,electrification,Energy industries own use + Buildings and other sectors,,251.8100,Mt CO2eq left
+full removal,low demand,2040,electrification,Energy industries own use + Fugitive: coal,,266.3704,Mt CO2eq left
+full removal,low demand,2040,electrification,Energy industries own use + Fugitive: oil and gas,,250.3858,Mt CO2eq left
+full removal,low demand,2040,electrification,Industry + Transport,,243.5584,Mt CO2eq left
+full removal,low demand,2040,electrification,Industry + Buildings and other sectors,,247.7873,Mt CO2eq left
+full removal,low demand,2040,electrification,Industry + Fugitive: coal,,262.3166,Mt CO2eq left
+full removal,low demand,2040,electrification,Industry + Fugitive: oil and gas,,246.3631,Mt CO2eq left
+full removal,low demand,2040,electrification,Transport + Buildings and other sectors,,226.3627,Mt CO2eq left
+full removal,low demand,2040,electrification,Transport + Fugitive: coal,,240.6328,Mt CO2eq left
+full removal,low demand,2040,electrification,Transport + Fugitive: oil and gas,,224.9385,Mt CO2eq left
+full removal,low demand,2040,electrification,Buildings and other sectors + Fugitive: coal,,244.8633,Mt CO2eq left
+full removal,low demand,2040,electrification,Buildings and other sectors + Fugitive: oil and gas,,229.1674,Mt CO2eq left
+full removal,low demand,2040,electrification,Fugitive: coal + Fugitive: oil and gas,,243.5709,Mt CO2eq left
+uniform cut,low demand,2040,electrification,all groups,0,16.2186,% beyond Combined
+limited groups,low demand,2040,electrification,industry and fugitive emissions cut by at most 0%,0,19.1912,% beyond Combined in the other groups
+"limited groups, others removed fully",low demand,2040,electrification,industry and fugitive emissions cut by at most 0%,,48.3092,Mt CO2eq left
+limited groups,low demand,2040,electrification,industry and fugitive emissions cut by at most 25%,0,16.2186,% beyond Combined in the other groups
+"limited groups, others removed fully",low demand,2040,electrification,industry and fugitive emissions cut by at most 25%,,36.1731,Mt CO2eq left
+limited groups,low demand,2040,electrification,industry and fugitive emissions cut by at most 50%,0,16.2186,% beyond Combined in the other groups
+"limited groups, others removed fully",low demand,2040,electrification,industry and fugitive emissions cut by at most 50%,,24.0763,Mt CO2eq left
+limited groups,low demand,2040,electrification,industry and fugitive emissions cut by at most 75%,0,16.2186,% beyond Combined in the other groups
+"limited groups, others removed fully",low demand,2040,electrification,industry and fugitive emissions cut by at most 75%,,12.0185,Mt CO2eq left
+uniform cut,low demand,2040,electrification,all groups,20,25.3176,% beyond Combined
+limited groups,low demand,2040,electrification,industry and fugitive emissions cut by at most 0%,20,29.8640,% beyond Combined in the other groups
+limited groups,low demand,2040,electrification,industry and fugitive emissions cut by at most 25%,20,25.3740,% beyond Combined in the other groups
+limited groups,low demand,2040,electrification,industry and fugitive emissions cut by at most 50%,20,25.3176,% beyond Combined in the other groups
+limited groups,low demand,2040,electrification,industry and fugitive emissions cut by at most 75%,20,25.3176,% beyond Combined in the other groups
+uniform cut,low demand,2040,electrification,all groups,40,33.8235,% beyond Combined
+limited groups,low demand,2040,electrification,industry and fugitive emissions cut by at most 0%,40,39.7939,% beyond Combined in the other groups
+limited groups,low demand,2040,electrification,industry and fugitive emissions cut by at most 25%,40,35.3653,% beyond Combined in the other groups
+limited groups,low demand,2040,electrification,industry and fugitive emissions cut by at most 50%,40,33.8235,% beyond Combined in the other groups
+limited groups,low demand,2040,electrification,industry and fugitive emissions cut by at most 75%,40,33.8235,% beyond Combined in the other groups
+uniform cut,low demand,2040,electrification,all groups,60,41.8401,% beyond Combined
+limited groups,low demand,2040,electrification,industry and fugitive emissions cut by at most 0%,60,49.1175,% beyond Combined in the other groups
+limited groups,low demand,2040,electrification,industry and fugitive emissions cut by at most 25%,60,44.7408,% beyond Combined in the other groups
+limited groups,low demand,2040,electrification,industry and fugitive emissions cut by at most 50%,60,41.8401,% beyond Combined in the other groups
+limited groups,low demand,2040,electrification,industry and fugitive emissions cut by at most 75%,60,41.8401,% beyond Combined in the other groups
+combined,low demand,2050,,Electricity generation,,37.6213,Mt CO2eq
+combined,low demand,2050,,Heat production,,69.6739,Mt CO2eq
+combined,low demand,2050,,Energy industries own use,,24.8307,Mt CO2eq
+combined,low demand,2050,,Industry,,25.6330,Mt CO2eq
+combined,low demand,2050,,Transport,,26.9283,Mt CO2eq
+combined,low demand,2050,,Buildings and other sectors,,38.6235,Mt CO2eq
+combined,low demand,2050,,Fugitive: coal,,4.6232,Mt CO2eq
+combined,low demand,2050,,Fugitive: oil and gas,,16.2218,Mt CO2eq
+combined,low demand,2050,,Total,,244.1557,Mt CO2eq
+gap,low demand,2050,,level left for Energy,0,135.8000,Mt CO2eq
+gap,low demand,2050,,gap of Combined,0,108.3557,Mt CO2eq
+gap,low demand,2050,,extra cut needed relative to Combined,0,44.3798,%
+rate,low demand,2050,,average change per year from 2024 to the level,0,-2.8759,% per year
+gap,low demand,2050,,level left for Energy,20,115.8000,Mt CO2eq
+gap,low demand,2050,,gap of Combined,20,128.3557,Mt CO2eq
+gap,low demand,2050,,extra cut needed relative to Combined,20,52.5712,%
+rate,low demand,2050,,average change per year from 2024 to the level,20,-3.4692,% per year
+gap,low demand,2050,,level left for Energy,40,95.8000,Mt CO2eq
+gap,low demand,2050,,gap of Combined,40,148.3557,Mt CO2eq
+gap,low demand,2050,,extra cut needed relative to Combined,40,60.7627,%
+rate,low demand,2050,,average change per year from 2024 to the level,40,-4.1706,% per year
+gap,low demand,2050,,level left for Energy,60,75.8000,Mt CO2eq
+gap,low demand,2050,,gap of Combined,60,168.3557,Mt CO2eq
+gap,low demand,2050,,extra cut needed relative to Combined,60,68.9542,%
+rate,low demand,2050,,average change per year from 2024 to the level,60,-5.0298,% per year
+rate,low demand,2050,,average change per year from 2024 in Combined,,-0.6596,% per year
+full removal,low demand,2050,clean carrier,Electricity generation,,206.4719,Mt CO2eq left
+full removal,low demand,2050,clean carrier,Heat production,,173.7265,Mt CO2eq left
+full removal,low demand,2050,clean carrier,Energy industries own use,,218.9539,Mt CO2eq left
+full removal,low demand,2050,clean carrier,Industry,,218.2120,Mt CO2eq left
+full removal,low demand,2050,clean carrier,Transport,,217.2274,Mt CO2eq left
+full removal,low demand,2050,clean carrier,Buildings and other sectors,,205.5069,Mt CO2eq left
+full removal,low demand,2050,clean carrier,Fugitive: coal,,239.5325,Mt CO2eq left
+full removal,low demand,2050,clean carrier,Fugitive: oil and gas,,227.9340,Mt CO2eq left
+full removal,low demand,2050,clean carrier,Electricity generation + Heat production,,136.0427,Mt CO2eq left
+full removal,low demand,2050,clean carrier,Electricity generation + Energy industries own use,,181.2701,Mt CO2eq left
+full removal,low demand,2050,clean carrier,Electricity generation + Industry,,180.5282,Mt CO2eq left
+full removal,low demand,2050,clean carrier,Electricity generation + Transport,,179.5435,Mt CO2eq left
+full removal,low demand,2050,clean carrier,Electricity generation + Buildings and other sectors,,167.8231,Mt CO2eq left
+full removal,low demand,2050,clean carrier,Electricity generation + Fugitive: coal,,201.9112,Mt CO2eq left
+full removal,low demand,2050,clean carrier,Electricity generation + Fugitive: oil and gas,,190.2501,Mt CO2eq left
+full removal,low demand,2050,clean carrier,Heat production + Energy industries own use,,148.5247,Mt CO2eq left
+full removal,low demand,2050,clean carrier,Heat production + Industry,,147.7828,Mt CO2eq left
+full removal,low demand,2050,clean carrier,Heat production + Transport,,146.7982,Mt CO2eq left
+full removal,low demand,2050,clean carrier,Heat production + Buildings and other sectors,,135.0777,Mt CO2eq left
+full removal,low demand,2050,clean carrier,Heat production + Fugitive: coal,,169.8586,Mt CO2eq left
+full removal,low demand,2050,clean carrier,Heat production + Fugitive: oil and gas,,157.5048,Mt CO2eq left
+full removal,low demand,2050,clean carrier,Energy industries own use + Industry,,193.0102,Mt CO2eq left
+full removal,low demand,2050,clean carrier,Energy industries own use + Transport,,192.0256,Mt CO2eq left
+full removal,low demand,2050,clean carrier,Energy industries own use + Buildings and other sectors,,180.3051,Mt CO2eq left
+full removal,low demand,2050,clean carrier,Energy industries own use + Fugitive: coal,,214.7018,Mt CO2eq left
+full removal,low demand,2050,clean carrier,Energy industries own use + Fugitive: oil and gas,,202.7322,Mt CO2eq left
+full removal,low demand,2050,clean carrier,Industry + Transport,,191.2837,Mt CO2eq left
+full removal,low demand,2050,clean carrier,Industry + Buildings and other sectors,,179.5632,Mt CO2eq left
+full removal,low demand,2050,clean carrier,Industry + Fugitive: coal,,213.8996,Mt CO2eq left
+full removal,low demand,2050,clean carrier,Industry + Fugitive: oil and gas,,201.9903,Mt CO2eq left
+full removal,low demand,2050,clean carrier,Transport + Buildings and other sectors,,178.5786,Mt CO2eq left
+full removal,low demand,2050,clean carrier,Transport + Fugitive: coal,,212.6042,Mt CO2eq left
+full removal,low demand,2050,clean carrier,Transport + Fugitive: oil and gas,,201.0056,Mt CO2eq left
+full removal,low demand,2050,clean carrier,Buildings and other sectors + Fugitive: coal,,200.9090,Mt CO2eq left
+full removal,low demand,2050,clean carrier,Buildings and other sectors + Fugitive: oil and gas,,189.2852,Mt CO2eq left
+full removal,low demand,2050,clean carrier,Fugitive: coal + Fugitive: oil and gas,,223.3108,Mt CO2eq left
+uniform cut,low demand,2050,clean carrier,all groups,0,44.2257,% beyond Combined
+limited groups,low demand,2050,clean carrier,industry and fugitive emissions cut by at most 0%,0,54.4797,% beyond Combined in the other groups
+"limited groups, others removed fully",low demand,2050,clean carrier,industry and fugitive emissions cut by at most 0%,,45.2638,Mt CO2eq left
+limited groups,low demand,2050,clean carrier,industry and fugitive emissions cut by at most 25%,0,48.6826,% beyond Combined in the other groups
+"limited groups, others removed fully",low demand,2050,clean carrier,industry and fugitive emissions cut by at most 25%,,33.8896,Mt CO2eq left
+limited groups,low demand,2050,clean carrier,industry and fugitive emissions cut by at most 50%,0,44.2257,% beyond Combined in the other groups
+"limited groups, others removed fully",low demand,2050,clean carrier,industry and fugitive emissions cut by at most 50%,,22.5542,Mt CO2eq left
+limited groups,low demand,2050,clean carrier,industry and fugitive emissions cut by at most 75%,0,44.2257,% beyond Combined in the other groups
+"limited groups, others removed fully",low demand,2050,clean carrier,industry and fugitive emissions cut by at most 75%,,11.2577,Mt CO2eq left
+uniform cut,low demand,2050,clean carrier,all groups,20,52.4155,% beyond Combined
+limited groups,low demand,2050,clean carrier,industry and fugitive emissions cut by at most 0%,20,64.5354,% beyond Combined in the other groups
+limited groups,low demand,2050,clean carrier,industry and fugitive emissions cut by at most 25%,20,58.7537,% beyond Combined in the other groups
+limited groups,low demand,2050,clean carrier,industry and fugitive emissions cut by at most 50%,20,52.9738,% beyond Combined in the other groups
+limited groups,low demand,2050,clean carrier,industry and fugitive emissions cut by at most 75%,20,52.4155,% beyond Combined in the other groups
+uniform cut,low demand,2050,clean carrier,all groups,40,60.6136,% beyond Combined
+limited groups,low demand,2050,clean carrier,industry and fugitive emissions cut by at most 0%,40,74.5911,% beyond Combined in the other groups
+limited groups,low demand,2050,clean carrier,industry and fugitive emissions cut by at most 25%,40,68.8248,% beyond Combined in the other groups
+limited groups,low demand,2050,clean carrier,industry and fugitive emissions cut by at most 50%,40,63.0603,% beyond Combined in the other groups
+limited groups,low demand,2050,clean carrier,industry and fugitive emissions cut by at most 75%,40,60.6136,% beyond Combined in the other groups
+uniform cut,low demand,2050,clean carrier,all groups,60,68.8202,% beyond Combined
+limited groups,low demand,2050,clean carrier,industry and fugitive emissions cut by at most 0%,60,84.6468,% beyond Combined in the other groups
+limited groups,low demand,2050,clean carrier,industry and fugitive emissions cut by at most 25%,60,78.8958,% beyond Combined in the other groups
+limited groups,low demand,2050,clean carrier,industry and fugitive emissions cut by at most 50%,60,73.1468,% beyond Combined in the other groups
+limited groups,low demand,2050,clean carrier,industry and fugitive emissions cut by at most 75%,60,68.8202,% beyond Combined in the other groups
+full removal,low demand,2050,electrification,Electricity generation,,206.4719,Mt CO2eq left
+full removal,low demand,2050,electrification,Heat production,,180.3141,Mt CO2eq left
+full removal,low demand,2050,electrification,Energy industries own use,,234.4110,Mt CO2eq left
+full removal,low demand,2050,electrification,Industry,,231.5502,Mt CO2eq left
+full removal,low demand,2050,electrification,Transport,,223.1380,Mt CO2eq left
+full removal,low demand,2050,electrification,Buildings and other sectors,,215.9379,Mt CO2eq left
+full removal,low demand,2050,electrification,Fugitive: coal,,239.5325,Mt CO2eq left
+full removal,low demand,2050,electrification,Fugitive: oil and gas,,227.9340,Mt CO2eq left
+full removal,low demand,2050,electrification,Electricity generation + Heat production,,136.0427,Mt CO2eq left
+full removal,low demand,2050,electrification,Electricity generation + Energy industries own use,,181.2701,Mt CO2eq left
+full removal,low demand,2050,electrification,Electricity generation + Industry,,180.5282,Mt CO2eq left
+full removal,low demand,2050,electrification,Electricity generation + Transport,,179.5435,Mt CO2eq left
+full removal,low demand,2050,electrification,Electricity generation + Buildings and other sectors,,167.8231,Mt CO2eq left
+full removal,low demand,2050,electrification,Electricity generation + Fugitive: coal,,201.9112,Mt CO2eq left
+full removal,low demand,2050,electrification,Electricity generation + Fugitive: oil and gas,,190.2501,Mt CO2eq left
+full removal,low demand,2050,electrification,Heat production + Energy industries own use,,170.5694,Mt CO2eq left
+full removal,low demand,2050,electrification,Heat production + Industry,,167.7086,Mt CO2eq left
+full removal,low demand,2050,electrification,Heat production + Transport,,159.2964,Mt CO2eq left
+full removal,low demand,2050,electrification,Heat production + Buildings and other sectors,,152.0963,Mt CO2eq left
+full removal,low demand,2050,electrification,Heat production + Fugitive: coal,,176.4352,Mt CO2eq left
+full removal,low demand,2050,electrification,Heat production + Fugitive: oil and gas,,164.0923,Mt CO2eq left
+full removal,low demand,2050,electrification,Energy industries own use + Industry,,221.8055,Mt CO2eq left
+full removal,low demand,2050,electrification,Energy industries own use + Transport,,213.3933,Mt CO2eq left
+full removal,low demand,2050,electrification,Energy industries own use + Buildings and other sectors,,206.1932,Mt CO2eq left
+full removal,low demand,2050,electrification,Energy industries own use + Fugitive: coal,,230.1333,Mt CO2eq left
+full removal,low demand,2050,electrification,Energy industries own use + Fugitive: oil and gas,,218.1893,Mt CO2eq left
+full removal,low demand,2050,electrification,Industry + Transport,,210.5324,Mt CO2eq left
+full removal,low demand,2050,electrification,Industry + Buildings and other sectors,,203.3324,Mt CO2eq left
+full removal,low demand,2050,electrification,Industry + Fugitive: coal,,227.2156,Mt CO2eq left
+full removal,low demand,2050,electrification,Industry + Fugitive: oil and gas,,215.3284,Mt CO2eq left
+full removal,low demand,2050,electrification,Transport + Buildings and other sectors,,194.9202,Mt CO2eq left
+full removal,low demand,2050,electrification,Transport + Fugitive: coal,,218.5050,Mt CO2eq left
+full removal,low demand,2050,electrification,Transport + Fugitive: oil and gas,,206.9162,Mt CO2eq left
+full removal,low demand,2050,electrification,Buildings and other sectors + Fugitive: coal,,211.3227,Mt CO2eq left
+full removal,low demand,2050,electrification,Buildings and other sectors + Fugitive: oil and gas,,199.7162,Mt CO2eq left
+full removal,low demand,2050,electrification,Fugitive: coal + Fugitive: oil and gas,,223.3108,Mt CO2eq left
+uniform cut,low demand,2050,electrification,all groups,0,49.5150,% beyond Combined
+limited groups,low demand,2050,electrification,industry and fugitive emissions cut by at most 0%,0,59.1434,% beyond Combined in the other groups
+"limited groups, others removed fully",low demand,2050,electrification,industry and fugitive emissions cut by at most 0%,,45.2638,Mt CO2eq left
+limited groups,low demand,2050,electrification,industry and fugitive emissions cut by at most 25%,0,54.2461,% beyond Combined in the other groups
+"limited groups, others removed fully",low demand,2050,electrification,industry and fugitive emissions cut by at most 25%,,33.8896,Mt CO2eq left
+limited groups,low demand,2050,electrification,industry and fugitive emissions cut by at most 50%,0,49.5150,% beyond Combined in the other groups
+"limited groups, others removed fully",low demand,2050,electrification,industry and fugitive emissions cut by at most 50%,,22.5542,Mt CO2eq left
+limited groups,low demand,2050,electrification,industry and fugitive emissions cut by at most 75%,0,49.5150,% beyond Combined in the other groups
+"limited groups, others removed fully",low demand,2050,electrification,industry and fugitive emissions cut by at most 75%,,11.2577,Mt CO2eq left
+uniform cut,low demand,2050,electrification,all groups,20,57.5880,% beyond Combined
+limited groups,low demand,2050,electrification,industry and fugitive emissions cut by at most 0%,20,68.6865,% beyond Combined in the other groups
+limited groups,low demand,2050,electrification,industry and fugitive emissions cut by at most 25%,20,63.8221,% beyond Combined in the other groups
+limited groups,low demand,2050,electrification,industry and fugitive emissions cut by at most 50%,20,59.0288,% beyond Combined in the other groups
+limited groups,low demand,2050,electrification,industry and fugitive emissions cut by at most 75%,20,57.5880,% beyond Combined in the other groups
+uniform cut,low demand,2050,electrification,all groups,40,65.4094,% beyond Combined
+limited groups,low demand,2050,electrification,industry and fugitive emissions cut by at most 0%,40,77.9125,% beyond Combined in the other groups
+limited groups,low demand,2050,electrification,industry and fugitive emissions cut by at most 25%,40,73.0780,% beyond Combined in the other groups
+limited groups,low demand,2050,electrification,industry and fugitive emissions cut by at most 50%,40,68.3123,% beyond Combined in the other groups
+limited groups,low demand,2050,electrification,industry and fugitive emissions cut by at most 75%,40,65.4094,% beyond Combined in the other groups
+uniform cut,low demand,2050,electrification,all groups,60,73.0015,% beyond Combined
+limited groups,low demand,2050,electrification,industry and fugitive emissions cut by at most 0%,60,86.8509,% beyond Combined in the other groups
+limited groups,low demand,2050,electrification,industry and fugitive emissions cut by at most 25%,60,82.0437,% beyond Combined in the other groups
+limited groups,low demand,2050,electrification,industry and fugitive emissions cut by at most 50%,60,77.3034,% beyond Combined in the other groups
+limited groups,low demand,2050,electrification,industry and fugitive emissions cut by at most 75%,60,73.0015,% beyond Combined in the other groups
+combined,high demand,2040,,Electricity generation,,58.6740,Mt CO2eq
+combined,high demand,2040,,Heat production,,80.7796,Mt CO2eq
+combined,high demand,2040,,Energy industries own use,,27.2684,Mt CO2eq
+combined,high demand,2040,,Industry,,28.1494,Mt CO2eq
+combined,high demand,2040,,Transport,,46.9319,Mt CO2eq
+combined,high demand,2040,,Buildings and other sectors,,40.5385,Mt CO2eq
+combined,high demand,2040,,Fugitive: coal,,5.8389,Mt CO2eq
+combined,high demand,2040,,Fugitive: oil and gas,,21.3102,Mt CO2eq
+combined,high demand,2040,,Total,,309.4910,Mt CO2eq
+gap,high demand,2040,,level left for Energy,0,238.3000,Mt CO2eq
+gap,high demand,2040,,gap of Combined,0,71.1910,Mt CO2eq
+gap,high demand,2040,,extra cut needed relative to Combined,0,23.0026,%
+rate,high demand,2040,,average change per year from 2024 to the level,0,-1.2196,% per year
+gap,high demand,2040,,level left for Energy,20,218.3000,Mt CO2eq
+gap,high demand,2040,,gap of Combined,20,91.1910,Mt CO2eq
+gap,high demand,2040,,extra cut needed relative to Combined,20,29.4648,%
+rate,high demand,2040,,average change per year from 2024 to the level,20,-1.7594,% per year
+gap,high demand,2040,,level left for Energy,40,198.3000,Mt CO2eq
+gap,high demand,2040,,gap of Combined,40,111.1910,Mt CO2eq
+gap,high demand,2040,,extra cut needed relative to Combined,40,35.9270,%
+rate,high demand,2040,,average change per year from 2024 to the level,40,-2.3476,% per year
+gap,high demand,2040,,level left for Energy,60,178.3000,Mt CO2eq
+gap,high demand,2040,,gap of Combined,60,131.1910,Mt CO2eq
+gap,high demand,2040,,extra cut needed relative to Combined,60,42.3893,%
+rate,high demand,2040,,average change per year from 2024 to the level,60,-2.9943,% per year
+rate,high demand,2040,,average change per year from 2024 in Combined,,0.4074,% per year
+full removal,high demand,2040,clean carrier,Electricity generation,,250.2904,Mt CO2eq left
+full removal,high demand,2040,clean carrier,Heat production,,227.4781,Mt CO2eq left
+full removal,high demand,2040,clean carrier,Energy industries own use,,281.7736,Mt CO2eq left
+full removal,high demand,2040,clean carrier,Industry,,280.9656,Mt CO2eq left
+full removal,high demand,2040,clean carrier,Transport,,262.5591,Mt CO2eq left
+full removal,high demand,2040,clean carrier,Buildings and other sectors,,268.9239,Mt CO2eq left
+full removal,high demand,2040,clean carrier,Fugitive: coal,,303.6520,Mt CO2eq left
+full removal,high demand,2040,clean carrier,Fugitive: oil and gas,,288.1808,Mt CO2eq left
+full removal,high demand,2040,clean carrier,Electricity generation + Heat production,,168.2775,Mt CO2eq left
+full removal,high demand,2040,clean carrier,Electricity generation + Energy industries own use,,222.5730,Mt CO2eq left
+full removal,high demand,2040,clean carrier,Electricity generation + Industry,,221.7650,Mt CO2eq left
+full removal,high demand,2040,clean carrier,Electricity generation + Transport,,203.3584,Mt CO2eq left
+full removal,high demand,2040,clean carrier,Electricity generation + Buildings and other sectors,,209.7233,Mt CO2eq left
+full removal,high demand,2040,clean carrier,Electricity generation + Fugitive: coal,,244.9780,Mt CO2eq left
+full removal,high demand,2040,clean carrier,Electricity generation + Fugitive: oil and gas,,228.9802,Mt CO2eq left
+full removal,high demand,2040,clean carrier,Heat production + Energy industries own use,,199.7607,Mt CO2eq left
+full removal,high demand,2040,clean carrier,Heat production + Industry,,198.9528,Mt CO2eq left
+full removal,high demand,2040,clean carrier,Heat production + Transport,,180.5462,Mt CO2eq left
+full removal,high demand,2040,clean carrier,Heat production + Buildings and other sectors,,186.9111,Mt CO2eq left
+full removal,high demand,2040,clean carrier,Heat production + Fugitive: coal,,222.8724,Mt CO2eq left
+full removal,high demand,2040,clean carrier,Heat production + Fugitive: oil and gas,,206.1679,Mt CO2eq left
+full removal,high demand,2040,clean carrier,Energy industries own use + Industry,,253.2482,Mt CO2eq left
+full removal,high demand,2040,clean carrier,Energy industries own use + Transport,,234.8417,Mt CO2eq left
+full removal,high demand,2040,clean carrier,Energy industries own use + Buildings and other sectors,,241.2066,Mt CO2eq left
+full removal,high demand,2040,clean carrier,Energy industries own use + Fugitive: coal,,276.3836,Mt CO2eq left
+full removal,high demand,2040,clean carrier,Energy industries own use + Fugitive: oil and gas,,260.4634,Mt CO2eq left
+full removal,high demand,2040,clean carrier,Industry + Transport,,234.0337,Mt CO2eq left
+full removal,high demand,2040,clean carrier,Industry + Buildings and other sectors,,240.3986,Mt CO2eq left
+full removal,high demand,2040,clean carrier,Industry + Fugitive: coal,,275.5026,Mt CO2eq left
+full removal,high demand,2040,clean carrier,Industry + Fugitive: oil and gas,,259.6554,Mt CO2eq left
+full removal,high demand,2040,clean carrier,Transport + Buildings and other sectors,,221.9920,Mt CO2eq left
+full removal,high demand,2040,clean carrier,Transport + Fugitive: coal,,256.7201,Mt CO2eq left
+full removal,high demand,2040,clean carrier,Transport + Fugitive: oil and gas,,241.2489,Mt CO2eq left
+full removal,high demand,2040,clean carrier,Buildings and other sectors + Fugitive: coal,,263.1136,Mt CO2eq left
+full removal,high demand,2040,clean carrier,Buildings and other sectors + Fugitive: oil and gas,,247.6137,Mt CO2eq left
+full removal,high demand,2040,clean carrier,Fugitive: coal + Fugitive: oil and gas,,282.3418,Mt CO2eq left
+uniform cut,high demand,2040,clean carrier,all groups,0,22.8537,% beyond Combined
+limited groups,high demand,2040,clean carrier,industry and fugitive emissions cut by at most 0%,0,27.7624,% beyond Combined in the other groups
+"limited groups, others removed fully",high demand,2040,clean carrier,industry and fugitive emissions cut by at most 0%,,53.0612,Mt CO2eq left
+limited groups,high demand,2040,clean carrier,industry and fugitive emissions cut by at most 25%,0,22.8537,% beyond Combined in the other groups
+"limited groups, others removed fully",high demand,2040,clean carrier,industry and fugitive emissions cut by at most 25%,,39.7254,Mt CO2eq left
+limited groups,high demand,2040,clean carrier,industry and fugitive emissions cut by at most 50%,0,22.8537,% beyond Combined in the other groups
+"limited groups, others removed fully",high demand,2040,clean carrier,industry and fugitive emissions cut by at most 50%,,26.4366,Mt CO2eq left
+limited groups,high demand,2040,clean carrier,industry and fugitive emissions cut by at most 75%,0,22.8537,% beyond Combined in the other groups
+"limited groups, others removed fully",high demand,2040,clean carrier,industry and fugitive emissions cut by at most 75%,,13.1948,Mt CO2eq left
+uniform cut,high demand,2040,clean carrier,all groups,20,29.2899,% beyond Combined
+limited groups,high demand,2040,clean carrier,industry and fugitive emissions cut by at most 0%,20,35.5618,% beyond Combined in the other groups
+limited groups,high demand,2040,clean carrier,industry and fugitive emissions cut by at most 25%,20,30.2090,% beyond Combined in the other groups
+limited groups,high demand,2040,clean carrier,industry and fugitive emissions cut by at most 50%,20,29.2899,% beyond Combined in the other groups
+limited groups,high demand,2040,clean carrier,industry and fugitive emissions cut by at most 75%,20,29.2899,% beyond Combined in the other groups
+uniform cut,high demand,2040,clean carrier,all groups,40,35.7331,% beyond Combined
+limited groups,high demand,2040,clean carrier,industry and fugitive emissions cut by at most 0%,40,43.3612,% beyond Combined in the other groups
+limited groups,high demand,2040,clean carrier,industry and fugitive emissions cut by at most 25%,40,38.0254,% beyond Combined in the other groups
+limited groups,high demand,2040,clean carrier,industry and fugitive emissions cut by at most 50%,40,35.7331,% beyond Combined in the other groups
+limited groups,high demand,2040,clean carrier,industry and fugitive emissions cut by at most 75%,40,35.7331,% beyond Combined in the other groups
+uniform cut,high demand,2040,clean carrier,all groups,60,42.1833,% beyond Combined
+limited groups,high demand,2040,clean carrier,industry and fugitive emissions cut by at most 0%,60,51.1606,% beyond Combined in the other groups
+limited groups,high demand,2040,clean carrier,industry and fugitive emissions cut by at most 25%,60,45.8419,% beyond Combined in the other groups
+limited groups,high demand,2040,clean carrier,industry and fugitive emissions cut by at most 50%,60,42.1833,% beyond Combined in the other groups
+limited groups,high demand,2040,clean carrier,industry and fugitive emissions cut by at most 75%,60,42.1833,% beyond Combined in the other groups
+full removal,high demand,2040,electrification,Electricity generation,,250.2904,Mt CO2eq left
+full removal,high demand,2040,electrification,Heat production,,239.7416,Mt CO2eq left
+full removal,high demand,2040,electrification,Energy industries own use,,311.0898,Mt CO2eq left
+full removal,high demand,2040,electrification,Industry,,306.2629,Mt CO2eq left
+full removal,high demand,2040,electrification,Transport,,280.5558,Mt CO2eq left
+full removal,high demand,2040,electrification,Buildings and other sectors,,287.8490,Mt CO2eq left
+full removal,high demand,2040,electrification,Fugitive: coal,,303.6520,Mt CO2eq left
+full removal,high demand,2040,electrification,Fugitive: oil and gas,,288.1808,Mt CO2eq left
+full removal,high demand,2040,electrification,Electricity generation + Heat production,,168.2775,Mt CO2eq left
+full removal,high demand,2040,electrification,Electricity generation + Energy industries own use,,222.5730,Mt CO2eq left
+full removal,high demand,2040,electrification,Electricity generation + Industry,,221.7650,Mt CO2eq left
+full removal,high demand,2040,electrification,Electricity generation + Transport,,203.3584,Mt CO2eq left
+full removal,high demand,2040,electrification,Electricity generation + Buildings and other sectors,,209.7233,Mt CO2eq left
+full removal,high demand,2040,electrification,Electricity generation + Fugitive: coal,,244.9780,Mt CO2eq left
+full removal,high demand,2040,electrification,Electricity generation + Fugitive: oil and gas,,228.9802,Mt CO2eq left
+full removal,high demand,2040,electrification,Heat production + Energy industries own use,,241.3404,Mt CO2eq left
+full removal,high demand,2040,electrification,Heat production + Industry,,236.5136,Mt CO2eq left
+full removal,high demand,2040,electrification,Heat production + Transport,,210.8065,Mt CO2eq left
+full removal,high demand,2040,electrification,Heat production + Buildings and other sectors,,218.0997,Mt CO2eq left
+full removal,high demand,2040,electrification,Heat production + Fugitive: coal,,235.0268,Mt CO2eq left
+full removal,high demand,2040,electrification,Heat production + Fugitive: oil and gas,,218.4315,Mt CO2eq left
+full removal,high demand,2040,electrification,Energy industries own use + Industry,,307.8617,Mt CO2eq left
+full removal,high demand,2040,electrification,Energy industries own use + Transport,,282.1546,Mt CO2eq left
+full removal,high demand,2040,electrification,Energy industries own use + Buildings and other sectors,,289.4478,Mt CO2eq left
+full removal,high demand,2040,electrification,Energy industries own use + Fugitive: coal,,305.4390,Mt CO2eq left
+full removal,high demand,2040,electrification,Energy industries own use + Fugitive: oil and gas,,289.7796,Mt CO2eq left
+full removal,high demand,2040,electrification,Industry + Transport,,277.3278,Mt CO2eq left
+full removal,high demand,2040,electrification,Industry + Buildings and other sectors,,284.6210,Mt CO2eq left
+full removal,high demand,2040,electrification,Industry + Fugitive: coal,,300.5749,Mt CO2eq left
+full removal,high demand,2040,electrification,Industry + Fugitive: oil and gas,,284.9527,Mt CO2eq left
+full removal,high demand,2040,electrification,Transport + Buildings and other sectors,,258.9139,Mt CO2eq left
+full removal,high demand,2040,electrification,Transport + Fugitive: coal,,274.5568,Mt CO2eq left
+full removal,high demand,2040,electrification,Transport + Fugitive: oil and gas,,259.2456,Mt CO2eq left
+full removal,high demand,2040,electrification,Buildings and other sectors + Fugitive: coal,,281.8703,Mt CO2eq left
+full removal,high demand,2040,electrification,Buildings and other sectors + Fugitive: oil and gas,,266.5388,Mt CO2eq left
+full removal,high demand,2040,electrification,Fugitive: coal + Fugitive: oil and gas,,282.3418,Mt CO2eq left
+uniform cut,high demand,2040,electrification,all groups,0,29.8270,% beyond Combined
+limited groups,high demand,2040,electrification,industry and fugitive emissions cut by at most 0%,0,34.6990,% beyond Combined in the other groups
+"limited groups, others removed fully",high demand,2040,electrification,industry and fugitive emissions cut by at most 0%,,53.0612,Mt CO2eq left
+limited groups,high demand,2040,electrification,industry and fugitive emissions cut by at most 25%,0,30.6055,% beyond Combined in the other groups
+"limited groups, others removed fully",high demand,2040,electrification,industry and fugitive emissions cut by at most 25%,,39.7254,Mt CO2eq left
+limited groups,high demand,2040,electrification,industry and fugitive emissions cut by at most 50%,0,29.8270,% beyond Combined in the other groups
+"limited groups, others removed fully",high demand,2040,electrification,industry and fugitive emissions cut by at most 50%,,26.4366,Mt CO2eq left
+limited groups,high demand,2040,electrification,industry and fugitive emissions cut by at most 75%,0,29.8270,% beyond Combined in the other groups
+"limited groups, others removed fully",high demand,2040,electrification,industry and fugitive emissions cut by at most 75%,,13.1948,Mt CO2eq left
+uniform cut,high demand,2040,electrification,all groups,20,37.0656,% beyond Combined
+limited groups,high demand,2040,electrification,industry and fugitive emissions cut by at most 0%,20,43.0680,% beyond Combined in the other groups
+limited groups,high demand,2040,electrification,industry and fugitive emissions cut by at most 25%,20,38.9958,% beyond Combined in the other groups
+limited groups,high demand,2040,electrification,industry and fugitive emissions cut by at most 50%,20,37.0656,% beyond Combined in the other groups
+limited groups,high demand,2040,electrification,industry and fugitive emissions cut by at most 75%,20,37.0656,% beyond Combined in the other groups
+uniform cut,high demand,2040,electrification,all groups,40,43.9486,% beyond Combined
+limited groups,high demand,2040,electrification,industry and fugitive emissions cut by at most 0%,40,51.0114,% beyond Combined in the other groups
+limited groups,high demand,2040,electrification,industry and fugitive emissions cut by at most 25%,40,46.9582,% beyond Combined in the other groups
+limited groups,high demand,2040,electrification,industry and fugitive emissions cut by at most 50%,40,43.9486,% beyond Combined in the other groups
+limited groups,high demand,2040,electrification,industry and fugitive emissions cut by at most 75%,40,43.9486,% beyond Combined in the other groups
+uniform cut,high demand,2040,electrification,all groups,60,50.5242,% beyond Combined
+limited groups,high demand,2040,electrification,industry and fugitive emissions cut by at most 0%,60,58.5881,% beyond Combined in the other groups
+limited groups,high demand,2040,electrification,industry and fugitive emissions cut by at most 25%,60,54.5523,% beyond Combined in the other groups
+limited groups,high demand,2040,electrification,industry and fugitive emissions cut by at most 50%,60,50.6060,% beyond Combined in the other groups
+limited groups,high demand,2040,electrification,industry and fugitive emissions cut by at most 75%,60,50.5242,% beyond Combined in the other groups
+combined,high demand,2050,,Electricity generation,,49.2040,Mt CO2eq
+combined,high demand,2050,,Heat production,,81.3383,Mt CO2eq
+combined,high demand,2050,,Energy industries own use,,32.3998,Mt CO2eq
+combined,high demand,2050,,Industry,,33.4466,Mt CO2eq
+combined,high demand,2050,,Transport,,35.1368,Mt CO2eq
+combined,high demand,2050,,Buildings and other sectors,,44.0979,Mt CO2eq
+combined,high demand,2050,,Fugitive: coal,,4.9844,Mt CO2eq
+combined,high demand,2050,,Fugitive: oil and gas,,16.2218,Mt CO2eq
+combined,high demand,2050,,Total,,296.8296,Mt CO2eq
+gap,high demand,2050,,level left for Energy,0,135.8000,Mt CO2eq
+gap,high demand,2050,,gap of Combined,0,161.0296,Mt CO2eq
+gap,high demand,2050,,extra cut needed relative to Combined,0,54.2498,%
+rate,high demand,2050,,average change per year from 2024 to the level,0,-2.8759,% per year
+gap,high demand,2050,,level left for Energy,20,115.8000,Mt CO2eq
+gap,high demand,2050,,gap of Combined,20,181.0296,Mt CO2eq
+gap,high demand,2050,,extra cut needed relative to Combined,20,60.9877,%
+rate,high demand,2050,,average change per year from 2024 to the level,20,-3.4692,% per year
+gap,high demand,2050,,level left for Energy,40,95.8000,Mt CO2eq
+gap,high demand,2050,,gap of Combined,40,201.0296,Mt CO2eq
+gap,high demand,2050,,extra cut needed relative to Combined,40,67.7256,%
+rate,high demand,2050,,average change per year from 2024 to the level,40,-4.1706,% per year
+gap,high demand,2050,,level left for Energy,60,75.8000,Mt CO2eq
+gap,high demand,2050,,gap of Combined,60,221.0296,Mt CO2eq
+gap,high demand,2050,,extra cut needed relative to Combined,60,74.4635,%
+rate,high demand,2050,,average change per year from 2024 to the level,60,-5.0298,% per year
+rate,high demand,2050,,average change per year from 2024 in Combined,,0.0896,% per year
+full removal,high demand,2050,clean carrier,Electricity generation,,247.5439,Mt CO2eq left
+full removal,high demand,2050,clean carrier,Heat production,,214.6096,Mt CO2eq left
+full removal,high demand,2050,clean carrier,Energy industries own use,,263.9456,Mt CO2eq left
+full removal,high demand,2050,clean carrier,Industry,,262.9776,Mt CO2eq left
+full removal,high demand,2050,clean carrier,Transport,,261.6928,Mt CO2eq left
+full removal,high demand,2050,clean carrier,Buildings and other sectors,,252.6987,Mt CO2eq left
+full removal,high demand,2050,clean carrier,Fugitive: coal,,291.8452,Mt CO2eq left
+full removal,high demand,2050,clean carrier,Fugitive: oil and gas,,280.6079,Mt CO2eq left
+full removal,high demand,2050,clean carrier,Electricity generation + Heat production,,165.3239,Mt CO2eq left
+full removal,high demand,2050,clean carrier,Electricity generation + Energy industries own use,,214.6599,Mt CO2eq left
+full removal,high demand,2050,clean carrier,Electricity generation + Industry,,213.6918,Mt CO2eq left
+full removal,high demand,2050,clean carrier,Electricity generation + Transport,,212.4071,Mt CO2eq left
+full removal,high demand,2050,clean carrier,Electricity generation + Buildings and other sectors,,203.4130,Mt CO2eq left
+full removal,high demand,2050,clean carrier,Electricity generation + Fugitive: coal,,242.6412,Mt CO2eq left
+full removal,high demand,2050,clean carrier,Electricity generation + Fugitive: oil and gas,,231.3221,Mt CO2eq left
+full removal,high demand,2050,clean carrier,Heat production + Energy industries own use,,181.7257,Mt CO2eq left
+full removal,high demand,2050,clean carrier,Heat production + Industry,,180.7576,Mt CO2eq left
+full removal,high demand,2050,clean carrier,Heat production + Transport,,179.4728,Mt CO2eq left
+full removal,high demand,2050,clean carrier,Heat production + Buildings and other sectors,,170.4787,Mt CO2eq left
+full removal,high demand,2050,clean carrier,Heat production + Fugitive: coal,,210.5069,Mt CO2eq left
+full removal,high demand,2050,clean carrier,Heat production + Fugitive: oil and gas,,198.3879,Mt CO2eq left
+full removal,high demand,2050,clean carrier,Energy industries own use + Industry,,230.0936,Mt CO2eq left
+full removal,high demand,2050,clean carrier,Energy industries own use + Transport,,228.8088,Mt CO2eq left
+full removal,high demand,2050,clean carrier,Energy industries own use + Buildings and other sectors,,219.8147,Mt CO2eq left
+full removal,high demand,2050,clean carrier,Energy industries own use + Fugitive: coal,,259.4454,Mt CO2eq left
+full removal,high demand,2050,clean carrier,Energy industries own use + Fugitive: oil and gas,,247.7239,Mt CO2eq left
+full removal,high demand,2050,clean carrier,Industry + Transport,,227.8407,Mt CO2eq left
+full removal,high demand,2050,clean carrier,Industry + Buildings and other sectors,,218.8466,Mt CO2eq left
+full removal,high demand,2050,clean carrier,Industry + Fugitive: coal,,258.3986,Mt CO2eq left
+full removal,high demand,2050,clean carrier,Industry + Fugitive: oil and gas,,246.7558,Mt CO2eq left
+full removal,high demand,2050,clean carrier,Transport + Buildings and other sectors,,217.5618,Mt CO2eq left
+full removal,high demand,2050,clean carrier,Transport + Fugitive: coal,,256.7084,Mt CO2eq left
+full removal,high demand,2050,clean carrier,Transport + Fugitive: oil and gas,,245.4710,Mt CO2eq left
+full removal,high demand,2050,clean carrier,Buildings and other sectors + Fugitive: coal,,247.7473,Mt CO2eq left
+full removal,high demand,2050,clean carrier,Buildings and other sectors + Fugitive: oil and gas,,236.4769,Mt CO2eq left
+full removal,high demand,2050,clean carrier,Fugitive: coal + Fugitive: oil and gas,,275.6234,Mt CO2eq left
+uniform cut,high demand,2050,clean carrier,all groups,0,54.0921,% beyond Combined
+limited groups,high demand,2050,clean carrier,industry and fugitive emissions cut by at most 0%,0,66.0885,% beyond Combined in the other groups
+"limited groups, others removed fully",high demand,2050,clean carrier,industry and fugitive emissions cut by at most 0%,,53.1722,Mt CO2eq left
+limited groups,high demand,2050,clean carrier,industry and fugitive emissions cut by at most 25%,0,60.5418,% beyond Combined in the other groups
+"limited groups, others removed fully",high demand,2050,clean carrier,industry and fugitive emissions cut by at most 25%,,39.8031,Mt CO2eq left
+limited groups,high demand,2050,clean carrier,industry and fugitive emissions cut by at most 50%,0,54.9989,% beyond Combined in the other groups
+"limited groups, others removed fully",high demand,2050,clean carrier,industry and fugitive emissions cut by at most 50%,,26.4847,Mt CO2eq left
+limited groups,high demand,2050,clean carrier,industry and fugitive emissions cut by at most 75%,0,54.0921,% beyond Combined in the other groups
+"limited groups, others removed fully",high demand,2050,clean carrier,industry and fugitive emissions cut by at most 75%,,13.2170,Mt CO2eq left
+uniform cut,high demand,2050,clean carrier,all groups,20,60.8363,% beyond Combined
+limited groups,high demand,2050,clean carrier,industry and fugitive emissions cut by at most 0%,20,74.2968,% beyond Combined in the other groups
+limited groups,high demand,2050,clean carrier,industry and fugitive emissions cut by at most 25%,20,68.7625,% beyond Combined in the other groups
+limited groups,high demand,2050,clean carrier,industry and fugitive emissions cut by at most 50%,20,63.2322,% beyond Combined in the other groups
+limited groups,high demand,2050,clean carrier,industry and fugitive emissions cut by at most 75%,20,60.8363,% beyond Combined in the other groups
+uniform cut,high demand,2050,clean carrier,all groups,40,67.5864,% beyond Combined
+limited groups,high demand,2050,clean carrier,industry and fugitive emissions cut by at most 0%,40,82.5050,% beyond Combined in the other groups
+limited groups,high demand,2050,clean carrier,industry and fugitive emissions cut by at most 25%,40,76.9832,% beyond Combined in the other groups
+limited groups,high demand,2050,clean carrier,industry and fugitive emissions cut by at most 50%,40,71.4655,% beyond Combined in the other groups
+limited groups,high demand,2050,clean carrier,industry and fugitive emissions cut by at most 75%,40,67.5864,% beyond Combined in the other groups
+uniform cut,high demand,2050,clean carrier,all groups,60,74.3423,% beyond Combined
+limited groups,high demand,2050,clean carrier,industry and fugitive emissions cut by at most 0%,60,90.7133,% beyond Combined in the other groups
+limited groups,high demand,2050,clean carrier,industry and fugitive emissions cut by at most 25%,60,85.2040,% beyond Combined in the other groups
+limited groups,high demand,2050,clean carrier,industry and fugitive emissions cut by at most 50%,60,79.6987,% beyond Combined in the other groups
+limited groups,high demand,2050,clean carrier,industry and fugitive emissions cut by at most 75%,60,74.3423,% beyond Combined in the other groups
+full removal,high demand,2050,electrification,Electricity generation,,247.5439,Mt CO2eq left
+full removal,high demand,2050,electrification,Heat production,,222.3001,Mt CO2eq left
+full removal,high demand,2050,electrification,Energy industries own use,,284.1145,Mt CO2eq left
+full removal,high demand,2050,electrification,Industry,,280.3815,Mt CO2eq left
+full removal,high demand,2050,electrification,Transport,,269.4051,Mt CO2eq left
+full removal,high demand,2050,electrification,Buildings and other sectors,,264.5486,Mt CO2eq left
+full removal,high demand,2050,electrification,Fugitive: coal,,291.8452,Mt CO2eq left
+full removal,high demand,2050,electrification,Fugitive: oil and gas,,280.6079,Mt CO2eq left
+full removal,high demand,2050,electrification,Electricity generation + Heat production,,165.3239,Mt CO2eq left
+full removal,high demand,2050,electrification,Electricity generation + Energy industries own use,,214.6599,Mt CO2eq left
+full removal,high demand,2050,electrification,Electricity generation + Industry,,213.6918,Mt CO2eq left
+full removal,high demand,2050,electrification,Electricity generation + Transport,,212.4071,Mt CO2eq left
+full removal,high demand,2050,electrification,Electricity generation + Buildings and other sectors,,203.4130,Mt CO2eq left
+full removal,high demand,2050,electrification,Electricity generation + Fugitive: coal,,242.6412,Mt CO2eq left
+full removal,high demand,2050,electrification,Electricity generation + Fugitive: oil and gas,,231.3221,Mt CO2eq left
+full removal,high demand,2050,electrification,Heat production + Energy industries own use,,209.5849,Mt CO2eq left
+full removal,high demand,2050,electrification,Heat production + Industry,,205.8520,Mt CO2eq left
+full removal,high demand,2050,electrification,Heat production + Transport,,194.8755,Mt CO2eq left
+full removal,high demand,2050,electrification,Heat production + Buildings and other sectors,,190.0191,Mt CO2eq left
+full removal,high demand,2050,electrification,Heat production + Fugitive: coal,,218.1846,Mt CO2eq left
+full removal,high demand,2050,electrification,Heat production + Fugitive: oil and gas,,206.0783,Mt CO2eq left
+full removal,high demand,2050,electrification,Energy industries own use + Industry,,267.6664,Mt CO2eq left
+full removal,high demand,2050,electrification,Energy industries own use + Transport,,256.6899,Mt CO2eq left
+full removal,high demand,2050,electrification,Energy industries own use + Buildings and other sectors,,251.8335,Mt CO2eq left
+full removal,high demand,2050,electrification,Energy industries own use + Fugitive: coal,,279.5808,Mt CO2eq left
+full removal,high demand,2050,electrification,Energy industries own use + Fugitive: oil and gas,,267.8927,Mt CO2eq left
+full removal,high demand,2050,electrification,Industry + Transport,,252.9570,Mt CO2eq left
+full removal,high demand,2050,electrification,Industry + Buildings and other sectors,,248.1006,Mt CO2eq left
+full removal,high demand,2050,electrification,Industry + Fugitive: coal,,275.7737,Mt CO2eq left
+full removal,high demand,2050,electrification,Industry + Fugitive: oil and gas,,264.1598,Mt CO2eq left
+full removal,high demand,2050,electrification,Transport + Buildings and other sectors,,237.1241,Mt CO2eq left
+full removal,high demand,2050,electrification,Transport + Fugitive: coal,,264.4079,Mt CO2eq left
+full removal,high demand,2050,electrification,Transport + Fugitive: oil and gas,,253.1833,Mt CO2eq left
+full removal,high demand,2050,electrification,Buildings and other sectors + Fugitive: coal,,259.5776,Mt CO2eq left
+full removal,high demand,2050,electrification,Buildings and other sectors + Fugitive: oil and gas,,248.3269,Mt CO2eq left
+full removal,high demand,2050,electrification,Fugitive: coal + Fugitive: oil and gas,,275.6234,Mt CO2eq left
+uniform cut,high demand,2050,electrification,all groups,0,59.3599,% beyond Combined
+limited groups,high demand,2050,electrification,industry and fugitive emissions cut by at most 0%,0,70.1629,% beyond Combined in the other groups
+"limited groups, others removed fully",high demand,2050,electrification,industry and fugitive emissions cut by at most 0%,,53.1722,Mt CO2eq left
+limited groups,high demand,2050,electrification,industry and fugitive emissions cut by at most 25%,0,65.5569,% beyond Combined in the other groups
+"limited groups, others removed fully",high demand,2050,electrification,industry and fugitive emissions cut by at most 25%,,39.8031,Mt CO2eq left
+limited groups,high demand,2050,electrification,industry and fugitive emissions cut by at most 50%,0,61.0327,% beyond Combined in the other groups
+"limited groups, others removed fully",high demand,2050,electrification,industry and fugitive emissions cut by at most 50%,,26.4847,Mt CO2eq left
+limited groups,high demand,2050,electrification,industry and fugitive emissions cut by at most 75%,0,59.3599,% beyond Combined in the other groups
+"limited groups, others removed fully",high demand,2050,electrification,industry and fugitive emissions cut by at most 75%,,13.2170,Mt CO2eq left
+uniform cut,high demand,2050,electrification,all groups,20,65.7569,% beyond Combined
+limited groups,high demand,2050,electrification,industry and fugitive emissions cut by at most 0%,20,77.6720,% beyond Combined in the other groups
+limited groups,high demand,2050,electrification,industry and fugitive emissions cut by at most 25%,20,73.0771,% beyond Combined in the other groups
+limited groups,high demand,2050,electrification,industry and fugitive emissions cut by at most 50%,20,68.5618,% beyond Combined in the other groups
+limited groups,high demand,2050,electrification,industry and fugitive emissions cut by at most 75%,20,65.7569,% beyond Combined in the other groups
+uniform cut,high demand,2050,electrification,all groups,40,71.9955,% beyond Combined
+limited groups,high demand,2050,electrification,industry and fugitive emissions cut by at most 0%,40,84.9881,% beyond Combined in the other groups
+limited groups,high demand,2050,electrification,industry and fugitive emissions cut by at most 25%,40,80.4035,% beyond Combined in the other groups
+limited groups,high demand,2050,electrification,industry and fugitive emissions cut by at most 50%,40,75.8965,% beyond Combined in the other groups
+limited groups,high demand,2050,electrification,industry and fugitive emissions cut by at most 75%,40,71.9955,% beyond Combined in the other groups
+uniform cut,high demand,2050,electrification,all groups,60,78.0869,% beyond Combined
+limited groups,high demand,2050,electrification,industry and fugitive emissions cut by at most 0%,60,92.1252,% beyond Combined in the other groups
+limited groups,high demand,2050,electrification,industry and fugitive emissions cut by at most 25%,60,87.5502,% beyond Combined in the other groups
+limited groups,high demand,2050,electrification,industry and fugitive emissions cut by at most 50%,60,83.0510,% beyond Combined in the other groups
+limited groups,high demand,2050,electrification,industry and fugitive emissions cut by at most 75%,60,78.6278,% beyond Combined in the other groups
+minimal sets,low demand,2050,clean carrier,smallest number of groups,0,2,groups
+minimal sets,low demand,2050,clean carrier,number of minimal sets,0,26,sets
+minimal sets,low demand,2050,clean carrier,sets that contain Electricity generation,0,15,sets
+minimal sets,low demand,2050,clean carrier,sets that contain Heat production,0,12,sets
+minimal sets,low demand,2050,clean carrier,sets that contain Energy industries own use,0,13,sets
+minimal sets,low demand,2050,clean carrier,sets that contain Industry,0,13,sets
+minimal sets,low demand,2050,clean carrier,sets that contain Transport,0,13,sets
+minimal sets,low demand,2050,clean carrier,sets that contain Buildings and other sectors,0,11,sets
+minimal sets,low demand,2050,clean carrier,sets that contain Fugitive: coal,0,7,sets
+minimal sets,low demand,2050,clean carrier,sets that contain Fugitive: oil and gas,0,13,sets
+minimal sets,low demand,2050,clean carrier,Heat production + Buildings and other sectors,0,135.0777,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Electricity generation + Heat production + Transport,0,109.1144,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Electricity generation + Heat production + Industry,0,110.0990,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Electricity generation + Heat production + Energy industries own use,0,110.8409,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Electricity generation + Heat production + Fugitive: oil and gas,0,119.8209,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Heat production + Industry + Transport,0,120.8545,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Heat production + Energy industries own use + Transport,0,121.5964,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Heat production + Energy industries own use + Industry,0,122.5811,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Heat production + Transport + Fugitive: oil and gas,0,130.5765,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Heat production + Industry + Fugitive: oil and gas,0,131.5611,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Electricity generation + Heat production + Fugitive: coal,0,132.2372,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Heat production + Energy industries own use + Fugitive: oil and gas,0,132.3030,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Electricity generation + Industry + Transport + Buildings and other sectors,0,114.9511,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Electricity generation + Energy industries own use + Transport + Buildings and other sectors,0,115.6930,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Electricity generation + Energy industries own use + Industry + Buildings and other sectors,0,116.6776,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Electricity generation + Transport + Buildings and other sectors + Fugitive: oil and gas,0,124.6730,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Electricity generation + Industry + Buildings and other sectors + Fugitive: oil and gas,0,125.6576,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Electricity generation + Energy industries own use + Buildings and other sectors + Fugitive: oil and gas,0,126.3995,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Energy industries own use + Industry + Transport + Buildings and other sectors,0,127.4331,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Electricity generation + Energy industries own use + Industry + Transport,0,128.3981,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Industry + Transport + Buildings and other sectors + Fugitive: coal + Fugitive: oil and gas,0,132.1260,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Energy industries own use + Transport + Buildings and other sectors + Fugitive: coal + Fugitive: oil and gas,0,132.9282,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Electricity generation + Industry + Transport + Fugitive: coal + Fugitive: oil and gas,0,133.1281,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Electricity generation + Energy industries own use + Transport + Fugitive: coal + Fugitive: oil and gas,0,133.9304,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Energy industries own use + Industry + Buildings and other sectors + Fugitive: coal + Fugitive: oil and gas,0,134.2236,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Electricity generation + Energy industries own use + Industry + Fugitive: coal + Fugitive: oil and gas,0,135.2257,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,smallest number of groups,20,3,groups
+minimal sets,low demand,2050,clean carrier,number of minimal sets,20,18,sets
+minimal sets,low demand,2050,clean carrier,sets that contain Electricity generation,20,9,sets
+minimal sets,low demand,2050,clean carrier,sets that contain Heat production,20,12,sets
+minimal sets,low demand,2050,clean carrier,sets that contain Energy industries own use,20,10,sets
+minimal sets,low demand,2050,clean carrier,sets that contain Industry,20,10,sets
+minimal sets,low demand,2050,clean carrier,sets that contain Transport,20,9,sets
+minimal sets,low demand,2050,clean carrier,sets that contain Buildings and other sectors,20,10,sets
+minimal sets,low demand,2050,clean carrier,sets that contain Fugitive: coal,20,2,sets
+minimal sets,low demand,2050,clean carrier,sets that contain Fugitive: oil and gas,20,7,sets
+minimal sets,low demand,2050,clean carrier,Electricity generation + Heat production + Buildings and other sectors,20,97.3939,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Heat production + Transport + Buildings and other sectors,20,108.1494,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Electricity generation + Heat production + Transport,20,109.1144,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Heat production + Industry + Buildings and other sectors,20,109.1341,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Heat production + Energy industries own use + Buildings and other sectors,20,109.8760,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Electricity generation + Heat production + Industry,20,110.0990,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Electricity generation + Heat production + Energy industries own use,20,110.8409,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Heat production + Energy industries own use + Industry + Transport,20,95.6527,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Heat production + Industry + Transport + Fugitive: oil and gas,20,104.6328,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Heat production + Energy industries own use + Transport + Fugitive: oil and gas,20,105.3747,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Heat production + Energy industries own use + Industry + Fugitive: oil and gas,20,106.3593,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Electricity generation + Industry + Transport + Buildings and other sectors,20,114.9511,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Heat production + Buildings and other sectors + Fugitive: coal + Fugitive: oil and gas,20,115.0133,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Electricity generation + Energy industries own use + Transport + Buildings and other sectors,20,115.6930,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Electricity generation + Energy industries own use + Industry + Buildings and other sectors + Fugitive: oil and gas,20,100.4559,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Energy industries own use + Industry + Transport + Buildings and other sectors + Fugitive: oil and gas,20,111.2114,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Electricity generation + Energy industries own use + Industry + Transport + Fugitive: oil and gas,20,112.1763,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Electricity generation + Energy industries own use + Industry + Buildings and other sectors + Fugitive: coal,20,112.8240,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,smallest number of groups,40,4,groups
+minimal sets,low demand,2050,clean carrier,number of minimal sets,40,21,sets
+minimal sets,low demand,2050,clean carrier,sets that contain Electricity generation,40,14,sets
+minimal sets,low demand,2050,clean carrier,sets that contain Heat production,40,18,sets
+minimal sets,low demand,2050,clean carrier,sets that contain Energy industries own use,40,10,sets
+minimal sets,low demand,2050,clean carrier,sets that contain Industry,40,10,sets
+minimal sets,low demand,2050,clean carrier,sets that contain Transport,40,11,sets
+minimal sets,low demand,2050,clean carrier,sets that contain Buildings and other sectors,40,14,sets
+minimal sets,low demand,2050,clean carrier,sets that contain Fugitive: coal,40,3,sets
+minimal sets,low demand,2050,clean carrier,sets that contain Fugitive: oil and gas,40,9,sets
+minimal sets,low demand,2050,clean carrier,Electricity generation + Heat production + Transport + Buildings and other sectors,40,70.4656,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Electricity generation + Heat production + Industry + Buildings and other sectors,40,71.4502,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Electricity generation + Heat production + Energy industries own use + Buildings and other sectors,40,72.1921,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Electricity generation + Heat production + Buildings and other sectors + Fugitive: oil and gas,40,81.1721,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Heat production + Industry + Transport + Buildings and other sectors,40,82.2057,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Heat production + Energy industries own use + Transport + Buildings and other sectors,40,82.9476,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Electricity generation + Heat production + Industry + Transport,40,83.1707,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Electricity generation + Heat production + Energy industries own use + Transport,40,83.9126,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Heat production + Energy industries own use + Industry + Buildings and other sectors,40,83.9323,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Electricity generation + Heat production + Energy industries own use + Industry,40,84.8972,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Heat production + Transport + Buildings and other sectors + Fugitive: oil and gas,40,91.9277,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Electricity generation + Heat production + Transport + Fugitive: oil and gas,40,92.8926,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Heat production + Industry + Buildings and other sectors + Fugitive: oil and gas,40,92.9123,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Electricity generation + Heat production + Buildings and other sectors + Fugitive: coal,40,93.6138,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Heat production + Energy industries own use + Buildings and other sectors + Fugitive: oil and gas,40,93.6542,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Electricity generation + Heat production + Industry + Fugitive: oil and gas,40,93.8772,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Electricity generation + Heat production + Energy industries own use + Fugitive: oil and gas,40,94.6191,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Heat production + Energy industries own use + Industry + Transport,40,95.6527,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Electricity generation + Energy industries own use + Industry + Transport + Buildings and other sectors,40,89.7493,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Electricity generation + Industry + Transport + Buildings and other sectors + Fugitive: coal + Fugitive: oil and gas,40,94.5046,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Electricity generation + Energy industries own use + Transport + Buildings and other sectors + Fugitive: coal + Fugitive: oil and gas,40,95.3069,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,smallest number of groups,60,4,groups
+minimal sets,low demand,2050,clean carrier,number of minimal sets,60,12,sets
+minimal sets,low demand,2050,clean carrier,sets that contain Electricity generation,60,8,sets
+minimal sets,low demand,2050,clean carrier,sets that contain Heat production,60,11,sets
+minimal sets,low demand,2050,clean carrier,sets that contain Energy industries own use,60,8,sets
+minimal sets,low demand,2050,clean carrier,sets that contain Industry,60,8,sets
+minimal sets,low demand,2050,clean carrier,sets that contain Transport,60,8,sets
+minimal sets,low demand,2050,clean carrier,sets that contain Buildings and other sectors,60,8,sets
+minimal sets,low demand,2050,clean carrier,sets that contain Fugitive: coal,60,0,sets
+minimal sets,low demand,2050,clean carrier,sets that contain Fugitive: oil and gas,60,7,sets
+minimal sets,low demand,2050,clean carrier,Electricity generation + Heat production + Transport + Buildings and other sectors,60,70.4656,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Electricity generation + Heat production + Industry + Buildings and other sectors,60,71.4502,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Electricity generation + Heat production + Energy industries own use + Buildings and other sectors,60,72.1921,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Heat production + Energy industries own use + Industry + Transport + Buildings and other sectors,60,57.0040,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Electricity generation + Heat production + Energy industries own use + Industry + Transport,60,57.9689,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Heat production + Industry + Transport + Buildings and other sectors + Fugitive: oil and gas,60,65.9840,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Heat production + Energy industries own use + Transport + Buildings and other sectors + Fugitive: oil and gas,60,66.7259,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Electricity generation + Heat production + Industry + Transport + Fugitive: oil and gas,60,66.9489,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Electricity generation + Heat production + Energy industries own use + Transport + Fugitive: oil and gas,60,67.6908,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Heat production + Energy industries own use + Industry + Buildings and other sectors + Fugitive: oil and gas,60,67.7105,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Electricity generation + Heat production + Energy industries own use + Industry + Fugitive: oil and gas,60,68.6755,Mt CO2eq left
+minimal sets,low demand,2050,clean carrier,Electricity generation + Energy industries own use + Industry + Transport + Buildings and other sectors + Fugitive: oil and gas,60,73.5275,Mt CO2eq left
+minimal sets,low demand,2050,electrification,smallest number of groups,0,3,groups
+minimal sets,low demand,2050,electrification,number of minimal sets,0,24,sets
+minimal sets,low demand,2050,electrification,sets that contain Electricity generation,0,16,sets
+minimal sets,low demand,2050,electrification,sets that contain Heat production,0,14,sets
+minimal sets,low demand,2050,electrification,sets that contain Energy industries own use,0,11,sets
+minimal sets,low demand,2050,electrification,sets that contain Industry,0,11,sets
+minimal sets,low demand,2050,electrification,sets that contain Transport,0,11,sets
+minimal sets,low demand,2050,electrification,sets that contain Buildings and other sectors,0,12,sets
+minimal sets,low demand,2050,electrification,sets that contain Fugitive: coal,0,6,sets
+minimal sets,low demand,2050,electrification,sets that contain Fugitive: oil and gas,0,12,sets
+minimal sets,low demand,2050,electrification,Electricity generation + Heat production + Buildings and other sectors,0,97.3939,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Electricity generation + Heat production + Transport,0,109.1144,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Electricity generation + Heat production + Industry,0,110.0990,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Electricity generation + Heat production + Energy industries own use,0,110.8409,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Electricity generation + Heat production + Fugitive: oil and gas,0,119.8209,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Heat production + Transport + Buildings and other sectors,0,131.0786,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Electricity generation + Heat production + Fugitive: coal,0,132.2372,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Electricity generation + Industry + Transport + Buildings and other sectors,0,114.9511,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Electricity generation + Energy industries own use + Transport + Buildings and other sectors,0,115.6930,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Electricity generation + Energy industries own use + Industry + Buildings and other sectors,0,116.6776,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Heat production + Industry + Buildings and other sectors + Fugitive: oil and gas,0,123.2690,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Electricity generation + Transport + Buildings and other sectors + Fugitive: oil and gas,0,124.6730,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Electricity generation + Industry + Buildings and other sectors + Fugitive: oil and gas,0,125.6576,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Heat production + Energy industries own use + Buildings and other sectors + Fugitive: oil and gas,0,126.1299,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Electricity generation + Energy industries own use + Buildings and other sectors + Fugitive: oil and gas,0,126.3995,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Electricity generation + Energy industries own use + Industry + Transport,0,128.3981,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Heat production + Energy industries own use + Industry + Buildings and other sectors,0,129.7461,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Heat production + Industry + Transport + Fugitive: oil and gas,0,130.4691,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Heat production + Buildings and other sectors + Fugitive: coal + Fugitive: oil and gas,0,132.0037,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Heat production + Energy industries own use + Transport + Fugitive: oil and gas,0,133.3299,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Electricity generation + Industry + Transport + Fugitive: coal + Fugitive: oil and gas,0,133.1281,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Heat production + Energy industries own use + Industry + Transport + Fugitive: coal,0,133.6915,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Electricity generation + Energy industries own use + Transport + Fugitive: coal + Fugitive: oil and gas,0,133.9304,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Electricity generation + Energy industries own use + Industry + Fugitive: coal + Fugitive: oil and gas,0,135.2257,Mt CO2eq left
+minimal sets,low demand,2050,electrification,smallest number of groups,20,3,groups
+minimal sets,low demand,2050,electrification,number of minimal sets,20,13,sets
+minimal sets,low demand,2050,electrification,sets that contain Electricity generation,20,9,sets
+minimal sets,low demand,2050,electrification,sets that contain Heat production,20,8,sets
+minimal sets,low demand,2050,electrification,sets that contain Energy industries own use,20,7,sets
+minimal sets,low demand,2050,electrification,sets that contain Industry,20,8,sets
+minimal sets,low demand,2050,electrification,sets that contain Transport,20,7,sets
+minimal sets,low demand,2050,electrification,sets that contain Buildings and other sectors,20,9,sets
+minimal sets,low demand,2050,electrification,sets that contain Fugitive: coal,20,2,sets
+minimal sets,low demand,2050,electrification,sets that contain Fugitive: oil and gas,20,4,sets
+minimal sets,low demand,2050,electrification,Electricity generation + Heat production + Buildings and other sectors,20,97.3939,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Electricity generation + Heat production + Transport,20,109.1144,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Electricity generation + Heat production + Industry,20,110.0990,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Electricity generation + Heat production + Energy industries own use,20,110.8409,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Heat production + Transport + Buildings and other sectors + Fugitive: oil and gas,20,114.8568,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Electricity generation + Industry + Transport + Buildings and other sectors,20,114.9511,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Electricity generation + Energy industries own use + Transport + Buildings and other sectors,20,115.6930,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Electricity generation + Energy industries own use + Industry + Buildings and other sectors + Fugitive: oil and gas,20,100.4559,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Heat production + Energy industries own use + Industry + Transport + Buildings and other sectors,20,108.7283,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Electricity generation + Energy industries own use + Industry + Transport + Fugitive: oil and gas,20,112.1763,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Electricity generation + Energy industries own use + Industry + Buildings and other sectors + Fugitive: coal,20,112.8240,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Heat production + Energy industries own use + Industry + Buildings and other sectors + Fugitive: oil and gas,20,113.5243,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Heat production + Industry + Transport + Buildings and other sectors + Fugitive: coal,20,114.8809,Mt CO2eq left
+minimal sets,low demand,2050,electrification,smallest number of groups,40,4,groups
+minimal sets,low demand,2050,electrification,number of minimal sets,40,15,sets
+minimal sets,low demand,2050,electrification,sets that contain Electricity generation,40,14,sets
+minimal sets,low demand,2050,electrification,sets that contain Heat production,40,12,sets
+minimal sets,low demand,2050,electrification,sets that contain Energy industries own use,40,7,sets
+minimal sets,low demand,2050,electrification,sets that contain Industry,40,7,sets
+minimal sets,low demand,2050,electrification,sets that contain Transport,40,8,sets
+minimal sets,low demand,2050,electrification,sets that contain Buildings and other sectors,40,9,sets
+minimal sets,low demand,2050,electrification,sets that contain Fugitive: coal,40,3,sets
+minimal sets,low demand,2050,electrification,sets that contain Fugitive: oil and gas,40,7,sets
+minimal sets,low demand,2050,electrification,Electricity generation + Heat production + Transport + Buildings and other sectors,40,70.4656,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Electricity generation + Heat production + Industry + Buildings and other sectors,40,71.4502,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Electricity generation + Heat production + Energy industries own use + Buildings and other sectors,40,72.1921,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Electricity generation + Heat production + Buildings and other sectors + Fugitive: oil and gas,40,81.1721,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Electricity generation + Heat production + Industry + Transport,40,83.1707,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Electricity generation + Heat production + Energy industries own use + Transport,40,83.9126,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Electricity generation + Heat production + Energy industries own use + Industry,40,84.8972,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Electricity generation + Heat production + Transport + Fugitive: oil and gas,40,92.8926,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Electricity generation + Heat production + Buildings and other sectors + Fugitive: coal,40,93.6138,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Electricity generation + Heat production + Industry + Fugitive: oil and gas,40,93.8772,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Electricity generation + Heat production + Energy industries own use + Fugitive: oil and gas,40,94.6191,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Electricity generation + Energy industries own use + Industry + Transport + Buildings and other sectors,40,89.7493,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Heat production + Energy industries own use + Industry + Transport + Buildings and other sectors + Fugitive: oil and gas,40,92.5066,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Electricity generation + Industry + Transport + Buildings and other sectors + Fugitive: coal + Fugitive: oil and gas,40,94.5046,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Electricity generation + Energy industries own use + Transport + Buildings and other sectors + Fugitive: coal + Fugitive: oil and gas,40,95.3069,Mt CO2eq left
+minimal sets,low demand,2050,electrification,smallest number of groups,60,4,groups
+minimal sets,low demand,2050,electrification,number of minimal sets,60,8,sets
+minimal sets,low demand,2050,electrification,sets that contain Electricity generation,60,8,sets
+minimal sets,low demand,2050,electrification,sets that contain Heat production,60,7,sets
+minimal sets,low demand,2050,electrification,sets that contain Energy industries own use,60,5,sets
+minimal sets,low demand,2050,electrification,sets that contain Industry,60,5,sets
+minimal sets,low demand,2050,electrification,sets that contain Transport,60,5,sets
+minimal sets,low demand,2050,electrification,sets that contain Buildings and other sectors,60,4,sets
+minimal sets,low demand,2050,electrification,sets that contain Fugitive: coal,60,0,sets
+minimal sets,low demand,2050,electrification,sets that contain Fugitive: oil and gas,60,4,sets
+minimal sets,low demand,2050,electrification,Electricity generation + Heat production + Transport + Buildings and other sectors,60,70.4656,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Electricity generation + Heat production + Industry + Buildings and other sectors,60,71.4502,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Electricity generation + Heat production + Energy industries own use + Buildings and other sectors,60,72.1921,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Electricity generation + Heat production + Energy industries own use + Industry + Transport,60,57.9689,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Electricity generation + Heat production + Industry + Transport + Fugitive: oil and gas,60,66.9489,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Electricity generation + Heat production + Energy industries own use + Transport + Fugitive: oil and gas,60,67.6908,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Electricity generation + Heat production + Energy industries own use + Industry + Fugitive: oil and gas,60,68.6755,Mt CO2eq left
+minimal sets,low demand,2050,electrification,Electricity generation + Energy industries own use + Industry + Transport + Buildings and other sectors + Fugitive: oil and gas,60,73.5275,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,smallest number of groups,0,3,groups
+minimal sets,high demand,2050,clean carrier,number of minimal sets,0,20,sets
+minimal sets,high demand,2050,clean carrier,sets that contain Electricity generation,0,9,sets
+minimal sets,high demand,2050,clean carrier,sets that contain Heat production,0,14,sets
+minimal sets,high demand,2050,clean carrier,sets that contain Energy industries own use,0,12,sets
+minimal sets,high demand,2050,clean carrier,sets that contain Industry,0,12,sets
+minimal sets,high demand,2050,clean carrier,sets that contain Transport,0,9,sets
+minimal sets,high demand,2050,clean carrier,sets that contain Buildings and other sectors,0,12,sets
+minimal sets,high demand,2050,clean carrier,sets that contain Fugitive: coal,0,3,sets
+minimal sets,high demand,2050,clean carrier,sets that contain Fugitive: oil and gas,0,8,sets
+minimal sets,high demand,2050,clean carrier,Electricity generation + Heat production + Buildings and other sectors,0,121.1930,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Electricity generation + Heat production + Transport,0,130.1871,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Electricity generation + Heat production + Industry,0,131.4719,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Electricity generation + Heat production + Energy industries own use,0,132.4399,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Heat production + Transport + Buildings and other sectors,0,135.3419,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Heat production + Energy industries own use + Industry + Buildings and other sectors,0,103.7427,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Heat production + Energy industries own use + Industry + Transport,0,112.7368,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Heat production + Industry + Buildings and other sectors + Fugitive: oil and gas,0,120.4049,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Heat production + Energy industries own use + Buildings and other sectors + Fugitive: oil and gas,0,121.3730,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Heat production + Industry + Transport + Fugitive: oil and gas,0,129.3990,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Heat production + Energy industries own use + Transport + Fugitive: oil and gas,0,130.3671,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Heat production + Energy industries own use + Industry + Fugitive: oil and gas,0,131.6518,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Heat production + Industry + Buildings and other sectors + Fugitive: coal,0,132.9624,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Heat production + Energy industries own use + Buildings and other sectors + Fugitive: coal,0,134.0092,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Electricity generation + Industry + Transport + Buildings and other sectors,0,134.4241,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Electricity generation + Energy industries own use + Transport + Buildings and other sectors,0,135.3921,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Electricity generation + Energy industries own use + Industry + Buildings and other sectors + Fugitive: oil and gas,0,120.4552,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Electricity generation + Energy industries own use + Industry + Transport + Fugitive: oil and gas,0,129.4493,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Electricity generation + Energy industries own use + Industry + Buildings and other sectors + Fugitive: coal,0,132.6969,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Energy industries own use + Industry + Transport + Buildings and other sectors + Fugitive: oil and gas,0,134.6040,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,smallest number of groups,20,4,groups
+minimal sets,high demand,2050,clean carrier,number of minimal sets,20,18,sets
+minimal sets,high demand,2050,clean carrier,sets that contain Electricity generation,20,13,sets
+minimal sets,high demand,2050,clean carrier,sets that contain Heat production,20,15,sets
+minimal sets,high demand,2050,clean carrier,sets that contain Energy industries own use,20,9,sets
+minimal sets,high demand,2050,clean carrier,sets that contain Industry,20,9,sets
+minimal sets,high demand,2050,clean carrier,sets that contain Transport,20,11,sets
+minimal sets,high demand,2050,clean carrier,sets that contain Buildings and other sectors,20,11,sets
+minimal sets,high demand,2050,clean carrier,sets that contain Fugitive: coal,20,4,sets
+minimal sets,high demand,2050,clean carrier,sets that contain Fugitive: oil and gas,20,7,sets
+minimal sets,high demand,2050,clean carrier,Electricity generation + Heat production + Transport + Buildings and other sectors,20,86.0562,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Electricity generation + Heat production + Industry + Buildings and other sectors,20,87.3409,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Electricity generation + Heat production + Energy industries own use + Buildings and other sectors,20,88.3090,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Electricity generation + Heat production + Industry + Transport,20,96.3351,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Electricity generation + Heat production + Energy industries own use + Transport,20,97.3031,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Electricity generation + Heat production + Energy industries own use + Industry,20,98.5879,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Heat production + Industry + Transport + Buildings and other sectors,20,101.4898,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Heat production + Energy industries own use + Transport + Buildings and other sectors,20,102.4579,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Heat production + Energy industries own use + Industry + Buildings and other sectors,20,103.7427,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Electricity generation + Heat production + Buildings and other sectors + Fugitive: oil and gas,20,104.9712,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Heat production + Energy industries own use + Industry + Transport,20,112.7368,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Electricity generation + Heat production + Transport + Fugitive: oil and gas,20,113.9653,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Electricity generation + Heat production + Industry + Fugitive: oil and gas,20,115.2501,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Electricity generation + Energy industries own use + Industry + Transport + Buildings and other sectors,20,101.5401,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Electricity generation + Heat production + Energy industries own use + Fugitive: coal + Fugitive: oil and gas,20,112.6814,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Heat production + Transport + Buildings and other sectors + Fugitive: coal + Fugitive: oil and gas,20,115.0504,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Electricity generation + Industry + Transport + Buildings and other sectors + Fugitive: coal + Fugitive: oil and gas,20,113.7381,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Electricity generation + Energy industries own use + Transport + Buildings and other sectors + Fugitive: coal + Fugitive: oil and gas,20,114.7849,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,smallest number of groups,40,4,groups
+minimal sets,high demand,2050,clean carrier,number of minimal sets,40,16,sets
+minimal sets,high demand,2050,clean carrier,sets that contain Electricity generation,40,11,sets
+minimal sets,high demand,2050,clean carrier,sets that contain Heat production,40,15,sets
+minimal sets,high demand,2050,clean carrier,sets that contain Energy industries own use,40,11,sets
+minimal sets,high demand,2050,clean carrier,sets that contain Industry,40,11,sets
+minimal sets,high demand,2050,clean carrier,sets that contain Transport,40,11,sets
+minimal sets,high demand,2050,clean carrier,sets that contain Buildings and other sectors,40,8,sets
+minimal sets,high demand,2050,clean carrier,sets that contain Fugitive: coal,40,4,sets
+minimal sets,high demand,2050,clean carrier,sets that contain Fugitive: oil and gas,40,8,sets
+minimal sets,high demand,2050,clean carrier,Electricity generation + Heat production + Transport + Buildings and other sectors,40,86.0562,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Electricity generation + Heat production + Industry + Buildings and other sectors,40,87.3409,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Electricity generation + Heat production + Energy industries own use + Buildings and other sectors,40,88.3090,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Electricity generation + Heat production + Energy industries own use + Industry + Transport,40,63.4511,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Heat production + Energy industries own use + Industry + Transport + Buildings and other sectors,40,68.6058,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Electricity generation + Heat production + Industry + Transport + Fugitive: oil and gas,40,80.1133,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Electricity generation + Heat production + Energy industries own use + Transport + Fugitive: oil and gas,40,81.0814,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Electricity generation + Heat production + Energy industries own use + Industry + Fugitive: oil and gas,40,82.3661,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Heat production + Industry + Transport + Buildings and other sectors + Fugitive: oil and gas,40,85.2681,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Heat production + Energy industries own use + Transport + Buildings and other sectors + Fugitive: oil and gas,40,86.2361,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Heat production + Energy industries own use + Industry + Buildings and other sectors + Fugitive: oil and gas,40,87.5209,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Electricity generation + Heat production + Industry + Transport + Fugitive: coal,40,92.7195,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Electricity generation + Heat production + Energy industries own use + Transport + Fugitive: coal,40,93.7663,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Electricity generation + Heat production + Energy industries own use + Industry + Fugitive: coal,40,95.4565,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Electricity generation + Energy industries own use + Industry + Transport + Buildings and other sectors + Fugitive: oil and gas,40,85.3183,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Heat production + Energy industries own use + Industry + Transport + Fugitive: coal + Fugitive: oil and gas,40,93.3019,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,smallest number of groups,60,5,groups
+minimal sets,high demand,2050,clean carrier,number of minimal sets,60,8,sets
+minimal sets,high demand,2050,clean carrier,sets that contain Electricity generation,60,7,sets
+minimal sets,high demand,2050,clean carrier,sets that contain Heat production,60,8,sets
+minimal sets,high demand,2050,clean carrier,sets that contain Energy industries own use,60,5,sets
+minimal sets,high demand,2050,clean carrier,sets that contain Industry,60,5,sets
+minimal sets,high demand,2050,clean carrier,sets that contain Transport,60,5,sets
+minimal sets,high demand,2050,clean carrier,sets that contain Buildings and other sectors,60,7,sets
+minimal sets,high demand,2050,clean carrier,sets that contain Fugitive: coal,60,0,sets
+minimal sets,high demand,2050,clean carrier,sets that contain Fugitive: oil and gas,60,3,sets
+minimal sets,high demand,2050,clean carrier,Electricity generation + Heat production + Industry + Transport + Buildings and other sectors,60,52.2041,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Electricity generation + Heat production + Energy industries own use + Transport + Buildings and other sectors,60,53.1722,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Electricity generation + Heat production + Energy industries own use + Industry + Buildings and other sectors,60,54.4569,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Electricity generation + Heat production + Energy industries own use + Industry + Transport,60,63.4511,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Heat production + Energy industries own use + Industry + Transport + Buildings and other sectors,60,68.6058,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Electricity generation + Heat production + Transport + Buildings and other sectors + Fugitive: oil and gas,60,69.8344,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Electricity generation + Heat production + Industry + Buildings and other sectors + Fugitive: oil and gas,60,71.1192,Mt CO2eq left
+minimal sets,high demand,2050,clean carrier,Electricity generation + Heat production + Energy industries own use + Buildings and other sectors + Fugitive: oil and gas,60,72.0872,Mt CO2eq left
+minimal sets,high demand,2050,electrification,smallest number of groups,0,3,groups
+minimal sets,high demand,2050,electrification,number of minimal sets,0,12,sets
+minimal sets,high demand,2050,electrification,sets that contain Electricity generation,0,9,sets
+minimal sets,high demand,2050,electrification,sets that contain Heat production,0,7,sets
+minimal sets,high demand,2050,electrification,sets that contain Energy industries own use,0,7,sets
+minimal sets,high demand,2050,electrification,sets that contain Industry,0,7,sets
+minimal sets,high demand,2050,electrification,sets that contain Transport,0,7,sets
+minimal sets,high demand,2050,electrification,sets that contain Buildings and other sectors,0,8,sets
+minimal sets,high demand,2050,electrification,sets that contain Fugitive: coal,0,1,sets
+minimal sets,high demand,2050,electrification,sets that contain Fugitive: oil and gas,0,4,sets
+minimal sets,high demand,2050,electrification,Electricity generation + Heat production + Buildings and other sectors,0,121.1930,Mt CO2eq left
+minimal sets,high demand,2050,electrification,Electricity generation + Heat production + Transport,0,130.1871,Mt CO2eq left
+minimal sets,high demand,2050,electrification,Electricity generation + Heat production + Industry,0,131.4719,Mt CO2eq left
+minimal sets,high demand,2050,electrification,Electricity generation + Heat production + Energy industries own use,0,132.4399,Mt CO2eq left
+minimal sets,high demand,2050,electrification,Electricity generation + Industry + Transport + Buildings and other sectors,0,134.4241,Mt CO2eq left
+minimal sets,high demand,2050,electrification,Electricity generation + Energy industries own use + Transport + Buildings and other sectors,0,135.3921,Mt CO2eq left
+minimal sets,high demand,2050,electrification,Electricity generation + Energy industries own use + Industry + Buildings and other sectors + Fugitive: oil and gas,0,120.4552,Mt CO2eq left
+minimal sets,high demand,2050,electrification,Electricity generation + Energy industries own use + Industry + Transport + Fugitive: oil and gas,0,129.4493,Mt CO2eq left
+minimal sets,high demand,2050,electrification,Heat production + Industry + Transport + Buildings and other sectors + Fugitive: oil and gas,0,129.9247,Mt CO2eq left
+minimal sets,high demand,2050,electrification,Electricity generation + Energy industries own use + Industry + Buildings and other sectors + Fugitive: coal,0,132.6969,Mt CO2eq left
+minimal sets,high demand,2050,electrification,Heat production + Energy industries own use + Industry + Transport + Buildings and other sectors,0,133.4314,Mt CO2eq left
+minimal sets,high demand,2050,electrification,Heat production + Energy industries own use + Transport + Buildings and other sectors + Fugitive: oil and gas,0,133.6577,Mt CO2eq left
+minimal sets,high demand,2050,electrification,smallest number of groups,20,4,groups
+minimal sets,high demand,2050,electrification,number of minimal sets,20,14,sets
+minimal sets,high demand,2050,electrification,sets that contain Electricity generation,20,13,sets
+minimal sets,high demand,2050,electrification,sets that contain Heat production,20,11,sets
+minimal sets,high demand,2050,electrification,sets that contain Energy industries own use,20,7,sets
+minimal sets,high demand,2050,electrification,sets that contain Industry,20,7,sets
+minimal sets,high demand,2050,electrification,sets that contain Transport,20,8,sets
+minimal sets,high demand,2050,electrification,sets that contain Buildings and other sectors,20,8,sets
+minimal sets,high demand,2050,electrification,sets that contain Fugitive: coal,20,4,sets
+minimal sets,high demand,2050,electrification,sets that contain Fugitive: oil and gas,20,7,sets
+minimal sets,high demand,2050,electrification,Electricity generation + Heat production + Transport + Buildings and other sectors,20,86.0562,Mt CO2eq left
+minimal sets,high demand,2050,electrification,Electricity generation + Heat production + Industry + Buildings and other sectors,20,87.3409,Mt CO2eq left
+minimal sets,high demand,2050,electrification,Electricity generation + Heat production + Energy industries own use + Buildings and other sectors,20,88.3090,Mt CO2eq left
+minimal sets,high demand,2050,electrification,Electricity generation + Heat production + Industry + Transport,20,96.3351,Mt CO2eq left
+minimal sets,high demand,2050,electrification,Electricity generation + Heat production + Energy industries own use + Transport,20,97.3031,Mt CO2eq left
+minimal sets,high demand,2050,electrification,Electricity generation + Heat production + Energy industries own use + Industry,20,98.5879,Mt CO2eq left
+minimal sets,high demand,2050,electrification,Electricity generation + Heat production + Buildings and other sectors + Fugitive: oil and gas,20,104.9712,Mt CO2eq left
+minimal sets,high demand,2050,electrification,Electricity generation + Heat production + Transport + Fugitive: oil and gas,20,113.9653,Mt CO2eq left
+minimal sets,high demand,2050,electrification,Electricity generation + Heat production + Industry + Fugitive: oil and gas,20,115.2501,Mt CO2eq left
+minimal sets,high demand,2050,electrification,Electricity generation + Energy industries own use + Industry + Transport + Buildings and other sectors,20,101.5401,Mt CO2eq left
+minimal sets,high demand,2050,electrification,Electricity generation + Heat production + Energy industries own use + Fugitive: coal + Fugitive: oil and gas,20,112.6814,Mt CO2eq left
+minimal sets,high demand,2050,electrification,Electricity generation + Industry + Transport + Buildings and other sectors + Fugitive: coal + Fugitive: oil and gas,20,113.7381,Mt CO2eq left
+minimal sets,high demand,2050,electrification,Electricity generation + Energy industries own use + Transport + Buildings and other sectors + Fugitive: coal + Fugitive: oil and gas,20,114.7849,Mt CO2eq left
+minimal sets,high demand,2050,electrification,Heat production + Energy industries own use + Industry + Transport + Buildings and other sectors + Fugitive: coal + Fugitive: oil and gas,20,113.9220,Mt CO2eq left
+minimal sets,high demand,2050,electrification,smallest number of groups,40,4,groups
+minimal sets,high demand,2050,electrification,number of minimal sets,40,11,sets
+minimal sets,high demand,2050,electrification,sets that contain Electricity generation,40,11,sets
+minimal sets,high demand,2050,electrification,sets that contain Heat production,40,10,sets
+minimal sets,high demand,2050,electrification,sets that contain Energy industries own use,40,7,sets
+minimal sets,high demand,2050,electrification,sets that contain Industry,40,7,sets
+minimal sets,high demand,2050,electrification,sets that contain Transport,40,7,sets
+minimal sets,high demand,2050,electrification,sets that contain Buildings and other sectors,40,4,sets
+minimal sets,high demand,2050,electrification,sets that contain Fugitive: coal,40,3,sets
+minimal sets,high demand,2050,electrification,sets that contain Fugitive: oil and gas,40,4,sets
+minimal sets,high demand,2050,electrification,Electricity generation + Heat production + Transport + Buildings and other sectors,40,86.0562,Mt CO2eq left
+minimal sets,high demand,2050,electrification,Electricity generation + Heat production + Industry + Buildings and other sectors,40,87.3409,Mt CO2eq left
+minimal sets,high demand,2050,electrification,Electricity generation + Heat production + Energy industries own use + Buildings and other sectors,40,88.3090,Mt CO2eq left
+minimal sets,high demand,2050,electrification,Electricity generation + Heat production + Energy industries own use + Industry + Transport,40,63.4511,Mt CO2eq left
+minimal sets,high demand,2050,electrification,Electricity generation + Heat production + Industry + Transport + Fugitive: oil and gas,40,80.1133,Mt CO2eq left
+minimal sets,high demand,2050,electrification,Electricity generation + Heat production + Energy industries own use + Transport + Fugitive: oil and gas,40,81.0814,Mt CO2eq left
+minimal sets,high demand,2050,electrification,Electricity generation + Heat production + Energy industries own use + Industry + Fugitive: oil and gas,40,82.3661,Mt CO2eq left
+minimal sets,high demand,2050,electrification,Electricity generation + Heat production + Industry + Transport + Fugitive: coal,40,92.7195,Mt CO2eq left
+minimal sets,high demand,2050,electrification,Electricity generation + Heat production + Energy industries own use + Transport + Fugitive: coal,40,93.7663,Mt CO2eq left
+minimal sets,high demand,2050,electrification,Electricity generation + Heat production + Energy industries own use + Industry + Fugitive: coal,40,95.4565,Mt CO2eq left
+minimal sets,high demand,2050,electrification,Electricity generation + Energy industries own use + Industry + Transport + Buildings and other sectors + Fugitive: oil and gas,40,85.3183,Mt CO2eq left
+minimal sets,high demand,2050,electrification,smallest number of groups,60,5,groups
+minimal sets,high demand,2050,electrification,number of minimal sets,60,7,sets
+minimal sets,high demand,2050,electrification,sets that contain Electricity generation,60,7,sets
+minimal sets,high demand,2050,electrification,sets that contain Heat production,60,7,sets
+minimal sets,high demand,2050,electrification,sets that contain Energy industries own use,60,4,sets
+minimal sets,high demand,2050,electrification,sets that contain Industry,60,4,sets
+minimal sets,high demand,2050,electrification,sets that contain Transport,60,4,sets
+minimal sets,high demand,2050,electrification,sets that contain Buildings and other sectors,60,6,sets
+minimal sets,high demand,2050,electrification,sets that contain Fugitive: coal,60,0,sets
+minimal sets,high demand,2050,electrification,sets that contain Fugitive: oil and gas,60,3,sets
+minimal sets,high demand,2050,electrification,Electricity generation + Heat production + Industry + Transport + Buildings and other sectors,60,52.2041,Mt CO2eq left
+minimal sets,high demand,2050,electrification,Electricity generation + Heat production + Energy industries own use + Transport + Buildings and other sectors,60,53.1722,Mt CO2eq left
+minimal sets,high demand,2050,electrification,Electricity generation + Heat production + Energy industries own use + Industry + Buildings and other sectors,60,54.4569,Mt CO2eq left
+minimal sets,high demand,2050,electrification,Electricity generation + Heat production + Energy industries own use + Industry + Transport,60,63.4511,Mt CO2eq left
+minimal sets,high demand,2050,electrification,Electricity generation + Heat production + Transport + Buildings and other sectors + Fugitive: oil and gas,60,69.8344,Mt CO2eq left
+minimal sets,high demand,2050,electrification,Electricity generation + Heat production + Industry + Buildings and other sectors + Fugitive: oil and gas,60,71.1192,Mt CO2eq left
+minimal sets,high demand,2050,electrification,Electricity generation + Heat production + Energy industries own use + Buildings and other sectors + Fugitive: oil and gas,60,72.0872,Mt CO2eq left
+demand index,,2050,,emissions of Combined at index 0.5,,123.7800,Mt CO2eq
+demand index,,2050,,emissions of Combined at index 0.75,,149.9937,Mt CO2eq
+demand index,,2050,,emissions of Combined at index 1.0,,176.2075,Mt CO2eq
+demand index,,2050,,emissions of Combined at index 1.25,,202.4213,Mt CO2eq
+demand index,,2050,,emissions of Combined at index 1.5,,228.6350,Mt CO2eq
+demand index,,2050,,index at which Combined equals the level (2024 = 1),0,0.6146,index
+demand index,,2050,clean carrier,uniform cut at constant demand (index 1),0,22.8259,% beyond Combined
+demand index,,2050,electrification,uniform cut at constant demand (index 1),0,26.6784,% beyond Combined
+demand index,,2050,,index at which Combined equals the level (2024 = 1),20,0.4239,index
+demand index,,2050,clean carrier,uniform cut at constant demand (index 1),20,34.1469,% beyond Combined
+demand index,,2050,electrification,uniform cut at constant demand (index 1),20,38.8305,% beyond Combined
+demand index,,2050,,index at which Combined equals the level (2024 = 1),40,0.2332,index
+demand index,,2050,clean carrier,uniform cut at constant demand (index 1),40,45.4833,% beyond Combined
+demand index,,2050,electrification,uniform cut at constant demand (index 1),40,50.4184,% beyond Combined
+demand index,,2050,,index at which Combined equals the level (2024 = 1),60,none above 0.1,index
+demand index,,2050,clean carrier,uniform cut at constant demand (index 1),60,56.8351,% beyond Combined
+demand index,,2050,electrification,uniform cut at constant demand (index 1),60,61.5143,% beyond Combined
+cumulative removal,low demand,2050,both,Combined,,244.1557,Mt CO2eq left
+cumulative removal,low demand,2050,both,+ Electricity generation,,206.4719,Mt CO2eq left
+cumulative removal,low demand,2050,both,+ Heat production,,136.0427,Mt CO2eq left
+cumulative removal,low demand,2050,both,+ Transport,,109.1144,Mt CO2eq left
+cumulative removal,low demand,2050,both,+ Buildings and other sectors,,70.4656,Mt CO2eq left
+cumulative removal,low demand,2050,both,+ Industry,,44.5219,Mt CO2eq left
+cumulative removal,low demand,2050,both,+ Energy industries own use,,19.3201,Mt CO2eq left
+cumulative removal,low demand,2050,both,+ Fugitive: coal,,16.2218,Mt CO2eq left
+cumulative removal,low demand,2050,both,+ Fugitive: oil and gas,,0.0000,Mt CO2eq left
+cumulative removal,high demand,2050,both,Combined,,296.8296,Mt CO2eq left
+cumulative removal,high demand,2050,both,+ Electricity generation,,247.5439,Mt CO2eq left
+cumulative removal,high demand,2050,both,+ Heat production,,165.3239,Mt CO2eq left
+cumulative removal,high demand,2050,both,+ Transport,,130.1871,Mt CO2eq left
+cumulative removal,high demand,2050,both,+ Buildings and other sectors,,86.0562,Mt CO2eq left
+cumulative removal,high demand,2050,both,+ Industry,,52.2041,Mt CO2eq left
+cumulative removal,high demand,2050,both,+ Energy industries own use,,19.3201,Mt CO2eq left
+cumulative removal,high demand,2050,both,+ Fugitive: coal,,16.2218,Mt CO2eq left
+cumulative removal,high demand,2050,both,+ Fugitive: oil and gas,,0.0000,Mt CO2eq left
+electricity output,low demand,2050,clean carrier,,,236.2600,TWh
+electricity output,low demand,2050,clean carrier,Electricity generation,,236.2600,TWh
+electricity output,low demand,2050,clean carrier,Heat production,,236.2600,TWh
+electricity output,low demand,2050,clean carrier,Electricity generation + Heat production,,236.2600,TWh
+electricity output,low demand,2050,clean carrier,Electricity generation + Heat production + Transport + Buildings and other sectors,,236.2600,TWh
+electricity output,low demand,2050,clean carrier,all groups,,236.2600,TWh
+electricity output,low demand,2050,electrification,,,236.2600,TWh
+electricity output,low demand,2050,electrification,Electricity generation,,236.2600,TWh
+electricity output,low demand,2050,electrification,Heat production,,277.5610,TWh
+electricity output,low demand,2050,electrification,Electricity generation + Heat production,,277.5610,TWh
+electricity output,low demand,2050,electrification,Electricity generation + Heat production + Transport + Buildings and other sectors,,380.0148,TWh
+electricity output,low demand,2050,electrification,all groups,,560.5475,TWh
+electricity output,high demand,2050,clean carrier,,,308.9982,TWh
+electricity output,high demand,2050,clean carrier,Electricity generation,,308.9982,TWh
+electricity output,high demand,2050,clean carrier,Heat production,,308.9982,TWh
+electricity output,high demand,2050,clean carrier,Electricity generation + Heat production,,308.9982,TWh
+electricity output,high demand,2050,clean carrier,Electricity generation + Heat production + Transport + Buildings and other sectors,,308.9982,TWh
+electricity output,high demand,2050,clean carrier,all groups,,308.9982,TWh
+electricity output,high demand,2050,electrification,,,308.9982,TWh
+electricity output,high demand,2050,electrification,Electricity generation,,308.9982,TWh
+electricity output,high demand,2050,electrification,Heat production,,357.2135,TWh
+electricity output,high demand,2050,electrification,Electricity generation + Heat production,,357.2135,TWh
+electricity output,high demand,2050,electrification,Electricity generation + Heat production + Transport + Buildings and other sectors,,479.8596,TWh
+electricity output,high demand,2050,electrification,all groups,,715.4238,TWh

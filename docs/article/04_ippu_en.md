@@ -2,11 +2,15 @@
 
 Русская версия: [04_ippu.md](04_ippu.md).
 
-> **Status (23 December 2026).** Draft of Section 3.1 (IPPU part) and Section 3.5 of the joint article, following the [plan](../article_structure_en.md). The methods are in [02_methods_common_en.md](02_methods_common_en.md) and the detailed tables in the [supplement](supplement_en.md). The Energy part of Section 3.1 is not ready yet.
+> **Status (23 December 2026).** Draft of Sections 3.1 and 3.5 of the joint article, following the [plan](../article_structure_en.md). The methods are in [02_methods_common_en.md](02_methods_common_en.md) and the detailed tables in the [supplement](supplement_en.md).
 
 ## 3.1. Emissions in 1990–2024
 
-> **Place for the text on Energy.**
+**Energy.** According to CRT 2026, emissions of the sector fell from 324.2 Mt CO2eq in 1990 to 156.5 Mt in 1999, then rose to a maximum of 366.1 Mt in 2018 and were 290.1 Mt in 2024, 10.5% below 1990. Electricity and heat production (1.A.1.a) remains the largest source: 141.7 Mt, or 48.8% of the sector's emissions in 2024.
+
+The fall of 76.0 Mt after 2018 cannot be treated entirely as an emission reduction. The category "Other" (1.A.5) decreased from 72.6 to 2.8 Mt, and accounting plays a visible part in this change. First, its CO2 factor for liquid fuel was 224.6 t/TJ in 2018 against the usual value of about 73, which gives an excess of 15.4 Mt. Second, almost all gas of this category in 2018 corresponds to the fuel balance row "Other consumption", which the statistical office defines as a balancing estimate; the way associated gas is shown also changed from 2019. In addition, up to 2020 the residential sector included petrol and diesel of the population (14.5 Mt in 2018), part of which is also counted in transport. Without 1.A.5 and this fuel, emissions rose from 279.0 to 287.2 Mt. The available data do not show which part of the fall is real ([check protocol](../energy_decline_2018_2024_en.md)).
+
+For the scenarios, the reliability of the base year matters more. In 2024, 1.A.5 accounts for 1.0% of the sector's emissions, and the sectoral and reference approaches of the inventory differ by 1.3% in CO2, less than in any other year since 2010. The scenarios therefore start from the 2024 level, and the trend after 2018 is used neither to justify them nor as a sign of approaching the Strategy targets.
 
 ![Figure 1](../../figures/figure_12_energy_ippu_emissions_1990_2024_crt2026.png)
 

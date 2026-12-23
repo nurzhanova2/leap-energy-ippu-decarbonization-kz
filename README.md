@@ -84,7 +84,7 @@ In 2025 coal supplied 58.2% of Kazakhstan's electricity (Poland 50.6%, South Afr
 
 Raw files are kept locally in `data/raw/` and are not distributed with the repository. Download them from the URLs in [`source_registry.csv`](data/metadata/source_registry.csv) and [`energy_source_manifest.csv`](data/metadata/energy_source_manifest.csv) and check them against the recorded SHA-256. Scripts never modify files in `data/raw/`.
 
-Requirements: Python 3.11 with `openpyxl` and `matplotlib`; `pypdf` and `PyMuPDF` only for the PDF utilities. Run the scripts from the repository root.
+Requirements: Python 3.11 with `openpyxl` and `matplotlib`; `pypdf` and `PyMuPDF` only for the PDF utilities; `python-calamine` and the `bsdtar` command only for `analyze_energy_decline_2018_2024.py`. Run the scripts from the repository root.
 
 ```bash
 # IPPU: inventory extraction and comparison of submissions
@@ -116,10 +116,12 @@ python scripts/extract_energy_crt.py
 python scripts/extract_energy_crt.py --inventory crt2026
 python scripts/extract_energy_drivers.py
 python scripts/compare_energy_balance_crt.py
+python scripts/analyze_energy_decline_2018_2024.py
 python scripts/build_leap_energy_branch_plan.py 2024 --inventory crt2026
 python scripts/build_leap_energy_scenario_parameters.py
 python scripts/analyze_leap_energy_scenarios.py
 python scripts/analyze_leap_energy_scenario_summary.py
+python scripts/analyze_energy_gap_to_strategy.py
 
 # IPPU under the same industrial growth as Energy
 python scripts/analyze_leap_ippu_common_growth.py

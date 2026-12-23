@@ -84,7 +84,7 @@ Astana IT University, Астана, Казахстан
 
 Исходные файлы хранятся локально в `data/raw/` и с репозиторием не распространяются. Их нужно скачать по адресам из [`source_registry.csv`](data/metadata/source_registry.csv) и [`energy_source_manifest.csv`](data/metadata/energy_source_manifest.csv) и сверить с записанными SHA-256. Скрипты не изменяют файлы в `data/raw/`.
 
-Требования: Python 3.11 с `openpyxl` и `matplotlib`; `pypdf` и `PyMuPDF` нужны только утилитам для PDF. Скрипты запускаются из корня репозитория.
+Требования: Python 3.11 с `openpyxl` и `matplotlib`; `pypdf` и `PyMuPDF` нужны только утилитам для PDF; `python-calamine` и команда `bsdtar` — только скрипту `analyze_energy_decline_2018_2024.py`. Скрипты запускаются из корня репозитория.
 
 ```bash
 # IPPU: извлечение кадастра и сравнение представлений
@@ -116,10 +116,12 @@ python scripts/extract_energy_crt.py
 python scripts/extract_energy_crt.py --inventory crt2026
 python scripts/extract_energy_drivers.py
 python scripts/compare_energy_balance_crt.py
+python scripts/analyze_energy_decline_2018_2024.py
 python scripts/build_leap_energy_branch_plan.py 2024 --inventory crt2026
 python scripts/build_leap_energy_scenario_parameters.py
 python scripts/analyze_leap_energy_scenarios.py
 python scripts/analyze_leap_energy_scenario_summary.py
+python scripts/analyze_energy_gap_to_strategy.py
 
 # IPPU при том же росте промышленности, что в энергетике
 python scripts/analyze_leap_ippu_common_growth.py

@@ -9,7 +9,7 @@
 - The article is built around one question: are the official plans enough, and which measures give the largest reduction. Energy becomes the main part, IPPU the second, and the country comparison gives context for the conclusions about plans.
 - The detailed IPPU data harmonisation (inventory recalculations, comparison with BNS, 2.A.4) moves to the supplement. Its conclusions stay in the main text.
 - The scenarios of the two sectors are shown side by side and are not added up. To make them comparable, a separate calculation was made: IPPU under the same industrial growth as in Energy.
-- The proposal has 7 figures and 7 tables in the main text; the rest goes to the supplement.
+- The proposal has 8 figures and 8 tables in the main text; the rest goes to the supplement.
 
 ## 1. Main message and question
 
@@ -83,6 +83,7 @@ The target length of the main text is 8,000–9,000 words without references (a 
 | 3.5 IPPU | three scenarios; the same under common growth | manuscript, 3.5–3.6 | shorten; add the new calculation |
 | 3.6 Comparison with the Strategy's reference levels | the table of Section 1 | `energy_scenario_levers_kz.csv` | write anew |
 | 3.7 Kazakhstan and six countries | current position, targets, coal plans | `country_comparison_en.md` | shorten; indicator tables go to the supplement |
+| 3.8 What is missing to reach the 2050 reference level | back-calculation beyond Combined; not a scenario | `energy_gap_to_strategy_2040_2050_crt2026.csv` | draft ready: `article/06_gap_en.md` |
 | **4. Discussion** | | | |
 | 4.1 Are the official plans enough | demand growth offsets the effect | 3.2, 3.6, 3.7 | write anew |
 | 4.2 Which measures matter most | size and timing of effects; heat as the remainder | 3.3, 3.4 | write anew |
@@ -180,6 +181,7 @@ Files and current numbers do not change until the article is assembled. The lett
 | none | IPPU under common growth | 5 | main text | the calculation is ready; build |
 | 10 | coal share and emissions per kWh, 2000 and 2025 | 6 | main text | ready |
 | 11 | coal in country plans | 7 | main text | ready |
+| 14 | Energy: what is left when groups are removed beyond Combined, 2050 | 8 | main text | ready |
 | 1 | total IPPU emissions | S1 | supplement | replaced in the text by the new Figure 1 |
 | 2 | IPPU composition by category | S2 | supplement | unchanged |
 | 3 | recalculation CRT 2025 → CRT 2026 | S3 | supplement | unchanged |
@@ -198,6 +200,7 @@ Files and current numbers do not change until the article is assembled. The lett
 | manuscript 12 and the calculation under common growth | IPPU scenarios without growth and under common growth | 5 | main text |
 | Section 1 of this file | the Strategy's reference levels and Energy | 6 | main text |
 | emission targets of the country comparison | targets of seven countries | 7 | main text |
+| none | conditions under which Energy falls to the 2050 reference level | 8 | main text |
 | manuscript 1 (in full) | 15 IPPU branches | S1 | supplement |
 | 2 | two base levels | S2 | supplement |
 | 4 | composition of 2.A.4 | S3 | supplement |
