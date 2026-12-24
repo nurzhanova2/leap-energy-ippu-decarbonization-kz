@@ -11,7 +11,7 @@
 | [Strategy and countries: article section](article/05_strategy_countries_en.md) | draft of Sections 3.6 and 3.7: scenarios against the reference levels of the Strategy, targets and coal plans of seven countries |
 | [What is missing to reach the reference level: article section](article/06_gap_en.md) | draft of Section 3.8: back-calculation from the 2050 Strategy level to the Combined scenario; a draft paragraph for the discussion |
 | [How far the conclusions depend on the assumptions: article section](article/07_sensitivity_en.md) | draft of Section 3.9: sensitivity of the Energy scenarios to 27 assumptions and a check of the conclusions |
-| [Supplement to the article](article/supplement_en.md) | draft supplement: IPPU boundary and data, recalculations, comparison with BNS, literature-based factors, sensitivity (Tables S1–S13, Figures S1–S6); country comparison (Tables S17–S19) |
+| [Supplement to the article](article/supplement_en.md) | draft supplement: IPPU boundary and data, recalculations, comparison with BNS, literature-based factors, sensitivity (Tables S1–S13, Figures S1–S6); country comparison (Tables S17–S19, S22–S25) |
 | [Data acquisition log](data_acquisition_log_en.md) | acquired files, hashes, extraction and quality control |
 | [NID/NIR methodology review](process_methodology_review_en.md) | process boundaries, activity data and BNS–UNFCCC comparability status |
 | [Structure of the energy part of the LEAP model](leap_energy_model_structure_en.md) | which branches to create in LEAP, base-year 2024 values, order of work |
@@ -19,7 +19,7 @@
 | [The fall in Energy emissions in 2018–2024](energy_decline_2018_2024_en.md) | data check: which part of the fall is due to accounting, what is known and unknown, suitability of the 2024 base |
 | [Building the Energy model in LEAP](leap_energy_build_runbook_en.md) | step-by-step build of the base-year area in LEAP on Windows |
 | [Energy scenarios 2024–2050](leap_energy_scenarios_2024_2050_en.md) | seven exploratory Energy sector scenarios under two demand variants: assumptions, results, limitations |
-| [Country comparison](country_comparison_en.md) | Kazakhstan against Poland, South Africa, Russia, Azerbaijan, Uzbekistan and Kyrgyzstan: indicators, targets, coal plans |
+| [Country comparison](country_comparison_en.md) | Kazakhstan against Poland, South Africa, Russia, Azerbaijan, Uzbekistan and Kyrgyzstan: indicators, targets, coal plans, industrial processes |
 | [Literature review](literature_review_en.md) | research gap, article positioning, 15 source studies and 4 studies of Kazakhstan's industry |
 | [References (BibTeX)](references.bib) | all checked references with DOI; check log in [references_check.csv](../data/metadata/references_check.csv) |
 | [Manuscript draft, IPPU part](manuscript_full_en.md) | CRT 2026: sections 1–5, tables, Figures 1–7, references |

@@ -63,7 +63,7 @@ Astana IT University, Астана, Казахстан
 
 ### Сравнение стран
 
-В 2025 г. уголь дал 58.2% электроэнергии Казахстана (Польша 50.6%, ЮАР 81.3%, мир 33.1%). В сценарии официальных планов выработка на угле в Казахстане снижается на 19–38% к 2050 г.; Польша планирует снижение на 42–49% к 2030 г. Подробно: [сравнение стран](docs/country_comparison.md).
+В 2025 г. уголь дал 58.2% электроэнергии Казахстана (Польша 50.6%, ЮАР 81.3%, мир 33.1%). В сценарии официальных планов выработка на угле в Казахстане снижается на 19–38% к 2050 г.; Польша планирует снижение на 42–49% к 2030 г. Выбросы IPPU на человека: 1.25 т CO2-экв. в Казахстане, 1.67 т в России, 0.62 т в Польше и 0.47 т в ЮАР. Подробно: [сравнение стран](docs/country_comparison.md).
 
 ## Навигация
 
@@ -84,7 +84,7 @@ Astana IT University, Астана, Казахстан
 
 Исходные файлы хранятся локально в `data/raw/` и с репозиторием не распространяются. Их нужно скачать по адресам из [`source_registry.csv`](data/metadata/source_registry.csv) и [`energy_source_manifest.csv`](data/metadata/energy_source_manifest.csv) и сверить с записанными SHA-256. Скрипты не изменяют файлы в `data/raw/`.
 
-Требования: Python 3.11 с `openpyxl` и `matplotlib`; `pypdf` и `PyMuPDF` нужны только утилитам для PDF; `python-calamine` и команда `bsdtar` — только скрипту `analyze_energy_decline_2018_2024.py`. Скрипты запускаются из корня репозитория.
+Требования: Python 3.11 с `openpyxl` и `matplotlib`; `pypdf` и `PyMuPDF` нужны только утилитам для PDF; `python-calamine` и команда `bsdtar` — только скрипту `analyze_energy_decline_2018_2024.py` (`python-calamine` нужен и для `analyze_country_ippu_comparison.py`). Скрипты запускаются из корня репозитория.
 
 ```bash
 # IPPU: извлечение кадастра и сравнение представлений
@@ -130,6 +130,7 @@ python scripts/analyze_leap_ippu_common_growth.py
 # Сравнение стран
 python scripts/extract_country_comparison.py
 python scripts/analyze_country_comparison.py
+python scripts/analyze_country_ippu_comparison.py
 
 # Новые рисунки общей статьи
 python scripts/plot_article_figures.py

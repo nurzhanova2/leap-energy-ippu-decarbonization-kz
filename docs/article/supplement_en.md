@@ -2,7 +2,7 @@
 
 Русская версия: [supplement.md](supplement.md).
 
-> **Status (23 December 2026).** Draft supplement to the joint article, following the [plan](../article_structure_en.md). Sections S1–S10 are carried over from the [IPPU manuscript](../manuscript_full_en.md); the numbers were not changed. Tables S17–S19 (country comparison) and S20–S21 (Energy conditions and assumptions) are inserted; Tables S14–S16 (Energy) are not inserted yet. Main text: [methods](02_methods_common_en.md), [Energy](03_energy_en.md), [IPPU](04_ippu_en.md).
+> **Status (23 December 2026).** Draft supplement to the joint article, following the [plan](../article_structure_en.md). Sections S1–S10 are carried over from the [IPPU manuscript](../manuscript_full_en.md); the numbers were not changed. Tables S17–S19 (country comparison) and S20–S21 (Energy conditions and assumptions) and S22–S25 (IPPU in six countries) are inserted; Tables S14–S16 (Energy) are not inserted yet. Main text: [methods](02_methods_common_en.md), [Energy](03_energy_en.md), [IPPU](04_ippu_en.md).
 
 The supplement contains the full list of branches of the IPPU model, the reconciliation of inventory data with national statistics, the literature-based factors and the sensitivity analysis. All values are in kt CO2eq with AR5 GWPs unless stated otherwise.
 
@@ -433,6 +433,68 @@ Source: `data/processed/energy_gap_to_strategy_2040_2050_crt2026.csv`; authors' 
 
 Source: `data/processed/energy_scenario_sensitivity_2030_2050_crt2026.csv`; authors' calculations. Each cell gives the change from the reference scenario at the first and the third value; "—" means no effect. "a" is an illustrative author assumption. Equal reference and end values mean a one-sided test. The words "lowers" and "raises" follow the general rule; for coal mining emissions the sign in Combined is the opposite.
 
+## S13. Industrial processes: comparison with six countries
+
+This section shows where the data of Table 10 come from, how comparable they are and what the countries' plans say about industry. We did not model the other countries.
+
+**Table S22. Sources of IPPU data and their comparability.**
+
+| Country | Source | Latest year | GWP | Detail | Limitation |
+|---|---|---:|---|---|---|
+| Kazakhstan | CRT 2026 | 2024 | AR5 | full tables | the whole IPPU sector, not the model boundary |
+| Russia | CRT and NID 2026 | 2024 | AR5 | full tables | — |
+| South Africa | draft second biennial transparency report, 6 November 2026 | 2024 | AR5 | categories 2.A–2.G | draft for public comment, values may change |
+| Poland | national plan 2026, Annex 2; inventory submitted in 2024 | 2022 (structure: 2020) | AR5 | annual total; masses of CO2, CH4 and N2O by category | fluorinated gases only as a residual; the 2026 inventory was not obtained |
+| Kyrgyzstan | NDC 3.0; inventory 1990–2023 | 2023 | AR5 | values by source, rounded | the detailed series to 2020 was obtained only in AR2 |
+| Azerbaijan | State Statistical Committee, data of the Ministry of Ecology | 2024 | not stated | one sector total | rounded to 0.1 Mt; two tables give different national totals: 68.2 and 73.4 Mt |
+| Uzbekistan | updated NDC of 2021; inventory 1990–2017 | 2017 | AR4 | values by source for 2010 and 2017 | old year; fluorinated gases partly covered |
+
+Source: `data/metadata/country_ippu_comparison.csv`. AR4 for Uzbekistan is taken from the NDC text (p. 18); the table itself does not name the potentials. Converting only the N2O of nitric acid to AR5 lowers the 2017 total from 8,468.1 to 8,313.8 kt.
+
+**Table S23. IPPU emissions by category, kt CO2eq.**
+
+| Country, year | 2 total | 2.A mineral products | 2.B chemicals | 2.C metals | 2.F substitutes for ozone-depleting substances | 2.D, 2.E, 2.G other | Total excluding land use |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Kazakhstan, 2024 | 25,789.9 | 9,225.0 | 665.7 | 12,269.5 | 3,098.7 | 531.0 | 360,318.5 |
+| Russia, 2024 | 241,318.1 | 42,309.6 | 62,500.9 | 105,712.5 | 27,511.5 | 3,283.7 | 2,137,344.3 |
+| South Africa, 2024 | 30,371.6 | 4,956.1 | 1,749.8 | 15,718.3 | 6,685.1 | 1,262.4 | 477,576.4 |
+| Poland, 2020 | 24,526.6 | 11,737.0 | 5,288.8 | 1,835.6 | 5,230.0 | 435.0 | 371,440 |
+| Kyrgyzstan, 2023 | 2,010 | 1,469 | — | 2 | 525 | 15.6 | 19,380 |
+| Uzbekistan, 2017 (AR4) | 8,468.1 | 3,455.5 | 3,617.7 | 1,041.0 | 269.7 | 84.2 | 189,207.6 |
+
+Source: `data/processed/country_ippu_comparison.csv`. For Poland, categories 2.A–2.D and 2.G are calculated from gas masses, and column 2.F is the difference between the total and these categories, that is, all fluorinated gases of the sector. In Russia, fluorinated gases also occur in other categories: 36,667.8 kt in all. In Kazakhstan they total 3,104.6 kt. The text of the South African draft gives ferroalloys 52.6% of IPPU emissions, while in its table all metals give 51.8%; we use the table.
+
+**Table S24. Boundary between fuel and processes.**
+
+| Indicator | Kazakhstan, 2024 | Russia, 2024 | Poland, 2020 | Uzbekistan, 2017 (AR4) | Kyrgyzstan, 2023 |
+|---|---:|---:|---:|---:|---:|
+| Fuel combustion in industry, 1.A.2, kt | 18,435.7 | 137,859.9 | 28,907.1 | 21,214.7 | 530 |
+| Sum 2 + 1.A.2, kt | 44,225.5 | 379,178.1 | 53,433.7 | 29,682.8 | 2,540 |
+| Sum 2 + 1.A.2 per person, t | 2.15 | 2.62 | 1.40 | 0.93 | 0.36 |
+| Iron and steel, fuel, 1.A.2.a, kt | 8,704.8 | 37,084.9 | — | — | — |
+| Iron and steel, processes, 2.C.1, kt | 7,744.1 | 94,306.7 | — | — | — |
+| Share of processes in the sum of the two rows, % | 47.1 | 71.8 | — | — | — |
+| Process CO2 per tonne of clinker, t | 0.527 | 0.528 | — | — | — |
+
+Source: `data/processed/country_ippu_comparison.csv`. "—" means not given in the source read. For South Africa and Azerbaijan, none of the rows is available.
+
+In Russia, processes include coke, blast furnace gas, pulverised coal, fuel oil and the natural gas used in blast furnaces, steelmaking and sintering (Russian Federation, 2026b, vol. 1, pp. 52, 59–60). In Kazakhstan they include coke, blast furnace and coke oven gas, and natural gas for pellets (Republic of Kazakhstan, 2026b, pp. 81, 230, 233). For Poland and South Africa this boundary could not be established: the Polish document gives only the total row 1.A.2, without iron and steel and without notes on the accounting of coke, and for South Africa there are no rows on fuel. The shares of metals in Table S23 may therefore also reflect different accounting rules. We do not give emissions per tonne of steel for the same reason: the same furnace may fall into different categories. The indicator per tonne of clinker is comparable because it covers only the decomposition of raw material, and it is almost the same in the two countries.
+
+As a check, we took the common year 2020, although without South Africa and Uzbekistan. The first three places do not change: Russia 1.64 t per person, Kazakhstan 1.19, Poland 0.64, Azerbaijan 0.31, Kyrgyzstan 0.17 (from the older inventory in AR2).
+
+**Table S25. Industry in the official documents of the countries.**
+
+| Country | Numbers for IPPU emissions | Measures | Source |
+|---|---|---|---|
+| Poland | 23.7 Mt in 2030 and 22.0 Mt in 2040 with existing measures; 20.3 and 12.8 Mt with additional measures (projection, not a target) | CO2 capture and less clinker in cement; hydrogen for ammonia; scrap, hydrogen and direct reduction of iron. Renewable hydrogen: 20 or 122 kt in 2030 | Ministerstwo Energii (2026, pp. 11, 64, 66, 70; Annex 1, p. 21) |
+| Kyrgyzstan | 3.31 Mt in 2030 and 4.35 Mt in 2035 without measures; 3.09 and 3.93 Mt with a conditional measure | phase-down of hydrofluorocarbons: −10% from 2029, −30% from 2035, −50% from 2040, −80% from 2045 | Kyrgyz Republic (2025, pp. 42–43) |
+| South Africa | no numbers found; the report expects no significant IPPU reduction by 2035 with existing measures | glass recycling (0.05 Mt in 2026); green hydrogen for steel, cement and chemicals | Department of Forestry, Fisheries and the Environment (2026, PDF pp. 204, 230); The Presidency (2022, pp. 97–98) |
+| Russia | not found | electric steel and direct reduction of iron, hydrogen instead of gas, inert anodes, CO2 capture, less N2O from nitric acid, end of the wet cement process | Government of the Russian Federation (2021, pp. 31–33) |
+| Azerbaijan | not found | study CO2 capture (in the energy sector) and hydrogen | Republic of Azerbaijan (2022, p. 82) |
+| Uzbekistan | not found; industrial energy efficiency at least +20% by 2030 | dry-process cement with heat recovery; new ammonia, nitric acid and fertiliser capacity | President of the Republic of Uzbekistan (2019, 2022) |
+
+Source: `data/metadata/country_ippu_comparison.csv`. "Not found" refers only to the documents reviewed. Pages are those of the PDF files.
+
 ## References for the supplement
 
-Entry keys in [references.bib](../references.bib): `kazakhstan2023crf`, `kazakhstan2025crt`, `kazakhstan2025nid`, `kazakhstan2026crt`, `kazakhstan2026nid`, `ipcc2006guidelines`, `ipcc2019refinement`, `unfccc2019decision18cma1`, `myhre2013anthropogenic`, `forster2007changes`, `bns2025industrial`, `mne2024forecast`, `holtz2025dekame`, `menzies2024whitepaper`, `iea2018cement`, `iea2020steel`, `iea2021ammonia`, `iea2023nze`, `eula2023pathway`, `jrc2007lvicaaf`, `jayakumari2026agglomerates`, `ember2026yearly`, `owid2026co2`, `owid2026energy`, `poland2026necp`, `southafrica2022jetip`, `southafrica2025irp`, `russia2024scheme`, `uzbekistan2020concept`, `kyrgyzstan2025ndc`.
+Entry keys in [references.bib](../references.bib): `kazakhstan2023crf`, `kazakhstan2025crt`, `kazakhstan2025nid`, `kazakhstan2026crt`, `kazakhstan2026nid`, `ipcc2006guidelines`, `ipcc2019refinement`, `unfccc2019decision18cma1`, `myhre2013anthropogenic`, `forster2007changes`, `bns2025industrial`, `mne2024forecast`, `holtz2025dekame`, `menzies2024whitepaper`, `iea2018cement`, `iea2020steel`, `iea2021ammonia`, `iea2023nze`, `eula2023pathway`, `jrc2007lvicaaf`, `jayakumari2026agglomerates`, `ember2026yearly`, `owid2026co2`, `owid2026energy`, `poland2026necp`, `southafrica2022jetip`, `southafrica2025irp`, `russia2024scheme`, `uzbekistan2020concept`, `kyrgyzstan2025ndc`, `russia2026crt`, `russia2026nid`, `southafrica2026btr2`, `azerbaijan2026ghg`, `russia2021strategy`, `azerbaijan2022strategy`, `uzbekistan2021ndc`, `uzbekistan2019pp4477`, `uzbekistan2022pp436`.

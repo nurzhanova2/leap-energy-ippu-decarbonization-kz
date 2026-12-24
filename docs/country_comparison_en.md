@@ -88,6 +88,27 @@ Kazakhstan in the model scenarios (coal generation, 2024 = 69.5 TWh):
 
 See [figure 11](../figures/figure_11_country_coal_plans_index.png).
 
+## Industrial processes (IPPU)
+
+The countries were not modelled: this is a comparison of inventories and plans. Full tables are in the [supplement](article/supplement_en.md), Tables S22–S25.
+
+| Country, year | IPPU, Mt CO2eq | Per person, t | Share of emissions excluding land use, % | Metals in IPPU, % |
+|---|---:|---:|---:|---:|
+| Kazakhstan, 2024 | 25.8 | 1.25 | 7.2 | 47.6 |
+| Russia, 2024 | 241.3 | 1.67 | 11.3 | 43.8 |
+| South Africa, 2024 | 30.4 | 0.47 | 6.4 | 51.8 |
+| Poland, 2022 (metals: 2020) | 23.7 | 0.62 | 6.2 | 7.5 |
+| Kyrgyzstan, 2023 | 2.0 | 0.28 | 10.4 | 0.1 |
+| Azerbaijan, 2024 (GWP not stated) | 2.9 | 0.28 | 4.3 | — |
+| Uzbekistan, 2017 (AR4) | 8.5 | 0.27 | 4.5 | 12.3 |
+
+- Only Kazakhstan, Russia and South Africa are fully comparable: the same year, AR5, all categories.
+- In emissions per person Kazakhstan is second after Russia.
+- The share of metals in Kazakhstan is close to South Africa and Russia and much higher than in Poland. For Poland and South Africa, however, it is not known whether coke and blast furnace gas are assigned to processes or to fuel, so part of the difference may come from accounting.
+- A projection for the whole sector was found only for Poland and Kyrgyzstan.
+
+See [figure 16](../figures/figure_16_country_ippu_per_person_and_structure.png).
+
 ## What follows
 
 - **Kazakhstan's official plans are closer to Russia's than to Poland's.** In the official-plans scenario coal generation falls by 19–38% by 2050. Poland plans such a fall within five years (by 42–49% by 2030), South Africa within ten (capacity by 41% by 2035 under the 2022 plan).
@@ -104,12 +125,14 @@ See [figure 11](../figures/figure_11_country_coal_plans_index.png).
 - "Not in the documents reviewed" means only that: absence in the collected files, not absence of a commitment. For example, the EU-wide target for Poland is not covered here.
 - Six values of South Africa's IRP 2025 are read off charts and do not enter the calculation. The approximate 2035 value (about 27 GW) in the table of plans is also read off a chart; Figure 11 shows the 2022 JET IP series.
 - Ember data use lifecycle emission factors and differ from OWID for Kazakhstan (coal generation in 2025: 72.5 and 67.1 TWh).
+- **IPPU.** The data for South Africa come from a draft report. Uzbekistan is for 2017 in AR4. Azerbaijan publishes one rounded total without naming the potentials. Files on unfccc.int were not obtained: the 2026 inventory of Poland, the NID and first biennial report of South Africa, the first biennial reports of Azerbaijan and Uzbekistan, the 2024 tables of Uzbekistan, the full NID of Kyrgyzstan for 1990–2023.
 
 ## Reproducibility
 
 ```
 python3 scripts/extract_country_comparison.py
 python3 scripts/analyze_country_comparison.py
+python3 scripts/analyze_country_ippu_comparison.py
 ```
 
 | File | Content |
@@ -118,3 +141,7 @@ python3 scripts/analyze_country_comparison.py
 | `data/processed/country_coal_plans_index.csv` | coal in power in plans and scenarios: values and index |
 | `figures/figure_10_country_coal_share_and_intensity_2000_2025.png` | coal share and emissions per kWh in 2000 and 2025 |
 | `figures/figure_11_country_coal_plans_index.png` | countries' coal plans and scenarios for Kazakhstan |
+| `data/metadata/country_ippu_comparison.csv` | IPPU: values and measures copied from the documents, with pages |
+| `data/processed/country_ippu_comparison.csv` | IPPU: all values with year, GWP and source |
+| `data/processed/country_ippu_comparison_checks.csv` | IPPU: sums and cross-checks |
+| `figures/figure_16_country_ippu_per_person_and_structure.png` | IPPU per person and structure |

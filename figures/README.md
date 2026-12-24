@@ -24,6 +24,7 @@
 | `figure_13_ippu_common_growth_2050_crt2026.png` | IPPU: three scenarios in 2050 with constant production and with common growth with Energy (Figure 5 of the joint article) | `scripts/plot_article_figures.py` |
 | `figure_14_energy_gap_to_strategy_2050_crt2026.png` | Energy emissions left in 2050 when groups of sources are removed fully beyond Combined, against the Strategy level; back-calculation, not a scenario (Figure 8 of the joint article) | `scripts/analyze_energy_gap_to_strategy.py` |
 | `figure_15_energy_scenario_sensitivity_2050_crt2026.png` | Change in Energy emissions in 2050 when one assumption changes, Official plans and Combined, high demand; sensitivity analysis, not a scenario (Figure 9 of the joint article) | `scripts/analyze_energy_scenario_sensitivity.py` |
+| `figure_16_country_ippu_per_person_and_structure.png` | IPPU emissions per person and their structure, Kazakhstan and six countries, latest available year (Figure 10 of the joint article) | `scripts/analyze_country_ippu_comparison.py` |
 
 Figures 1–5 without a suffix use the CRT 2025 submission and are kept for the comparison of submissions; the versions with the suffix `_crt2026` are the main ones. Figures 4–7 cover only the explicit process-emissions boundary described in [the scenario protocol](../docs/leap_scenarios_2023_2050_en.md); they are not national-total IPPU projections.
 

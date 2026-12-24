@@ -63,7 +63,7 @@ The values exclude F-gases, aluminium PFCs, several minor IPPU sources and indus
 
 ### Country comparison
 
-In 2025 coal supplied 58.2% of Kazakhstan's electricity (Poland 50.6%, South Africa 81.3%, world 33.1%). In the Official plans scenario Kazakhstan's coal generation falls by 19–38% by 2050; Poland plans a 42–49% fall by 2030. Details: [country comparison](docs/country_comparison_en.md).
+In 2025 coal supplied 58.2% of Kazakhstan's electricity (Poland 50.6%, South Africa 81.3%, world 33.1%). In the Official plans scenario Kazakhstan's coal generation falls by 19–38% by 2050; Poland plans a 42–49% fall by 2030. IPPU emissions are 1.25 t CO2eq per person in Kazakhstan, 1.67 t in Russia, 0.62 t in Poland and 0.47 t in South Africa. Details: [country comparison](docs/country_comparison_en.md).
 
 ## Navigate the project
 
@@ -84,7 +84,7 @@ In 2025 coal supplied 58.2% of Kazakhstan's electricity (Poland 50.6%, South Afr
 
 Raw files are kept locally in `data/raw/` and are not distributed with the repository. Download them from the URLs in [`source_registry.csv`](data/metadata/source_registry.csv) and [`energy_source_manifest.csv`](data/metadata/energy_source_manifest.csv) and check them against the recorded SHA-256. Scripts never modify files in `data/raw/`.
 
-Requirements: Python 3.11 with `openpyxl` and `matplotlib`; `pypdf` and `PyMuPDF` only for the PDF utilities; `python-calamine` and the `bsdtar` command only for `analyze_energy_decline_2018_2024.py`. Run the scripts from the repository root.
+Requirements: Python 3.11 with `openpyxl` and `matplotlib`; `pypdf` and `PyMuPDF` only for the PDF utilities; `python-calamine` and the `bsdtar` command only for `analyze_energy_decline_2018_2024.py` (`python-calamine` also for `analyze_country_ippu_comparison.py`). Run the scripts from the repository root.
 
 ```bash
 # IPPU: inventory extraction and comparison of submissions
@@ -130,6 +130,7 @@ python scripts/analyze_leap_ippu_common_growth.py
 # Country comparison
 python scripts/extract_country_comparison.py
 python scripts/analyze_country_comparison.py
+python scripts/analyze_country_ippu_comparison.py
 
 # New figures of the joint article
 python scripts/plot_article_figures.py

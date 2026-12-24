@@ -2,7 +2,7 @@
 
 Русская версия: [05_strategy_countries.md](05_strategy_countries.md).
 
-> **Status (23 December 2026).** Draft of Sections 3.6 and 3.7 of the joint article, following the [plan](../article_structure_en.md). The comparison rules are in Section 2.7 ([methods](02_methods_common_en.md)); detailed country indicators are in the [supplement](supplement_en.md), Tables S17–S19.
+> **Status (23 December 2026).** Draft of Sections 3.6 and 3.7 of the joint article, following the [plan](../article_structure_en.md). The comparison rules are in Section 2.7 ([methods](02_methods_common_en.md)); detailed country indicators are in the [supplement](supplement_en.md), Tables S17–S19 and S22–S25. The IPPU comparison was added on 24 December 2026; the numbers of Table 10 and Figure 10 are temporary, and numbering will follow the order of the text at assembly.
 
 ## 3.6. Scenarios and the reference levels of the Strategy
 
@@ -65,8 +65,32 @@ Note: "not found" refers only to the documents collected and does not mean that 
 
 In the Official plans scenario, coal generation in Kazakhstan in 2050 is below the 2024 level by 38% under low demand and by 19% under high demand. The decline is uneven: under high demand, it is still 2% above the starting level in 2030 and changes little after 2035. Meanwhile, the coal share falls from 58.6% to 21.9%. As in 2000–2025, growth in generation absorbs a large part of the structural shift. Only the Low-carbon power mix gives a deep reduction: 94–96% by 2050. Even there, the decline to 2030 is only 0.5–13.5%, partly because coal covers the nuclear share in the model until the nuclear plant starts (author assumption).
 
-The comparison shows that a growing share of other sources does not by itself guarantee a fall in coal generation: demand growth and a retirement plan for coal plants matter. It does not assess which country performs better: their economic conditions, fuel resources and commitments differ.
+**Industrial processes.** In IPPU emissions per person, Kazakhstan is second only to Russia among the seven countries: 1.25 t CO2eq against 1.67 t (Table 10). The IPPU share of national emissions, however, does not stand out: 7.2%, against 4.3 to 11.3% in the other countries. Years and warming potentials coincide only for Kazakhstan, Russia and South Africa (2024, AR5). Poland and Kyrgyzstan have other years. Uzbekistan reports 2017 in AR4, and the source for Azerbaijan does not name the potentials, so these two rows show only the order of magnitude.
+
+**Table 10. IPPU emissions in seven countries, latest available year.**
+
+| Country | Year | GWP | IPPU, Mt CO2eq | Per person, t CO2eq | Share of emissions excluding land use, % | From 1990, % | From 2000, % |
+|---|---:|---|---:|---:|---:|---:|---:|
+| Kazakhstan | 2024 | AR5 | 25.8 | 1.25 | 7.2 | +43.1 | +116.3 |
+| Russia | 2024 | AR5 | 241.3 | 1.67 | 11.3 | −16.5 | +22.3 |
+| South Africa | 2024 | AR5 | 30.4 | 0.47 | 6.4 | +43.0 | −7.4 |
+| Poland | 2022 | AR5 | 23.7 | 0.62 | 6.2 | +7.6 | +6.4 |
+| Kyrgyzstan | 2023 | AR5 | 2.0 | 0.28 | 10.4 | +130.4 | — |
+| Azerbaijan | 2024 | not stated | 2.9 | 0.28 | 4.3 | — | — |
+| Uzbekistan | 2017 | AR4 | 8.5 | 0.27 | 4.5 | — | — |
+
+Sources: Republic of Kazakhstan (2026a); Russian Federation (2026a); Department of Forestry, Fisheries and the Environment (2026, PDF pp. 70, 75), draft report; Ministerstwo Energii (2026, Annex 2, p. 7); Kyrgyz Republic (2025, pp. 20–21); State Statistical Committee of the Republic of Azerbaijan (2026); Republic of Uzbekistan (2021, p. 22); population from Our World in Data (2026); authors' calculations. "—" means no series in the source read; the values for Azerbaijan are rounded to 0.1 Mt (1.5 Mt in 1990, 0.5 Mt in 2000), so no percentage is given.
+
+Metals give almost half of IPPU emissions in Kazakhstan (47.6%), as in South Africa (51.8%) and Russia (43.8%); in Poland their share is only 7.5%, and mineral products come first (Figure 10). The boundary between fuel and processes in metallurgy affects these shares. In Kazakhstan and Russia, coke and blast furnace gas are assigned to processes, but processes account for 47% of iron and steel emissions in Kazakhstan and 72% in Russia. For Poland and South Africa, the sources read do not show this boundary. If Poland assigns coke and blast furnace gas to fuel, its low share of metals partly reflects accounting rules rather than the structure of production. When processes and fuel combustion in industry are added together, Kazakhstan remains second among the five countries for which this sum is known: 2.15 t per person against 2.62 t in Russia (Table S24).
+
+![Figure 10](../../figures/figure_16_country_ippu_per_person_and_structure.png)
+
+*Figure 10. IPPU emissions per person and their structure. The structure of Poland is for 2020; its fluorinated gases are obtained as a residual. Sources: Tables 10 and S23; authors' calculations.*
+
+We found a projection for the whole IPPU sector only in the documents of Poland and Kyrgyzstan. In Poland it is 20.3–23.7 Mt in 2030 and 12.8–22.0 Mt in 2040; the lower values assume CO2 capture in clinker production and hydrogen for ammonia and iron (Ministerstwo Energii, 2026, p. 11; Annex 1, p. 21). The plan itself calls these numbers estimates, not targets (p. 64). Kyrgyzstan plans to phase down hydrofluorocarbons, but even with this measure sector emissions grow from 2.0 Mt in 2023 to 3.1 Mt in 2030 (Kyrgyz Republic, 2025, pp. 42–43). The documents reviewed for South Africa, Russia, Azerbaijan and Uzbekistan name technologies but no target for IPPU emissions (Table S25).
+
+The comparison shows that a growing share of other sources does not by itself guarantee a fall in coal generation: demand growth and a retirement plan for coal plants matter. It does not assess which country performs better: their economic conditions, fuel resources and commitments differ. For IPPU the comparison shows something else: in the reported data, metals hold almost the same place in the IPPU emissions of Kazakhstan as in South Africa and Russia, and a much larger one than in Poland. The available data do not show how much of the difference from Poland comes from production and how much from the accounting of coke and blast furnace gas. The metallurgy boundary therefore needs to be harmonised before the measures of the Polish projection are compared with those for Kazakhstan.
 
 ## References for this section
 
-Keys of the entries in [references.bib](../references.bib): `kazakhstan2023strategy2060`, `kazakhstan2023ndc`, `kazakhstan2025fmcp`, `ember2026yearly`, `owid2026co2`, `owid2026energy`, `poland2026necp`, `southafrica2021ndc`, `southafrica2025ndc`, `southafrica2022jetip`, `southafrica2025irp`, `russia2020decree666`, `russia2025decree547`, `russia2021strategy`, `russia2024scheme`, `azerbaijan2025decision335`, `uzbekistan2021ndc`, `uzbekistan2020concept`, `kyrgyzstan2025ndc`.
+Keys of the entries in [references.bib](../references.bib): `kazakhstan2023strategy2060`, `kazakhstan2023ndc`, `kazakhstan2025fmcp`, `ember2026yearly`, `owid2026co2`, `owid2026energy`, `poland2026necp`, `southafrica2021ndc`, `southafrica2025ndc`, `southafrica2022jetip`, `southafrica2025irp`, `russia2020decree666`, `russia2025decree547`, `russia2021strategy`, `russia2024scheme`, `azerbaijan2025decision335`, `uzbekistan2021ndc`, `uzbekistan2020concept`, `kyrgyzstan2025ndc`, `kazakhstan2026crt`, `russia2026crt`, `russia2026nid`, `southafrica2026btr2`, `azerbaijan2026ghg`.

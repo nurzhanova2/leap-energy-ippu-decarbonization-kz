@@ -82,7 +82,7 @@ The target length of the main text is 8,000–9,000 words without references (a 
 | 3.4 Energy: combined scenario | what remains by 2050; the role of heat | Energy protocol; `leap_energy_scenario_by_sector_2024_2050_crt2026.csv` | write anew |
 | 3.5 IPPU | three scenarios; the same under common growth | manuscript, 3.5–3.6 | shorten; add the new calculation |
 | 3.6 Comparison with the Strategy's reference levels | the table of Section 1 | `energy_scenario_levers_kz.csv` | write anew |
-| 3.7 Kazakhstan and six countries | current position, targets, coal plans | `country_comparison_en.md` | shorten; indicator tables go to the supplement |
+| 3.7 Kazakhstan and six countries | current position, targets, coal plans, industrial processes | `country_comparison_en.md` | shorten; indicator tables go to the supplement |
 | 3.8 What is missing to reach the 2050 reference level | back-calculation beyond Combined; not a scenario | `energy_gap_to_strategy_2040_2050_crt2026.csv` | draft ready: `article/06_gap_en.md` |
 | 3.9 Robustness of the Energy conclusions | which conclusions hold under other assumptions | `energy_scenario_sensitivity_2030_2050_crt2026.csv` | draft ready: `article/07_sensitivity_en.md` |
 | **4. Discussion** | | | |
@@ -184,6 +184,7 @@ Files and current numbers do not change until the article is assembled. The lett
 | 11 | coal in country plans | 7 | main text | ready |
 | 14 | Energy: what is left when groups are removed beyond Combined, 2050 | 8 | main text | ready |
 | 15 | Energy: effect of single assumptions, 2050 | 9 | main text | ready |
+| 16 | IPPU per person and structure, seven countries | 10 (temporary number) | main text | ready |
 | 1 | total IPPU emissions | S1 | supplement | replaced in the text by the new Figure 1 |
 | 2 | IPPU composition by category | S2 | supplement | unchanged |
 | 3 | recalculation CRT 2025 → CRT 2026 | S3 | supplement | unchanged |
@@ -225,6 +226,11 @@ Files and current numbers do not change until the article is assembled. The lett
 | country comparison | coal plans and Kazakhstan's scenarios | S19 | supplement |
 | Section 3.8 | conditions for the reference level, full table | S20 | supplement |
 | Section 3.9 | Energy assumptions, ranges and effects | S21 | supplement |
+| Section 3.7 | IPPU in seven countries | 10 (temporary number) | main text |
+| Section 3.7 | sources of IPPU data by country | S22 | supplement |
+| Section 3.7 | IPPU of the countries by category | S23 | supplement |
+| Section 3.7 | boundary between fuel and processes | S24 | supplement |
+| Section 3.7 | industry in the plans of the countries | S25 | supplement |
 
 ## 5. Title options
 
@@ -264,6 +270,7 @@ So that sessions do not edit the same file, each section is written in separate 
 | branch F | Strategy and countries (3.6, 3.7) | `docs/article/05_strategy_countries*.md` | question 8 | the C… and K… rows used are checked against the PDFs; countries are not ranked |
 | branch G | Figures: new 1 and 5, fixes to old 5, 4 and 6 | figure scripts; new files in `figures/` | branch B; the user's agreement on chart types | notes are not cut off, the palette is common; the CRT 2025 figures are byte-identical |
 | branch J — **done** (H in the plan) | Sensitivity of Energy to author assumptions | `scripts/analyze_energy_scenario_sensitivity.py`; `docs/article/07_sensitivity*.md` | branch D | the change in 2050 is shown for the main assumptions; the totals of the 14 scenarios are unchanged |
+| branch K — **done** | IPPU comparison with six countries | `scripts/analyze_country_ippu_comparison.py`; insert in `docs/article/05_strategy_countries*.md`; S22–S25 | — | category sums match the total; different years and GWP sets are marked; no judgement of "who is better" |
 | branch I | Introduction, discussion, conclusions, abstract; references | `docs/article/01_introduction*.md`, `06_discussion*.md`; `docs/references.bib` | branches C–F, H | the five sub-questions are answered; every reference is in the `.bib` and has been opened |
 | branch J | Assembly and checking | the new manuscript RU/EN; `scripts/check_manuscript_numbers.py` | all others; questions 11–12 | the number check passes for the whole text; figure and table numbers follow Section 4 |
 

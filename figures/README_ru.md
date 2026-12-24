@@ -24,6 +24,7 @@ English version: [README.md](README.md).
 | `figure_13_ippu_common_growth_2050_crt2026.png` | IPPU: три сценария в 2050 г. при постоянном производстве и при общем росте с энергетикой (рисунок 5 общей статьи) | `scripts/plot_article_figures.py` |
 | `figure_14_energy_gap_to_strategy_2050_crt2026.png` | Выбросы энергетики в 2050 г. при полном исключении групп источников сверх Combined и уровень Стратегии; обратный расчёт, не сценарий (рисунок 8 общей статьи) | `scripts/analyze_energy_gap_to_strategy.py` |
 | `figure_15_energy_scenario_sensitivity_2050_crt2026.png` | Изменение выбросов энергетики в 2050 г. при изменении одного допущения, Official plans и Combined, высокий спрос; анализ чувствительности, не сценарий (рисунок 9 общей статьи) | `scripts/analyze_energy_scenario_sensitivity.py` |
+| `figure_16_country_ippu_per_person_and_structure.png` | Выбросы IPPU на человека и их структура, Казахстан и шесть стран, последний доступный год (рисунок 10 общей статьи) | `scripts/analyze_country_ippu_comparison.py` |
 
 Рисунки 1–5 без суффикса построены на представлении CRT 2025 и сохранены для сравнения представлений; основные — версии с суффиксом `_crt2026`. Рисунки 4–7 отражают только явно заданную границу процессных выбросов из [протокола сценариев](../docs/leap_scenarios_2023_2050.md), а не прогноз национального итога IPPU.
 

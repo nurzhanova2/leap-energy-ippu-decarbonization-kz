@@ -7,6 +7,7 @@ This folder documents sources, mappings and data-entry rules; it does not replac
 | File | Purpose |
 |---|---|
 | `source_registry.csv` | register of primary sources: provenance, coverage, units, status and limitations |
+| `country_ippu_comparison.csv` | IPPU of six countries: values, projections and measures from official documents, with pages (rows I001–I098) |
 | `activity_data_template.csv` | template for manual activity-data entries, requiring a page, sheet or cell reference |
 | `bns_ippu_category_crosswalk.csv` | mapping of BNS products to IPCC IPPU categories and comparability status |
 | `leap_scenario_parameters.csv` | single source of LEAP scenario parameters: base values of the 15 branches (tonnes of gas), branch unit in the LEAP template and f2030/f2050 factors; read by `fill_leap_import_template.py` and `analyze_leap_scenarios.py` |

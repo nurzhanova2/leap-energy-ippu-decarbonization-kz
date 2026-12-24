@@ -135,11 +135,11 @@ The Combined scenario by sector group in 2050, Mt CO2eq:
 
 What follows from the results:
 
-- The order of the scenarios is the same under both demand variants. Among the single scenarios, low-carbon power has the largest effect and methane the smallest.
+- The order of the scenarios is the same under both demand variants. Among the single scenarios, low-carbon power has the largest effect and methane the smallest. Official plans, coal to gas and efficiency have similar effects and change places under moderate changes in the assumptions ([Section 3.9 of the article](article/07_sensitivity_en.md)).
 - Under official plans emissions grow in both variants: 458.7 and 381.0 Mt in 2050 against 290.0 Mt in 2024.
-- The Combined scenario lowers emissions against 2024 only under low demand (by 15.8% by 2050); under high demand they are 2.4% higher.
+- The Combined scenario lowers emissions against 2024 only under low demand (by 15.8% by 2050); under high demand they are 2.4% higher, but this excess disappears if GDP grows by 2.7% instead of 3.0% per year after 2035.
 - The difference between the demand variants in the baseline (95.2 Mt in 2050) is larger than the effect of official plans.
-- In the Combined scenario heat production becomes the largest source: 81.3 and 69.7 Mt in 2050.
+- In the Combined scenario heat production becomes the largest source: 81.3 and 69.7 Mt in 2050. This depends on the adopted allocation of plant fuel: with a heat efficiency of 75%, electricity becomes the largest.
 
 The effects of the single scenarios cannot be added up. The Combined scenario is not their sum: it takes only buildings and heat from the coal-to-gas scenario, and the measures interact (transport electrification raises generation, whose mix is set by another scenario).
 

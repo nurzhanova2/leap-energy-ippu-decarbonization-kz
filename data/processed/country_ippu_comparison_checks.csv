@@ -1,0 +1,28 @@
+check,country,value,reference,difference,tolerance,result,note
+1.A.2 in 2024: gas masses against Summary2,Kazakhstan,18435.6553,18435.6553,0.0,0.01,ok,
+IPPU 2024: sum of gases against total,Kazakhstan,25789.8597,25789.8597,0.0,0.01,ok,
+1.A.2 in 2024: gas masses against Summary2,Russia,137859.9294,137859.9294,0.0,0.01,ok,
+IPPU 2024: sum of gases against total,Russia,241318.1208,241318.1208,0.0,0.01,ok,
+"Change since 2000, printed -7.4%",South Africa,-7.3545,-7.4,0.0455,0.05,ok,
+"CO2 by category against the CO2 total, 2020",Poland,18744.06,18744.06,0.0,0.02,ok,
+"IPPU 2024 in two tables, Mt",Azerbaijan,2.9,2.9,0.0,0.05,ok,010_8en.xls against en003.xls
+"Total 2024 in two tables, Mt",Azerbaijan,73.4,68.2,5.2,,ok,The tables of the same office differ; en003.xls (updated 10 August 2026) is used
+"Sum of categories against total IPPU, 2024",Kazakhstan,25789.8597,25789.8597,0.0,0.5,ok,
+"Sum of categories against total IPPU, 2020",Poland,24526.31,24526.59,-0.28,0.5,ok,
+"Sum of categories against total IPPU, 2024",South Africa,30371.7,30371.6,0.1,0.5,ok,
+"Sum of categories against total IPPU, 2024",Russia,241318.1208,241318.1208,0.0,0.5,ok,
+"Sum of categories against total IPPU, 2017",Uzbekistan,8468.11,8468.12,-0.01,0.5,ok,
+"Sum of categories against total IPPU, 2023",Kyrgyzstan,2011.6,2010.0,1.6,10,ok,values rounded in the source
+IPPU 1990 against the processed CRT 2026 series,Kazakhstan,18018.3318,18018.3318,0.0,0.01,ok,
+IPPU 2000 against the processed CRT 2026 series,Kazakhstan,11921.024,11921.024,0.0,0.01,ok,
+IPPU 2020 against the processed CRT 2026 series,Kazakhstan,23105.0373,23105.0373,0.0,0.01,ok,
+IPPU 2024 against the processed CRT 2026 series,Kazakhstan,25789.8597,25789.8597,0.0,0.01,ok,
+"IPPU 2024, value given in the article",Kazakhstan,25789.8597,25789.9,-0.0403,0.05,ok,
+"Sum of categories against total IPPU, 2010 (AR4)",Uzbekistan,8434.22,8434.23,-0.01,0.1,ok,
+"Sum of categories against total IPPU, 2017 (AR4)",Uzbekistan,8468.11,8468.12,-0.01,0.1,ok,
+"Cement CO2, OWID against the national source (2.A.1, 2024), kt",Kazakhstan,4266.0,4459.855,-193.855,,ok,information only
+"Cement CO2, OWID against the national source (2.A.1, 2024), kt",Russia,26468.0,26467.8447,0.1553,,ok,information only
+"Cement CO2, OWID against the national source (2.A, 2020), kt",Poland,7691.0,11736.99,-4045.99,,ok,information only; 2.A is wider than cement
+"Cement CO2, OWID against the national source (2.A, 2024), kt",South Africa,5634.0,4956.1,677.9,,ok,information only; 2.A is wider than cement
+"Cement CO2, OWID against the national source (cement, 2017), kt",Uzbekistan,3613.0,3173.36,439.64,,ok,information only
+"Cement CO2, OWID against the national source (cement, 2023), kt",Kyrgyzstan,1408.0,1400.0,8.0,,ok,information only
