@@ -122,6 +122,7 @@ python scripts/build_leap_energy_scenario_parameters.py
 python scripts/analyze_leap_energy_scenarios.py
 python scripts/analyze_leap_energy_scenario_summary.py
 python scripts/analyze_energy_gap_to_strategy.py
+python scripts/analyze_energy_scenario_sensitivity.py
 
 # IPPU under the same industrial growth as Energy
 python scripts/analyze_leap_ippu_common_growth.py
@@ -137,7 +138,7 @@ python scripts/plot_article_figures.py
 python scripts/check_manuscript_numbers.py
 ```
 
-This sequence was run on 23 December 2026 and reproduced every file in `data/processed/`, `data/metadata/`, `figures/` and `outputs/` without changes. `build_leap_energy_model.py` and `reconcile_leap_energy_base_year.py` need Windows with LEAP installed and are not part of the sequence.
+This sequence was run on 23 December 2026 and reproduced every file in `data/processed/`, `data/metadata/`, `figures/` and `outputs/` without changes. `build_leap_energy_model.py` and `reconcile_leap_energy_base_year.py` need Windows with LEAP installed and are not part of the sequence. The script `analyze_energy_scenario_sensitivity.py` was added and checked by a repeated run on 24 December 2026.
 
 IPPU files with the suffix `_crt2026` use the CRT 2026 inventory and are the main version. Files without a suffix use CRT 2025; they are kept because the manuscript compares the two submissions and the two model bases.
 

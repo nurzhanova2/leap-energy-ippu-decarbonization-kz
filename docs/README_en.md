@@ -10,6 +10,7 @@
 | [IPPU: article section](article/04_ippu_en.md) | draft of Sections 3.1 (Energy and IPPU) and 3.5: emissions in 1990–2024, three scenarios with constant production and with common growth |
 | [Strategy and countries: article section](article/05_strategy_countries_en.md) | draft of Sections 3.6 and 3.7: scenarios against the reference levels of the Strategy, targets and coal plans of seven countries |
 | [What is missing to reach the reference level: article section](article/06_gap_en.md) | draft of Section 3.8: back-calculation from the 2050 Strategy level to the Combined scenario; a draft paragraph for the discussion |
+| [How far the conclusions depend on the assumptions: article section](article/07_sensitivity_en.md) | draft of Section 3.9: sensitivity of the Energy scenarios to 27 assumptions and a check of the conclusions |
 | [Supplement to the article](article/supplement_en.md) | draft supplement: IPPU boundary and data, recalculations, comparison with BNS, literature-based factors, sensitivity (Tables S1–S13, Figures S1–S6); country comparison (Tables S17–S19) |
 | [Data acquisition log](data_acquisition_log_en.md) | acquired files, hashes, extraction and quality control |
 | [NID/NIR methodology review](process_methodology_review_en.md) | process boundaries, activity data and BNS–UNFCCC comparability status |

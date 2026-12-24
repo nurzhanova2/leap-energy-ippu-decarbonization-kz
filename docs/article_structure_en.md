@@ -9,7 +9,7 @@
 - The article is built around one question: are the official plans enough, and which measures give the largest reduction. Energy becomes the main part, IPPU the second, and the country comparison gives context for the conclusions about plans.
 - The detailed IPPU data harmonisation (inventory recalculations, comparison with BNS, 2.A.4) moves to the supplement. Its conclusions stay in the main text.
 - The scenarios of the two sectors are shown side by side and are not added up. To make them comparable, a separate calculation was made: IPPU under the same industrial growth as in Energy.
-- The proposal has 8 figures and 8 tables in the main text; the rest goes to the supplement.
+- The proposal has 9 figures and 9 tables in the main text; the rest goes to the supplement.
 
 ## 1. Main message and question
 
@@ -84,6 +84,7 @@ The target length of the main text is 8,000–9,000 words without references (a 
 | 3.6 Comparison with the Strategy's reference levels | the table of Section 1 | `energy_scenario_levers_kz.csv` | write anew |
 | 3.7 Kazakhstan and six countries | current position, targets, coal plans | `country_comparison_en.md` | shorten; indicator tables go to the supplement |
 | 3.8 What is missing to reach the 2050 reference level | back-calculation beyond Combined; not a scenario | `energy_gap_to_strategy_2040_2050_crt2026.csv` | draft ready: `article/06_gap_en.md` |
+| 3.9 Robustness of the Energy conclusions | which conclusions hold under other assumptions | `energy_scenario_sensitivity_2030_2050_crt2026.csv` | draft ready: `article/07_sensitivity_en.md` |
 | **4. Discussion** | | | |
 | 4.1 Are the official plans enough | demand growth offsets the effect | 3.2, 3.6, 3.7 | write anew |
 | 4.2 Which measures matter most | size and timing of effects; heat as the remainder | 3.3, 3.4 | write anew |
@@ -182,6 +183,7 @@ Files and current numbers do not change until the article is assembled. The lett
 | 10 | coal share and emissions per kWh, 2000 and 2025 | 6 | main text | ready |
 | 11 | coal in country plans | 7 | main text | ready |
 | 14 | Energy: what is left when groups are removed beyond Combined, 2050 | 8 | main text | ready |
+| 15 | Energy: effect of single assumptions, 2050 | 9 | main text | ready |
 | 1 | total IPPU emissions | S1 | supplement | replaced in the text by the new Figure 1 |
 | 2 | IPPU composition by category | S2 | supplement | unchanged |
 | 3 | recalculation CRT 2025 → CRT 2026 | S3 | supplement | unchanged |
@@ -201,6 +203,7 @@ Files and current numbers do not change until the article is assembled. The lett
 | Section 1 of this file | the Strategy's reference levels and Energy | 6 | main text |
 | emission targets of the country comparison | targets of seven countries | 7 | main text |
 | none | conditions under which Energy falls to the 2050 reference level | 8 | main text |
+| none | which conclusions hold under other assumptions | 9 | main text |
 | manuscript 1 (in full) | 15 IPPU branches | S1 | supplement |
 | 2 | two base levels | S2 | supplement |
 | 4 | composition of 2.A.4 | S3 | supplement |
@@ -220,6 +223,8 @@ Files and current numbers do not change until the article is assembled. The lett
 | country comparison | indicators today | S17 | supplement |
 | country comparison | changes over 2000–2025 | S18 | supplement |
 | country comparison | coal plans and Kazakhstan's scenarios | S19 | supplement |
+| Section 3.8 | conditions for the reference level, full table | S20 | supplement |
+| Section 3.9 | Energy assumptions, ranges and effects | S21 | supplement |
 
 ## 5. Title options
 
@@ -258,7 +263,7 @@ So that sessions do not edit the same file, each section is written in separate 
 | branch E | IPPU: short section and supplement (IPPU part of 3.1, 3.5) | `docs/article/04_ippu*.md`, `docs/article/supplement*.md` | branch B; question 1 | Tables S1–S13 are moved with no change in numbers; the words "journal version" and "conference version" are gone |
 | branch F | Strategy and countries (3.6, 3.7) | `docs/article/05_strategy_countries*.md` | question 8 | the C… and K… rows used are checked against the PDFs; countries are not ranked |
 | branch G | Figures: new 1 and 5, fixes to old 5, 4 and 6 | figure scripts; new files in `figures/` | branch B; the user's agreement on chart types | notes are not cut off, the palette is common; the CRT 2025 figures are byte-identical |
-| branch H | Sensitivity of Energy to author assumptions | a new script and CSV; an addition to the Energy protocol | branch D | the change in 2050 is shown for the main assumptions; the totals of the 14 scenarios are unchanged |
+| branch J — **done** (H in the plan) | Sensitivity of Energy to author assumptions | `scripts/analyze_energy_scenario_sensitivity.py`; `docs/article/07_sensitivity*.md` | branch D | the change in 2050 is shown for the main assumptions; the totals of the 14 scenarios are unchanged |
 | branch I | Introduction, discussion, conclusions, abstract; references | `docs/article/01_introduction*.md`, `06_discussion*.md`; `docs/references.bib` | branches C–F, H | the five sub-questions are answered; every reference is in the `.bib` and has been opened |
 | branch J | Assembly and checking | the new manuscript RU/EN; `scripts/check_manuscript_numbers.py` | all others; questions 11–12 | the number check passes for the whole text; figure and table numbers follow Section 4 |
 

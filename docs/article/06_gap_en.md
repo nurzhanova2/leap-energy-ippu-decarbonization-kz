@@ -22,17 +22,13 @@ The extra cuts are placed on top of Combined and recalculated with the same mode
 | Average change from 2024, % per year | both | −2.9 | −3.5 | −4.2 | −5.0 |
 | Equal cut of all groups beyond Combined, % | low | 44.2–49.5 | 52.4–57.6 | 60.6–65.4 | 68.8–73.0 |
 | | high | 54.1–59.4 | 60.8–65.8 | 67.6–72.0 | 74.3–78.1 |
-| Cut of the remaining groups if industry and fugitive emissions are cut by at most 50%, % | low | 44.2–49.5 | 53.0–59.0 | 63.1–68.3 | 73.1–77.3 |
-| | high | 55.0–61.0 | 63.2–68.6 | 71.5–75.9 | 79.7–83.1 |
-| The same if industry and fugitive emissions are not cut beyond Combined, % | low | 54.5–59.1 | 64.5–68.7 | 74.6–77.9 | 84.6–86.9 |
-| | high | 66.1–70.2 | 74.3–77.7 | 82.5–85.0 | 90.7–92.1 |
 | Smallest number of the eight groups to be removed fully | low | 2–3 | 3 | 4 | 4 |
 | | high | 3 | 4 | 4 | 5 |
 | Demand index at which the measures of Combined are enough (2024 = 1) | — | 0.61 | 0.42 | 0.23 | none above 0.1 |
 
-Source: `data/processed/energy_gap_to_strategy_2040_2050_crt2026.csv`; authors' calculations. Groups: electricity, heat, energy industries' own use, industry, transport, buildings and other sectors, fugitive emissions from coal, fugitive emissions from oil and gas. The percentage cut is the share of emitting energy that is replaced and, for fugitive emissions, the share of the emissions themselves. The limits of 0% and 50% are illustrative author assumptions.
+Source: `data/processed/energy_gap_to_strategy_2040_2050_crt2026.csv`; authors' calculations. Groups: electricity, heat, energy industries' own use, industry, transport, buildings and other sectors, fugitive emissions from coal, fugitive emissions from oil and gas. The percentage cut is the share of emitting energy that is replaced and, for fugitive emissions, the share of the emissions themselves. The full table, including the cases with limited cuts of industry and fugitive emissions, is Table S20 of the [supplement](supplement_en.md).
 
-**Which groups matter most.** Heat gives the most: replacing it fully lowers the emissions of Combined by 70.4 and 82.2 Mt, or by 63.8 and 74.5 Mt if electricity with the Combined mix replaces it. Yet even electricity and heat without emissions are not enough: 136.0 Mt remains under low demand, 0.2 Mt above the level, and 165.3 Mt under high demand (Figure 8). Under low demand, adding any third group is enough. Under high demand, transport, buildings, industry or own use would do, but fugitive emissions would not. If other sectors take 60 Mt, four groups have to be removed fully under low demand and five under high demand.
+**Which groups matter most.** Heat gives the most: replacing it fully lowers the emissions of Combined by 70.4 and 82.2 Mt, or by 63.8 and 74.5 Mt if electricity with the Combined mix replaces it. If both electricity and heat are free of emissions, the result depends on demand (Figure 8). Under low demand, 136.0 Mt remains, which is about at the level: the difference is smaller than the accuracy of the model. Under high demand this is not enough: 165.3 Mt remains, and a third group is needed; transport, buildings, industry or own use would do, but fugitive emissions would not. As soon as other sectors take part of the level, electricity and heat are not enough under low demand either. If they need 60 Mt, four groups have to be removed fully under low demand and five under high demand.
 
 ![Figure 8](../../figures/figure_14_energy_gap_to_strategy_2050_crt2026.png)
 
@@ -57,7 +53,7 @@ Source: `data/processed/energy_gap_to_strategy_2040_2050_crt2026.csv`; authors' 
 
 > **Note.** A paragraph for Section 4 (Discussion); move it there when the article is assembled and delete it here.
 
-The back-calculation shifts attention from electricity alone to heat and final energy use. Within this model, even fully carbon-free electricity and heat do not bring Energy down to the 2050 level, although they almost reach it under low demand. Plans that describe only the electricity mix in detail therefore leave most of the remainder open. Three findings do not depend on the order of measures used here. First, heat production is the largest single remainder and needs a trajectory of its own. Second, electrification and clean generation are needed together: each gives less alone. Third, demand growth sets the size of the task, but restraining it does not replace the other measures. How the 2050 level is divided between sectors also matters: every 20 Mt left to other sectors raises the required cut of all Energy groups by about 6–8 percentage points. The calculation does not show which of these conditions are feasible or what they cost.
+The back-calculation shifts attention from electricity alone to heat and final energy use. Within this model, fully carbon-free electricity and heat together bring Energy to about the 2050 level only under low demand and only if the whole level is given to it. Under high demand, or with emissions from other sectors, they are not enough. Plans that describe only the electricity mix in detail therefore leave most of the remainder open. Three findings do not depend on the order of measures used here. First, with the split of plant fuel used here, heat production is the largest single remainder and needs a trajectory of its own. Second, electrification and clean generation are needed together: each gives less alone. Third, demand growth sets the size of the task, but restraining it does not replace the other measures. How the 2050 level is divided between sectors also matters: every 20 Mt left to other sectors raises the required cut of all Energy groups by about 6–8 percentage points. The calculation does not show which of these conditions are feasible or what they cost.
 
 ## References for this section
 

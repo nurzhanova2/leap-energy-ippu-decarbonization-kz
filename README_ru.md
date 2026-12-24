@@ -122,6 +122,7 @@ python scripts/build_leap_energy_scenario_parameters.py
 python scripts/analyze_leap_energy_scenarios.py
 python scripts/analyze_leap_energy_scenario_summary.py
 python scripts/analyze_energy_gap_to_strategy.py
+python scripts/analyze_energy_scenario_sensitivity.py
 
 # IPPU при том же росте промышленности, что в энергетике
 python scripts/analyze_leap_ippu_common_growth.py
@@ -137,7 +138,7 @@ python scripts/plot_article_figures.py
 python scripts/check_manuscript_numbers.py
 ```
 
-Эта последовательность выполнена 23 декабря 2026 г. и воспроизвела все файлы в `data/processed/`, `data/metadata/`, `figures/` и `outputs/` без изменений. Скрипты `build_leap_energy_model.py` и `reconcile_leap_energy_base_year.py` требуют Windows с установленной LEAP и в последовательность не входят.
+Эта последовательность выполнена 23 декабря 2026 г. и воспроизвела все файлы в `data/processed/`, `data/metadata/`, `figures/` и `outputs/` без изменений. Скрипты `build_leap_energy_model.py` и `reconcile_leap_energy_base_year.py` требуют Windows с установленной LEAP и в последовательность не входят. Скрипт `analyze_energy_scenario_sensitivity.py` добавлен и проверен повторным запуском 24 декабря 2026 г.
 
 Файлы IPPU с суффиксом `_crt2026` построены на кадастре CRT 2026 и являются основной версией. Файлы без суффикса построены на CRT 2025; они сохранены, потому что рукопись сравнивает два представления и две базы модели.
 

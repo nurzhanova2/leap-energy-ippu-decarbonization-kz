@@ -2,7 +2,7 @@
 
 Русская версия: [supplement.md](supplement.md).
 
-> **Status (23 December 2026).** Draft supplement to the joint article, following the [plan](../article_structure_en.md). Sections S1–S10 are carried over from the [IPPU manuscript](../manuscript_full_en.md); the numbers were not changed. Tables S17–S19 (country comparison) are inserted; Tables S14–S16 (Energy) are not inserted yet. Main text: [methods](02_methods_common_en.md), [Energy](03_energy_en.md), [IPPU](04_ippu_en.md).
+> **Status (23 December 2026).** Draft supplement to the joint article, following the [plan](../article_structure_en.md). Sections S1–S10 are carried over from the [IPPU manuscript](../manuscript_full_en.md); the numbers were not changed. Tables S17–S19 (country comparison) and S20–S21 (Energy conditions and assumptions) are inserted; Tables S14–S16 (Energy) are not inserted yet. Main text: [methods](02_methods_common_en.md), [Energy](03_energy_en.md), [IPPU](04_ippu_en.md).
 
 The supplement contains the full list of branches of the IPPU model, the reconciliation of inventory data with national statistics, the literature-based factors and the sensitivity analysis. All values are in kt CO2eq with AR5 GWPs unless stated otherwise.
 
@@ -376,6 +376,62 @@ Source: as for Table S17. Emissions per person exclude land use.
 | Kazakhstan, Low-carbon power, high demand | generation, TWh | 69.5 (2024) → 69.2 (2030) → 25.8 (2040) → 3.9 (2050) | −94% | model |
 
 Source: documents named in the table (PDF pages); `data/processed/leap_energy_scenario_energy_2024_2050_crt2026.csv`; authors' calculations. The Kazakhstan rows are exploratory scenarios, not official plans. The Polish values for scenarios are gross generation; those with existing measures add hard coal and lignite. Indicators, periods and plant coverage differ, so only the change within each row is comparable. The Russian scheme gives 165.0 billion kWh of coal generation in 2023, against 215.1 TWh in Ember. The later South African plan (Department of Electricity and Energy, 2025, p. 21) shows about 27 GW of Eskom coal capacity in 2035, read from a chart. Kyrgyzstan plans to replace the coal-fired CHP-1 in Bishkek without giving a date (Kyrgyz Republic, 2025, p. 90); Azerbaijan has no coal generation.
+
+## S12. Energy: conditions for the reference level and assumptions
+
+**Table S20. Conditions under which Energy falls to the reference level in 2050, by the amount taken by other sectors: full table.**
+
+| Indicator | Demand | 0 Mt | 20 Mt | 40 Mt | 60 Mt |
+|---|---|---:|---:|---:|---:|
+| Left for Energy, Mt CO2eq | both | 135.8 | 115.8 | 95.8 | 75.8 |
+| Excess in Combined, Mt CO2eq | low | 108.4 | 128.4 | 148.4 | 168.4 |
+| | high | 161.0 | 181.0 | 201.0 | 221.0 |
+| Average change from 2024, % per year | both | −2.9 | −3.5 | −4.2 | −5.0 |
+| Equal cut of all groups beyond Combined, % | low | 44.2–49.5 | 52.4–57.6 | 60.6–65.4 | 68.8–73.0 |
+| | high | 54.1–59.4 | 60.8–65.8 | 67.6–72.0 | 74.3–78.1 |
+| Cut of the remaining groups if industry and fugitive emissions are cut by at most 50%, % | low | 44.2–49.5 | 53.0–59.0 | 63.1–68.3 | 73.1–77.3 |
+| | high | 55.0–61.0 | 63.2–68.6 | 71.5–75.9 | 79.7–83.1 |
+| The same if industry and fugitive emissions are not cut beyond Combined, % | low | 54.5–59.1 | 64.5–68.7 | 74.6–77.9 | 84.6–86.9 |
+| | high | 66.1–70.2 | 74.3–77.7 | 82.5–85.0 | 90.7–92.1 |
+| Smallest number of the eight groups to be removed fully | low | 2–3 | 3 | 4 | 4 |
+| | high | 3 | 4 | 4 | 5 |
+| Demand index at which the measures of Combined are enough (2024 = 1) | — | 0.61 | 0.42 | 0.23 | none above 0.1 |
+
+Source: `data/processed/energy_gap_to_strategy_2040_2050_crt2026.csv`; authors' calculations. Explanations are in [Section 3.8](06_gap_en.md). The limits of 0% and 50% for industry and fugitive emissions are illustrative author assumptions.
+
+**Table S21. Tested assumptions of the Energy scenarios and their effect on 2050 emissions, Mt CO2eq.**
+
+| Assumption | Values: lowers emissions / reference / raises emissions | Official plans, low demand | Official plans, high demand | Combined, low demand | Combined, high demand | Basis of the range |
+|---|---|---:|---:|---:|---:|---|
+| Demand elasticity to GDP, multiple of the variant's value | ×0.6 / ×1 / ×1.4 | −46.2 / +56.4 | −87.7 / +119.2 | −31.3 / +38.2 | −59.5 / +80.8 | a |
+| GDP growth in 2025–2029 | pessimistic / baseline / optimistic | −11.4 / +6.6 | −22.6 / +13.3 | −7.7 / +4.5 | −15.3 / +9.0 | MNE (2024), forecast variants |
+| GDP growth after 2035, % per year | 2 / 3 / 4 | −19.1 / +20.4 | −37.4 / +41.8 | −13.0 / +13.9 | −25.4 / +28.3 | a |
+| Residential fuel and heat per person, % per year | −0.5 / 0 / 0.5 | −10.9 / +12.3 | −10.9 / +12.3 | −6.4 / +7.3 | −6.4 / +7.3 | a |
+| Own use of energy industries: share that grows with GDP; the rest with oil output | 0 / 1 / 1 | −13.4 / 0.0 | −28.3 / 0.0 | −10.1 / 0.0 | −21.3 / 0.0 | a |
+| Oil production index in 2050 | 0.95 / 1.2 / 1.45 | −6.2 / +6.5 | −6.2 / +6.5 | −3.0 / +3.1 | −3.0 / +3.1 | a |
+| Share of coal mining emissions that follows coal use | 0.5 / 0.73 / 1 | −0.3 / +0.4 | −0.8 / +1.0 | +0.6 / −0.7 | +0.4 / −0.5 | a |
+| Plant efficiency in 2050, % | 50 / 44.75 / 40 | −18.0 / +20.3 | −21.7 / +24.6 | −11.4 / +12.8 | −13.8 / +15.6 | a |
+| Efficiency of heat in the split of plant fuel, % | 75 / 44.75 / 44.75 | −18.6 / 0.0 | −17.6 / 0.0 | −11.9 / 0.0 | −11.5 / 0.0 | 75%: Electricity Concept 2023–2029, Section 2.5 |
+| Heat network losses in 2050, % | 5 / 7.97 / 17 | −3.5 / +12.1 | −4.0 / +14.0 | −2.2 / +7.7 | −2.6 / +8.9 | 17%: official statistics in IEA (2022, p. 81); 5%: a |
+| Electricity network losses in 2050, % | 5 / 8.56 / 12 | −2.3 / +2.4 | −3.0 / +3.1 | −1.4 / +1.5 | −1.9 / +1.9 | a |
+| Official plans: gas share of generation in 2050, % | 38 / 27 / 23.63 | −7.3 / +2.2 | −9.5 / +2.9 | — | — | 38%: IEA (2022, p. 74); the lower share is the 2024 level |
+| Official plans: wind and solar share in 2030, % | 20 / 15 / 10 | — | — | — | — | a; in 2030 −5.1 / +5.1 and −5.9 / +5.9 |
+| Official plans: alternative sources in 2050, % | 65 / 50 / 35 | −23.3 / +23.3 | −30.5 / +30.5 | — | — | a |
+| Official plans: gas share of heat in 2050, % | 61.71 / 27.76 / 27.76 | −19.5 / 0.0 | −22.6 / 0.0 | — | — | share of Coal to gas |
+| Nuclear share, multiple of the scenario value | ×1.2 / ×1 / ×0 | −4.0 / +20.0 | −4.3 / +21.6 | −6.8 / +49.0 | −8.9 / +64.1 | a; without nuclear output, coal |
+| Share of gas in the cover of nuclear output before 2035 | 1 / 0 / 0 | — | — | — | — | a; in 2030 −4.8 and −5.5 in Combined |
+| Combined: wind and solar share in 2050, % | 38.5 / 28.47 / 18.5 | — | — | −11.9 / +10.6 | −15.6 / +13.9 | a |
+| Combined: coal share of generation in 2050, % | 0 / 1.52 / 15 | — | — | −1.2 / +10.9 | −1.6 / +14.2 | a |
+| Combined: share of the hydrogen output that is realised | 1 / 1 / 0 | — | — | 0.0 / +4.7 | 0.0 / +6.1 | a; gas for the rest |
+| Combined: gas share of heat in 2050, % | 78.7 / 61.71 / 44.7 | — | — | −7.2 / +7.2 | −8.4 / +8.4 | a |
+| Combined: share of coal in buildings replaced by gas by 2040 | 1 / 1 / 0.5 | — | — | 0.0 / +2.9 | 0.0 / +3.0 | a |
+| Combined: building retrofits, % of stock per year | 3 / 2 / 1 | — | — | −13.0 / +13.0 | −14.0 / +14.0 | a |
+| Combined: efficiency gain of industry by 2060, % | 33 / 22 / 11 | — | — | −7.0 / +6.7 | −9.2 / +8.8 | a |
+| Combined: delay of road electrification behind the IEA pathway, years | 5 / 10 / 15 | — | — | −4.4 / +6.5 | −5.7 / +8.5 | a |
+| Combined: electricity per unit of motor fuel | 0.25 / 0.33 / 0.5 | — | — | −1.5 / +3.2 | −2.0 / +4.2 | IEA (2023, p. 117) |
+| Combined: depth of the methane cuts, multiple of the scenario value | ×1.2 / ×1 / ×0.5 | — | — | −4.0 / +10.0 | −4.1 / +10.2 | a |
+
+Source: `data/processed/energy_scenario_sensitivity_2030_2050_crt2026.csv`; authors' calculations. Each cell gives the change from the reference scenario at the first and the third value; "—" means no effect. "a" is an illustrative author assumption. Equal reference and end values mean a one-sided test. The words "lowers" and "raises" follow the general rule; for coal mining emissions the sign in Combined is the opposite.
 
 ## References for the supplement
 
