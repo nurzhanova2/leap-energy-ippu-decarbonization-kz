@@ -1,20 +1,39 @@
 # LEAP Energy-sector outputs
 
-Base-year (2024) outputs of the Energy sector built in LEAP 2026.5.0.1
-(area `Kazakhstan Energy`, GWP AR5). Built by `scripts/build_leap_energy_model.py`;
-reconciled by `scripts/reconcile_leap_energy_base_year.py`. See the 2026-11-27
-entry in `docs/data_acquisition_log_en.md` for method and limitations.
+Outputs of the Energy sector model in LEAP (area `Kazakhstan Energy`, GWP AR5).
+The demand tree was built in LEAP 2026.5.0.1 by `scripts/build_leap_energy_model.py`
+(2026-11-27 entry in `docs/data_acquisition_log_en.md`). On 25.12.2026, in
+LEAP 2027.1.0.2, the transformation modules (1.A.1.a), the 16 fugitive branches
+(1.B), the 15 IPPU branches with their three mitigation scenarios and the
+14 Energy scenarios were added through LEAP's MCP interface; the scenarios are
+entered by `scripts/build_leap_energy_scenarios.py` and reconciled by
+`scripts/reconcile_leap_energy_scenarios.py` (2026-12-25 log entry).
 
 Files:
 
 - `kazakhstan_energy_demand_results_2024.csv` / `.xlsx` — demand (IPCC 1.A excl.
-  1.A.1.a) per fuel branch computed in LEAP: final energy (TJ) and gas masses
-  (CO2, CH4, N2O, t). Totals: final energy 2,228,507.2 TJ, CO2 106,474.4 kt.
-- `base_year_results_2024.md` — per-sector summary table.
-- `backups/` — LEAP area `.leap` backups with SHA-256 (NOT tracked in git; they
-  are binary and contain license data). See the data-acquisition log for the
-  file names and checksums.
+  1.A.1.a) per fuel branch computed in LEAP 2026.5.0.1: final energy (TJ) and gas
+  masses (CO2, CH4, N2O, t). Totals: final energy 2,228,507.2 TJ, CO2 106,474.4 kt.
+- `base_year_results_2024.md` — base-year summary: what LEAP 2027 computes
+  against the branch plan (demand, plants, fugitive), with the differences.
+- `leap_energy_scenario_results_leap_2024_2050.csv` — gas masses by group
+  (demand / plants / fugitive) and CO2-eq (AR5) as LEAP calculated them for the
+  14 scenarios at 2024/2030/2040/2050, next to the Python reference and the
+  difference in percent (written by `scripts/export_leap_scenario_summary.py`).
+- `leap_scenario_reconciliation_2024_2050.csv` — the full Python / LEAP /
+  difference-% table: 2,968 comparisons (sector demand, process outputs, plant
+  fuel, network losses, gas masses).
+- `build_leap_energy_scenarios_changes.jsonl` — every expression the build
+  script entered into LEAP, per scenario.
+- `backups/` — LEAP area backups with SHA-256 (NOT tracked in git; they are
+  binary and contain license data). See the data-acquisition log for the file
+  names and checksums.
 
-Not computed in LEAP (engine limitations), reconciled deterministically:
-fugitive 1.B (39,244.5 kt) and generation 1.A.1.a (141,672.5 kt). Full base-year
-coverage 289,997.9 of cadastre 290,056.5 kt CO2-eq (99.98%).
+Computed in LEAP 2027.1.0.2 (25.12.2026): demand, both transformation modules
+and the fugitive branches — the whole plan coverage of 289,997.9 kt CO2-eq
+(the plan covers 99.98% of the cadastre total 290,056.5 kt; the remaining
+0.02% is outside the model, not a LEAP limitation). LEAP's base-year total is
+289,981.2 kt (−0.006% from the plan: the unallocated own-use line of 94.972 TJ
+of electricity has no branch in the area). The two coal-mining fugitive series
+depend on the model's own coal use and are entered as ready-made series from
+the Python calculation; everything else LEAP computes itself.

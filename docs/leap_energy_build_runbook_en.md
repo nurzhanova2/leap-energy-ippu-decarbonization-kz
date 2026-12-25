@@ -4,8 +4,10 @@ Russian version: [leap_energy_build_runbook.md](leap_energy_build_runbook.md).
 
 Instructions and context for future sessions: how the Energy sector is built in
 LEAP by the script, which LEAP quirks had to be handled, and which scenarios are
-in the model. Applies to the area **`Kazakhstan Energy`** (LEAP 2026.5.0.1,
-Windows). Established 2026-11-27.
+in the model. Applies to the area **`Kazakhstan Energy`**. Sections 1–6 cover
+the demand tree built in LEAP 2026.5.0.1 over COM (2026-11-27); section 7 covers
+the plants, fugitive branches, IPPU and scenarios added in LEAP 2027.1.0.2
+through the MCP interface (2026-12-25).
 
 ## 1. What and why
 
@@ -110,14 +112,97 @@ LEAP).
 `scripts/reconcile_leap_energy_base_year.py` reproduces the base year from the
 plan and reconciles it with the CRT 2026 cadastre: fuel combustion 1.A = demand
 109,080.9 + generation 141,672.5 = 250,753.4 kt (cadastre 250,804.9); fugitive
-1.B = 39,244.5 (39,251.6); energy total 289,997.9 (290,056.5), 99.98% coverage.
+1.B = 39,244.5 (39,251.6); energy total 289,997.9 (290,056.5). The plan covers
+99.98% of the cadastre; that is the plan's coverage, not LEAP's.
 
-- **Fugitive 1.B** was built structurally (7 sources, 16 `Non Energy` branches)
-  but LEAP does not compute it (the Non-Energy mechanism limitation, as with
-  IPPU). Kept as a separate backup; the value is reconciled deterministically.
-- **Generation 1.A.1.a** was not completed in LEAP: the COM method `AddModule`
-  does not create transformation modules. The generation feedstock matches
-  (1,698,640 TJ) but the plan has no exact generation emission factors.
+The two 2026-11-27 conclusions about "engine limitations" proved wrong and were
+resolved in LEAP 2027 (section 7): the Non Energy zeros were caused by comma
+list separators in expressions under a Russian locale, and modules are created
+by `AddBranch(..., "Module", ...)`.
 
-Details and backup checksums are in the 2026-11-27 entry of
+- **Fugitive 1.B** was rebuilt in LEAP 2027 and is computed by the program:
+  39,244.5 kt CO2-eq (AR5), an exact match.
+- **Generation 1.A.1.a** was built in LEAP 2027: 141,655.9 kt CO2-eq against
+  141,672.5 in the plan (−0.012%; the unallocated own-use line of 94.972 TJ has
+  no branch in the area). The plant emission factors are in the plan (the
+  `Historical Production` rows, columns `co2_t_per_tj`, `ch4_kg_per_tj`,
+  `n2o_kg_per_tj`) — the 2026-11-27 note that they were missing was a mistake.
+
+Details and backup checksums are in the 2026-11-27 and 2026-12-25 entries of
 `docs/data_acquisition_log_en.md`.
+
+## 7. LEAP 2027: plants, fugitive, IPPU and the 14 scenarios (2026-12-25)
+
+The work went through the MCP interface of LEAP 2027.1.0.2 (Settings → Scripts
+& AI, level "Add and edit anything"). The rules without which nothing works:
+
+1. **The list separator is ";".** The computer uses a Russian locale (decimal
+   comma), so LEAP rejects `Interp(2024, 100, 2030, 200)`; the correct form is
+   `Interp(2024; 100; 2030; 200)`. This was the cause of the "Non Energy zeros"
+   in 2026.5 (expressions with commas silently evaluated to zero there).
+2. **Forbidden characters and words in names.** Parentheses, commas and hyphens
+   are not allowed in names; function and variable names (`Power`,
+   `Efficiency`) are reserved. The area's scenarios are therefore called
+   `Baseline {high demand}` and so on, `Low-carbon power` → `Low carbon
+   generation`, `Efficiency` → `Efficient use`; the mapping lives in
+   `scripts/build_leap_energy_scenarios.py` and
+   `scripts/reconcile_leap_energy_scenarios.py` (`RESERVED_RENAMES`,
+   `NAME_IN_AREA`).
+3. **Compute CO2-eq outside LEAP** from gas masses (`Pollutant Loadings`,
+   filter `Effect=...`; methane is `Methane (Combustion and Biogenic)`):
+   LEAP's GWP table uses 273 for N2O instead of 265 (AR5).
+
+The structure (created with the MCP tools; every call is recorded in LEAP's
+"AI changes.log", numbers from
+`data/processed/leap_energy_branch_plan_2024_crt2026.csv`):
+
+1. `Transformation`: `AddBranch(..., "Module")` → the module
+   `Transmission and distribution` (properties `SimpleModule=true`,
+   `EfficiencyMethod=1`; processes Electricity and Heat with `Losses` 8.563 and
+   7.9693 — percent of the supply fed into the grid, as in the plan: LEAP takes
+   losses from the module input). Then `Electricity generation` and
+   `Heat production` (detailed modules, output fuels Electricity and Heat;
+   `AddBranch(..., "Process", "Fuel=...")`). The Current Accounts process
+   shares are exact, from the plan's `Historical Production` (the plan's
+   `Process Share` column is rounded); thermal efficiency 44.7478, renewables
+   100. Effects are `AddBranch(..., "Effect", "Effect=...")` on the process's
+   feedstock-fuel branch; the CH4 and N2O units switched to kg/TJ
+   (`EffectNumUnitID=1`). Electricity imports are the generation module's
+   output-fuel `Import Target`, 8,593.801 TJ in every year (the module's import
+   unit switched to TJ, `ImportsUnitID=18`); dispatch is `PercentShare` (the
+   default).
+2. `Non Energy\Fugitive`: 7 source categories, under each a `Non Energy` branch
+   per gas (`Effect=...`); the 2024 loadings are constants from the plan (CO2
+   in t, CH4/N2O in kg).
+3. `Non Energy\IPPU`: the 15 branches in three industries, as in the import
+   workbook `outputs/leap_ippu_import/Kazakhstan_IPPU_LEAP_import_crt2026.xlsx`;
+   the four scenarios' expressions entered with ";". The scenarios
+   `Moderate mitigation` and `Ambitious mitigation` are based on Baseline;
+   energy in them stays at the 2024 constants by inheritance.
+4. The `Nuclear` and `Hydrogen` processes in the generation module have 100%
+   efficiency and no effects (as in the Python model; a simplification for
+   hydrogen).
+
+The Energy scenarios are entered and checked by a pair of scripts (LEAP must be
+running with the area open):
+
+```bash
+python scripts/build_leap_energy_scenarios.py --all      # 14 scenarios, 1,068 expressions
+# calculate in LEAP (Results view) or with the calculate tool
+python scripts/reconcile_leap_energy_scenarios.py        # 2,968 comparisons, 0.1% tolerance
+python scripts/export_leap_scenario_summary.py           # summary into outputs/leap_energy/
+```
+
+Expressions are `Interp` over every year 2024–2050 with ";"; activity and
+intensity indices are computed from the parameter file with the Python model's
+rules, the process shares by year come from the Python energy file, and the two
+coal-mining fugitive series (0.7252 link to the model's own coal use) are
+entered as ready-made series from the results file: LEAP data cannot reference
+LEAP's own results. The LEAP and Python totals differ by at most 0.023%;
+16 process-level rows (Low-carbon power and Combined, 2030) reach 0.101%
+because the source share table sums to 100.08% (Python produces more than
+demand, LEAP exactly the demand).
+
+The Freedonia template scenarios (`Mitigation`, `Efficient Lighting` and the
+rest) do not belong to the model; they were not deleted because deleting
+scenarios crashed LEAP 2026.5, and they are not used in the results.
