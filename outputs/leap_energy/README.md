@@ -23,6 +23,13 @@ Files:
 - `leap_scenario_reconciliation_2024_2050.csv` — the full Python / LEAP /
   difference-% table: 2,968 comparisons (sector demand, process outputs, plant
   fuel, network losses, gas masses).
+- `leap_ippu_scenario_reconciliation_2024_2050.csv` — the IPPU check: the gas
+  mass of each of the 15 IPPU branches as LEAP calculated it (Pollutant
+  Loadings), converted to CO2-eq (AR5) and compared with
+  `data/processed/leap_ippu_scenario_results_2024_2050_crt2026.csv` for
+  Baseline / Moderate / Ambitious at 2024, 2030 and 2050: 144 comparisons
+  including the 9 totals, all within the 0.1% tolerance (written by
+  `scripts/reconcile_leap_ippu_scenarios.py`).
 - `build_leap_energy_scenarios_changes.jsonl` — every expression the build
   script entered into LEAP, per scenario.
 - `backups/` — LEAP area backups with SHA-256 (NOT tracked in git; they are

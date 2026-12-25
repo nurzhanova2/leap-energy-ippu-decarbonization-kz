@@ -11,7 +11,7 @@ the same bridge the AI assistant uses). It does not invent numbers:
   * process shares by year and the two coal-linked fugitive series, which
     depend on the model's own coal use, are taken ready-made from the Python
     reference calculation (data/processed/leap_energy_scenario_energy_*.csv
-    and ..._results_*.csv), as the работа plan prescribes.
+    and ..._results_*.csv), as the work plan prescribes.
 
 For every scenario the script computes the yearly series with the same rules
 as scripts/analyze_leap_energy_scenarios.py (linear interpolation between
@@ -29,6 +29,7 @@ Usage (LEAP must be running with the area open and AI assistants allowed):
 import argparse
 import csv
 import json
+import os
 import queue
 import subprocess
 import sys
@@ -40,7 +41,8 @@ PLAN = Path("data/processed/leap_energy_branch_plan_2024_crt2026.csv")
 PARAMETERS = Path("data/metadata/leap_energy_scenario_parameters.csv")
 RESULTS = Path("data/processed/leap_energy_scenario_results_2024_2050_crt2026.csv")
 ENERGY = Path("data/processed/leap_energy_scenario_energy_2024_2050_crt2026.csv")
-BRIDGE = r"C:\Users\Asus\AppData\Local\Programs\LEAP\LEAPMCPBridge.exe"
+BRIDGE = os.path.join(os.environ.get("LOCALAPPDATA", ""),
+                      "Programs", "LEAP", "LEAPMCPBridge.exe")
 OUT_DIR = Path("outputs/leap_energy")
 
 BASE_YEAR, LAST_YEAR = 2024, 2050
@@ -342,6 +344,8 @@ def main():
                         help="write the JSONL of changes and stop; LEAP is not touched")
     parser.add_argument("--batch-size", type=int, default=100,
                         help="changes per set_expressions call (default 100)")
+    parser.add_argument("--bridge", default=BRIDGE,
+                        help="path to LEAPMCPBridge.exe (default: under LOCALAPPDATA)")
     options = parser.parse_args()
 
     wanted = SCENARIOS if options.all else options.scenario
@@ -353,7 +357,7 @@ def main():
 
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     log_path = OUT_DIR / "build_leap_energy_scenarios_changes.jsonl"
-    bridge = None if options.dry_run else Bridge()
+    bridge = None if options.dry_run else Bridge(options.bridge)
 
     with log_path.open("w", encoding="utf-8") as log:
         for name in wanted:

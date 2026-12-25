@@ -23,6 +23,13 @@
 - `leap_scenario_reconciliation_2024_2050.csv` — полная таблица «Python / LEAP /
   разница, %»: 2 968 сравнений (спрос по подсекторам, выработка процессов,
   топливо станций, сетевые потери, массы газов).
+- `leap_ippu_scenario_reconciliation_2024_2050.csv` — сверка IPPU: масса газа
+  каждой из 15 ветвей IPPU, посчитанная LEAP (Pollutant Loadings), переведена в
+  CO2-экв (AR5) и сопоставлена с
+  `data/processed/leap_ippu_scenario_results_2024_2050_crt2026.csv` для
+  Baseline / Moderate / Ambitious в 2024, 2030 и 2050 гг.: 144 сравнения,
+  включая 9 итогов, все в допуске 0.1% (пишет
+  `scripts/reconcile_leap_ippu_scenarios.py`).
 - `build_leap_energy_scenarios_changes.jsonl` — все выражения, введённые
   скриптом в LEAP, по сценариям.
 - `backups/` — резервные копии области LEAP с SHA-256 (в git **не** входят:

@@ -1,0 +1,145 @@
+scenario,year,branch,gas,python,leap,diff_pct,ok
+Baseline,2024,Cement clinker,CO2,4459.855,4459.855,0.0,yes
+Baseline,2030,Cement clinker,CO2,4459.855,4459.855,0.0,yes
+Baseline,2050,Cement clinker,CO2,4459.855,4459.855,0.0,yes
+Moderate mitigation,2024,Cement clinker,CO2,4459.855,4459.855,0.0,yes
+Moderate mitigation,2030,Cement clinker,CO2,3790.8767,3790.8767,0.0,yes
+Moderate mitigation,2050,Cement clinker,CO2,2675.913,2675.913,0.0,yes
+Ambitious mitigation,2024,Cement clinker,CO2,4459.855,4459.855,0.0,yes
+Ambitious mitigation,2030,Cement clinker,CO2,3121.8985,3121.8985,0.0,yes
+Ambitious mitigation,2050,Cement clinker,CO2,1337.9565,1337.9565,0.0,yes
+Baseline,2024,Lime,CO2,744.159,744.159,0.0,yes
+Baseline,2030,Lime,CO2,744.159,744.159,0.0,yes
+Baseline,2050,Lime,CO2,744.159,744.159,0.0,yes
+Moderate mitigation,2024,Lime,CO2,744.159,744.159,0.0,yes
+Moderate mitigation,2030,Lime,CO2,632.5352,632.5352,0.0,yes
+Moderate mitigation,2050,Lime,CO2,446.4954,446.4954,0.0,yes
+Ambitious mitigation,2024,Lime,CO2,744.159,744.159,0.0,yes
+Ambitious mitigation,2030,Lime,CO2,520.9113,520.9113,0.0,yes
+Ambitious mitigation,2050,Lime,CO2,223.2477,223.2477,0.0,yes
+Baseline,2024,Glass,CO2,103.517,103.517,0.0,yes
+Baseline,2030,Glass,CO2,103.517,103.517,0.0,yes
+Baseline,2050,Glass,CO2,103.517,103.517,0.0,yes
+Moderate mitigation,2024,Glass,CO2,103.517,103.517,0.0,yes
+Moderate mitigation,2030,Glass,CO2,87.9895,87.9895,0.0,yes
+Moderate mitigation,2050,Glass,CO2,62.1102,62.1102,0.0,yes
+Ambitious mitigation,2024,Glass,CO2,103.517,103.517,0.0,yes
+Ambitious mitigation,2030,Glass,CO2,72.4619,72.4619,0.0,yes
+Ambitious mitigation,2050,Glass,CO2,31.0551,31.0551,0.0,yes
+Baseline,2024,Other carbonate uses,CO2,3917.509,3917.509,0.0,yes
+Baseline,2030,Other carbonate uses,CO2,3917.509,3917.509,0.0,yes
+Baseline,2050,Other carbonate uses,CO2,3917.509,3917.509,0.0,yes
+Moderate mitigation,2024,Other carbonate uses,CO2,3917.509,3917.509,0.0,yes
+Moderate mitigation,2030,Other carbonate uses,CO2,3917.509,3917.509,0.0,yes
+Moderate mitigation,2050,Other carbonate uses,CO2,3917.509,3917.509,0.0,yes
+Ambitious mitigation,2024,Other carbonate uses,CO2,3917.509,3917.509,0.0,yes
+Ambitious mitigation,2030,Other carbonate uses,CO2,3917.509,3917.509,0.0,yes
+Ambitious mitigation,2050,Other carbonate uses,CO2,3917.509,3917.509,0.0,yes
+Baseline,2024,Pig iron,CO2,5614.5552,5614.5552,0.0,yes
+Baseline,2030,Pig iron,CO2,5614.5552,5614.5552,0.0,yes
+Baseline,2050,Pig iron,CO2,5614.5552,5614.5552,0.0,yes
+Moderate mitigation,2024,Pig iron,CO2,5614.5552,5614.5552,0.0,yes
+Moderate mitigation,2030,Pig iron,CO2,5053.0997,5053.0997,-0.0,yes
+Moderate mitigation,2050,Pig iron,CO2,3649.4609,3649.4609,0.0,yes
+Ambitious mitigation,2024,Pig iron,CO2,5614.5552,5614.5552,0.0,yes
+Ambitious mitigation,2030,Pig iron,CO2,4210.9164,4210.9164,-0.0,yes
+Ambitious mitigation,2050,Pig iron,CO2,1965.0943,1965.0943,-0.0,yes
+Baseline,2024,Steel,CO2,531.4097,531.4097,0.0,yes
+Baseline,2030,Steel,CO2,531.4097,531.4097,0.0,yes
+Baseline,2050,Steel,CO2,531.4097,531.4097,0.0,yes
+Moderate mitigation,2024,Steel,CO2,531.4097,531.4097,0.0,yes
+Moderate mitigation,2030,Steel,CO2,478.2688,478.2688,0.0,yes
+Moderate mitigation,2050,Steel,CO2,345.4163,345.4163,-0.0,yes
+Ambitious mitigation,2024,Steel,CO2,531.4097,531.4097,0.0,yes
+Ambitious mitigation,2030,Steel,CO2,398.5573,398.5573,0.0,yes
+Ambitious mitigation,2050,Steel,CO2,185.9934,185.9934,0.0,yes
+Baseline,2024,Ferroalloys (CO2),CO2,3760.857,3760.857,0.0,yes
+Baseline,2030,Ferroalloys (CO2),CO2,3760.857,3760.857,0.0,yes
+Baseline,2050,Ferroalloys (CO2),CO2,3760.857,3760.857,0.0,yes
+Moderate mitigation,2024,Ferroalloys (CO2),CO2,3760.857,3760.857,0.0,yes
+Moderate mitigation,2030,Ferroalloys (CO2),CO2,3384.7713,3384.7713,0.0,yes
+Moderate mitigation,2050,Ferroalloys (CO2),CO2,2444.557,2444.557,0.0,yes
+Ambitious mitigation,2024,Ferroalloys (CO2),CO2,3760.857,3760.857,0.0,yes
+Ambitious mitigation,2030,Ferroalloys (CO2),CO2,2820.6427,2820.6427,0.0,yes
+Ambitious mitigation,2050,Ferroalloys (CO2),CO2,1316.3,1316.3,0.0,yes
+Baseline,2024,Ferroalloys (CH4),CH4,0.9746,0.9746,-0.0,yes
+Baseline,2030,Ferroalloys (CH4),CH4,0.9746,0.9746,-0.0,yes
+Baseline,2050,Ferroalloys (CH4),CH4,0.9746,0.9746,-0.0,yes
+Moderate mitigation,2024,Ferroalloys (CH4),CH4,0.9746,0.9746,-0.0,yes
+Moderate mitigation,2030,Ferroalloys (CH4),CH4,0.8771,0.8771,0.0,yes
+Moderate mitigation,2050,Ferroalloys (CH4),CH4,0.6335,0.6335,0.0001,yes
+Ambitious mitigation,2024,Ferroalloys (CH4),CH4,0.9746,0.9746,-0.0,yes
+Ambitious mitigation,2030,Ferroalloys (CH4),CH4,0.7309,0.7309,0.0,yes
+Ambitious mitigation,2050,Ferroalloys (CH4),CH4,0.3411,0.3411,-0.0001,yes
+Baseline,2024,Aluminium,CO2,426.483,426.483,0.0,yes
+Baseline,2030,Aluminium,CO2,426.483,426.483,0.0,yes
+Baseline,2050,Aluminium,CO2,426.483,426.483,0.0,yes
+Moderate mitigation,2024,Aluminium,CO2,426.483,426.483,0.0,yes
+Moderate mitigation,2030,Aluminium,CO2,383.8347,383.8347,0.0,yes
+Moderate mitigation,2050,Aluminium,CO2,277.214,277.214,0.0,yes
+Ambitious mitigation,2024,Aluminium,CO2,426.483,426.483,0.0,yes
+Ambitious mitigation,2030,Aluminium,CO2,319.8623,319.8623,0.0,yes
+Ambitious mitigation,2050,Aluminium,CO2,149.2691,149.2691,0.0,yes
+Baseline,2024,Zinc,CO2,275.9115,275.9115,0.0,yes
+Baseline,2030,Zinc,CO2,275.9115,275.9115,0.0,yes
+Baseline,2050,Zinc,CO2,275.9115,275.9115,0.0,yes
+Moderate mitigation,2024,Zinc,CO2,275.9115,275.9115,0.0,yes
+Moderate mitigation,2030,Zinc,CO2,248.3203,248.3203,-0.0,yes
+Moderate mitigation,2050,Zinc,CO2,179.3425,179.3424,-0.0,yes
+Ambitious mitigation,2024,Zinc,CO2,275.9115,275.9115,0.0,yes
+Ambitious mitigation,2030,Zinc,CO2,206.9336,206.9336,-0.0,yes
+Ambitious mitigation,2050,Zinc,CO2,96.569,96.569,0.0,yes
+Baseline,2024,Sinter,CO2,1223.6778,1223.6778,0.0,yes
+Baseline,2030,Sinter,CO2,1223.6778,1223.6778,0.0,yes
+Baseline,2050,Sinter,CO2,1223.6778,1223.6778,0.0,yes
+Moderate mitigation,2024,Sinter,CO2,1223.6778,1223.6778,0.0,yes
+Moderate mitigation,2030,Sinter,CO2,1101.31,1101.31,-0.0,yes
+Moderate mitigation,2050,Sinter,CO2,795.3906,795.3906,0.0,yes
+Ambitious mitigation,2024,Sinter,CO2,1223.6778,1223.6778,0.0,yes
+Ambitious mitigation,2030,Sinter,CO2,917.7584,917.7584,0.0,yes
+Ambitious mitigation,2050,Sinter,CO2,428.2872,428.2872,-0.0,yes
+Baseline,2024,Pellets,CO2,363.7706,363.7706,0.0,yes
+Baseline,2030,Pellets,CO2,363.7706,363.7706,0.0,yes
+Baseline,2050,Pellets,CO2,363.7706,363.7706,0.0,yes
+Moderate mitigation,2024,Pellets,CO2,363.7706,363.7706,0.0,yes
+Moderate mitigation,2030,Pellets,CO2,327.3935,327.3935,-0.0,yes
+Moderate mitigation,2050,Pellets,CO2,236.4509,236.4509,0.0,yes
+Ambitious mitigation,2024,Pellets,CO2,363.7706,363.7706,0.0,yes
+Ambitious mitigation,2030,Pellets,CO2,272.8279,272.8279,-0.0,yes
+Ambitious mitigation,2050,Pellets,CO2,127.3197,127.3197,-0.0,yes
+Baseline,2024,Ammonia,CO2,485.518,485.518,0.0,yes
+Baseline,2030,Ammonia,CO2,485.518,485.518,0.0,yes
+Baseline,2050,Ammonia,CO2,485.518,485.518,0.0,yes
+Moderate mitigation,2024,Ammonia,CO2,485.518,485.518,0.0,yes
+Moderate mitigation,2030,Ammonia,CO2,436.9662,436.9662,0.0,yes
+Moderate mitigation,2050,Ammonia,CO2,315.5867,315.5867,0.0,yes
+Ambitious mitigation,2024,Ammonia,CO2,485.518,485.518,0.0,yes
+Ambitious mitigation,2030,Ammonia,CO2,339.8626,339.8626,0.0,yes
+Ambitious mitigation,2050,Ammonia,CO2,145.6554,145.6554,0.0,yes
+Baseline,2024,Nitric acid,N2O,160.272,160.272,0.0,yes
+Baseline,2030,Nitric acid,N2O,160.272,160.272,0.0,yes
+Baseline,2050,Nitric acid,N2O,160.272,160.272,0.0,yes
+Moderate mitigation,2024,Nitric acid,N2O,160.272,160.272,0.0,yes
+Moderate mitigation,2030,Nitric acid,N2O,144.2448,144.2448,0.0,yes
+Moderate mitigation,2050,Nitric acid,N2O,104.1768,104.1768,0.0,yes
+Ambitious mitigation,2024,Nitric acid,N2O,160.272,160.272,0.0,yes
+Ambitious mitigation,2030,Nitric acid,N2O,112.1904,112.1904,0.0,yes
+Ambitious mitigation,2050,Nitric acid,N2O,48.0816,48.0816,-0.0,yes
+Baseline,2024,Calcium carbide,CO2,19.866,19.866,0.0,yes
+Baseline,2030,Calcium carbide,CO2,19.866,19.866,0.0,yes
+Baseline,2050,Calcium carbide,CO2,19.866,19.866,0.0,yes
+Moderate mitigation,2024,Calcium carbide,CO2,19.866,19.866,0.0,yes
+Moderate mitigation,2030,Calcium carbide,CO2,17.8794,17.8794,0.0,yes
+Moderate mitigation,2050,Calcium carbide,CO2,12.9129,12.9129,0.0,yes
+Ambitious mitigation,2024,Calcium carbide,CO2,19.866,19.866,0.0,yes
+Ambitious mitigation,2030,Calcium carbide,CO2,13.9062,13.9062,0.0,yes
+Ambitious mitigation,2050,Calcium carbide,CO2,5.9598,5.9598,0.0,yes
+Ambitious mitigation,2024,TOTAL,co2eq,22088.3354,22088.3354,0.0,yes
+Ambitious mitigation,2030,TOTAL,co2eq,17246.9695,17246.9695,-0.0,yes
+Ambitious mitigation,2050,TOTAL,co2eq,9978.6389,9978.6389,-0.0,yes
+Baseline,2024,TOTAL,co2eq,22088.3354,22088.3354,0.0,yes
+Baseline,2030,TOTAL,co2eq,22088.3354,22088.3354,0.0,yes
+Baseline,2050,TOTAL,co2eq,22088.3354,22088.3354,0.0,yes
+Moderate mitigation,2024,TOTAL,co2eq,22088.3354,22088.3354,0.0,yes
+Moderate mitigation,2030,TOTAL,co2eq,20005.8762,20005.8762,-0.0,yes
+Moderate mitigation,2050,TOTAL,co2eq,15463.1696,15463.1696,0.0,yes

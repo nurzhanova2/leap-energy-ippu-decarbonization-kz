@@ -33,6 +33,7 @@ Usage: python scripts/reconcile_leap_energy_scenarios.py [--scenario NAME ...]
 import argparse
 import csv
 import json
+import os
 import queue
 import subprocess
 import sys
@@ -43,7 +44,8 @@ from pathlib import Path
 RESULTS = Path("data/processed/leap_energy_scenario_results_2024_2050_crt2026.csv")
 ENERGY = Path("data/processed/leap_energy_scenario_energy_2024_2050_crt2026.csv")
 OUT = Path("outputs/leap_energy/leap_scenario_reconciliation_2024_2050.csv")
-BRIDGE = r"C:\Users\Asus\AppData\Local\Programs\LEAP\LEAPMCPBridge.exe"
+BRIDGE = os.path.join(os.environ.get("LOCALAPPDATA", ""),
+                      "Programs", "LEAP", "LEAPMCPBridge.exe")
 
 YEARS = (2024, 2030, 2040, 2050)
 GWP = {"co2": 1.0, "ch4": 28.0, "n2o": 265.0}
@@ -190,6 +192,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     parser.add_argument("--scenario", action="append", default=[],
                         help="scenario to check; default: all 14")
+    parser.add_argument("--bridge", default=BRIDGE,
+                        help="path to LEAPMCPBridge.exe (default: under LOCALAPPDATA)")
     options = parser.parse_args()
     wanted = options.scenario or SCENARIOS
     unknown = [name for name in wanted if name not in SCENARIOS]
@@ -234,7 +238,7 @@ def main():
     processes = sorted({(key[2], key[3]) for key in output})
 
     # ---- LEAP -----------------------------------------------------------------
-    bridge = Bridge()
+    bridge = Bridge(options.bridge)
     rows = []
 
     def compare(scenario, year, group, metric, python, leap):
