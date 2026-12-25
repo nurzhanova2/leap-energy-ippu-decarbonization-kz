@@ -73,7 +73,8 @@ In 2025 coal supplied 58.2% of Kazakhstan's electricity (Poland 50.6%, South Afr
 | review the Energy sector scenarios | [energy scenario protocol](docs/leap_energy_scenarios_2024_2050_en.md) |
 | see how the Energy model is structured | [model structure](docs/leap_energy_model_structure_en.md) and [build runbook](docs/leap_energy_build_runbook_en.md) |
 | compare Kazakhstan with other countries | [country comparison](docs/country_comparison_en.md) |
-| read the IPPU manuscript draft | [manuscript](docs/manuscript_full_en.md) |
+| read the article | [manuscript](docs/article_full_en.md) and [supplement](docs/article_full_supplement_en.md) |
+| read the earlier IPPU manuscript draft | [manuscript](docs/manuscript_full_en.md) |
 | review the IPPU scenarios and sensitivity | [IPPU scenario protocol](docs/leap_scenarios_2023_2050_en.md) and [scenario rationale](docs/scenario_rationale_en.md) |
 | check data provenance and hashes | [acquisition log](docs/data_acquisition_log_en.md) and [source registry](data/metadata/source_registry.csv) |
 | check the references | [BibTeX library](docs/references.bib) and [check log](data/metadata/references_check.csv) |
@@ -123,6 +124,7 @@ python scripts/analyze_leap_energy_scenarios.py
 python scripts/analyze_leap_energy_scenario_summary.py
 python scripts/analyze_energy_gap_to_strategy.py
 python scripts/analyze_energy_scenario_sensitivity.py
+python scripts/analyze_energy_supporting_checks.py
 
 # IPPU under the same industrial growth as Energy
 python scripts/analyze_leap_ippu_common_growth.py
@@ -137,6 +139,12 @@ python scripts/plot_article_figures.py
 
 # Numbers of the IPPU manuscript against the CSV files
 python scripts/check_manuscript_numbers.py
+
+# Assemble the article from docs/article (--docx also writes Word drafts; needs pandoc and python-docx)
+python scripts/build_article_full.py --docx
+
+# Numbers, numbering and references of the article
+python scripts/check_article_numbers.py
 ```
 
 This sequence was run on 23 December 2026 and reproduced every file in `data/processed/`, `data/metadata/`, `figures/` and `outputs/` without changes. `build_leap_energy_model.py`, `reconcile_leap_energy_base_year.py`, `build_leap_energy_scenarios.py` and `reconcile_leap_energy_scenarios.py` need Windows with LEAP installed and are not part of the sequence. The script `analyze_energy_scenario_sensitivity.py` was added and checked by a repeated run on 24 December 2026.
@@ -171,7 +179,7 @@ IPPU files with the suffix `_crt2026` use the CRT 2026 inventory and are the mai
 ## Open items
 
 1. Agree with the co-authors: the scenario set, the low-demand variant, whether costs are needed, and how the IPPU and Energy scenarios are combined.
-2. Write the Energy and country-comparison parts of the manuscript and merge them with the IPPU draft.
+2. Complete the statements marked "to be completed by the authors" in the [manuscript](docs/article_full_en.md) and choose a journal.
 3. Check the methane target against the text of Kazakhstan's NDC; obtain the NDCs of Uzbekistan (3.0) and Azerbaijan (2023).
 
 ## Use

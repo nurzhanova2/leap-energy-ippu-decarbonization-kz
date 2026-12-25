@@ -2,17 +2,17 @@
 
 Русская версия: [06_gap.md](06_gap.md).
 
-> **Status (23 December 2026).** Draft of Section 3.8 of the joint article under the [plan](../article_structure_en.md), with Table 8 and Figure 8. This is a back-calculation from the Strategy level, not one more scenario: the set of seven Energy and three IPPU scenarios and their results are unchanged.
+> Source text for [article_full_en.md](../article_full_en.md); the full text is assembled by `scripts/build_article_full.py`. Edit here, not in the assembled file.
 
 ## 3.8. What is missing to reach the 2050 reference level
 
-For Energy to fall to 135.8 Mt CO2eq in 2050, the measures of Combined would need a further cut of 108.4 Mt under low demand and 161.0 Mt under high demand (here and below, the first value is for low demand and the second for high demand). This is 44.4% and 54.2% of the emissions that remain in Combined. No single group of sources provides a cut of this size.
+For Energy to fall to 135.8 Mt CO2eq in 2050, the measures of Combined would need a further cut of 108.4 and 161.0 Mt. This is 44.4% and 54.2% of the emissions that remain in Combined. No single group of sources provides a cut of this size.
 
-**Method.** The level of 135.8 Mt covers all sectors without land use (President of the Republic of Kazakhstan, 2023, Table 2, p. 17 of the English text). The weakest condition gives this whole level to Energy. We then left 20, 40 and 60 Mt to the other sectors as a parameter; for scale, they emitted 70.4 Mt in 2020 (ibid., Table 1, p. 8). These are illustrative values, not a forecast and not a result of our IPPU model.
+**Method.** The reference level covers all sectors. The weakest condition gives this whole level to Energy. We then left 20, 40 and 60 Mt to the other sectors (illustrative values).
 
-The extra cuts are placed on top of Combined and recalculated with the same model, so the links are included: less coal means lower mining emissions, except for the exported part, and more electrification means more generation. Two extreme methods are used. In the first, an energy carrier without emissions, supplied from outside the model boundary, replaces the emitting source. In the second, electricity generated with the Combined mix replaces fuels and heat. The ranges in Table 8 show the difference between the two methods.
+The extra cuts are placed on top of Combined and recalculated with the same model. Two extreme methods are used. In the first, an energy carrier without emissions, supplied from outside the model boundary, replaces the emitting source. In the second, electricity generated with the Combined mix replaces fuels and heat. The ranges in Table 9 are the difference between them; the assumptions are in Section S12 of the supplement.
 
-**Table 8. Conditions under which Energy falls to the reference level in 2050, by the amount taken by other sectors.**
+**Table 9. Conditions under which Energy falls to the reference level in 2050, by the amount taken by other sectors.**
 
 | Indicator | Demand | 0 Mt | 20 Mt | 40 Mt | 60 Mt |
 |---|---|---:|---:|---:|---:|
@@ -26,35 +26,16 @@ The extra cuts are placed on top of Combined and recalculated with the same mode
 | | high | 3 | 4 | 4 | 5 |
 | Demand index at which the measures of Combined are enough (2024 = 1) | — | 0.61 | 0.42 | 0.23 | none above 0.1 |
 
-Source: `data/processed/energy_gap_to_strategy_2040_2050_crt2026.csv`; authors' calculations. Groups: electricity, heat, energy industries' own use, industry, transport, buildings and other sectors, fugitive emissions from coal, fugitive emissions from oil and gas. The percentage cut is the share of emitting energy that is replaced and, for fugitive emissions, the share of the emissions themselves. The full table, including the cases with limited cuts of industry and fugitive emissions, is Table S20 of the [supplement](supplement_en.md).
+Source: authors' calculations. Groups: electricity, heat, energy industries' own use, industry, transport, buildings and other sectors, fugitive emissions from coal, fugitive emissions from oil and gas. The percentage cut is the share of emitting energy that is replaced and, for fugitive emissions, the share of the emissions themselves. The full table is Table S20.
 
-**Which groups matter most.** Heat gives the most: replacing it fully lowers the emissions of Combined by 70.4 and 82.2 Mt, or by 63.8 and 74.5 Mt if electricity with the Combined mix replaces it. If both electricity and heat are free of emissions, the result depends on demand (Figure 8). Under low demand, 136.0 Mt remains, which is about at the level: the difference is smaller than the accuracy of the model. Under high demand this is not enough: 165.3 Mt remains, and a third group is needed; transport, buildings, industry or own use would do, but fugitive emissions would not. As soon as other sectors take part of the level, electricity and heat are not enough under low demand either. If they need 60 Mt, four groups have to be removed fully under low demand and five under high demand.
+**Which groups matter most.** Heat gives the most: replacing it fully lowers the emissions of Combined by 70.4 and 82.2 Mt, or by 63.8 and 74.5 Mt if electricity with the Combined mix replaces it. If both electricity and heat are free of emissions, the result depends on demand (Figure 9). Under low demand, 136.0 Mt remains, which is about at the reference level: the difference is negligible. Under high demand, 165.3 Mt remains, and a third group is needed; transport, buildings, industry or own use would do, but fugitive emissions would not. If other sectors need 60 Mt, four groups have to be removed fully under low demand and five under high demand.
 
-![Figure 8](../../figures/figure_14_energy_gap_to_strategy_2050_crt2026.png)
+![Figure 9](../../figures/figure_14_energy_gap_to_strategy_2050_crt2026.png)
 
-*Figure 8. Energy emissions in 2050 when groups of sources are removed fully and one after another beyond Combined. The order of the groups is illustrative. Fugitive emissions remain in the last step. The Strategy level is without land use. Source: authors' calculations.*
+*Figure 9. Energy emissions in 2050 when groups of sources are removed fully and one after another beyond Combined. The order of the groups is illustrative. Fugitive emissions remain in the last step. The Strategy level is without land use. Source: authors' calculations.*
 
-**Electrification without clean generation gives less.** Moving industrial fuels to electricity with the Combined mix lowers emissions by 12.6 and 16.4 Mt instead of 25.9 and 33.9 Mt with a carrier without emissions. The load on the power system rises at the same time. Generation in Combined in 2050 is 236.3 and 309.0 TWh against 118.7 TWh in 2024; with heat, transport and buildings moved fully to electricity it would be 380.0 and 479.9 TWh.
+**Electrification without clean generation gives less.** Moving industrial fuels to electricity with the Combined mix lowers emissions by 12.6 and 16.4 Mt instead of 25.9 and 33.9 Mt with a carrier without emissions. The load on the power system rises at the same time: generation in Combined in 2050 is 236.3 and 309.0 TWh, and with heat, transport and buildings moved fully to electricity it would be 380.0 and 479.9 TWh.
 
-**The role of demand.** Low and high demand differ by 52.7 Mt. But the absence of demand growth alone does not close the gap: with demand at its 2024 level, the measures of Combined leave 176.2 Mt. They would reach the level if the demand index fell to 0.61, that is, 39% below 2024. If demand does not grow, the extra equal cut of all groups is 22.8–26.7% instead of 44.2–49.5% under low demand and 54.1–59.4% under high demand.
+**The role of demand.** The absence of demand growth alone does not close the gap: with demand at its 2024 level, the measures of Combined leave 176.2 Mt. They would reach the reference level if demand were 39% below 2024.
 
-**Pace.** Even if the whole level is given to Energy, its emissions have to fall by 2.9% per year on average from 2024 to 2050; in Combined they change by −0.7% and +0.1% per year. The gap in 2040 is smaller: 32.1 and 71.2 Mt against 238.3 Mt. Closing it needs a fall of 1.2% per year, while emissions in Combined change by −0.4% and +0.4% per year.
-
-**Limitations.** The model has no costs, capacities, construction times or power system reliability. The calculation therefore does not choose the best set of measures and does not show whether the level can be reached; it states the conditions under which the sum adds up. Removing a group fully is an arithmetic limit, not a proposal. The main author assumptions are:
-
-- one unit of replaced energy needs 0.33 units of electricity for heat, transport and buildings and 1.0 for industry and own use; one value is used for all transport, including aviation;
-- plant fuel is split between electricity and heat in proportion to output; this determines how much of the emissions falls to each of the two groups, but not their sum in the base year;
-- the new carriers cause no emissions within the country, and emissions from producing them are not counted;
-- CO2 capture is not treated separately; in this calculation it is equivalent to a cut of the group concerned;
-- when the demand index changes, residential fuels and heat still follow population, while coal exports and fugitive emissions from oil and gas stay as in Combined;
-- the Strategy levels for 2040 and 2050 are indicative and rest on an earlier inventory.
-
-## Draft for the discussion: what this means for policy
-
-> **Note.** A paragraph for Section 4 (Discussion); move it there when the article is assembled and delete it here.
-
-The back-calculation shifts attention from electricity alone to heat and final energy use. Within this model, fully carbon-free electricity and heat together bring Energy to about the 2050 level only under low demand and only if the whole level is given to it. Under high demand, or with emissions from other sectors, they are not enough. Plans that describe only the electricity mix in detail therefore leave most of the remainder open. Three findings do not depend on the order of measures used here. First, with the split of plant fuel used here, heat production is the largest single remainder and needs a trajectory of its own. Second, electrification and clean generation are needed together: each gives less alone. Third, demand growth sets the size of the task, but restraining it does not replace the other measures. How the 2050 level is divided between sectors also matters: every 20 Mt left to other sectors raises the required cut of all Energy groups by about 6–8 percentage points. The calculation does not show which of these conditions are feasible or what they cost.
-
-## References for this section
-
-President of the Republic of Kazakhstan. (2023). The full entry is in [05_strategy_countries_en.md](05_strategy_countries_en.md#references-for-this-section).
+The calculation does not choose the best set of measures and does not show whether the reference level can be reached; it states the conditions under which the sum adds up.

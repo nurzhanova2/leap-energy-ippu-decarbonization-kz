@@ -108,48 +108,54 @@ def main():
     write_csv(PROCESSED / COMPARISON["output"], comparisons)
 
     plt.style.use("seaborn-v0_8-whitegrid")
-    fig, ax = plt.subplots(figsize=(10, 5.6), layout="constrained")
-    ax.plot(years, totals, color="#00695C", linewidth=2.5, marker="o", markersize=3)
+    plt.rcParams.update({"font.size": 8.5, "axes.titlesize": 10, "axes.labelsize": 8.5, "xtick.labelsize": 8.5, "ytick.labelsize": 8.5})
+    fig, ax = plt.subplots(figsize=(7.2, 4.0), layout="constrained")
+    ax.plot(years, totals, color="#257de0", linewidth=2, marker="o", markersize=3)
     minimum_year = years[totals.index(min(totals))]
     for year in (1990, minimum_year, LAST):
         value = totals[years.index(year)]
-        ax.scatter(year, value, color="#E65100", zorder=3)
-        ax.annotate(f"{year}: {value:,.0f}", (year, value), xytext=(0, 10),
-                    textcoords="offset points", ha="center", fontsize=9)
+        ax.scatter(year, value, color="#f47230", zorder=3)
+        ax.annotate(f"{year}: {value:,.0f}", (year, value), xytext=(0, -16 if year == minimum_year else 9),
+                    textcoords="offset points", ha={1990: "left", LAST: "right"}.get(year, "center"), fontsize=8.5)
     ax.set_title(f"Kazakhstan IPPU emissions, 1990–{LAST}{TITLE_TAG}")
     ax.set_ylabel("kt CO$_2$eq (AR5)")
     ax.set_xlabel("Inventory year")
     ax.set_xlim(1989.3, LAST + 0.7)
+    ax.set_ylim(0, 30000)
+    ax.yaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:,.0f}"))
     fig.savefig(FIGURES / f"figure_1_ippu_total_emissions_1990_{LAST}{SUFFIX}.png", dpi=300)
     plt.close(fig)
 
-    fig, ax = plt.subplots(figsize=(10, 5.8), layout="constrained")
+    fig, ax = plt.subplots(figsize=(7.2, 4.6), layout="constrained")
+    shown = [code for code in CATEGORY_CODES if any(values_by_category[code])]
     colors = ["#4E79A7", "#F28E2B", "#59A14F", "#E15759", "#B07AA1", "#76B7B2", "#EDC948", "#9C755F"]
-    ax.stackplot(years, *(values_by_category[code] for code in CATEGORY_CODES),
-                 labels=[CATEGORY_LABELS[code] for code in CATEGORY_CODES], colors=colors, alpha=0.9)
+    ax.stackplot(years, *(values_by_category[code] for code in shown),
+                 labels=[CATEGORY_LABELS[code] for code in shown],
+                 colors=[colors[CATEGORY_CODES.index(code)] for code in shown], alpha=0.9)
     ax.set_title(f"Composition of Kazakhstan IPPU emissions by IPCC category{TITLE_TAG}")
     ax.set_ylabel("kt CO$_2$eq (AR5)")
     ax.set_xlabel("Inventory year")
     ax.set_xlim(1990, LAST)
-    ax.legend(loc="upper left", bbox_to_anchor=(1.01, 1), fontsize=8, frameon=False)
-    fig.savefig(FIGURES / f"figure_2_ippu_category_composition_1990_{LAST}{SUFFIX}.png", dpi=300, bbox_inches="tight")
+    ax.yaxis.set_major_formatter(plt.FuncFormatter(lambda v, _: f"{v:,.0f}"))
+    fig.legend(loc="outside lower center", ncol=3, fontsize=8.5, frameon=False)
+    fig.savefig(FIGURES / f"figure_2_ippu_category_composition_1990_{LAST}{SUFFIX}.png", dpi=300)
     plt.close(fig)
 
     comparison_years = [int(row["inventory_year"]) for row in comparisons]
     total_diff = [float(row[f"total_difference_percent_of_{COMPARISON['old']}"]) for row in comparisons]
     co2_diff = [float(row[f"co2_difference_percent_of_{COMPARISON['old']}"]) for row in comparisons]
-    fig, axes = plt.subplots(2, 1, figsize=(10, 7), sharex=True, layout="constrained")
+    fig, axes = plt.subplots(2, 1, figsize=(7.2, 5.2), sharex=True, layout="constrained")
     for ax, series, title, color in (
-        (axes[0], total_diff, COMPARISON["titles"][0], "#8E24AA"),
-        (axes[1], co2_diff, COMPARISON["titles"][1], "#1565C0"),
+        (axes[0], total_diff, COMPARISON["titles"][0], "#257de0"),
+        (axes[1], co2_diff, COMPARISON["titles"][1], "#f47230"),
     ):
         ax.axhline(0, color="#424242", linewidth=0.8)
-        ax.plot(comparison_years, series, color=color, linewidth=1.7)
+        ax.plot(comparison_years, series, color=color, linewidth=2)
         ax.set_ylabel(COMPARISON["ylabel"])
-        ax.set_title(title, fontsize=10)
+        ax.set_title(title, fontsize=9)
     axes[1].set_xlabel("Inventory year")
     axes[1].set_xlim(1990, COMPARISON["end"])
-    fig.suptitle(COMPARISON["suptitle"], fontsize=13)
+    fig.suptitle(COMPARISON["suptitle"], fontsize=10)
     fig.savefig(FIGURES / COMPARISON["figure"], dpi=300)
     plt.close(fig)
 

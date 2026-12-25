@@ -105,14 +105,17 @@ def style_axes(ax, grid_axis="y"):
 
 
 # ---- figure 8: emissions in 2030 and 2050 by scenario -------------------------------
+DEMAND_ORDER = ("low demand", "high demand")   # as in the tables of the article
 VARIANT_COLORS = {"high demand": "#257de0", "low demand": "#f47230"}
+# Strategy for carbon neutrality (2023), Table 2: all sectors together, excluding land use, Mt CO2eq
+STRATEGY = {2030: 344.7, 2050: 135.8}
 base_level = total(f"Baseline ({VARIANTS[0]})", BASE_YEAR) / 1000
-fig, axes = plt.subplots(1, 2, figsize=(12.6, 5.6), sharey=True)
+fig, axes = plt.subplots(1, 2, figsize=(7.2, 4.8), sharey=True)
 fig.patch.set_facecolor(SURFACE)
 height = 0.36
 for ax, year in zip(axes, (2030, LAST_YEAR)):
     style_axes(ax, grid_axis="x")
-    for offset, variant in zip((-height / 2 - 0.02, height / 2 + 0.02), VARIANTS):
+    for offset, variant in zip((-height / 2 - 0.02, height / 2 + 0.02), DEMAND_ORDER):
         values = [total(f"{scenario} ({variant})", year) / 1000 for scenario in SCENARIOS]
         positions = [i + offset for i in range(len(SCENARIOS))]
         ax.barh(positions, values, height=height, color=VARIANT_COLORS[variant], label=variant.capitalize())
@@ -120,20 +123,26 @@ for ax, year in zip(axes, (2030, LAST_YEAR)):
             ax.text(value + 6, position, f"{value:,.0f}", ha="left", va="center", fontsize=8, color=INK2, zorder=5,
                     bbox={"facecolor": SURFACE, "edgecolor": "none", "pad": 1.2})
     ax.axvline(base_level, color=INK, linewidth=1, linestyle="--", zorder=3)
-    ax.text(base_level + 6, -0.72, f"2024: {base_level:,.0f}", ha="left", va="center", fontsize=8, color=INK)
+    ax.axvline(STRATEGY[year], color=INK, linewidth=1.2, linestyle=":", zorder=3)
+    for level, text in ((base_level, f"2024:\n{base_level:,.0f}"), (STRATEGY[year], f"Strategy:\n{STRATEGY[year]:,.0f}")):
+        right = level == max(base_level, STRATEGY[year])     # labels on the outer sides of the two lines
+        ax.text(level + (6 if right else -6), -0.86, text, ha="left" if right else "right", va="center", fontsize=8,
+                color=INK, linespacing=1.05)
     ax.set_title(str(year), loc="left", fontsize=10, color=INK)
-    ax.set_xlim(0, 600)
+    ax.set_xlim(0, 640)
     ax.set_xlabel("Mt CO$_2$eq (AR5)", color=INK2, fontsize=9)
 axes[0].set_yticks(range(len(SCENARIOS)))
 axes[0].set_yticklabels(SCENARIOS, color=INK, fontsize=9)
-axes[0].set_ylim(len(SCENARIOS) - 0.4, -1.0)
-axes[1].legend(frameon=False, fontsize=8.5, loc="lower right", labelcolor=INK2)
-fig.suptitle("Energy-sector emissions in seven exploratory scenarios under two demand variants, Kazakhstan",
-             x=0.03, ha="left", fontsize=11.5, color=INK)
-fig.text(0.03, 0.012, "IPCC sector 1 (fuel combustion and fugitive emissions), base year 2024 from CRT 2026. "
-                      "Exploratory scenarios, not forecasts. The dashed line is the 2024 level.",
-         fontsize=7.3, color=INK2, ha="left")
-fig.tight_layout(rect=(0, 0.03, 1, 0.95))
+axes[0].set_ylim(len(SCENARIOS) - 0.4, -1.3)
+handles, labels = axes[1].get_legend_handles_labels()
+fig.legend(handles, labels, frameon=False, fontsize=8.5, loc="upper right", ncol=2, labelcolor=INK2, bbox_to_anchor=(0.99, 0.945))
+fig.suptitle("Energy emissions in seven scenarios under two demand variants, Kazakhstan",
+             x=0.02, ha="left", fontsize=10, color=INK)
+fig.text(0.02, 0.015, "IPCC sector 1 (fuel combustion and fugitive emissions), base year 2024 from CRT 2026.\n"
+                      "Exploratory scenarios, not forecasts. Dashed line: 2024 level of Energy. Dotted line: level of the "
+                      "Strategy\nfor all sectors together, excluding land use (2030: 345; 2050: 136).",
+         fontsize=7.5, color=INK2, ha="left")
+fig.tight_layout(rect=(0, 0.105, 1, 0.98))
 figure_8 = FIGURES / "figure_8_energy_scenario_pathways_2024_2050_crt2026.png"
 fig.savefig(figure_8, dpi=300, facecolor=SURFACE)
 plt.close(fig)
@@ -142,9 +151,9 @@ plt.close(fig)
 SHORT = {"Electricity generation": "Electricity", "Heat production": "Heat", "Energy industries own use": "Energy\nindustries",
          "Industry": "Industry", "Transport": "Transport", "Buildings and other sectors": "Buildings\nand other",
          "Fugitive: coal": "Fugitive:\ncoal", "Fugitive: oil and gas": "Fugitive:\noil and gas"}
-fig, axes = plt.subplots(1, 2, figsize=(13.4, 5.6), sharey=True)
+fig, axes = plt.subplots(2, 1, figsize=(7.2, 6.6), sharey=True)
 fig.patch.set_facecolor(SURFACE)
-for ax, variant in zip(axes, VARIANTS):
+for ax, variant in zip(axes, DEMAND_ORDER):
     style_axes(ax)
     start = total(f"Baseline ({variant})", LAST_YEAR) / 1000
     end = total(f"Combined ({variant})", LAST_YEAR) / 1000
@@ -157,23 +166,25 @@ for ax, variant in zip(axes, VARIANTS):
         ax.bar(i, change, bottom=level, width=0.7, color="#257de0")
         ax.plot([i - 1.35, i + 0.35], [level, level], color=AXIS, linewidth=0.7)
         level += change
-        ax.text(i, level - 8, f"{change:,.0f}", ha="center", va="top", fontsize=8.5, color=INK)
+        ax.text(i, level - 8, f"{change:,.0f}".replace("-", "−"), ha="center", va="top", fontsize=8.5, color=INK, zorder=5,
+                bbox={"facecolor": SURFACE, "edgecolor": "none", "pad": 0.8})
     last = len(GROUPS) + 1
     ax.plot([last - 1.35, last + 0.35], [level, level], color=AXIS, linewidth=0.7)
     ax.bar(last, end, width=0.7, color=INK2)
     ax.text(last, end + 8, f"{end:,.0f}", ha="center", fontsize=8.5, color=INK)
     ax.axhline(base_level, color=INK, linewidth=1, linestyle="--")
-    ax.text(2.5, base_level - 8, f"2024: {base_level:,.0f}", ha="center", va="top", fontsize=8, color=INK)
+    ax.text(1, base_level - 8, f"2024: {base_level:,.0f}", ha="center", va="top", fontsize=8, color=INK)
     ax.set_xticks(range(last + 1))
     ax.set_xticklabels(["Baseline\n2050"] + [SHORT[group] for group in GROUPS] + ["Combined\n2050"], fontsize=7.8, color=INK)
     ax.set_title(variant.capitalize(), loc="left", fontsize=10, color=INK)
     ax.set_ylim(0, 580)
-axes[0].set_ylabel("Mt CO$_2$eq (AR5)", color=INK2, fontsize=9)
-fig.suptitle("From the Baseline to the Combined scenario in 2050: where emissions are reduced", x=0.03, ha="left",
-             fontsize=11.5, color=INK)
-fig.text(0.03, 0.012, "Blue bars: difference between the Combined scenario and the Baseline in each sector group. "
-                      "Exploratory scenarios, not forecasts.", fontsize=7.3, color=INK2, ha="left")
-fig.tight_layout(rect=(0, 0.03, 1, 0.95))
+for ax in axes:
+    ax.set_ylabel("Mt CO$_2$eq (AR5)", color=INK2, fontsize=8.5)
+fig.suptitle("From the Baseline to the Combined scenario in 2050: where emissions are reduced", x=0.02, ha="left",
+             fontsize=10, color=INK)
+fig.text(0.02, 0.012, "Blue bars: difference between the Combined scenario and the Baseline in each sector group. "
+                      "Exploratory scenarios, not forecasts.", fontsize=7.5, color=INK2, ha="left")
+fig.tight_layout(rect=(0, 0.035, 1, 0.985))
 figure_9 = FIGURES / "figure_9_energy_combined_by_sector_2050_crt2026.png"
 fig.savefig(figure_9, dpi=300, facecolor=SURFACE)
 plt.close(fig)

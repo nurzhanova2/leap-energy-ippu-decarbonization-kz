@@ -462,7 +462,7 @@ def figure_6(results: dict, main: dict) -> None:
 
 def figure_7(tornado: list[dict], reference: float) -> None:
     bars = sorted(tornado, key=lambda r: r["swing"])
-    fig, ax = plt.subplots(figsize=(10.4, 0.48 * len(bars) + 1.8))
+    fig, ax = plt.subplots(figsize=(7.2, 0.36 * len(bars) + 1.5))
     fig.patch.set_facecolor(SURFACE)
     style_axes(ax)
     ax.grid(axis="y", visible=False)
@@ -473,24 +473,25 @@ def figure_7(tornado: list[dict], reference: float) -> None:
             ax.barh(i, reference - low, left=low, height=0.5, color=LOWER)
         if high > reference:
             ax.barh(i, high - reference, left=reference, height=0.5, color=HIGHER)
-        ax.annotate(f"{low:,.0f}  {row['low_setting']}", (low, i), xytext=(-5, 0), textcoords="offset points",
+        ax.annotate(f"{low:,.0f}  {row['low_setting'].replace('Ambitious mineral factors', 'Ambitious')}", (low, i), xytext=(-5, 0), textcoords="offset points",
                     ha="right", va="center", fontsize=7.5, color=INK2)
         ax.annotate(f"{row['high_setting']}  {high:,.0f}", (high, i), xytext=(5, 0), textcoords="offset points",
                     ha="left", va="center", fontsize=7.5, color=INK2)
     ax.axvline(reference, color=INK2, linewidth=1)
-    ax.set_yticks(range(len(bars)), [row["parameter"] for row in bars], fontsize=8.5, color=INK)
+    ax.set_yticks(range(len(bars)), [row["parameter"].replace(" (author assumption)", "\n(author assumption)").replace(" (literature", "\n(literature").replace(" after 2024 (", " after 2024\n(") for row in bars], fontsize=8, color=INK)
     lo = min(r["total_low"] for r in bars)
     hi = max(r["total_high"] for r in bars)
-    ax.set_xlim(lo - (hi - lo) * 0.5, hi + (hi - lo) * 0.5)
+    ax.set_xlim(lo - (hi - lo) * 0.45, hi + (hi - lo) * 0.42)
     ax.xaxis.set_major_formatter(KT)
-    ax.set_xlabel("Included IPPU process emissions in 2050, kt CO$_2$eq (AR5)", color=INK2, fontsize=9)
-    ax.set_title(f"What moves the 2050 result: one assumption at a time around the reference ({reference:,.0f} kt)",
-                 loc="left", fontsize=11, color=INK)
+    ax.set_xlabel("Included IPPU process emissions in 2050, kt CO$_2$eq (AR5)", color=INK2, fontsize=8.5)
+    fig.suptitle(f"Effect of one assumption at a time on IPPU emissions in 2050 (reference {reference:,.0f} kt)",
+                 x=0.02, ha="left", fontsize=10, color=INK)
     ax.legend(handles=[Patch(color=LOWER, label="lowers 2050 emissions"), Patch(color=HIGHER, label="raises 2050 emissions")],
               frameon=False, fontsize=8, loc="lower right", labelcolor=INK2)
-    fig.text(0.01, 0.01, "Reference: CRT 2026 inventory 2024 base, literature central factors, BNS trend to 2030, 2.A.4 with f = 1.00, 2.A.4.d with s = 1.00.",
+    fig.text(0.02, 0.01, "Reference: base year 2024 from CRT 2026, central literature factors, 2012–2023 activity trend to 2030,\n"
+             "2.A.4 with f = 1.00, 2.A.4.d with s = 1.00.",
              fontsize=7.5, color=INK2)
-    fig.tight_layout(rect=(0, 0.03, 1, 1))
+    fig.tight_layout(rect=(0, 0.055, 1, 0.985))
     fig.savefig(FIGURES / f"figure_7_leap_ippu_tornado_2050{SUFFIX}.png", dpi=300, facecolor=SURFACE)
     plt.close(fig)
 

@@ -73,7 +73,8 @@ Astana IT University, Астана, Казахстан
 | посмотреть сценарии энергетики | [протокол сценариев энергетики](docs/leap_energy_scenarios_2024_2050.md) |
 | понять устройство модели энергетики | [структура модели](docs/leap_energy_model_structure.md) и [порядок сборки](docs/leap_energy_build_runbook.md) |
 | сравнить Казахстан с другими странами | [сравнение стран](docs/country_comparison.md) |
-| прочитать черновик рукописи по IPPU | [рукопись](docs/manuscript_full_ru.md) |
+| прочитать статью | [рукопись](docs/article_full_ru.md) и [приложение](docs/article_full_supplement_ru.md) |
+| прочитать прежний черновик по IPPU | [рукопись](docs/manuscript_full_ru.md) |
 | посмотреть сценарии и чувствительность IPPU | [протокол сценариев IPPU](docs/leap_scenarios_2023_2050.md) и [обоснование сценариев](docs/scenario_rationale.md) |
 | проверить происхождение данных и хэши | [журнал получения данных](docs/data_acquisition_log.md) и [реестр источников](data/metadata/source_registry.csv) |
 | проверить литературу | [библиотека BibTeX](docs/references.bib) и [журнал проверки](data/metadata/references_check.csv) |
@@ -123,6 +124,7 @@ python scripts/analyze_leap_energy_scenarios.py
 python scripts/analyze_leap_energy_scenario_summary.py
 python scripts/analyze_energy_gap_to_strategy.py
 python scripts/analyze_energy_scenario_sensitivity.py
+python scripts/analyze_energy_supporting_checks.py
 
 # IPPU при том же росте промышленности, что в энергетике
 python scripts/analyze_leap_ippu_common_growth.py
@@ -137,6 +139,12 @@ python scripts/plot_article_figures.py
 
 # Числа рукописи по IPPU против CSV
 python scripts/check_manuscript_numbers.py
+
+# Собрать статью из docs/article (--docx также создаёт черновики Word; нужны pandoc и python-docx)
+python scripts/build_article_full.py --docx
+
+# Числа, нумерация и ссылки статьи
+python scripts/check_article_numbers.py
 ```
 
 Эта последовательность выполнена 23 декабря 2026 г. и воспроизвела все файлы в `data/processed/`, `data/metadata/`, `figures/` и `outputs/` без изменений. Скрипты `build_leap_energy_model.py`, `reconcile_leap_energy_base_year.py`, `build_leap_energy_scenarios.py` и `reconcile_leap_energy_scenarios.py` требуют Windows с установленной LEAP и в последовательность не входят. Скрипт `analyze_energy_scenario_sensitivity.py` добавлен и проверен повторным запуском 24 декабря 2026 г.
@@ -171,7 +179,7 @@ python scripts/check_manuscript_numbers.py
 ## Открытые задачи
 
 1. Согласовать с соавторами: набор сценариев, вариант низкого спроса, нужны ли затраты, как сочетаются сценарии IPPU и энергетики.
-2. Написать части рукописи по энергетике и сравнению стран и объединить их с черновиком по IPPU.
+2. Заполнить в [рукописи](docs/article_full_ru.md) заявления с пометкой «заполняют авторы» и выбрать журнал.
 3. Сверить цель по метану с текстом ОНУВ Казахстана; получить ОНУВ Узбекистана (3.0) и Азербайджана (2023 г.).
 
 ## Использование

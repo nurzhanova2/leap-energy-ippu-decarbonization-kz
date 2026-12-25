@@ -7,3 +7,7 @@ This directory holds files exchanged with the desktop LEAP model. The workbook i
 `Kazakhstan_IPPU_LEAP_import_crt2026.xlsx` is the main workbook: the same branches and identifiers with Current Accounts from CRT 2026 for 2024 (22,088.3 kt CO2eq). It is written with `--parameters data/metadata/leap_scenario_parameters_crt2026.csv`; the workbook on the CRT 2025 base, `Kazakhstan_IPPU_LEAP_final_import.xlsx`, is kept for the comparison of the two bases.
 
 Do not edit identifiers, sheet names, paths, variable names, or units manually. If scenario assumptions change, edit `data/metadata/leap_scenario_parameters.csv`, regenerate the workbook from a fresh LEAP export using `scripts/fill_leap_import_template.py`, then repeat the checks listed under [Verification](../docs/leap_scenarios_2023_2050_en.md#verification) in the protocol.
+
+## Word drafts of the article
+
+`article/` holds `article_draft_en.docx`, `article_draft_ru.docx` and the supplement in both languages. They are produced by `python scripts/build_article_full.py --docx` from `docs/article/`; edits made in Word are lost at the next run.

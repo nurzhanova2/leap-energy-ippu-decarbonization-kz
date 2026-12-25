@@ -592,7 +592,7 @@ SHORT = {
 
 PERCENT = ("efficiency", "heat_losses", "power_losses", "official_gas", "official_res_2030", "official_alternative", "official_heat",
            "renewables", "coal_left", "heat_gas", "industry", "retrofit", "gdp_after_2035", "residential")
-WORDS = {"gdp_2029": ("pessimistic", "baseline", "optimistic"), "own_use": ("oil output", "GDP"), "nuclear": ("×1.2", "×1", "none"),
+WORDS = {"gdp_2029": ("low", "base", "high forecast"), "own_use": ("oil output", "GDP"), "nuclear": ("×1.2", "×1", "none"),
          "official_heat": ("62%", "28%"), "heat_split": ("75%", "44.7%")}
 
 
@@ -605,7 +605,7 @@ def tag(key, values):
 
 
 COUNT = 9
-fig, axes = plt.subplots(1, 2, figsize=(10.4, 5.0), sharex=True)
+fig, axes = plt.subplots(1, 2, figsize=(7.2, 5.4), sharex=True)
 fig.patch.set_facecolor(summary.SURFACE)
 for ax, scenario in zip(axes, ("Official plans", "Combined")):
     summary.style_axes(ax, "x")
@@ -625,20 +625,20 @@ for ax, scenario in zip(axes, ("Official plans", "Combined")):
     names = []
     for _, key, low, high, lower, upper in bars[:COUNT]:
         names.append(f"{SHORT[key]}\n{tag(key, (lower, A[key][2], upper))}")
-    ax.set_yticks(range(COUNT), names, fontsize=7.8)
+    ax.set_yticks(range(COUNT), names, fontsize=7.3)
     ax.invert_yaxis()
     ax.axvline(0, color=summary.INK, linewidth=0.9, zorder=5)
-    ax.set_title(f"{scenario}: {base:.1f} Mt in 2050", fontsize=9.5, color=summary.INK, loc="left")
+    ax.set_title(f"{scenario}: {base:.1f} Mt", fontsize=9, color=summary.INK, loc="left")
     ax.set_xlabel("Change, Mt CO$_2$eq (AR5)", color=summary.INK2, fontsize=8.5)
-    ax.set_xlim(-125, 155)
+    ax.set_xlim(-135, 175)
 handles = [plt.Rectangle((0, 0), 1, 1, color=color) for color in ("#f47230", "#257de0")]
-fig.legend(handles, ["Value that lowers emissions", "Value that raises emissions"], loc="upper right", ncol=2, fontsize=8,
-           frameon=False, labelcolor=summary.INK2, bbox_to_anchor=(0.985, 0.995))
+fig.legend(handles, ["Value that lowers emissions", "Value that raises emissions"], loc="upper left", ncol=2, fontsize=8,
+           frameon=False, labelcolor=summary.INK2, bbox_to_anchor=(0.005, 0.965))
 fig.suptitle("Effect of one assumption at a time on Energy emissions in 2050, high demand", x=0.015, ha="left", fontsize=10, color=summary.INK)
 fig.text(0.015, 0.015, "Under each name: value that lowers emissions / reference / value that raises emissions (two values: one-sided test).\n"
                        "The nine largest effects are shown. Ranges are mostly illustrative author assumptions, not likelihoods.",
          fontsize=7.5, color=summary.INK2, ha="left", va="bottom", linespacing=1.4)
-fig.tight_layout(rect=(0, 0.075, 1, 0.965))
+fig.tight_layout(rect=(0, 0.085, 1, 0.945))
 fig.savefig(FIGURE, dpi=300, facecolor=summary.SURFACE)
 plt.close(fig)
 print(f"Wrote {FIGURE}")

@@ -4,14 +4,10 @@
 
 | Document | Purpose |
 |---|---|
-| [Structure of the joint article](article_structure_en.md) | proposal: sections, combining the IPPU and Energy scenarios, order of figures and tables, questions for the co-authors, order of writing |
-| [Common data and methods: article section](article/02_methods_common_en.md) | draft of Sections 2.1, 2.2 and 2.5–2.8: inventory, sector boundary, IPPU model, growth, comparison rules, how the calculations were performed |
-| [Energy: article section](article/03_energy_en.md) | draft of Sections 2.3, 2.4 and 3.2–3.4: model, seven scenarios, results |
-| [IPPU: article section](article/04_ippu_en.md) | draft of Sections 3.1 (Energy and IPPU) and 3.5: emissions in 1990–2024, three scenarios with constant production and with common growth |
-| [Strategy and countries: article section](article/05_strategy_countries_en.md) | draft of Sections 3.6 and 3.7: scenarios against the reference levels of the Strategy, targets and coal plans of seven countries |
-| [What is missing to reach the reference level: article section](article/06_gap_en.md) | draft of Section 3.8: back-calculation from the 2050 Strategy level to the Combined scenario; a draft paragraph for the discussion |
-| [How far the conclusions depend on the assumptions: article section](article/07_sensitivity_en.md) | draft of Section 3.9: sensitivity of the Energy scenarios to 27 assumptions and a check of the conclusions |
-| [Supplement to the article](article/supplement_en.md) | draft supplement: IPPU boundary and data, recalculations, comparison with BNS, literature-based factors, sensitivity (Tables S1–S13, Figures S1–S6); country comparison (Tables S17–S19, S22–S25) |
+| [Structure of the joint article](article_structure_en.md) | plan of the article and questions for the co-authors; the beginning describes how the article was finally assembled |
+| **[Article manuscript](article_full_en.md)** | full text: abstract, Sections 1–5, Tables 1–10, Figures 1–10, references; assembled by a script, do not edit by hand |
+| **[Supplement to the article](article_full_supplement_en.md)** | Sections S1–S15, Tables S1–S29, Figures S1–S6; assembled by a script |
+| [Source files of the article](article/) | source of the text: `00_front_matter` (title, abstract, declarations), `01`–`08` (sections), `supplement`; edit here, then run `scripts/build_article_full.py` |
 | [Data acquisition log](data_acquisition_log_en.md) | acquired files, hashes, extraction and quality control |
 | [NID/NIR methodology review](process_methodology_review_en.md) | process boundaries, activity data and BNS–UNFCCC comparability status |
 | [Structure of the energy part of the LEAP model](leap_energy_model_structure_en.md) | which branches to create in LEAP, base-year 2024 values, order of work |

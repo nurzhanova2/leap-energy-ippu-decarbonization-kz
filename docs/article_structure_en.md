@@ -2,7 +2,14 @@
 
 Русская версия: [article_structure.md](article_structure.md).
 
-> **Status (23 December 2026).** A proposal for discussion with the co-authors. The manuscript and figures have not yet been changed to follow it. The IPPU calculation under common growth (branch B) is done. All numbers come from files in the repository.
+> **Status (26 December 2026).** The article has been assembled: [manuscript](article_full_en.md), [supplement](article_full_supplement_en.md). Below is the original plan of 23 December; its table and figure numbers and branch letters are the initial ones.
+
+**How the manuscript differs from the plan**
+
+- Sections 3.8 (what is missing to reach the reference level) and 3.9 (robustness of the conclusions) were added; Section 3.7 now includes industrial processes in seven countries.
+- The main text has 10 tables: 1 boundary, 2 scenarios, 3 growth, 4 Energy, 5 IPPU, 6 Strategy reference levels, 7 country targets, 8 IPPU of the countries, 9 gap, 10 robustness.
+- The main text has 10 figures: 1 past emissions, 2 Energy scenarios, 3 from the Baseline to Combined, 4 avoided IPPU emissions, 5 IPPU with growth, 6 coal by country, 7 coal plans, 8 IPPU of the countries, 9 removal of groups, 10 sensitivity.
+- Supplement: Sections S1–S15, Tables S1–S29, Figures S1–S6.
 
 ## In brief
 
@@ -29,7 +36,7 @@ Sub-questions:
 2. How do Energy sector emissions change to 2050 without new measures and if the official plans are carried out?
 3. What reduction does each group of measures give on its own and all together?
 4. How do IPPU process emissions change under different depths of reduction and different production growth?
-5. How do Kazakhstan's coal plans differ from those of six countries?
+5. How does Kazakhstan differ from six countries in its coal plans and in industrial processes?
 
 ### How a calculation to 2050 relates to the 2060 goal
 
@@ -271,8 +278,8 @@ So that sessions do not edit the same file, each section is written in separate 
 | branch G | Figures: new 1 and 5, fixes to old 5, 4 and 6 | figure scripts; new files in `figures/` | branch B; the user's agreement on chart types | notes are not cut off, the palette is common; the CRT 2025 figures are byte-identical |
 | branch J — **done** (H in the plan) | Sensitivity of Energy to author assumptions | `scripts/analyze_energy_scenario_sensitivity.py`; `docs/article/07_sensitivity*.md` | branch D | the change in 2050 is shown for the main assumptions; the totals of the 14 scenarios are unchanged |
 | branch K — **done** | IPPU comparison with six countries | `scripts/analyze_country_ippu_comparison.py`; insert in `docs/article/05_strategy_countries*.md`; S22–S25 | — | category sums match the total; different years and GWP sets are marked; no judgement of "who is better" |
-| branch I | Introduction, discussion, conclusions, abstract; references | `docs/article/01_introduction*.md`, `06_discussion*.md`; `docs/references.bib` | branches C–F, H | the five sub-questions are answered; every reference is in the `.bib` and has been opened |
-| branch J | Assembly and checking | the new manuscript RU/EN; `scripts/check_manuscript_numbers.py` | all others; questions 11–12 | the number check passes for the whole text; figure and table numbers follow Section 4 |
+| branch L, M, N — **done** (I in the plan) | Introduction, discussion, conclusions, abstract; references | `docs/article/01_introduction*.md`, `06_discussion*.md`; `docs/references.bib` | branches C–F, H | the five sub-questions are answered; every reference is in the `.bib` and has been opened |
+| branch O — **done** (J in the plan) | Assembly and checking | the new manuscript RU/EN; `scripts/check_manuscript_numbers.py` | all others; questions 11–12 | the number check passes for the whole text; figure and table numbers follow Section 4 |
 
 **Branch B was completed on 23 December 2026.** Branches C, D, E, F and G can start next; each needs answers to the questions in the "Depends on" column.
 

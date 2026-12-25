@@ -164,10 +164,10 @@ def style_axes(ax):
 
 # ---- figure 10: 2000 against 2025 ---------------------------------------------------------
 EARLY, LATE = "#898781", "#257de0"
-fig, axes = plt.subplots(1, 2, figsize=(12.6, 6.4))
+fig, axes = plt.subplots(1, 2, figsize=(7.2, 4.8))
 fig.patch.set_facecolor(SURFACE)
-panels = (("share_of_generation_coal", "Coal share of electricity generation, %", "{:.0f}", 108),
-          ("emissions_intensity_total_generation", "Emissions per kWh of electricity, gCO$_2$e", "{:.0f}", 1220))
+panels = (("share_of_generation_coal", "Coal share of generation, %", "{:.0f}", 112),
+          ("emissions_intensity_total_generation", "Emissions per kWh, g CO$_2$eq", "{:.0f}", 1320))
 HEIGHT = 0.36
 for ax, (indicator, title, pattern, limit) in zip(axes, panels):
     style_axes(ax)
@@ -180,21 +180,21 @@ for ax, (indicator, title, pattern, limit) in zip(axes, panels):
             ax.barh(position + offset, values[year], height=HEIGHT, color=color,
                     label=str(year) if position == 0 else None, zorder=3)
             ax.text(values[year] + limit * 0.012, position + offset, pattern.format(values[year]),
-                    ha="left", va="center", fontsize=8.3, color=ink)
+                    ha="left", va="center", fontsize=8, color=ink)
     ax.set_title(title, loc="left", fontsize=10, color=INK)
     ax.set_xlim(0, limit)
     ax.set_yticks(range(len(order)))
-    ax.set_yticklabels(order, fontsize=9.5, color=INK)
+    ax.set_yticklabels(order, fontsize=8.5, color=INK)
     for tick in ax.get_yticklabels():
         if tick.get_text() == "Kazakhstan":
             tick.set_fontweight("bold")
     ax.invert_yaxis()
 axes[1].legend(frameon=False, fontsize=8.5, loc="lower right", labelcolor=INK2)
-fig.suptitle("Coal in electricity and emissions per kWh in 2000 and 2025, Kazakhstan and comparison countries",
-             x=0.03, ha="left", fontsize=11.5, color=INK)
-fig.text(0.03, 0.012, "Source: Ember yearly electricity data. Lifecycle emission factors; values differ from national inventories.",
-         fontsize=7.3, color=INK2, ha="left")
-fig.tight_layout(rect=(0, 0.03, 1, 0.95))
+fig.suptitle("Coal in electricity and emissions per kWh, 2000 and 2025",
+             x=0.02, ha="left", fontsize=10, color=INK)
+fig.text(0.02, 0.012, "Source: Ember yearly electricity data. Lifecycle emission factors; values differ from national inventories.",
+         fontsize=7.5, color=INK2, ha="left")
+fig.tight_layout(rect=(0, 0.035, 1, 0.98))
 figure_10 = FIGURES / "figure_10_country_coal_share_and_intensity_2000_2025.png"
 fig.savefig(figure_10, dpi=300, facecolor=SURFACE)
 plt.close(fig)
@@ -206,7 +206,7 @@ for label, country, _, metric, unit, points, _ in COAL_SERIES:
     years = sorted(points)
     bars.append((100 * points[years[-1]] / points[years[0]] - 100, f"{label}, {years[0]}–{years[-1]}", country))
 bars.sort()
-fig, ax = plt.subplots(figsize=(11.2, 4.9))
+fig, ax = plt.subplots(figsize=(7.2, 4.1))
 fig.patch.set_facecolor(SURFACE)
 style_axes(ax)
 ax.grid(axis="y", visible=False)
@@ -216,20 +216,22 @@ for position, (change, label, country) in enumerate(bars):
     text = "0%" if round(change) == 0 else f"{change:+.0f}%".replace("-", "−")
     ax.text(change - 1.5, position, text, ha="right", va="center", fontsize=8.5, color=INK)
 ax.set_yticks(range(len(bars)))
-ax.set_yticklabels([label for _, label, _ in bars], fontsize=9, color=INK)
+names = [label.replace(", NECP 2026 with", ", with").replace("Official plans (model)", "Official plans, high demand (model)")
+         .replace("Low-carbon power (model)", "Low-carbon power, high demand (model)").replace(" (model),", ",").replace(", 20", "\n20")
+         for _, label, _ in bars]
+ax.set_yticklabels(names, fontsize=8, color=INK)
 ax.invert_yaxis()
 ax.axvline(0, color=AXIS, linewidth=0.8)
-ax.set_xlim(-112, 4)
-ax.set_xlabel("Change in coal in power between the first and the last year of the series, %", color=INK2, fontsize=9)
+ax.set_xlim(-118, 4)
+ax.set_xlabel("Change between the first and the last year of the series, %", color=INK2, fontsize=8.5)
 from matplotlib.patches import Patch
 ax.legend(handles=[Patch(color=PLAN, label="Official plan"), Patch(color=MODEL_COLOR, label="Model scenario for Kazakhstan")],
-          frameon=False, fontsize=8.5, loc="lower left", labelcolor=INK2)
-fig.suptitle("Coal in power: official plans of comparison countries and model scenarios for Kazakhstan",
-             x=0.03, ha="left", fontsize=11.5, color=INK)
-fig.text(0.03, 0.012, "Coal generation except South Africa (capacity in operation). Periods differ and are given in the labels. "
-                      "Russia: +19% in 2036 before returning to the 2023 level.\nKazakhstan bars are exploratory model scenarios, "
-                      "not official plans.", fontsize=7.3, color=INK2, ha="left")
-fig.tight_layout(rect=(0, 0.06, 1, 0.94))
+          frameon=False, fontsize=8, loc="lower left", labelcolor=INK2)
+fig.suptitle("Coal in power: plans of other countries and model scenarios for Kazakhstan",
+             x=0.02, ha="left", fontsize=10, color=INK)
+fig.text(0.02, 0.012, "Coal generation except South Africa (capacity in operation). Periods differ and are given in the labels.\n"
+                      "Russia: +19% in 2036 before returning to the 2023 level. Kazakhstan: exploratory model scenarios.", fontsize=7.5, color=INK2, ha="left")
+fig.tight_layout(rect=(0, 0.085, 1, 0.98))
 figure_11 = FIGURES / "figure_11_country_coal_plans_index.png"
 fig.savefig(figure_11, dpi=300, facecolor=SURFACE)
 plt.close(fig)
