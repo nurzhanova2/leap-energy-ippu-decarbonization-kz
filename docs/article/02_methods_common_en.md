@@ -101,11 +101,13 @@ The comparison is descriptive: countries are not ranked and compliance with comm
 
 The calculations for the two sectors were performed differently, and we describe them separately.
 
-**IPPU, main scenarios.** The model is implemented in LEAP 2026.5.0.1 (Heaps, 2022): each branch is represented by the variable `Non Energy Effect Loading`, and the scenarios by the expression `Interp(2024, base, 2030, base × f2030, 2050, base × f2050)`. The results are calculated from these deterministic expressions and reproduced in Python. The CRT 2026 values and the expressions are written to the LEAP import workbook, which is kept in the repository.
+**IPPU, main scenarios.** The model is implemented in LEAP 2027.1.0.2 (Heaps, 2022): each branch is represented by the variable `Non Energy Effect Loading`, and the scenarios by the expression `Interp(2024, base, 2030, base × f2030, 2050, base × f2050)`. The same expressions were calculated in Python. The totals of the three scenarios for 2024, 2030 and 2050 differ between LEAP and Python by no more than 0.001%. The CRT 2026 values and the expressions are written to the LEAP import workbook, which is kept in the repository.
 
 **IPPU with common growth.** The calculation was performed in Python; these variants were not entered in LEAP. With an index of one, it reproduces the main scenarios.
 
-**Energy.** All seven scenarios under two demand variants were calculated in Python with the formulas of the model; they were not entered in LEAP. Only the demand of the base year 2024, without power plants and heat production, was calculated in LEAP 2026.5.0.1: 2,228,507.2 TJ of final energy, which matches the Python calculation. Transformation and fugitive emissions were calculated only in Python.
+**Energy.** All seven scenarios under two demand variants were calculated twice: in Python with the formulas of the model and in LEAP 2027.1.0.2, where demand, electricity and heat production, networks and fugitive emissions were built. The totals for 2024, 2030, 2040 and 2050 differ by no more than 0.023%. The tables and figures give the Python results. The reconciliation confirms that the calculation is correct, not the assumptions themselves: the two calculations share their input data. The shares of plants in generation and the fugitive emissions from coal mining, which depend on coal use, were entered in LEAP as ready series from the Python calculation. In both cases CO2eq is calculated from the masses of gases with AR5 GWPs.
+
+**Only in Python** were the sensitivity analysis (Section 3.9), the gap to the Strategy reference level (Section 3.8) and the country comparison carried out.
 
 Neither model contains random variables or optimisation: the same parameters always give the same result. The parameters, scripts and results are kept in the project repository.
 

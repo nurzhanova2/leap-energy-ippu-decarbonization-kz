@@ -238,7 +238,7 @@ Files and current numbers do not change until the article is assembled. The lett
 2. *Decarbonisation pathways for energy and industrial processes in Kazakhstan to 2050: scenarios and a comparison with six countries* / «Пути декарбонизации энергетики и промышленных процессов Казахстана до 2050 г.: сценарии и сравнение с шестью странами»
 3. *Mitigation measures for energy and industrial process emissions in Kazakhstan: exploratory scenarios based on the 2026 inventory* / «Меры сокращения выбросов энергетики и промышленных процессов Казахстана: исследовательские сценарии на основе кадастра 2026 г.»
 
-The word LEAP is better kept out of the title: the Energy scenarios have not been entered in LEAP.
+The word LEAP is now acceptable in the title: the main scenarios of both sectors have also been calculated in LEAP 2027.1.0.2. The sensitivity analysis and the country comparison, however, were done only in Python, so the options above do not contain it; the co-authors decide.
 
 ## 6. What the user and the co-authors decide
 
@@ -252,8 +252,8 @@ The word LEAP is better kept out of the title: the Energy scenarios have not bee
 | 6 | Which demand variant is the main one? | Neither: show both as a range. The low one relies on a single series from Zhakiyev et al. (2023). |
 | 7 | Are costs needed? | Not in this article; name them as a limitation and further work. |
 | 8 | Reference level for 2050: 135.8 Mt excluding land use or 95.4 Mt net? | 135.8 Mt as the main one, 95.4 Mt alongside for completeness. |
-| 9 | Wait for the Energy calculation in LEAP? | Write the text now and state openly that the calculation is in Python; update Section 2.8 before submission. |
-| 10 | How to describe the IPPU implementation in LEAP? | Before submission, check in the program that Non Energy branches are calculated: the [model structure](leap_energy_model_structure_en.md) records that LEAP 2026.5.0.1 does not calculate them. |
+| 9 | Wait for the Energy calculation in LEAP? | Settled on 25.12.2026: the 14 scenarios were calculated in LEAP 2027.1.0.2 and reconciled with Python; Section 2.8 is updated. |
+| 10 | How to describe the IPPU implementation in LEAP? | Settled on 25.12.2026: Non Energy branches are calculated in LEAP 2027.1.0.2; the earlier zeros came from the comma in expressions under Russian computer settings ([model structure](leap_energy_model_structure_en.md)). |
 | 11 | Which journal? | Choose it before shortening the text: length, supplement and reference style depend on it. |
 | 12 | Title and order of authors? | Title: option 1; the order of authors is for the co-authors to decide. |
 

@@ -88,7 +88,7 @@ Scenario branches follow `Interp(2024, base, 2030, base × f2030, 2050, base × 
 
 ## LEAP scenario stage
 
-The model is implemented in LEAP 2026.5.0.1; results are computed using LEAP’s deterministic Interp() expressions and reproduced in Python. The [scenario protocol](docs/leap_scenarios_2023_2050_en.md) documents the CRT 2026 base, the main scenarios, the literature-based factors, the growth variants and the sensitivity analysis. The LEAP import workbook for the journal version is `outputs/leap_ippu_import/Kazakhstan_IPPU_LEAP_import_crt2026.xlsx`; the scripts and reproduction commands are listed in the [README](README.md).
+The model is implemented in LEAP 2027.1.0.2 (initially in 2026.5.0.1); results are computed using LEAP’s deterministic Interp() expressions and reproduced in Python. The [scenario protocol](docs/leap_scenarios_2023_2050_en.md) documents the CRT 2026 base, the main scenarios, the literature-based factors, the growth variants and the sensitivity analysis. The LEAP import workbook for the journal version is `outputs/leap_ippu_import/Kazakhstan_IPPU_LEAP_import_crt2026.xlsx`; the scripts and reproduction commands are listed in the [README](README.md).
 
 ## Energy sector and country comparison
 
@@ -111,7 +111,7 @@ The model is implemented in LEAP 2026.5.0.1; results are computed using LEAP’s
 
 ### Status and rules
 
-- The Energy scenarios are calculated in Python by a script that repeats the formulas of the LEAP model. They have not been entered in LEAP; only the base-year demand has been calculated in LEAP 2026.5.0.1. Texts must say so directly.
+- The Energy scenarios are calculated in Python by a script that repeats the formulas of the LEAP model, and in LEAP 2027.1.0.2; the totals differ by no more than 0.023%. The sensitivity analysis, the gap to the Strategy and the country comparison were done only in Python. Texts must say so directly.
 - Scenario values come from sources that were opened, with page or table; anything else is marked as an author assumption in the parameter table.
 - The comparison is descriptive: it does not assess compliance and does not rank countries.
 - Documents: [energy scenario protocol](docs/leap_energy_scenarios_2024_2050_en.md), [model structure](docs/leap_energy_model_structure_en.md), [inventory methods](docs/energy_methodology_review_en.md), [country comparison](docs/country_comparison_en.md).

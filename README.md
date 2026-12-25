@@ -29,8 +29,8 @@ It also compares Kazakhstan with Poland, South Africa, Russia, Azerbaijan, Uzbek
 | IPPU activity-data comparability | clinker, lime, iron and steel, ferroalloys, aluminium, zinc | complete |
 | IPPU scenarios, 2024–2050 | Baseline, Moderate, Ambitious; literature-based factors; growth variants; sensitivity | computed with LEAP `Interp()` expressions, reproduced in Python |
 | Energy sector data | CRT 2026 (1990–2024), BNS energy balance 2021–2025, demand drivers | complete |
-| Energy base year 2024 | 81 demand fuel branches in 19 subsectors, power and heat modules, 16 fugitive branches | branch plan complete; demand calculated in LEAP 2026.5.0.1 |
-| Energy scenarios, 2024–2050 | seven scenarios under two demand variants (14 runs) | calculated in Python; not yet entered in LEAP |
+| Energy base year 2024 | 81 demand fuel branches in 19 subsectors, power and heat modules, 16 fugitive branches | calculated in full in LEAP 2027.1.0.2 |
+| Energy scenarios, 2024–2050 | seven scenarios under two demand variants (14 runs) | calculated in Python and in LEAP 2027.1.0.2; totals differ by no more than 0.023% |
 | Country comparison | six countries and the world: indicators, targets, coal plans | first pass complete |
 | Manuscript | IPPU part: sections 1–5, tables, Figures 1–7, references | draft in English and Russian |
 | Manuscript | Energy part and country comparison | not written yet; material is in the protocols |
@@ -139,7 +139,7 @@ python scripts/plot_article_figures.py
 python scripts/check_manuscript_numbers.py
 ```
 
-This sequence was run on 23 December 2026 and reproduced every file in `data/processed/`, `data/metadata/`, `figures/` and `outputs/` without changes. `build_leap_energy_model.py` and `reconcile_leap_energy_base_year.py` need Windows with LEAP installed and are not part of the sequence. The script `analyze_energy_scenario_sensitivity.py` was added and checked by a repeated run on 24 December 2026.
+This sequence was run on 23 December 2026 and reproduced every file in `data/processed/`, `data/metadata/`, `figures/` and `outputs/` without changes. `build_leap_energy_model.py`, `reconcile_leap_energy_base_year.py`, `build_leap_energy_scenarios.py` and `reconcile_leap_energy_scenarios.py` need Windows with LEAP installed and are not part of the sequence. The script `analyze_energy_scenario_sensitivity.py` was added and checked by a repeated run on 24 December 2026.
 
 IPPU files with the suffix `_crt2026` use the CRT 2026 inventory and are the main version. Files without a suffix use CRT 2025; they are kept because the manuscript compares the two submissions and the two model bases.
 
@@ -170,10 +170,9 @@ IPPU files with the suffix `_crt2026` use the CRT 2026 inventory and are the mai
 
 ## Open items
 
-1. Enter the Energy scenarios in LEAP and reconcile them with the Python results.
-2. Agree with the co-authors: the scenario set, the low-demand variant, whether costs are needed, and how the IPPU and Energy scenarios are combined.
-3. Write the Energy and country-comparison parts of the manuscript and merge them with the IPPU draft.
-4. Check the methane target against the text of Kazakhstan's NDC; obtain the NDCs of Uzbekistan (3.0) and Azerbaijan (2023).
+1. Agree with the co-authors: the scenario set, the low-demand variant, whether costs are needed, and how the IPPU and Energy scenarios are combined.
+2. Write the Energy and country-comparison parts of the manuscript and merge them with the IPPU draft.
+3. Check the methane target against the text of Kazakhstan's NDC; obtain the NDCs of Uzbekistan (3.0) and Azerbaijan (2023).
 
 ## Use
 

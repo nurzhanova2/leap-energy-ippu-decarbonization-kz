@@ -16,7 +16,7 @@ The model covers the whole of IPCC sector 1: fuel combustion (1.A) and fugitive 
 
 The emission factors of each branch are derived from the 2024 inventory and do not change. Parameters are interpolated linearly between the given years, as the LEAP function `Interp()` does, and remain constant after the last given year. The boundary with IPPU is that of the inventory: reductant coke, metallurgical gases for sinter, and natural gas for ammonia and pellets are not included in Energy (Republic of Kazakhstan, 2026b, pp. 81, 210, 230, 233).
 
-The calculation was performed in Python with the formulas of the model. The Energy scenarios were not entered or calculated in LEAP. A check run without scenario parameters returns 289,997.7 kt in every year.
+The calculation was performed in Python with the formulas of the model and repeated in LEAP 2027.1.0.2; the totals of the 14 runs differ by no more than 0.023% ([Section 2.8](02_methods_common_en.md)). The Python results are given below. A check run without scenario parameters returns 289,997.7 kt in every year.
 
 ## 2.4. Energy scenarios
 

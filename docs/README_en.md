@@ -17,7 +17,7 @@
 | [Structure of the energy part of the LEAP model](leap_energy_model_structure_en.md) | which branches to create in LEAP, base-year 2024 values, order of work |
 | [Energy sector: inventory methods](energy_methodology_review_en.md) | how the 2026 NID estimates fuel combustion and fugitive emissions; implications for the comparison with the BNS balance |
 | [The fall in Energy emissions in 2018–2024](energy_decline_2018_2024_en.md) | data check: which part of the fall is due to accounting, what is known and unknown, suitability of the 2024 base |
-| [Building the Energy model in LEAP](leap_energy_build_runbook_en.md) | step-by-step build of the base-year area in LEAP on Windows |
+| [Building the Energy model in LEAP](leap_energy_build_runbook_en.md) | step-by-step build of the base year, IPPU and the 14 scenarios in LEAP on Windows |
 | [Energy scenarios 2024–2050](leap_energy_scenarios_2024_2050_en.md) | seven exploratory Energy sector scenarios under two demand variants: assumptions, results, limitations |
 | [Country comparison](country_comparison_en.md) | Kazakhstan against Poland, South Africa, Russia, Azerbaijan, Uzbekistan and Kyrgyzstan: indicators, targets, coal plans, industrial processes |
 | [Literature review](literature_review_en.md) | research gap, article positioning, 15 source studies and 4 studies of Kazakhstan's industry |
