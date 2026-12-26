@@ -8,7 +8,7 @@ Astana IT University, Astana, Kazakhstan
 
 ## Abstract
 
-Kazakhstan intends to reach carbon neutrality by 2060, but its emissions depend on coal-based energy and a growing industry. We assess which groups of measures reduce emissions from energy and industrial processes (IPPU) most strongly by 2050 and whether official plans are sufficient. Both models use the 2026 national inventory with 2024 as the base year. Seven Energy scenarios are calculated under low and high demand, and three IPPU scenarios with constant and growing production; costs are not assessed. Without new measures, Energy emissions rise from 290 Mt CO2eq in 2024 to 438–533 Mt in 2050. The measurable official targets for the electricity mix (plans available in documents of 2023–2026, without NDC 3.0) lower this to 381–459 Mt. The official target for the energy intensity of GDP does not change it: in the model it is met without new measures. All measures together leave 244–297 Mt, whereas the Carbon Neutrality Strategy allows 136 Mt for all sectors. None of the 27 tested assumptions closes this gap alone; 22 of them affect the combined scenario itself. If production grows as in Energy, process emissions in 2050 under the moderate factors assumed by the authors are about 15–50% above 2024. A comparison with six countries illustrates that a growing share of other sources does not by itself guarantee less coal-fired generation. The results point to three directions: setting volumes and not only shares of coal-fired generation, establishing measurable targets for heat, and preparing separate measures for industrial processes.
+Kazakhstan aims at carbon neutrality by 2060, but its emissions depend on coal and a growing industry. We assess which groups of measures reduce emissions from energy and industrial processes (IPPU) most strongly by 2050 and whether official plans are sufficient. Both models use the 2026 national inventory (base year 2024). Seven Energy scenarios are calculated under low and high demand, and three IPPU scenarios with constant and growing production; costs are not assessed. Without new measures, Energy emissions rise from 290 Mt CO2eq in 2024 to 438–533 Mt in 2050. The measurable official targets concern only the electricity mix (documents of 2023–2026). If they are met and other energy use develops without new measures, emissions are 381–459 Mt. The target for the energy intensity of GDP does not limit absolute emissions. A combined scenario (low-carbon electricity, efficiency, methane abatement, gas instead of coal in heat and buildings) leaves 244–297 Mt, with far more nuclear power than officially planned; the Carbon Neutrality Strategy allows 136 Mt for all sectors. None of the 22 assumptions that affect this scenario closes the gap alone; all favourable values together do so only under low demand. If production grows as in Energy, process emissions in 2050 are about 15–50% above 2024 even with our moderate reduction assumptions. We suggest starting with measurable targets for heat and final energy use, then setting volumes, not only shares, of coal-fired generation (our inference from scenario arithmetic, not a proven result) and preparing separate measures for industrial processes.
 
 **Keywords:** Kazakhstan; carbon neutrality; emission scenarios; coal phase-out; industrial processes; LEAP
 
@@ -18,7 +18,7 @@ Kazakhstan intends to reach carbon neutrality by 2060, but its emissions depend 
 
 Kazakhstan aims to reach carbon neutrality by 2060. The Strategy approved in 2023 also sets intermediate levels: emissions of all sectors excluding land use should fall to 344.7 Mt CO2eq in 2030 and 135.8 Mt in 2050 (President of the Republic of Kazakhstan, 2023, Table 2, p. 17 of the English text). The updated Nationally Determined Contribution (NDC) provides for an unconditional reduction of 15% and a conditional reduction of 25% by 2030 relative to 1990 (Government of the Republic of Kazakhstan, 2023a, p. 4).
 
-The outcome depends above all on energy. In 2024 the Energy sector emitted 290.1 Mt CO2eq, or 80.5% of national emissions excluding land use (Republic of Kazakhstan, 2026a). Coal supplied 58.6% of electricity generation (Bureau of National Statistics, 2025). Industrial processes and product use (IPPU) emitted 25.8 Mt, or 7.2%, but these emissions are 43.1% above the 1990 level. They arise when raw materials are transformed, for example when limestone is calcined, and not when fuel is burned. Replacing energy carriers alone therefore does not eliminate them, and the two sectors need different measures.
+Reaching the goal depends above all on energy. In 2024 the Energy sector emitted 290.1 Mt CO2eq, or 80.5% of national emissions excluding land use (Republic of Kazakhstan, 2026a). Coal supplied 58.6% of electricity generation (Bureau of National Statistics, 2025). Industrial processes and product use (IPPU) emitted 25.8 Mt, or 7.2%, but these emissions are 43.1% above the 1990 level. They arise when raw materials are transformed, for example when limestone is calcined, and not when fuel is burned. Replacing energy carriers alone therefore does not eliminate them, and the two sectors need different measures.
 
 ### 1.2. What is already known
 
@@ -26,23 +26,23 @@ The outcome depends above all on energy. In 2024 the Energy sector emitted 290.1
 
 **Coal phase-out.** International experience shows that demand growth makes this task harder. In data for 56 countries, a peak in coal capacity is less likely where electricity demand grows faster; pledges to phase out coal usually followed the peak rather than preceded it (Lægreid et al., 2023, pp. 1, 7). In pathways that limit warming to 1.5 °C, coal generation in China, India and South Africa falls about twice as fast as in any historical example, relative to system size (Muttitt et al., 2023).
 
-**Industrial processes.** Global integrated assessment models describe industry in aggregate: the IPCC concludes that they do not yet represent the full variety of its technologies and processes (Bashmakov et al., 2022, p. 1200). More detailed versions cover individual materials, but for large regions: the example scenarios of MESSAGEix-Materials use 12 regions (Ünlü et al., 2024, p. 8324). Two studies of Kazakhstan are close to this topic. Zhakiyev, Kayisli, et al. (2025) assessed emissions from energy and industry under scenarios with current and additional measures. Khamzina et al. (2026) built three scenarios of the whole IPPU sector to 2040 from trends in the national inventory; the cement-saving measure in them is supported by molecular modelling (pp. 298–299, 304).
+**Industrial processes.** Global integrated assessment models describe industry in aggregate: the IPCC concludes that they do not yet represent the full variety of its technologies and processes (Bashmakov et al., 2022, p. 1200). More detailed versions cover individual materials, but for large regions: the example scenarios of MESSAGEix-Materials use 12 regions (Ünlü et al., 2024, p. 8324). Two studies of Kazakhstan are close to this topic. Zhakiyev, Kayisli, et al. (2025) used the TIMES-KAZ model and linear regression to assess emissions from energy and industry under scenarios with current and with additional measures. Khamzina et al. (2026) built three scenarios of the whole IPPU sector to 2040 from trends in the national inventory; the cement-saving measure in them is supported by molecular modelling (pp. 298–299, 304).
 
 ### 1.3. Gap, question and contribution
 
 In the literature reviewed, we did not find a study that assesses energy and industrial processes in Kazakhstan from the same inventory, separates the effect of official plans from the effect of additional measures, and shows under which assumptions the conclusions hold.
 
-Two studies are closest to ours, and we complement them. Zhakiyev et al. (2023) set a target and find the least-cost path to it. We work in the opposite direction: we set measures, calculate emissions and compare them with the reference levels of the Strategy, without assessing costs. We use the generation mix of their neutrality scenario in one of our scenarios. Khamzina et al. (2026) consider the whole IPPU sector and study one measure in cement production in detail. We model 15 branches of process emissions to 2050, without F-gases, and vary production growth and the depth of mitigation separately.
+Three studies are closest to ours. Zhakiyev et al. (2023) set a target and find the least-cost path to it; we, in contrast, set measures and compare emissions with the reference levels of the Strategy. We use the generation mix of their neutrality scenario in one of our scenarios. Zhakiyev, Kayisli, et al. (2025) also cover both sectors; judging by the abstract, their finding refers to 2035, official targets are not separated and robustness to assumptions is not shown. Khamzina et al. (2026) consider the whole IPPU sector and study one measure in cement production in detail. We model 15 branches of process emissions to 2050, without F-gases, and vary production growth and the depth of mitigation separately.
 
 **The main question of the article** is which groups of measures reduce emissions from energy and industrial processes in Kazakhstan most strongly by 2050, and whether official plans are sufficient to enter a trajectory towards carbon neutrality by 2060. It is divided into five sub-questions:
 
 1. How did emissions of the two sectors change in 1990–2024, and how much do they depend on the version of the inventory?
 2. How do energy emissions change to 2050 without new measures and if official plans are implemented?
-3. What reduction does each group of measures give separately and all of them together?
+3. What reduction does each group of measures give separately, and what does the combined scenario give?
 4. How do IPPU emissions change with different depths of mitigation and different production growth?
 5. How does Kazakhstan differ from six countries in its coal plans and in industrial processes?
 
-**The contribution of the article** is as follows. Both sectors are described from one inventory with a common base year of 2024 and a common boundary. Seven Energy scenarios are calculated under two demand variants, and three IPPU scenarios with constant production and with growth shared with the Energy sector. The article shows what Energy lacks to reach the Strategy reference level for 2050 and which conclusions hold under other assumptions. Kazakhstan is compared with six countries. Costs are not assessed.
+**The contribution of the article** is as follows. Both sectors are described from one inventory with a common base year of 2024 and a common boundary. The article shows what Energy lacks to reach the Strategy reference level for 2050 and which conclusions hold under other assumptions. Costs are not assessed.
 
 ## 2. Data and methods
 
@@ -86,7 +86,7 @@ The model covers the whole of IPCC sector 1: fuel combustion and fugitive emissi
 
 **Demand** is described by 81 fuel branches in 19 subsectors: own use of the energy industries, industry, transport, buildings and other sectors. Fuel use is taken from the inventory; electricity and heat use, which the inventory does not contain, comes from the 2024 fuel and energy balance (Bureau of National Statistics, 2025). In each year, use equals the 2024 value multiplied by an activity index and an intensity factor; substitution moves part of the use from one fuel to another.
 
-**Transformation** comprises electricity generation, heat production and networks. Network losses are 8.56% of electricity supply and 7.97% of heat supply. In 2024, 118.7 TWh of electricity was generated, 58.6% of it from coal and 23.6% from gas; coal accounted for 68.8% of heat production. The inventory does not divide plant fuel between electricity and heat. We divided it in proportion to output, so both modules have the same efficiency, 44.75%, for coal and gas alike. This author assumption does not change the total emissions of the plants in 2024, but it determines how much of them is attributed to heat. Net electricity imports are held at the 2024 level. The equations of the model are given in Section S15 of the supplement.
+**Transformation** comprises electricity generation, heat production and networks. Network losses are 8.56% of electricity supply and 7.97% of heat supply. In 2024, 118.7 TWh of electricity was generated, 58.6% of it from coal and 23.6% from gas; coal accounted for 68.8% of heat production. The inventory does not divide plant fuel between electricity and heat. We divided it in proportion to output, so both modules have the same efficiency, 44.75%, for coal and gas alike. Under this split, electricity accounts for 67.8 Mt and heat for 73.8 Mt of the 141.7 Mt emitted by plants in 2024; below, "power plants" means the electricity part only. For boiler houses this efficiency is too low: in the 2024 balance it is 68% (149.5 PJ of heat from 218.4 PJ of fuel), and they supply 38% of heat. Emissions of heat and the effect of measures in it are therefore probably overstated, and those of electricity understated; the case with a heat efficiency of 75% is tested in Section 3.9. Net electricity imports are held at the 2024 level. The equations of the model are given in Section S15 of the supplement.
 
 **Fugitive emissions** are calculated as 2024 emissions multiplied by a production index and an abatement factor. For coal mining, 72.52% of output follows coal use in the model; the rest corresponds to exports, which are held at the 2024 level (author assumption). Emissions from the oil subsector, venting and flaring follow the oil production forecast to 2029 (Ministry of National Economy, 2024, p. 15), after which the index is constant; emissions of the natural gas subsector are held at the 2024 level.
 
@@ -101,7 +101,7 @@ The scenarios show the consequences of explicit assumptions and are not a foreca
 | Scenario | Change relative to the Baseline | Main basis |
 |---|---|---|
 | **Energy** | | |
-| Baseline | demand grows; technologies and fuel mix as in 2024 | 2024 inventory and energy balance |
+| Baseline | demand grows; fuel mix, plant efficiency and emission factors as in 2024 | 2024 inventory and energy balance |
 | Official plans | electricity generation mix | 15% renewables in 2030 and 50% alternative sources in 2050 (Government of the Republic of Kazakhstan, 2023a, pp. 5–6); 27% gas from 2029 (Government of the Republic of Kazakhstan, 2025); 2.4 GW of nuclear power (Ministry of Energy, 2026b); 7% hydropower from 2035 (IEA, 2022a, p. 74) |
 | Coal to gas | gas instead of coal in electricity, heat and buildings | 38% gas in generation in 2035 (IEA, 2022a, p. 74); phase-out of coal heating by 2040 (IEA, 2022a, p. 115) |
 | Low-carbon power | generation mix of a carbon neutrality scenario | Zhakiyev et al. (2023, Table 3) |
@@ -115,7 +115,7 @@ The scenarios show the consequences of explicit assumptions and are not a foreca
 
 Source: model parameters; the numerical values for Energy and the basis of each are in Table S14. The factor for category 2.A.4 is 1.00 in all IPPU scenarios.
 
-**Two demand variants.** GDP and population are the same in both variants. GDP follows the forecast for 2025–2029 (Ministry of National Economy, 2024, Table 1) and then grows by 3.90% per year to 2035, which is consistent with the official average of 4.5% for 2026–2035 (Ministry of National Economy, 2025). After 2035, 3.0% per year is assumed (author assumption). The variants differ in how energy use responds to this growth (Table 3). Under low demand, electricity use follows generation in the reference scenario of Zhakiyev et al. (2023, Table 3). Under high demand, it follows the official forecast balance: 163.6 TWh in 2032 (Ministry of Energy, 2026a, p. 3) against 120.0 TWh in 2024 (KEGOC, 2025, p. 21). Each series yields an elasticity to GDP, which is also applied to the other energy use of the producing sectors. Only residential fuels and heat grow with population. We did not use the historical elasticity because it is unstable: in the series of the Bureau of National Statistics it is 0.14 for 2010–2024 and about 1.1 for 2015–2024. The case of 0.14 is tested in Section 3.9.
+**Two demand variants.** GDP and population are the same in both variants. GDP follows the forecast for 2025–2029 (Ministry of National Economy, 2024, Table 1) and then grows by 3.90% per year to 2035, which is consistent with the official average of 4.5% for 2026–2035 (Ministry of National Economy, 2025). After 2035, 3.0% per year is assumed (author assumption). The variants differ in how energy use responds to this growth (Table 3). Under low demand, electricity use follows generation in the reference scenario of Zhakiyev et al. (2023, Table 3). Under high demand, it follows the official forecast balance: 163.6 TWh in 2032 (Ministry of Energy, 2026a, p. 3) against 120.0 TWh in 2024 (KEGOC, 2025, p. 21). Each series yields an elasticity to GDP (the percentage by which use grows when GDP grows by 1%), which is also applied to the other energy use of the producing sectors. Only residential fuels and heat grow with population. We did not use the historical elasticity because it is unstable: in the series of the Bureau of National Statistics it is 0.14 for 2010–2024 and 1.08 for 2015–2024. The first value captures the step in the statistics in 2013–2015 (Section 3.2) and is probably too low. Both cases are tested in Section 3.9. In 2025, primary energy use grew by 7.7%, against 2.3% and 3.7% in the model; one year is not a trend, but it does not support the low variant.
 
 **Table 3. Growth assumptions (2024 = 1).**
 
@@ -132,14 +132,14 @@ Source: model parameters; population is the medium variant (United Nations, 2024
 
 **Official plans** represents the measurable targets for the electricity generation mix, not the whole policy of the country. We found no quantitative targets for heat-production fuels in the documents collected. Heat, industry, transport and buildings remain as in the Baseline: this is a property of the scenario design, not a result. The NDC target of cutting the energy intensity of GDP by 50% from the 2008 level by 2050 (Government of the Republic of Kazakhstan, 2023a, p. 5) is not part of the scenario but is tested separately (Section 3.2). Table S26 lists all the targets found and the reasons for including or excluding them. The national project for coal-fired generation, with about 7.8 GW (Government of the Republic of Kazakhstan, 2026, p. 1), is not modelled.
 
-Three choices are ours: the nuclear plant reaches full output in 2035 with a capacity factor of 0.9, and its share is constant afterwards; "alternative sources" are read as wind, solar, hydropower and nuclear together; and the "share of gas generation" is read as a share of electricity output. Coal receives the remainder. With a constant share, nuclear output grows with demand and reaches 25.4 and 27.5 TWh in 2050, which corresponds to 3.2 and 3.5 GW instead of the official 2.4 GW (Table S28). This does not affect the 2050 emissions of Official plans: the share of all alternative sources is set as one sum, and wind and solar would make up for lower nuclear output.
+Three choices are ours: the nuclear plant reaches full output in 2035 with a capacity factor of 0.9, and its share is constant afterwards; "alternative sources" are read as wind, solar, hydropower and nuclear together; and the "share of gas generation" is read as a share of electricity output. Coal receives the remainder. With a constant share, nuclear output grows with demand and reaches 25.4 and 27.5 TWh in 2050, which corresponds to 3.2 and 3.5 GW instead of the official 2.4 GW (Table S28). This does not affect the 2050 emissions of Official plans, because the share of alternative sources is set as one sum.
 
 **The other scenarios** also rest on author assumptions (Section S11 of the supplement). The main ones are as follows.
 
 - **Coal to gas:** the growth of the gas share to 2035 is continued at the same pace to 2050 and applied to heat; gas replaces coal in buildings.
 - **Low-carbon power:** the shares, not the volumes, of generation are taken from the source; in 2050 gas supplies 32.7%, nuclear 26.2%, wind and solar together 28.5%, and coal 1.5%. Nuclear power starts in 2035, and coal covers its share until then.
 - **Efficiency:** 2% of buildings are retrofitted each year, saving 50% of fuel and heat; electrification of road transport follows the global IEA scenario with a delay of ten years and by 2050 replaces 66.3% of motor fuel.
-- **Methane:** fugitive methane falls by 42% by 2035; by 2050, 25% of methane remains in oil and gas and 50% in coal mining. The sources assign the 2035 target to different sectors (Section S11 of the supplement).
+- **Methane:** fugitive methane falls by 42% by 2035; by 2050, 25% of methane remains in oil and gas and 50% in coal mining.
 
 ### 2.5. IPPU model and scenarios
 
@@ -151,7 +151,7 @@ $$E_{i}(t) = E_{i}(2024) \cdot A_{i}(t) \cdot f_{i}(t)$$
 
 Here i is the branch and A the production index (2024 = 1). Factors change linearly between 2024, 2030 and 2050; their values are given in Table 2.
 
-The factors are author assumptions about the depth of reduction, not technological potentials, official targets or the result of cost optimisation. They represent portfolios of known measures: clinker substitution and CO2 capture in the mineral industry; use of scrap, low-carbon reduction and capture in metallurgy; N2O abatement and process change in the chemical industry. Section S4 of the supplement compares them with the literature.
+The factors are author assumptions about the depth of reduction, not technological potentials, official targets or the result of cost optimisation. They represent portfolios of known measures: clinker substitution and CO2 capture in the mineral industry; low-carbon reduction, capture and, in part, scrap in metallurgy; N2O abatement and process change in the chemical industry. Large amounts of scrap are not expected in Kazakhstan (Holtz et al., 2025, p. 34). Section S4 of the supplement compares them with the literature.
 
 No reduction is assumed for category 2.A.4. Almost all of it (97.3%) is the use of limestone and dolomite, which the inventory defines as a residual: domestic sales less known consumption in other production (Republic of Kazakhstan, 2026b, pp. 203–204). The final consumers are not identified, so no specific measure can be assigned to them.
 
@@ -168,7 +168,7 @@ The common-growth index is taken from the Energy model (Table 3), where it is de
 The comparison follows three rules.
 
 1. Energy alone is compared with the reference level for all sectors. If Energy alone is above it, the scenario is incompatible with that level. If it is below, no conclusion about compliance can be drawn, because the other sectors are not included.
-2. The difference is not interpreted as an exact gap. The Strategy rests on an earlier inventory: it gives Energy emissions of 316.92 Mt in 1990 (Table 1 of the Strategy), against 324.2 Mt in CRT 2026. The Strategy itself calls the 2040 and 2050 levels indicative.
+2. The difference is not interpreted as an exact gap. The Strategy rests on an earlier inventory: it gives Energy emissions of 316.92 Mt in 1990 (Table 1 of the Strategy), against 324.2 Mt in CRT 2026.
 3. Implementation of the NDC is not assessed: the models do not cover the whole economy.
 
 **Six countries.** Kazakhstan is compared with Poland and South Africa (coal-based power systems with transition plans), Russia and Azerbaijan (commodity exporters), and Uzbekistan and Kyrgyzstan (neighbouring countries). The authors chose the countries by these features; they are not a statistical sample. Power sector indicators are taken from the Ember (2026) dataset, and emissions per person and the energy intensity of GDP from the Our World in Data (2026a, 2026b) datasets; they do not equal the totals of national inventories. Targets and plans are taken from official documents.
@@ -177,7 +177,7 @@ The comparison is descriptive: countries are not ranked and compliance with comm
 
 ### 2.8. How the calculations were performed
 
-**Energy.** All seven scenarios under two demand variants were calculated twice: in Python with the formulas of the model and in LEAP 2027.1.0.2 (Heaps, 2022), where demand, electricity and heat production, networks and fugitive emissions were built. The totals for 2024, 2030, 2040 and 2050 differ by no more than 0.023%, and individual process-level rows by up to 0.101%: in the source, the generation shares for 2030 add up to 100.08%. The shares of plants in generation and the fugitive emissions from coal mining were entered in LEAP as ready series from the Python calculation.
+**Energy.** All seven scenarios under two demand variants were calculated twice: in Python with the formulas of the model and in LEAP 2027.1.0.2 (Heaps, 2022), where demand, electricity and heat production, networks and fugitive emissions were built. The totals for 2024, 2030, 2040 and 2050 differ by no more than 0.023%, and individual process-level rows by up to 0.101%. The shares of plants in generation and the fugitive emissions from coal mining were entered in LEAP as ready series from the Python calculation.
 
 **IPPU.** The three main scenarios were calculated in LEAP 2027.1.0.2 and in Python; the totals differ by no more than 0.001%. The variants with common growth were calculated only in Python.
 
@@ -193,7 +193,7 @@ The tables and figures give the Python results. The reconciliation with LEAP con
 
 The fall of 76.0 Mt after 2018 cannot be treated entirely as an emission reduction. The category "Other" (1.A.5) decreased from 72.6 to 2.8 Mt, and accounting plays a visible part in this change: in 2018 it contained an unusually high emission factor for liquid fuel and a balancing estimate of gas use. Without 1.A.5 and the motor fuel of the population, emissions rose from 279.0 to 287.2 Mt. The available data do not show which part of the fall is real (Section S14 of the supplement).
 
-For the scenarios, the reliability of the base year matters more. In 2024, 1.A.5 accounts for 1.0% of the sector's emissions, and the sectoral and reference approaches of the inventory differ by 1.3% in CO2, less than in any other year since 2010. The scenarios therefore start from the 2024 level.
+For the scenarios, the reliability of the base year matters more. In 2024, 1.A.5 accounts for 1.0% of the sector's emissions, and the sectoral and reference approaches of the inventory differ by 1.3% in CO2, less than in any other year since 2010.
 
 ![Figure 1](../figures/figure_12_energy_ippu_emissions_1990_2024_crt2026.png)
 
@@ -213,13 +213,13 @@ Without new measures, Energy emissions rise from 290.0 Mt CO2eq in 2024 to 327.2
 
 Official plans slow the growth but do not stop it: emissions reach 317.3–339.8 Mt in 2030 and 381.0–458.7 Mt in 2050, 31.4–58.2% above 2024. Relative to the Baseline, 2050 emissions are 56.8–74.3 Mt lower. This is less than the difference between the two demand variants of the Baseline itself (95.2 Mt): the rate of demand growth affects the result more than the plans do.
 
-There are two reasons. First, growth in generation absorbs the improvement in its mix. The coal share of electricity falls from 58.6% to 21.9%, but generation rises from 118.7 to 197.2–258.0 TWh. As a result, power plant emissions change from 67.8 Mt only to 58.3–76.3 Mt. Second, the scenario by design leaves the other sources as in the Baseline. Their emissions reach 322.7–382.4 Mt in 2050 and alone exceed the 2024 level of the whole sector. Even fully carbon-free electricity would therefore not return the sector to that level.
+There are two reasons. First, growth in generation absorbs the improvement in its mix. The coal share of electricity falls from 58.6% to 21.9%, but generation rises from 118.7 to 197.2–258.0 TWh. As a result, power plant emissions change from 67.8 Mt only to 58.3–76.3 Mt. Second, the scenario by design leaves the other sources as in the Baseline. Their emissions reach 322.7–382.4 Mt in 2050 and alone exceed the 2024 level of the whole sector.
 
-**The target for the energy intensity of GDP** does not change this conclusion. The NDC does not define the indicator, so we took three series of the Bureau of National Statistics. By 2024, energy intensity was already 41–42% below 2008. By 2050 it is 64–65% lower in the Baseline under low demand and 55–57% lower under high demand; in Official plans it is 65% and 57% lower (Table S27). The −50% target is met without new measures, because GDP grows faster than energy use, and it does not lower the emissions of Official plans.
+**The target for the energy intensity of GDP** does not change this conclusion: it is relative and does not limit absolute emissions. The NDC does not define the indicator, so we took three series of the Bureau of National Statistics. On the published series, the −50% target for 2050 is met already in the Baseline: energy intensity is 64–65% below 2008 under low demand and 55–57% below under high demand (Table S27). But this result depends on the step of 2013–2015, when primary energy use fell from 81.6 to 54.8 Mtoe while GDP grew by 5%. A break in the series is likely, although not proven. If the whole step is removed (the upper bound of the correction), primary energy intensity falls by only 43.8% and 30.4% in the Baseline and by 45.2% and 32.7% in Official plans, and this indicator misses the target.
 
 ### 3.3. Contribution of the groups of measures
 
-No single group of measures returns emissions to the 2024 level (Table 4; annual and cumulative differences from the Baseline are in Table S15). Low-carbon power has the largest effect in 2050 and Methane the smallest. Official plans, Coal to gas and Efficiency have similar effects, and their order is not robust (Section 3.9). It also depends on the split of plant fuel: if heat is given fuel at an efficiency of 75%, Official plans lowers emissions by 81.8 and 107.0 Mt, Coal to gas by 54.6 and 67.3 Mt, and Efficiency by 30.5 and 34.2 Mt; the places of Low-carbon power and Methane do not change (Table S29).
+Low-carbon power reduces emissions most and Methane least. Official plans, Coal to gas and Efficiency have similar effects, and their order depends on the assumptions (Section 3.9). No single group returns emissions to the 2024 level (Table 4; annual and cumulative differences are in Table S15).
 
 **Table 4. Energy emissions by scenario, Mt CO2eq (AR5 GWP100); 290.0 in 2024.**
 
@@ -239,23 +239,23 @@ Source: authors' calculations. The effects of individual scenarios are not addit
 
 This result shows the possible effect of the mix, not a feasible construction schedule. In 2030 emissions are only 13.2–15.2 Mt below the Baseline, because without nuclear power coal still supplies 46.2% of generation.
 
-**The other measures** have a weaker effect.
+**The other measures:**
 
-- **Coal to gas** lowers emissions by 51.9–62.7 Mt. The model does not include additional fugitive emissions from greater gas use, so the effect may be overstated. On the other hand, coal and gas have the same assumed efficiency, and the switch at power plants gives only −41.8% emissions per unit of output. With efficiencies of 40% and 55% (illustrative) it would be −57.7%.
+- **Coal to gas** lowers emissions by 51.9–62.7 Mt but needs 70.0 and 84.4 billion m³ of natural gas in 2050, against 24.8 in 2024. Marketable gas output was 27.4 billion m³ in 2025 (Table S30). The boundaries of these figures differ, but a difference of this size means large imports or new production. The model does not include additional fugitive emissions from greater gas use, so the effect may be overstated. On the other hand, coal and gas have the same assumed efficiency, although new gas plants are usually more efficient.
 - **Efficiency** lowers emissions by 50.6–58.7 Mt. Transport emissions fall by 27.5–35.9 Mt, but the additional electricity, generated with the 2024 mix, adds 22.2–29.0 Mt. Electrification delivers a climate benefit mainly together with the decarbonisation of generation.
 - **Methane** lowers emissions by 23.4–24.6 Mt. The effect hardly depends on demand, since most of it occurs in oil and gas, where the production index does not depend on domestic demand.
 
 ### 3.4. Combined scenario
 
-In Combined, 2050 emissions are 244.2–296.8 Mt, 193.7–236.2 Mt below the Baseline. Under low demand this is 15.8% below 2024; under high demand it is 2.4% above: emissions peak at 323.4 Mt in 2034, before nuclear power starts, and decline slowly only after 2040. The excess under high demand is not robust: it disappears if GDP grows by 2.7% instead of 3.0% per year after 2035 (Section 3.9). Together, the measures considered halt the growth but do not deliver a deep reduction. The largest contributions come from power plants (75.0–98.2 Mt), heat production (37.7–43.1 Mt) and transport (27.5–35.9 Mt; Figure 3).
+The combined scenario halts the growth but does not deliver a deep reduction. In Combined, 2050 emissions are 244.2–296.8 Mt, 193.7–236.2 Mt below the Baseline, provided that nuclear power reaches 7.8 and 10.2 GW instead of the official 2.4 GW (Section 4.2). Under low demand this is 15.8% below 2024; under high demand it is 2.4% above, with a peak of 323.4 Mt in 2034, before nuclear power starts; this excess disappears if GDP grows by 2.7% instead of 3.0% per year after 2035. This is not the limit of what is possible: Combined has no CO2 capture and no electrification of industry, and coal still provides 34.8% of heat in 2050. The largest contributions come from power plants (75.0–98.2 Mt), heat production (37.7–43.1 Mt) and transport (27.5–35.9 Mt; Figure 3).
 
 ![Figure 3](../figures/figure_9_energy_combined_by_sector_2050_crt2026.png)
 
 *Figure 3. From the Baseline to Combined by sector group, 2050, Mt CO2eq (AR5 GWP100). Source: authors' calculations.*
 
-The largest part of the remainder is heat and electricity together: 107.3–130.5 Mt, about 44% of sector emissions (Table S16). Under the adopted split of plant fuel, more of it falls to heat: 69.7–81.3 Mt against 37.6–49.2 Mt from power plants. With a heat efficiency of 75% the order is reversed (Section 3.9). In 2050 coal still provides 34.8% of heat output and gas 61.7%.
+The largest part of the remainder is heat and electricity together: 107.3–130.5 Mt, about 44% of sector emissions (Table S16). Under the adopted split of plant fuel, more of it falls to heat: 69.7–81.3 Mt against 37.6–49.2 Mt from power plants. This order depends on the split (Section 3.9).
 
-The share of heat depends on the design of the model. The pace of the shift of heat to gas is an author assumption, and the link between the two products at combined heat and power plants is not described: lower thermal generation does not change the fuel or efficiency of heat production. We therefore rely on the sum of the two groups. Decarbonising electricity alone is not enough: in Low-carbon power, power plants and heat production together emit 138.8–165.5 Mt in 2050, against 141.7 Mt in 2024.
+Decarbonising electricity alone is not enough: in Low-carbon power, power plants and heat production together emit 138.8–165.5 Mt in 2050, against 141.7 Mt in 2024.
 
 ### 3.5. IPPU scenarios
 
@@ -280,16 +280,16 @@ Source: authors' calculations. The 15 model branches only; no reduction is assum
 
 **With the same growth as in Energy**, the conclusion changes (Figure 5). In the Baseline, emissions in 2050 reach 36,403 kt under low demand and 47,499 kt under high demand. The factors reduce them in the same proportion as before, but from a higher level.
 
-- **Moderate does not hold emissions at the 2024 level** under either demand variant: in 2050 they are 15.4% and 50.5% higher.
-- **Ambitious lowers them markedly only under low demand**, by 25.5%. Under high demand, emissions rise to 23,146 kt in 2037 and by 2050 return almost to the initial level (−2.9%). Other uses of carbonates (2.A.4), for which no measures are assumed, then make up 39.3% of the remainder under either demand variant.
+- **Moderate does not hold emissions at the 2024 level** under either demand variant: in 2050 they are 15.4% and 50.5% higher. Under low demand the excess comes mainly from other uses of carbonates (2.A.4), for which no measures are assumed: without them, with them constant or with the factors of the mineral group it would be 3.7–4.7% (30.1–36.6% under high demand; Table S31).
+- **Ambitious lowers them markedly only under low demand**, by 25.5%. Under high demand, emissions rise to 23,146 kt in 2037 and by 2050 return almost to the initial level (−2.9%). 2.A.4 then makes up 39.3% of the remainder under either demand variant.
 
 ![Figure 5](../figures/figure_13_ippu_common_growth_2050_crt2026.png)
 
 *Figure 5. IPPU emissions in 2050 in the three scenarios with constant production and with common growth with Energy, kt CO2eq (AR5 GWP100). The dashed line is the 2024 level (22,088). Only the 15 model branches; applying the energy-use index to output is an author assumption. Source: authors' calculations.*
 
-The condition can be expressed as a growth rate. Emissions in 2050 stay at the 2024 level if production grows on average by 1.4% per year with the Moderate factors and by 3.1% with the Ambitious factors. Common growth, 1.9% and 3.0% per year, thus exceeds what Moderate can offset and, under high demand, nearly exhausts what Ambitious can.
+The condition can be expressed as a growth rate. Emissions in 2050 stay at the 2024 level if production grows on average by 1.4% per year with the Moderate factors and by 3.1% with the Ambitious factors. Common growth is 1.9% and 3.0% per year.
 
-The sensitivity analysis (Tables S12 and S13) shows the same limit from another side. In 2050 the factors matter 2.2–2.7 times more than growth only if production grows by no more than 1.5% per year. At 2.0% per year the ratio falls to 1.6, and at 2.8% growth and factors have the same effect.
+The sensitivity analysis (Tables S12 and S13) shows the same limit: if production grows by 2.0% per year, the factors matter 1.6 times more than growth, and at 2.8% both have the same effect.
 
 ### 3.6. Scenarios and the reference levels of the Strategy
 
@@ -305,17 +305,17 @@ None of the seven Energy scenarios is compatible with the reference levels of th
 
 Source: President of the Republic of Kazakhstan (2023, Table 2, p. 17 of the English text); authors' calculations. In the Strategy, the 2030 level is the unconditional NDC target; the 2040 and 2050 levels are indicative.
 
-**2030.** Official plans and Combined are below the reference level under both demand variants, but this does not imply compliance: the other sectors are not part of the comparison. If the other sectors stay near their 2020 level, 70.4 Mt (President of the Republic of Kazakhstan, 2023, Table 1, p. 8), Official plans together with them would give 387.7 and 410.2 Mt and Combined 361.9 and 383.2 Mt, which is more than 344.7 Mt. This is conditional arithmetic on two different inventories, not a forecast and not an assessment of the NDC.
+**2030.** Official plans and Combined are below the reference level under both demand variants, but this does not imply compliance: the other sectors are not part of the comparison. If the other sectors stay near their 2020 level, 70.4 Mt (President of the Republic of Kazakhstan, 2023, Table 1, p. 8), Official plans together with them would give 387.7 and 410.2 Mt and Combined 361.9 and 383.2 Mt, which is more than 344.7 Mt. This is conditional arithmetic on two different inventories.
 
 **2040 and 2050.** The directions diverge. The reference level falls by 208.9 Mt between 2030 and 2050, whereas Energy emissions in Official plans rise by 63.8–119.0 Mt over the same period and in 2050 exceed it by a factor of 2.8–3.4. In Combined, emissions fall, but more slowly than the reference level, and in 2050 they exceed it by a factor of 1.8–2.2.
 
-Industrial process emissions take up part of the same level: in 2050 the IPPU model gives between 10.0 Mt (Ambitious at constant production) and 47.5 Mt (Baseline under high demand). We do not add them to Energy (Section 2.2), but they can only strengthen the conclusion. Thus the measurable official targets for the generation mix do not put Energy on the pathway of the Strategy, and extending the measures to the Combined set is not enough either.
+Industrial process emissions take up part of the same level: in 2050 the IPPU model gives between 10.0 Mt (Ambitious at constant production) and 47.5 Mt (Baseline under high demand). We do not add them to Energy (Section 2.2), but they can only strengthen the conclusion.
 
 ### 3.7. Kazakhstan and six countries
 
 **Present position.** Electricity in Kazakhstan remains coal-based: in 2025 coal supplied 58.2% of generation, against 50.6% in Poland, 81.3% in South Africa and 17.7% in Russia (Figure 6; Table S17). Greenhouse gas emissions excluding land use were 15.7 t CO2eq per person in 2024, against a world average of 5.4 t; Russia has a similar value, 15.4 t.
 
-Since 2000 the coal share in Kazakhstan has fallen by 11.3 percentage points, but coal generation has doubled, from 35.9 to 72.5 TWh, because total generation grew faster than its mix changed. Emissions per kilowatt-hour did not fall: 781 g CO2eq in 2000 and 812 g in 2025. These are life-cycle values from Ember; in our model the direct emissions of power plants in 2024 are 571 g, or 822 g if heat is given fuel at an efficiency of 75%. In Poland, both the coal share and coal generation itself declined over the same years, and emissions per kilowatt-hour fell from 955 to 591 g (Table S18).
+Since 2000 the coal share in Kazakhstan has fallen by 11.3 percentage points, but coal generation has doubled, from 35.9 to 72.5 TWh, because total generation grew faster than its mix changed. Emissions per kilowatt-hour did not fall: 781 g CO2eq in 2000 and 812 g in 2025. These are life-cycle values from Ember (Section S15 of the supplement compares them with the model). In Poland, both the coal share and coal generation itself declined over the same years, and emissions per kilowatt-hour fell from 955 to 591 g (Table S18).
 
 ![Figure 6](../figures/figure_10_country_coal_share_and_intensity_2000_2025.png)
 
@@ -342,13 +342,12 @@ Note: "not found" refers only to the documents collected and does not mean that 
 - **Poland.** In the projection of the plan, coal generation falls between 2025 and 2030 by 42% with existing measures (from 97.7 to 56.5 TWh) and by 49% with additional measures (from 88.2 to 44.9 TWh). The percentages are relative to the plan's own values for 2025; actual generation, according to Ember, was 87.3 TWh, from which the fall would be 35% and 49%. By 2040, 12.4 TWh and zero remain. The plan itself makes the exit from coal dependent on the development of other sources (Ministerstwo Energii, 2026, p. 123).
 - **South Africa.** Under the 2022 investment plan, Eskom's operating coal capacity falls by 41% over 2025–2035 (The Presidency, 2022, p. 183). The 2025 power system plan shows slower retirement: about 27 GW in 2035 (read from a chart) against 23.5 GW (Department of Electricity and Energy, 2025, PDF p. 21, Fig. 3).
 - **Russia.** Coal generation rises by 19% by 2036 and returns to the 2023 level in 2042 (Government of the Russian Federation, 2024, p. 30).
-- **Uzbekistan, Kyrgyzstan, Azerbaijan.** Coal plays a small role here or is absent.
 
 ![Figure 7](../figures/figure_11_country_coal_plans_index.png)
 
 *Figure 7. Change in coal-fired power between the first and the last year of each plan or scenario, %. For South Africa, capacity under the 2022 plan is shown. Periods differ. The Kazakhstan series are model scenarios, not an official forecast. Sources: country documents (Table S19); authors' calculations.*
 
-In Official plans, coal generation in Kazakhstan in 2050 is below the 2024 level by 38% under low demand and by 19% under high demand, although the coal share falls from 58.6% to 21.9%. Only the Low-carbon power mix gives a deep reduction: 96% and 94% by 2050. Even there, the decline to 2030 is only 13.5% and 0.5%, partly because coal covers the nuclear share in the model until the nuclear plant starts.
+In Official plans, coal generation in Kazakhstan in 2050 is below the 2024 level by 38% under low demand and by 19% under high demand, although the coal share falls from 58.6% to 21.9%. Only the Low-carbon power mix gives a deep reduction: 96% and 94% by 2050. Even there, the decline to 2030 is only 13.5% and 0.5%.
 
 **Industrial processes.** In IPPU emissions per person, Kazakhstan is second only to Russia among the seven countries: 1.25 t CO2eq against 1.67 t (Table 8). The IPPU share of national emissions does not stand out: 7.2%, against 4.3 to 11.3% in the other countries. Years and GWPs coincide only for Kazakhstan, Russia and South Africa; the rows for Uzbekistan and Azerbaijan show only the order of magnitude.
 
@@ -370,15 +369,15 @@ Metals give almost half of IPPU emissions in Kazakhstan (47.6%), as in South Afr
 
 ![Figure 8](../figures/figure_16_country_ippu_per_person_and_structure.png)
 
-*Figure 8. IPPU emissions per person and their structure. The structure of Poland is for 2020; its fluorinated gases are obtained as a residual. Sources: Tables 8 and S23; authors' calculations.*
+*Figure 8. IPPU emissions per person and their structure, whole per cents (metals in Poland: 7.48%). The structure of Poland is for 2020; its fluorinated gases are obtained as a residual. Sources: Tables 8 and S23; authors' calculations.*
 
 We found a projection for the whole IPPU sector only in the documents of Poland (20.3–23.7 Mt in 2030 and 12.8–22.0 Mt in 2040) and Kyrgyzstan, where emissions grow; the documents of the other four countries name technologies but no target (Table S25).
 
-The comparison illustrates that a growing share of other sources does not by itself guarantee a fall in coal generation: demand growth and a retirement plan for coal plants matter. It is not a proof and does not assess which country performs better: their economic conditions, fuel resources and commitments differ.
+The comparison illustrates that a growing share of other sources does not by itself guarantee a fall in coal generation: demand growth and a retirement plan for coal plants matter. It is not a proof.
 
 ### 3.8. What is missing to reach the 2050 reference level
 
-For Energy to fall to 135.8 Mt CO2eq in 2050, the measures of Combined would need a further cut of 108.4 and 161.0 Mt. This is 44.4% and 54.2% of the emissions that remain in Combined. No single group of sources provides a cut of this size.
+To reach the reference level, both electricity and heat have to become clean and, under high demand, one more group of sources. In 2050 the measures of Combined would need a further cut of 108.4 and 161.0 Mt. This is 44.4% and 54.2% of the emissions that remain in Combined.
 
 **Method.** The reference level covers all sectors. The weakest condition gives this whole level to Energy. We then left 20, 40 and 60 Mt to the other sectors (illustrative values).
 
@@ -400,7 +399,7 @@ The extra cuts are placed on top of Combined and recalculated with the same mode
 
 Source: authors' calculations. Groups: electricity, heat, energy industries' own use, industry, transport, buildings and other sectors, fugitive emissions from coal, fugitive emissions from oil and gas. The percentage cut is the share of emitting energy that is replaced and, for fugitive emissions, the share of the emissions themselves. The full table is Table S20.
 
-**Which groups matter most.** Heat gives the most: replacing it fully lowers the emissions of Combined by 70.4 and 82.2 Mt, or by 63.8 and 74.5 Mt if electricity with the Combined mix replaces it. If both electricity and heat are free of emissions, the result depends on demand (Figure 9). Under low demand, 136.0 Mt remains, which is about at the reference level: the difference is negligible. Under high demand, 165.3 Mt remains, and a third group is needed; transport, buildings, industry or own use would do, but fugitive emissions would not. If other sectors need 60 Mt, four groups have to be removed fully under low demand and five under high demand.
+**Which groups matter most.** Under the adopted split of plant fuel, heat gives the most: replacing it fully lowers the emissions of Combined by 70.4 and 82.2 Mt, or by 63.8 and 74.5 Mt if electricity with the Combined mix replaces it. With a heat efficiency of 75%, electricity is the larger remainder (Section 3.9), so the conclusion about their sum is firmer. If both electricity and heat are free of emissions, the result depends on demand (Figure 9). Under low demand, 136.0 Mt remains, which is about at the reference level. Under high demand, 165.3 Mt remains, and a third group is needed; transport, buildings, industry or own use would do, but fugitive emissions would not. If other sectors need 60 Mt, four groups have to be removed fully under low demand and five under high demand.
 
 ![Figure 9](../figures/figure_14_energy_gap_to_strategy_2050_crt2026.png)
 
@@ -414,7 +413,7 @@ The calculation does not choose the best set of measures and does not show wheth
 
 ### 3.9. Robustness of the Energy conclusions
 
-The main conclusion is robust: none of the 27 tested assumptions alone brings Combined down to the reference level of 135.8 Mt CO2eq in 2050; 22 of them affect Combined itself in that year. The growth of emissions in Official plans is robust too: among single assumptions, only an almost complete absence of demand growth stops it. The order of the middle scenarios and the leading role of heat are less certain (Table 10).
+The main conclusion is robust: none of the 22 assumptions that affect Combined in 2050 alone brings it down to the reference level of 135.8 Mt CO2eq (27 were tested in all). The growth of emissions in Official plans is robust too: among single assumptions, only an almost complete absence of demand growth stops it. The order of the middle scenarios and the leading role of heat are less certain (Table 10).
 
 **Method.** We changed one assumption at a time and recalculated the scenarios with the same model under both demand variants. Almost all ranges are illustrative author assumptions; five rest partly or fully on sources (Table S21). For each conclusion we found the nearest value at which it stops holding. No probabilities were assigned.
 
@@ -424,10 +423,10 @@ The main conclusion is robust: none of the 27 tested assumptions alone brings Co
 |---|---|---|
 | Combined is above 135.8 Mt | holds | only all favourable values at once: 128.9 Mt under low demand; under high demand 138.3 Mt, and the conclusion holds. If everything except demand growth changes, 167.6 and 205.7 Mt remain |
 | Combined is the lowest of the seven scenarios | holds | unchanged in the extreme cases as well |
-| Official plans is above the 2024 level | holds in the tested range | an elasticity of demand to GDP below 0.12 and 0.08 of the reference, that is, almost no demand growth; or all favourable values at once |
+| Official plans is above the 2024 level | holds in the tested range | an elasticity of demand to GDP below 12% and 8% of the reference, that is, almost no demand growth; or all favourable values at once |
 | Low-carbon power has the largest effect among single scenarios | depends on nuclear output | a nuclear share below 21% and 11% of the assumed one; or 68% of alternative sources in Official plans |
 | Heat is the largest remainder of Combined | depends on two assumptions | a nuclear share below 33% and 49% of the assumed one if coal replaces it; or an efficiency of heat above 63% and 59% in the split of plant fuel |
-| Order of all seven scenarios | does not hold | Official plans, Coal to gas and Efficiency change places; a plant efficiency of 46.2% and 48.2% instead of 44.7% is enough, for example |
+| Order of all seven scenarios | does not hold | Official plans, Coal to gas and Efficiency change places; a plant efficiency of 46.2% and 48.2% instead of 44.75% is enough, for example |
 | Combined is below the 2024 level under low demand and above it under high demand | does not hold under high demand | under high demand, GDP growth of 2.7% instead of 3.0% per year after 2035 is enough; under low demand, almost no nuclear output |
 
 Source: authors' calculations. "Nuclear share of the assumed one" is the ratio to its share in the scenario.
@@ -438,11 +437,11 @@ Source: authors' calculations. "Nuclear share of the assumed one" is the ratio t
 
 *Figure 10. Change in Energy emissions in 2050 when one assumption changes, high demand, Mt CO2eq (GWP100 AR5). The nine largest effects are shown. Under each name: the value that lowers emissions, the reference and the value that raises them. The ranges are mostly illustrative. Source: authors' calculations.*
 
-**Heat.** The conclusion about heat depends on how plant fuel is split, because the inventory gives it as one sum. If heat is given fuel at an efficiency of 75%, the average for boilers in the Electricity Sector Concept (Government of the Republic of Kazakhstan, 2023b, Section 2.5), emissions in 2024 do not change, but electricity becomes the largest remainder of Combined: 54.1 and 70.8 Mt against 41.6 and 48.5 Mt for heat. The sum of the two groups changes less: 95.7 and 119.3 Mt instead of 107.3 and 130.5 Mt.
+**Heat.** The conclusion about heat depends on how plant fuel is split, because the inventory gives it as one sum. If heat is given fuel at an efficiency of 75%, the average for boilers in the Electricity Sector Concept (Government of the Republic of Kazakhstan, 2023b, Section 2.5), emissions in 2024 do not change, but electricity becomes the largest remainder of Combined: 54.1 and 70.8 Mt against 41.6 and 48.5 Mt for heat. The sum of the two groups changes less: 95.7 and 119.3 Mt instead of 107.3 and 130.5 Mt. The effects of the middle scenarios then differ more (Table S29).
 
-**Historical elasticity.** With an elasticity of 0.14 (Section 2.4), the demand variants coincide in 2050. Combined gives 190.9 Mt, 55.1 Mt above the reference level, and Official plans 302.5 Mt, still above 2024. Another conclusion does not hold: Low-carbon power, at 283.1 Mt, falls slightly below the 2024 level (Table S29).
+**Historical elasticity.** With an elasticity of 0.14 or 1.08 (Section 2.4), the demand variants coincide in 2050. In the first case Combined gives 190.9 Mt, 55.1 Mt above the reference level, and Low-carbon power, at 283.1 Mt, falls slightly below the 2024 level. In the second, Combined gives 360.1 Mt and Official plans 552.1 Mt, and all seven scenarios exceed the 2024 level (Table S29).
 
-**Extreme cases.** If all assumptions take their unfavourable values at once, Combined gives 554.0 and 799.3 Mt. Like the favourable case in Table 10, this is not a likely interval.
+**Extreme cases.** If all assumptions take their unfavourable values at once, Combined gives 554.0 and 799.3 Mt. This is not a likely interval.
 
 **Limitations.** The assumptions were changed independently, although in reality they are linked: GDP growth, for example, affects the pace of plant construction. We tested parameter values, not the structure of the model. Net electricity imports are held constant; they, population growth and inventory recalculations were not tested. Sources support the ratios for replacing fuels with electricity only in part (Section S12 of the supplement).
 
@@ -450,31 +449,29 @@ Source: authors' calculations. "Nuclear share of the assumed one" is the ratio t
 
 ### 4.1. Are the official plans sufficient?
 
-The measurable official targets for the generation mix, as available in documents of 2023–2026, are not sufficient: Energy emissions rise under them, while the Strategy reference level falls (Section 3.2). This conclusion does not concern the whole policy of the country: by design, the scenario does not change heat and final consumption. The target for the energy intensity of GDP does not improve the picture. It is relative and, with the assumed GDP growth, is met even without new measures, so it limits neither demand nor emissions. Almost all the targets included in the model are shares; the exception is the gas plan, which also names output, up to 40 billion kWh (Government of the Republic of Kazakhstan, 2025).
+No, as far as measurable targets are concerned: all those included in the calculation concern the generation mix. The sources they do not cover alone emit 323–382 Mt in 2050, so no target for electricity alone would lead to the reference level of 135.8 Mt. This is a conclusion about the scope of the measurable targets, not about the whole policy of the country. The target for the energy intensity of GDP does not fill this gap: whether it is met depends on a step in the statistics (Section 3.2), and even when met it allows emissions to grow. Almost all the targets included in the model are shares; the exception is the gas plan, which also names output, up to 40 billion kWh (Government of the Republic of Kazakhstan, 2025).
 
-The Baseline is an accounting reference with frozen technologies, not a forecast. The World Bank reference scenario also has no new climate policy, yet its emissions decline slightly: the model itself selects cheaper solar generation, gas instead of coal, efficiency and electric vehicles (World Bank Group, 2022, p. 27). The effect of measures relative to the Baseline therefore includes changes that might have happened anyway.
+The Baseline is an accounting reference, not a forecast. Its fuel mix, plant efficiency and emission factors are constant, but the energy intensity of GDP falls because the elasticity is below one; part of the saving in Efficiency may therefore be counted twice. The World Bank reference scenario also has no new climate policy, yet its emissions decline slightly: the model itself selects cheaper solar generation, gas instead of coal, efficiency and electric vehicles (World Bank Group, 2022, p. 27). The effect of measures relative to the Baseline therefore includes changes that might have happened anyway.
 
-The conclusion is incomplete in two respects. The national project for coal-fired generation (7.8 GW) is not included in the calculation and may worsen the result. The text of NDC 3.0 could not be obtained; only its overall target is known, −17% from 1990 by 2035 (Republic of Kazakhstan, 2026b, p. 19), and its measures for Energy could change the assessment.
+The conclusion is incomplete in two respects. The national project for coal-fired generation (7.8 GW) is not included in the calculation. At an illustrative capacity factor of 0.6–0.7 it would give 41–48 TWh per year, while all coal generation in Official plans in 2050 is 43.2 and 56.5 TWh. This is arithmetic, not a scenario, but it shows that the project and the targets of Official plans are compatible only if the other coal plants run much less. The text of NDC 3.0 could not be obtained. Its overall target is known, −17% from 1990 by 2035 (Republic of Kazakhstan, 2026b, p. 19), and so is its target of cutting fugitive methane by 42% by 2035. IEA (2026a, pp. 61–62) assigns it to energy and waste, and Kazakhstan's presentation (Republic of Kazakhstan, 2025b, slide 7) to oil and gas. It is not part of Official plans but is tested in the Methane scenario.
 
 ### 4.2. Which measures matter more
 
-Among the individual groups, low-carbon generation has the largest effect, but this finding rests on nuclear power. It no longer holds if nuclear delivers less than 21% and 11% of its assumed share (Table 10). In Combined, nuclear generates 61.8 and 80.8 TWh in 2050; at a capacity factor of 0.9 this is 7.8 and 10.2 GW, far more than the official 2.4 GW. If 2.4 GW is kept and gas covers the rest, Combined gives 263.5 and 324.8 Mt (Table S28). The World Bank's least-cost optimisation arrives at a system with no new nuclear generation (World Bank Group, 2022, pp. 30, 32). Our calculation does not settle this disagreement, because it contains no costs.
+Among the individual groups, low-carbon generation has the largest effect, but this finding rests on nuclear power. It no longer holds if nuclear delivers less than 21% and 11% of its assumed share (Table 10). In Combined, nuclear generates 61.8 and 80.8 TWh in 2050; at a capacity factor of 0.9 this is 7.8 and 10.2 GW, far more than the official 2.4 GW. If 2.4 GW is kept and gas covers the rest, Combined gives 263.5 and 324.8 Mt (Table S28). The World Bank's least-cost optimisation arrives at a system with no new nuclear generation (World Bank Group, 2022, pp. 30, 32).
 
-A comparison with Zhakiyev et al. (2023), the source of our generation mix, shows where the remainder lies. In their carbon neutrality scenario, electricity generation emits 45 Mt in 2050 (Fig. 3, p. 8); in our Combined it emits 37.6–49.2 Mt. The similarity is expected, because the mix is shared, and it depends on the split of plant fuel: with a heat efficiency of 75%, we would have 54.1 and 70.8 Mt. But their total Energy emissions in 2050 are 54% below 1990 (p. 7), against only 24.7% and 8.4% in Combined. The main difference therefore lies outside power plants: in their model, industry and transport switch widely to electricity and hydrogen (pp. 9–10), whereas in ours heat, buildings and industry mostly stay on fuels. The inventory base and coverage of the two studies differ, so the percentages are only roughly comparable.
+A comparison with Zhakiyev et al. (2023), the source of our generation mix, shows where the remainder lies. In their carbon neutrality scenario, electricity generation emits 45 Mt in 2050 (Fig. 3, p. 8); in our Combined it emits 37.6–49.2 Mt. The similarity is expected, because the mix is shared. But their total Energy emissions in 2050 are 54% below 1990 (p. 7), against only 24.7% and 8.4% in Combined. The main difference lies outside power plants: there, industry and transport switch widely to electricity and hydrogen (pp. 9–10), whereas in ours heat, buildings and industry mostly stay on fuels. The bases of the two studies differ, so the comparison is approximate.
 
-Decarbonising electricity alone is not enough (Section 3.4), so heat needs a trajectory of its own. One has been discussed: the 2021 draft doctrine envisaged electrifying half of district heating and phasing out coal-fired heating by 2040 (IEA, 2022a, p. 115).
+Heat needs a trajectory of its own. One has been discussed: the 2021 draft doctrine envisaged electrifying half of district heating and phasing out coal-fired heating by 2040 (IEA, 2022a, p. 115).
 
 ### 4.3. Why industrial processes need their own measures
 
-Clean energy alone does not remove the CO2 released by limestone decomposition or by carbon used as a reductant. The processes themselves have to change, and under growth shared with Energy the Moderate factors are insufficient (Section 3.5).
-
-The factors themselves are assumptions, and the literature supports them unevenly. At constant production, central literature values give 14,009 kt in 2050 against 15,463 kt in Moderate, but in 2030 they give 21,036 against 20,006 kt (Table S12). Moderate is thus probably too optimistic for the coming years. Khamzina et al. (2026, pp. 304–305), using a different method, extrapolation of the 1990–2022 trend, also obtain growing IPPU emissions to 2040 in all three of their scenarios. The base, coverage and meaning of the scenarios differ there, so we do not compare levels.
+Clean energy does not remove the CO2 released by limestone decomposition or by carbon used as a reductant: the processes themselves have to change. The remaining-emissions factors are assumptions, and the literature supports them unevenly. At constant production, central literature values give 14,009 kt in 2050 against 15,463 kt in Moderate, but in 2030 they give 21,036 against 20,006 kt (Table S12). Moderate is thus probably too optimistic for the coming years. Khamzina et al. (2026, pp. 304–305), using a different method, extrapolation of the 1990–2022 trend, also obtain growing IPPU emissions to 2040 in all three of their scenarios.
 
 ### 4.4. What is not visible when the sectors are calculated separately
 
 Measures in industry change Energy, and the models do not account for this. The link can work in either direction.
 
-- **Hydrogen and electric furnaces increase demand.** Hydrogen-based reduction for 5 Mt of steel per year requires 11.5 TWh of hydrogen (Holtz et al., 2025, p. 36). At an electrolysis efficiency of 70% (ibid., p. 37), this is about 16.4 TWh of electricity, or 5.3–7.0% of Combined generation in 2050. The 5 Mt is the source's example; the country produced 4.1 Mt of steel in 2024. At the current emission intensity of electricity, the advantage of this route may disappear (ibid.).
+- **Hydrogen and electric furnaces increase demand.** Hydrogen-based reduction for 5 Mt of steel per year requires 11.5 TWh of hydrogen (Holtz et al., 2025, p. 36). At an electrolysis efficiency of 70% (ibid., p. 37), this is about 16.4 TWh of electricity, or 5.3–7.0% of Combined generation in 2050. The country produced 4.1 Mt of steel in 2024. At the current emission intensity of electricity, the advantage of this route may disappear (ibid.).
 - **CO2 capture also needs energy:** about 770 kWh per tonne of steel in the blast furnace route (ibid., p. 14).
 - **Lower coke use reduces emissions** from coking and coal mining, which are reported in Energy. This gain is not included in our results.
 
@@ -482,29 +479,26 @@ We have not estimated the net effect of these links.
 
 ### 4.5. Inventory uncertainty
 
-Conclusions about the past depend on the inventory version and rules more than conclusions about the scenarios do. The fall in Energy emissions after 2018 cannot be treated as a proven reduction: the share of real reduction in it is unknown (Section 3.1).
-
-Within the 2024 base itself, the weakest item is other uses of carbonates: 17.7% of the IPPU boundary is almost entirely a calculated remainder with no identified users. The data need to be clarified first, and measures sought afterwards.
+Conclusions about the past depend on the inventory version and rules more than conclusions about the scenarios do (Section 3.1). Within the 2024 base itself, the weakest item is other uses of carbonates: 17.7% of the IPPU boundary is almost entirely a calculated remainder with no identified users. The shares of Energy categories also changed sharply: from 2022 to 2024, emissions of electricity and heat production (1.A.1.a) rose from 116.7 to 141.7 Mt, while those of industry (1.A.2) fell from 30.6 to 18.4 Mt. We have not established the reason, yet these shares determine how large the contribution of each group appears.
 
 ### 4.6. Limitations
 
-- **There are no costs, capacities, load curve or construction times.** We show the size of an effect, not feasibility, sequence or the best set of measures.
-- **Much is set by the authors:** GDP growth after 2035, the pace of the switch of heat to gas, the IPPU factors, and a single growth index for 15 production processes. Low demand rests on one series from one study. The link between demand and GDP affects the result most.
-- **Heat networks are simplified.** In the fuel and energy balance, losses are 7.97% of supply; IEA (2022a, p. 81) cites an official 17% and reports of up to 30%, and the World Bank an average of 36% (World Bank Group, 2022, p. 33). We have not established the reason for the discrepancy. If losses are higher, the savings potential in networks is greater than in the model.
-- **Coverage is incomplete.** F-gases are not in the IPPU model; CO2 capture in Energy is not considered. The energy for the hydrogen used by power plants is not counted either. As a rough estimate, the 10.4 and 13.6 TWh of such output in Combined need about 33 and 43 TWh of electricity, 14% of all generation (plant efficiency 44.75%, electrolysis 70%, no storage losses). If gas replaces the hydrogen, emissions are 4.7 and 6.1 Mt higher (Table S21).
-- **The Strategy reference level is not fully comparable.** It rests on an earlier inventory, and the 2040 and 2050 levels are indicative.
+- **There are no costs, capacities, load curve or construction times.** We show the size of an effect, not feasibility.
+- **Much is set by the authors:** GDP growth after 2035, the pace of the switch of heat to gas, the IPPU factors, and a single growth index for 15 production processes. Low demand rests on one series from one study.
+- **Heat networks are simplified.** In the fuel and energy balance, losses are 7.97% of supply; IEA (2022a, p. 81) cites an official 17% and reports of up to 30%, and the World Bank an average of 36% (World Bank Group, 2022, p. 33). If losses are higher, the savings potential in networks is greater than in the model.
+- **Coverage is incomplete.** F-gases are not in the IPPU model; there is no CO2 capture in Energy, and gas demand is compared with production but not limited by it (Table S30). The energy for the hydrogen used by power plants, roughly 14% of all generation in Combined, is not counted either (Section S15 of the supplement).
 
 ## 5. Conclusion
 
-The measurable official targets for the generation mix, as available in documents of 2023–2026 (without NDC 3.0), are not sufficient to put Kazakhstan's Energy sector on the Strategy trajectory. The target for the energy intensity of GDP does not change this. A broader set of measures keeps 2050 emissions below or close to the 2024 level but does not reach the reference level either. The answers to the five questions of the article are as follows.
+The measurable official targets for the generation mix, as available in documents of 2023–2026 (without NDC 3.0), are not sufficient to put Kazakhstan's Energy sector on the Strategy trajectory: they cover only electricity, and the other sources are left as in the Baseline. This is a conclusion about the scope of the targets, not about the whole policy. The target for the energy intensity of GDP does not limit absolute emissions. The combined scenario keeps 2050 emissions below or close to the 2024 level but does not reach the reference level either. The answers to the five questions of the article are as follows.
 
-1. **Past changes.** According to CRT 2026, Energy emissions in 2024 were 10.5% below 1990, and IPPU emissions were 43.1% above. The series depend on the inventory version and rules; how much of the fall in Energy after 2018 is real is unknown.
-2. **Official plans.** Energy emissions reach 381.0–458.7 Mt in 2050 against 290.0 Mt in 2024. Growth in generation absorbs the improvement in its mix. By design, the scenario does not change heat and final consumption: we found no measurable targets for their fuels.
-3. **Groups of measures.** Low-carbon generation has the largest individual effect, provided that nuclear operates at the assumed scale. All measures together leave 244.2–296.8 Mt, against a reference level of 135.8 Mt for all sectors. Approaching it requires both clean electricity and clean heat and, under high demand, reductions in other groups as well.
-4. **IPPU.** Without process changes, emissions follow production. Under growth shared with Energy, Moderate does not keep them at the 2024 level, and Ambitious lowers them noticeably only under low demand.
-5. **Country comparison.** The Polish plan projects a fall in coal-fired generation of 42–49% in five years. In Official plans it falls in 26 years by 38% under low demand and by 19% under high demand. The difference is not only one of pace: the Polish plan also shows generation volumes, whereas the Kazakh targets included in the calculation are mostly shares. In IPPU emissions per person, Kazakhstan is second to Russia among the seven countries.
+1. **Past changes.** According to CRT 2026, Energy emissions in 2024 were 10.5% below 1990, and IPPU emissions were 43.1% above. How much of the fall in Energy after 2018 is real is unknown.
+2. **Official plans.** Energy emissions reach 381.0–458.7 Mt in 2050 against 290.0 Mt in 2024. Growth in generation absorbs the improvement in its mix. Heat production and final consumption are deliberately left unchanged: we found no measurable targets for their fuels.
+3. **Groups of measures.** Low-carbon generation has the largest individual effect, provided that nuclear generates as much as the scenario assumes. The combined scenario, with 7.8–10.2 GW of nuclear power instead of the official 2.4 GW, leaves 244.2–296.8 Mt, against a reference level of 135.8 Mt for all sectors. Approaching it requires both clean electricity and clean heat and, under high demand, reductions in other groups as well.
+4. **IPPU.** Without process changes, emissions follow production. Under growth shared with Energy, Moderate does not keep them at the 2024 level, although under low demand the excess comes mainly from 2.A.4; Ambitious lowers them noticeably only under low demand.
+5. **Country comparison.** The Polish plan projects a fall in coal-fired generation of 35–49% in five years, depending on the scenario and the base. In Official plans it falls in 26 years by 38% under low demand and by 19% under high demand. The difference is not only one of pace: the Polish plan also shows generation volumes, whereas the Kazakh targets included in the calculation are mostly shares. In IPPU emissions per person, Kazakhstan is second to Russia among the seven countries.
 
-Three directions for planning follow: setting not only shares but also volumes of coal-fired generation; establishing measurable targets for heat; and preparing separate measures for industrial processes. The first follows from the arithmetic of the scenario, and the country comparison only illustrates it: it is not a proven result. What these measures cost and in what sequence they are feasible can be shown only by a model with costs and capacities. The next research steps are to link the two sectors through hydrogen, electricity and coke, to add F-gases, and to clarify the data on carbonates and category 1.A.5 with the inventory compilers.
+We suggest three directions for planning. The first is to start with measurable targets for heat and final energy use, where most emissions remain. The second is to set not only shares but also volumes of coal-fired generation; this is our inference from the arithmetic of the scenarios, which the country comparison illustrates but does not prove. The third is separate measures for industrial processes. The next research steps are to link the two sectors through hydrogen, electricity and coke, to add F-gases, and to clarify the data on carbonates and category 1.A.5 with the inventory compilers.
 
 ## Declarations
 
@@ -595,6 +589,8 @@ President of the Russian Federation. (2020). *О сокращении выбро
 President of the Russian Federation. (2025). *О сокращении выбросов парниковых газов [On the reduction of greenhouse gas emissions]*. Decree No. 547 of 6 August 2025. http://www.kremlin.ru/acts/bank/52329
 
 Republic of Kazakhstan. (2025a). *Kazakhstan. 2025 Common Reporting Tables (CRT), 1990–2023*. Submitted to the UNFCCC, version KAZ-CRT-2025-V1.0, 15 April 2025. https://unfccc.int/reports
+
+Republic of Kazakhstan. (2025b). *Facilitative, Multilateral Consideration of Progress*. Presentation, UNFCCC SB63, Belém, November 2025. https://unfccc.int/sites/default/files/resource/FMCP2_Kazakhstan.pdf
 
 Republic of Kazakhstan. (2026a). *Kazakhstan. 2026 Common Reporting Tables (CRT), 1990–2024*. Submitted to the UNFCCC, version KAZ-CRT-2026-V1.0. https://unfccc.int/documents/656739
 

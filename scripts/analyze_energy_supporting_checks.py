@@ -14,11 +14,21 @@ scenarios and their results are not changed.
    wind and solar output + nuclear output / 0.33 (convention of IEA, 2023, Net Zero
    Roadmap, PDF p. 210) + hydrogen for power as fuel at the plant efficiency,
    without production losses.
-2. Demand elasticity of 0.14 (history of 2010-2024) in both demand variants.
+   The published series falls by about a third in 2013-2015. A break in the series is
+   likely but not proved, so the same change is also given with the fall of these two
+   years removed; this is the upper bound of the correction.
+2. Demand elasticities of 0.14 (history of 2010-2024) and 1.08 (2015-2024) in both
+   demand variants; growth of energy and GDP in 2025, official and in the model.
 3. Heat given fuel at an efficiency of 75%: emissions of all scenarios by group.
 4. Nuclear output in TWh and GW, and Combined and Low-carbon power with 2.4 GW only.
 5. Coal against gas per unit of output under equal and unequal efficiency.
 6. Electricity needed to make the hydrogen used by power plants.
+7. Natural gas use of all scenarios in billion m3, at the net calorific value of the
+   2026 inventory, CRT Table1.A(b): 34.78 TJ per million m3.
+8. Moderate IPPU scenario under growth shared with Energy: other uses of carbonates
+   (2.A.4) left out, constant, or with the factors of the mineral group.
+9. Efficiency of boiler houses in the fuel and energy balance of 2024.
+10. Output of 7.8 GW of coal-fired plants at illustrative capacity factors.
 
 Functions of scripts/analyze_energy_scenario_sensitivity.py are reused.
 Output: data/processed/energy_supporting_checks_crt2026.csv
@@ -156,6 +166,23 @@ gdp_index = builder.gdp[2050]
 add("projection", "", "", 2050, "GDP index of the scenarios (2024 = 1)", gdp_index, "index")
 
 
+def without_step(name, change):
+    """The same change from 2008 (%) if the fall between 2013 and 2015 is removed."""
+    values = INDICATORS[name][0]
+    return 100 * ((1 + change / 100) * values[2013] / values[2015] - 1)
+
+
+for name, (values, unit) in INDICATORS.items():
+    add("fall of 2013-2015", "", "", 2015, f"{name}: change of the indicator", 100 * (values[2015] / values[2013] - 1), "%")
+    add("fall of 2013-2015", "", "", 2024, f"{name}: change from 2008 without the fall",
+        without_step(name, 100 * (values[2024] / values[2008] - 1)), "%")
+for name, values, unit in (("primary energy", primary_toe, "thousand toe"), ("final energy", final, "thousand toe"),
+                           ("GDP", gdp_usd, "million USD of 2015")):
+    for year in (2013, 2015):
+        add("fall of 2013-2015", "", "", year, name, values[year], unit)
+    add("fall of 2013-2015", "", "", 2015, f"{name}: change", 100 * (values[2015] / values[2013] - 1), "%")
+
+
 def change_from_2008(name, use, gdp):
     """Percent change of the indicator from 2008."""
     values, kind = INDICATORS[name][0], KIND[name]
@@ -172,6 +199,17 @@ for scenario in ("Baseline", "Official plans", "Combined"):
             for name in INDICATORS:
                 add("projection", scenario, variant, year, f"{name}: change from 2008",
                     change_from_2008(name, use, builder.gdp[year]), "%")
+                add("projection", scenario, variant, year, f"{name}: change from 2008 without the fall of 2013-2015",
+                    without_step(name, change_from_2008(name, use, builder.gdp[year])), "%")
+
+# ---- first year after the base ----------------------------------------------------------
+for name, values in (("primary energy", primary_toe), ("final energy", final), ("GDP", gdp_usd)):
+    add("growth in 2025", "official", "", 2025, name, 100 * (values[2025] / values[2024] - 1), "%")
+add("growth in 2025", "model", "", 2025, "GDP", 100 * (builder.gdp[2025] - 1), "%")
+for variant in VARIANTS:
+    use = energy_use("Baseline", variant, {}, 2025)
+    for kind in ("primary", "final"):
+        add("growth in 2025", "Baseline", variant, 2025, f"{kind} energy", 100 * (use[kind] / base_use[kind] - 1), "%")
 
 # ---- how much demand would the target still allow ----------------------------------------
 # Largest multiple of the demand elasticity at which Official plans meet -50% in 2050, and its emissions.
@@ -209,16 +247,17 @@ for first in (2010, 2015):
         "BNS primary energy (toe) and BNS volume index of GDP")
 base_total = summary.total("Baseline (low demand)", 2024) / 1000
 add("historical elasticity", "", "", 2024, "Energy emissions", base_total, MT)
-for variant in VARIANTS:
-    changes = {"elasticity": 0.14 / sens.ELASTICITY[variant]}
-    for scenario in sens.SCENARIOS:
-        for year in (2030, 2050):
-            add("elasticity 0.14", scenario, variant, year, "emissions", sens.total(scenario, variant, changes, year), MT)
-    add("elasticity 0.14", "Combined", variant, 2050, "distance to the Strategy level of 2050",
-        sens.total("Combined", variant, changes, 2050) - sens.LEVEL_2050, MT)
-    groups = sens.run("Combined", variant, changes, (2050,))[2050]
-    add("elasticity 0.14", "Combined", variant, 2050, "heat and electricity share of the remainder",
-        100 * (groups["Heat production"] + groups["Electricity generation"]) / sum(groups.values()), "%")
+for value, label in ((0.14, "elasticity 0.14"), (1.08, "elasticity 1.08")):
+    for variant in VARIANTS:
+        changes = {"elasticity": value / sens.ELASTICITY[variant]}
+        for scenario in sens.SCENARIOS:
+            for year in (2030, 2050):
+                add(label, scenario, variant, year, "emissions", sens.total(scenario, variant, changes, year), MT)
+        add(label, "Combined", variant, 2050, "distance to the Strategy level of 2050",
+            sens.total("Combined", variant, changes, 2050) - sens.LEVEL_2050, MT)
+        groups = sens.run("Combined", variant, changes, (2050,))[2050]
+        add(label, "Combined", variant, 2050, "heat and electricity share of the remainder",
+            100 * (groups["Heat production"] + groups["Electricity generation"]) / sum(groups.values()), "%")
 
 # ---- fuel split: heat at 75% ------------------------------------------------------------------
 E, H = "Electricity generation", "Heat production"
@@ -273,6 +312,59 @@ for variant in VARIANTS:
     add("hydrogen", "Combined", variant, 2050, "electricity to produce the hydrogen", need, "TWh",
         "plant efficiency 44.75%, electrolysis 70%, no transport or storage losses")
     add("hydrogen", "Combined", variant, 2050, "relative to generation", 100 * need / sum(output.values()), "%")
+
+# ---- natural gas ---------------------------------------------------------------------------------------
+GAS_NCV = 34.78                              # TJ per million m3
+PROCESSED = Path("data/processed")
+
+
+def table(name):
+    return list(csv.DictReader((PROCESSED / name).open(encoding="utf-8")))
+
+
+gas = {}
+for r in table("leap_energy_scenario_energy_2024_2050_crt2026.csv"):
+    if r["fuel_or_process"] == "Natural gas" and r["flow"] in ("final energy use", "plant fuel input") and r["year"] in ("2024", "2050"):
+        key = r["scenario"], r["year"]
+        gas[key] = gas.get(key, 0.0) + float(r["value_tj"]) / GAS_NCV / 1000
+add("natural gas", "", "", 2024, "use", gas["Baseline (low demand)", "2024"], "billion m3")
+for scenario in sens.SCENARIOS:
+    for variant in VARIANTS:
+        add("natural gas", scenario, variant, 2050, "use", gas[f"{scenario} ({variant})", "2050"], "billion m3")
+
+# ---- IPPU: other uses of carbonates --------------------------------------------------------------------
+ippu = [r for r in table("leap_ippu_common_growth_results_2024_2050_crt2026.csv") if r["scenario"] == "Moderate mitigation"]
+for variant in VARIANTS:
+    use = {(r["process"], r["year"]): r for r in ippu if r["demand_variant"] == variant and r["year"] in ("2024", "2050")}
+    kt = {k: float(r["emissions_kt_co2eq_ar5"]) for k, r in use.items()}
+    rest = {y: sum(v for (p, year), v in kt.items() if year == y and p != "Other carbonate uses") for y in ("2024", "2050")}
+    carbonates = {y: kt["Other carbonate uses", y] for y in ("2024", "2050")}
+    mineral = float(use["Cement clinker", "2050"]["f"])
+    for item, start, end in (
+            ("as in the scenario", rest["2024"] + carbonates["2024"], rest["2050"] + carbonates["2050"]),
+            ("2.A.4 left out", rest["2024"], rest["2050"]),
+            ("2.A.4 constant", rest["2024"] + carbonates["2024"], rest["2050"] + carbonates["2024"]),
+            ("2.A.4 with the factors of the mineral group", rest["2024"] + carbonates["2024"], rest["2050"] + mineral * carbonates["2050"])):
+        add("Moderate and 2.A.4", "Moderate", variant, 2050, f"{item}: emissions", end, "kt CO2eq (AR5)")
+        add("Moderate and 2.A.4", "Moderate", variant, 2050, f"{item}: change from 2024", 100 * (end / start - 1), "%")
+
+# ---- boiler houses in the balance ------------------------------------------------------------------------
+heat = {"boiler input": 0.0, "boiler output": 0.0, "CHP output": 0.0}
+for r in table("bns_energy_balance_2021_2025.csv"):
+    if r["balance_year"] == "2024" and r["unit_basis"] == "TJ" and r["row_level"] == "item":
+        boiler = r["flow_label"].startswith("Heating boiler houses")
+        if boiler and r["section"] == "transformation_input" and r["product"] == "Total":
+            heat["boiler input"] += float(r["value"]) / 1000
+        elif r["section"] == "transformation_output" and r["product"] == "Thermal energy":
+            heat["boiler output" if boiler else "CHP output"] += float(r["value"]) / 1000
+add("boiler houses", "", "", 2024, "fuel input", heat["boiler input"], "PJ")
+add("boiler houses", "", "", 2024, "heat output", heat["boiler output"], "PJ")
+add("boiler houses", "", "", 2024, "efficiency", 100 * heat["boiler output"] / heat["boiler input"], "%")
+add("boiler houses", "", "", 2024, "share of heat output", 100 * heat["boiler output"] / (heat["boiler output"] + heat["CHP output"]), "%")
+
+# ---- coal project ---------------------------------------------------------------------------------------------
+for load in (0.6, 0.7):
+    add("coal project", "", "", 2050, f"output of 7.8 GW at a capacity factor of {load}", 7.8 * 8.76 * load, "TWh", "arithmetic, not a scenario")
 
 with OUTPUT.open("w", encoding="utf-8", newline="") as handle:
     writer = csv.DictWriter(handle, fieldnames=rows[0].keys())

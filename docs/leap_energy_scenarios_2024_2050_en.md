@@ -85,7 +85,7 @@ In the source, nuclear power supplies 10.2% of generation as early as 2030. Here
 ### Efficiency
 
 - **Buildings.** 2% of the stock is retrofitted each year starting in 2023 (World Bank 2022, N305), each retrofit saving 50% (IEA 2022 puts the potential "above 50% on average", K352).
-- **Industry and energy industries.** Energy use falls by 22% over 2022–2060 (World Bank 2022, N300); the same yearly rate is applied to 2050. In the model the measure acts only on fuels and heat; it does not reduce electricity use.
+- **Industry and energy industries.** Energy use falls by 22% over 2022–2060 (World Bank 2022, N300; in the source this is total energy use, and applying it to industry is an author assumption); the same yearly rate is applied to 2050. In the model the measure acts only on fuels and heat; it does not reduce electricity use.
 - **Road transport.** The share of electricity in energy use is taken from the IEA NZE 2023 scenario (N084–N086) shifted by ten years: 8% in 2040, 22% in 2045. The shift is an author assumption. An electric vehicle uses 0.33 of the energy of the fuel it replaces (author assumption). In 2050, 66.3% of motor fuel is replaced.
 
 Transport electrification raises generation: 308.8 billion kWh in 2050 against 258.0 in the baseline under high demand.

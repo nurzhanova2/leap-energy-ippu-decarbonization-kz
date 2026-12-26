@@ -9,7 +9,7 @@
 - Sections 3.8 (what is missing to reach the reference level) and 3.9 (robustness of the conclusions) were added; Section 3.7 now includes industrial processes in seven countries.
 - The main text has 10 tables: 1 boundary, 2 scenarios, 3 growth, 4 Energy, 5 IPPU, 6 Strategy reference levels, 7 country targets, 8 IPPU of the countries, 9 gap, 10 robustness.
 - The main text has 10 figures: 1 past emissions, 2 Energy scenarios, 3 from the Baseline to Combined, 4 avoided IPPU emissions, 5 IPPU with growth, 6 coal by country, 7 coal plans, 8 IPPU of the countries, 9 removal of groups, 10 sensitivity.
-- Supplement: Sections S1–S15, Tables S1–S29, Figures S1–S6.
+- Supplement: Sections S1–S15, Tables S1–S31, Figures S1–S6.
 
 ## In brief
 

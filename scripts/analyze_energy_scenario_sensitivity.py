@@ -593,14 +593,14 @@ SHORT = {
 PERCENT = ("efficiency", "heat_losses", "power_losses", "official_gas", "official_res_2030", "official_alternative", "official_heat",
            "renewables", "coal_left", "heat_gas", "industry", "retrofit", "gdp_after_2035", "residential")
 WORDS = {"gdp_2029": ("low", "base", "high forecast"), "own_use": ("oil output", "GDP"), "nuclear": ("×1.2", "×1", "none"),
-         "official_heat": ("62%", "28%"), "heat_split": ("75%", "44.7%")}
+         "official_heat": ("62%", "28%"), "heat_split": ("75%", "44.75%")}
 
 
 def tag(key, values):
     """Tested values as printed under the name of an assumption."""
     if key in WORDS:
         return " / ".join(WORDS[key])
-    texts = [f"{value:.1f}".removesuffix(".0").replace("-", "−") if key != "ev_ratio" else f"{value:.2f}" for value in values]
+    texts = ["44.75" if value == 44.7478 else f"{value:.1f}".removesuffix(".0").replace("-", "−") if key != "ev_ratio" else f"{value:.2f}" for value in values]
     return " / ".join(("×" + text) if key == "elasticity" else text + ("%" if key in PERCENT else "") for text in texts)
 
 

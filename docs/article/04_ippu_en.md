@@ -10,7 +10,7 @@
 
 The fall of 76.0 Mt after 2018 cannot be treated entirely as an emission reduction. The category "Other" (1.A.5) decreased from 72.6 to 2.8 Mt, and accounting plays a visible part in this change: in 2018 it contained an unusually high emission factor for liquid fuel and a balancing estimate of gas use. Without 1.A.5 and the motor fuel of the population, emissions rose from 279.0 to 287.2 Mt. The available data do not show which part of the fall is real (Section S14 of the supplement).
 
-For the scenarios, the reliability of the base year matters more. In 2024, 1.A.5 accounts for 1.0% of the sector's emissions, and the sectoral and reference approaches of the inventory differ by 1.3% in CO2, less than in any other year since 2010. The scenarios therefore start from the 2024 level.
+For the scenarios, the reliability of the base year matters more. In 2024, 1.A.5 accounts for 1.0% of the sector's emissions, and the sectoral and reference approaches of the inventory differ by 1.3% in CO2, less than in any other year since 2010.
 
 ![Figure 1](../../figures/figure_12_energy_ippu_emissions_1990_2024_crt2026.png)
 
@@ -43,13 +43,13 @@ Source: authors' calculations. The 15 model branches only; no reduction is assum
 
 **With the same growth as in Energy**, the conclusion changes (Figure 5). In the Baseline, emissions in 2050 reach 36,403 kt under low demand and 47,499 kt under high demand. The factors reduce them in the same proportion as before, but from a higher level.
 
-- **Moderate does not hold emissions at the 2024 level** under either demand variant: in 2050 they are 15.4% and 50.5% higher.
-- **Ambitious lowers them markedly only under low demand**, by 25.5%. Under high demand, emissions rise to 23,146 kt in 2037 and by 2050 return almost to the initial level (−2.9%). Other uses of carbonates (2.A.4), for which no measures are assumed, then make up 39.3% of the remainder under either demand variant.
+- **Moderate does not hold emissions at the 2024 level** under either demand variant: in 2050 they are 15.4% and 50.5% higher. Under low demand the excess comes mainly from other uses of carbonates (2.A.4), for which no measures are assumed: without them, with them constant or with the factors of the mineral group it would be 3.7–4.7% (30.1–36.6% under high demand; Table S31).
+- **Ambitious lowers them markedly only under low demand**, by 25.5%. Under high demand, emissions rise to 23,146 kt in 2037 and by 2050 return almost to the initial level (−2.9%). 2.A.4 then makes up 39.3% of the remainder under either demand variant.
 
 ![Figure 5](../../figures/figure_13_ippu_common_growth_2050_crt2026.png)
 
 *Figure 5. IPPU emissions in 2050 in the three scenarios with constant production and with common growth with Energy, kt CO2eq (AR5 GWP100). The dashed line is the 2024 level (22,088). Only the 15 model branches; applying the energy-use index to output is an author assumption. Source: authors' calculations.*
 
-The condition can be expressed as a growth rate. Emissions in 2050 stay at the 2024 level if production grows on average by 1.4% per year with the Moderate factors and by 3.1% with the Ambitious factors. Common growth, 1.9% and 3.0% per year, thus exceeds what Moderate can offset and, under high demand, nearly exhausts what Ambitious can.
+The condition can be expressed as a growth rate. Emissions in 2050 stay at the 2024 level if production grows on average by 1.4% per year with the Moderate factors and by 3.1% with the Ambitious factors. Common growth is 1.9% and 3.0% per year.
 
-The sensitivity analysis (Tables S12 and S13) shows the same limit from another side. In 2050 the factors matter 2.2–2.7 times more than growth only if production grows by no more than 1.5% per year. At 2.0% per year the ratio falls to 1.6, and at 2.8% growth and factors have the same effect.
+The sensitivity analysis (Tables S12 and S13) shows the same limit: if production grows by 2.0% per year, the factors matter 1.6 times more than growth, and at 2.8% both have the same effect.

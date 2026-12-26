@@ -6,7 +6,7 @@
 |---|---|
 | [Structure of the joint article](article_structure_en.md) | plan of the article and questions for the co-authors; the beginning describes how the article was finally assembled |
 | **[Article manuscript](article_full_en.md)** | full text: abstract, Sections 1–5, Tables 1–10, Figures 1–10, references; assembled by a script, do not edit by hand |
-| **[Supplement to the article](article_full_supplement_en.md)** | Sections S1–S15, Tables S1–S29, Figures S1–S6; assembled by a script |
+| **[Supplement to the article](article_full_supplement_en.md)** | Sections S1–S15, Tables S1–S31, Figures S1–S6; assembled by a script |
 | [Source files of the article](article/) | source of the text: `00_front_matter` (title, abstract, declarations), `01`–`08` (sections), `supplement`; edit here, then run `scripts/build_article_full.py` |
 | [Data acquisition log](data_acquisition_log_en.md) | acquired files, hashes, extraction and quality control |
 | [NID/NIR methodology review](process_methodology_review_en.md) | process boundaries, activity data and BNS–UNFCCC comparability status |

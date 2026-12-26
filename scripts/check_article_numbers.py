@@ -1,7 +1,7 @@
 """Check the numbers and cross-references of the joint article (docs/article).
 
 Checks:
-1. Tables 1-6, 8 and 9 of the main text and S14-S21, S23, S24, S27-S29 of the supplement:
+1. Tables 1-6, 8 and 9 of the main text and S14-S21, S23, S24, S27-S31 of the supplement:
    every number of a checked cell is compared with the value computed from the CSV
    files, at the precision printed, in both languages.
 2. Key claims in the text of Sections 2-3 and in 08_discussion_conclusion: the value computed from the CSV files must
@@ -16,7 +16,7 @@ Checks:
    in seven countries or in SUPPLEMENT_EXTERNAL. Table S26: in the registry of official
    targets (energy_scenario_levers_kz.csv) or in TARGETS_EXTERNAL.
 5. RU/EN parity: the same numbers, the same number of times, in both files of a pair.
-6. References: Tables S1-S29 and Figures S1-S6 are in order, and references to
+6. References: Tables S1-S31 and Figures S1-S6 are in order, and references to
    tables, figures and sections point to something that exists.
 7. The assembled files docs/article_full_*: equal to the current output of
    scripts/build_article_full.py; tables and figures numbered in the order of first
@@ -57,6 +57,7 @@ GROUPS = ["Electricity generation", "Heat production", "Energy industries own us
           "Buildings and other sectors", "Fugitive: coal", "Fugitive: oil and gas"]
 COUNTRIES = ["Kazakhstan", "Poland", "South Africa", "Russia", "Azerbaijan", "Uzbekistan", "Kyrgyzstan", "World"]
 DEMAND = ("low", "high")
+CARBONATES = ("as in the scenario", "2.A.4 left out", "2.A.4 constant", "2.A.4 with the factors of the mineral group")
 INTENSITY = ("primary, 2015 USD", "primary, PPP", "final, 2015 USD")
 TEXT_ONLY = ("00_front_matter", "01_introduction", "08_discussion_conclusion")   # repeat numbers of other sections
 
@@ -68,7 +69,7 @@ STRATEGY = {2030: (344.7, 324.4), 2040: (238.3, 209.9), 2050: (135.8, 95.4)}
 EXTERNAL = {
     "02_methods_common": {
         316.92: "Energy 1990 in the Strategy, Table 1",
-        363.8: "pellets, kt CO2 (inventory branch)", 100.08: "sum of the shares for 2030, Zhakiyev et al. (2023, Table 3)", 0.85: "example of a factor",
+        363.8: "pellets, kt CO2 (inventory branch)", 0.85: "example of a factor",
     },
     "03_energy": {
         4.5: "MNE (2025), average GDP growth 2026-2035", 3.90: "GDP growth to 2035, model input",
@@ -76,6 +77,7 @@ EXTERNAL = {
         120.0: "KEGOC (2025, p. 21)", 7.8: "national coal project, GW, Government (2026, p. 1)",
         0.9: "capacity factor, Zhakiyev et al. (2023, p. 9)", 2.4: "nuclear capacity, Ministry of Energy (2026b)",
         3.0: "GDP growth after 2035, author assumption",
+        27.4: "marketable gas 2025, Government meeting materials of 7 July 2026, p. 1",
     },
     "04_ippu": {
         224.6: "docs/energy_decline_2018_2024.md", 15.4: "docs/energy_decline_2018_2024.md",
@@ -89,12 +91,13 @@ EXTERNAL = {
         0.1: "rounding of the Azerbaijan source", 1.5: "Azerbaijan 1990", 0.5: "Azerbaijan 2000",
         20.3: "Poland, NECP 2026", 23.7: "Poland, NECP 2026", 12.8: "Poland, NECP 2026", 22.0: "Poland, NECP 2026",
         3.1: "Kyrgyzstan, NDC 3.0, pp. 42-43",
+        7.48: "Poland, metals in IPPU 2020 (7.4841 in country_ippu_comparison.csv)",
     },
     "06_gap": {
         70.4: "Strategy, Table 1, p. 8", 0.33: "substitution ratio, assumption", 1.0: "substitution ratio, assumption",
     },
     "07_sensitivity": {
-        0.14: "historical elasticity 2010-2024, claim of Section 2.4",
+        0.14: "historical elasticity 2010-2024, claim of Section 2.4", 1.08: "historical elasticity 2015-2024, claim of Section 2.4",
         0.25: "IEA (2023, p. 117)", 0.33: "substitution ratio", 0.50: "IEA (2023, p. 117); Madeddu et al. (2020)",
         1.6: "IEA (2026, p. 276)", 3.5: "IEA (2026, p. 276)", 0.20: "IEA (2023, p. 117); Madeddu et al. (2020)",
         0.95: "Madeddu et al. (2020)", 0.99: "Madeddu et al. (2020)", 1.0: "substitution ratio, assumption",
@@ -103,7 +106,7 @@ EXTERNAL = {
     "08_discussion_conclusion": {
         11.5: "Holtz et al. (2025, p. 36)", 16.4: "11.5 TWh / 70% electrolysis efficiency",
         4.1: "crude steel 2024, Mt", 2.4: "nuclear capacity, Ministry of Energy (2026b)",
-        44.75: "plant efficiency, model input", 7.8: "national coal project, GW, Government (2026, p. 1)", 0.9: "capacity factor",
+        0.6: "capacity factor, illustrative", 0.7: "capacity factor, illustrative", 7.8: "national coal project, GW, Government (2026, p. 1)", 0.9: "capacity factor",
         5.3: "16.4 TWh / generation of Combined 2050, high demand", 7.0: "16.4 TWh / generation of Combined 2050, low demand",
     },
 }
@@ -520,7 +523,7 @@ def expected_tables(d):
              for x in ("together", "except demand growth") for dm in DEMAND]
     out["07_sensitivity", "10"] = [{2: cases}] + [{}] * 6
 
-    # S27-S29
+    # S27-S31
     k = d.check
     out["supplement", "S27"] = [
         {1: [k("official series", x, year=2008)], 2: [k("official series", x + ": change from 2008", year=2024)],
@@ -534,10 +537,18 @@ def expected_tables(d):
             row |= {5 + 2 * i + j: [k("nuclear", f"emissions with 2.4 GW, {fuel} for the rest", scenario, dm)]
                     for i, dm in enumerate(DEMAND) for j, fuel in enumerate(("coal", "gas"))}
         rows.append(row)
+    out["supplement", "S27"] += [
+        {2: [k("fall of 2013-2015", x + ": change from 2008 without the fall", year=2024)],
+         **{3 + i: [k("projection", x + ": change from 2008 without the fall of 2013-2015", sc, dm)]
+            for i, (sc, dm) in enumerate((sc, dm) for sc in ("Baseline", of) for dm in DEMAND)}} for x in INTENSITY]
+    out["supplement", "S30"] = [{1 + i: [k("natural gas", "use", sc, dm)] for i, dm in enumerate(DEMAND)} for sc in SCENARIOS]
+    out["supplement", "S31"] = [
+        {1 + i: [k("Moderate and 2.A.4", f"{x}: change from 2024", "Moderate", dm)] for i, dm in enumerate(DEMAND)} for x in CARBONATES]
     out["supplement", "S28"] = rows
     out["supplement", "S29"] = [
         {**{1 + i: [d.total(dm, sc, 2050)] for i, dm in enumerate(DEMAND)}, 3: [k("elasticity 0.14", "emissions", sc, "low")],
-         **{4 + i: [k("fuel split: heat at 75%", "total", sc, dm)] for i, dm in enumerate(DEMAND)}} for sc in SCENARIOS]
+         4: [k("elasticity 1.08", "emissions", sc, "low")],
+         **{5 + i: [k("fuel split: heat at 75%", "total", sc, dm)] for i, dm in enumerate(DEMAND)}} for sc in SCENARIOS]
     return out
 
 
@@ -672,21 +683,28 @@ def key_claims(d):
     pair(e, "Official plans, nuclear output 2050, TWh", lambda x: d.twh(x, of, 2050, "Nuclear"))
     pair(e, "Official plans, nuclear capacity 2050, GW", lambda x: k("nuclear", "capacity at a factor of 0.9", of, x))
     add(e, "historical elasticity 2010-2024", k("historical elasticity", "2010-2024", year=2024), decimals=2)
-    add(e, "historical elasticity 2015-2024", k("historical elasticity", "2015-2024", year=2024))
-    for scenario in (of, "Coal to gas", "Efficiency"):
-        split = lambda x, sc: k("fuel split: heat at 75%", "total", sc, x)
-        pair(e, f"{scenario}, difference 2050, heat at 75%", lambda x: split(x, ba) - split(x, scenario))
-    add(e, "coal and gas per unit of output, %", *(k("coal and gas", f"emissions avoided per unit of output, {x}", year=2024)
+    add(e, "historical elasticity 2015-2024", k("historical elasticity", "2015-2024", year=2024), decimals=2)
+    add(e, "heat emissions 2024", sec("low", ba, GROUPS[1], 2024))
+    add(e, "boiler houses, heat and fuel, PJ", *(k("boiler houses", x, year=2024) for x in ("heat output", "fuel input")))
+    add(e, "boiler houses, efficiency and share of heat, %", *(k("boiler houses", x, year=2024) for x in ("efficiency", "share of heat output")), decimals=0)
+    add(e, "primary energy in 2025, %", k("growth in 2025", "primary energy", "official", year=2025),
+        *(k("growth in 2025", "primary energy", ba, x, 2025) for x in DEMAND))
+    add(e, "primary energy 2013 and 2015, Mtoe", *(k("fall of 2013-2015", "primary energy", year=y) / 1000 for y in (2013, 2015)))
+    add(e, "GDP 2013-2015, %", k("fall of 2013-2015", "GDP: change", year=2015), decimals=0)
+    for scenario in (ba, of):
+        pair(e, f"{scenario}, primary energy intensity without the fall",
+             lambda x: k("projection", INTENSITY[0] + ": change from 2008 without the fall of 2013-2015", scenario, x))
+    pair(e, "Coal to gas, natural gas 2050", lambda x: k("natural gas", "use", "Coal to gas", x))
+    add(e, "natural gas 2024", k("natural gas", "use", year=2024))
+    pair(e, "Combined, nuclear capacity 2050", lambda x: k("nuclear", "capacity at a factor of 0.9", co, x))
+    add("supplement", "coal and gas per unit of output, %", *(k("coal and gas", f"emissions avoided per unit of output, {x}", year=2024)
                                                    for x in ("equal efficiency", "coal 40%, gas 55% (illustrative)")))
     # Energy intensity: whole per cents, from the three indicators
     change = lambda sc, dm: [abs(k("projection", x + ": change from 2008", sc, dm)) for x in INTENSITY]
-    now = [abs(k("official series", x + ": change from 2008", year=2024)) for x in INTENSITY]
-    add(e, "energy intensity 2024, %", min(now), max(now), decimals=0)
     for demand in DEMAND:
         for scenario in (ba, of):
             add(e, f"energy intensity 2050, {scenario}, {demand}, %", min(change(scenario, demand)), max(change(scenario, demand)), decimals=0)
-    add(e, "Combined, fuel of heat 2050, %", d.share("low", co, 2050, "Coal", "Heat production"),
-        d.share("low", co, 2050, "Natural gas", "Heat production"))
+    add(e, "Combined, fuel of heat 2050, %", d.share("low", co, 2050, "Coal", "Heat production"))
     pair(e, "Low-carbon power, power and heat 2050", lambda x: power(x, lc))
     add(e, "power and heat 2024", power("low", ba, 2024))
     add(e, "wind and solar in Low-carbon power 2050, %",
@@ -732,7 +750,9 @@ def key_claims(d):
     ratio = {r["label"].split()[0] + r["uniform_rate_pct_2025_2050"]: float(r["factor_to_growth_ratio"])
              for r in read(PROCESSED / "leap_ippu_factor_growth_ratio_by_rate_crt2026.csv")}
     add(i, "factors against growth", next(v for k, v in ratio.items() if k.endswith("2.0")))
-    add(i, "physical output 2012-2024, % per year", growth)
+    for dm in DEMAND:
+        values = [d.check("Moderate and 2.A.4", f"{x}: change from 2024", "Moderate", dm) for x in CARBONATES[1:]]
+        add(i, "Moderate under other assumptions about 2.A.4, lowest and highest, %", min(values), max(values))
 
     # 05 Strategy and countries
     c = "05_strategy_countries"
@@ -740,7 +760,7 @@ def key_claims(d):
         pair(c, f"Combined above the Strategy, {year}", lambda x: d.total(x, co, year) - STRATEGY[year][0])
     for scenario in (of, co):
         pair(c, f"{scenario} 2030 with the other sectors of 2020", lambda x: d.total(x, scenario, 2030) + 70.4)
-    add(c, "direct emissions of electricity, g/kWh", *(d.check(f"fuel split: {x}", "emissions of electricity per kWh", year=2024)
+    add("supplement", "direct emissions of electricity, g/kWh", *(d.check(f"fuel split: {x}", "emissions of electricity per kWh", year=2024)
                                                        for x in ("equal efficiency", "heat at 75%")), decimals=0)
     ember = d.country["Poland", "Electricity generation from coal", 2025]
     for name, last in (("existing", 2030), ("additional", 2030)):
@@ -775,7 +795,6 @@ def key_claims(d):
     g = "06_gap"
     gv = d.gap_values
     x12 = "supplement"   # details of the method are in Section S12
-    add(g, "Strategy 2050", STRATEGY[2050][0])
     add(x12, "Strategy 2040", STRATEGY[2040][0])
     for g, year in ((g, 2050), (x12, 2040)):
         pair(g, f"gap {year}", lambda x: gv("gap", x, "gap of Combined", 0, year)[0])
@@ -818,8 +837,11 @@ def key_claims(d):
     for start in ("2040", "2045"):
         pair(x12, f"nuclear start {start}", lambda x: d.sens("nuclear start", "first year", co, x, "2025-2050", tested_value=start))
     pair(v, "Combined, unfavourable", lambda x: d.sens("extreme case", "all assumptions together", co, x, side="unfavourable"))
-    add(v, "elasticity 0.14", *(d.check("elasticity 0.14", "emissions", sc, "low") for sc in (co, of, lc)),
+    add(v, "elasticity 0.14", *(d.check("elasticity 0.14", "emissions", sc, "low") for sc in (co, lc)),
         d.check("elasticity 0.14", "distance to the Strategy level of 2050", co, "low"))
+    add(v, "elasticity 1.08", *(d.check("elasticity 1.08", "emissions", sc, "low") for sc in (co, of)))
+    if min(d.check("elasticity 1.08", "emissions", sc, "low") for sc in SCENARIOS) <= base:
+        raise ValueError("with an elasticity of 1.08 not all scenarios are above the 2024 level")
     one = [r for r in d.sensitivity if r["block"] == "one at a time"]
     add(v, "tested assumptions", len({r["assumption"] for r in one}), decimals=0)
     add(v, "assumptions that affect Combined in 2050", number_affecting(d), decimals=0)
@@ -838,15 +860,28 @@ def key_claims(d):
     pair(k, "Combined, nuclear output 2050, TWh", lambda x: d.twh(x, co, 2050, "Nuclear"))
     pair(k, "Combined, nuclear capacity 2050, GW", lambda x: n("nuclear", "capacity at a factor of 0.9", co, x))
     pair(k, "Combined with 2.4 GW, gas for the rest", lambda x: n("nuclear", "emissions with 2.4 GW, gas for the rest", co, x))
-    pair(k, "Combined, electricity at a heat efficiency of 75%", lambda x: n("fuel split: heat at 75%", GROUPS[0], co, x))
-    pair(k, "hydrogen, output of plants, TWh", lambda x: n("hydrogen", "output of power plants on hydrogen", co, x))
-    pair(k, "hydrogen, electricity needed, TWh", lambda x: n("hydrogen", "electricity to produce the hydrogen", co, x), decimals=0)
-    pair(k, "hydrogen, % of generation", lambda x: n("hydrogen", "relative to generation", co, x), decimals=0)
-    pair(k, "hydrogen replaced by gas", lambda x: d.sens("one at a time", "Combined and Low-carbon power: share of the hydrogen output that is realised", co, x, side="raises emissions",
-                                                         field="difference_from_reference"))
     x15 = "supplement"
+    add(k, "Official plans, emissions outside electricity 2050", *(rest(x) for x in DEMAND), decimals=0)
+    add(k, "coal project at factors of 0.6 and 0.7, TWh", *(n("coal project", f"output of 7.8 GW at a capacity factor of {x}") for x in (0.6, 0.7)), decimals=0)
+    pair(k, "Official plans, coal output 2050, TWh", lambda x: d.twh(x, of, 2050, "Coal"))
+    add(k, "1.A.1.a and 1.A.2 in 2022 and 2024", *(h[y, x] / 1000 for x in ("1.A.1.a", "1.A.2") for y in (2022, 2024)))
+    pair(x15, "hydrogen, output of plants, TWh", lambda x: n("hydrogen", "output of power plants on hydrogen", co, x))
+    pair(x15, "hydrogen, electricity needed, TWh", lambda x: n("hydrogen", "electricity to produce the hydrogen", co, x), decimals=0)
+    pair(k, "hydrogen, % of generation", lambda x: n("hydrogen", "relative to generation", co, x), decimals=0)
+    pair(x15, "hydrogen replaced by gas", lambda x: d.sens("one at a time", "Combined and Low-carbon power: share of the hydrogen output that is realised", co, x, side="raises emissions",
+                                                         field="difference_from_reference"))
     add(x15, "coverage of the official energy, %", *(n("model coverage", f"{a} energy of the model relative to the official series", year=2024)
                                                      for a in ("primary", "final")))
+    fall = lambda x: n("fall of 2013-2015", x, year=2015)
+    add(x15, "fall of 2013-2015, %", *(fall(x) for x in ("primary energy: change", "final energy: change", "GDP: change",
+                                                         INTENSITY[0] + ": change of the indicator", INTENSITY[2] + ": change of the indicator")))
+    add(x15, "energy 2013 and 2015, Mtoe", *(n("fall of 2013-2015", x, year=y) / 1000 for x in ("primary energy", "final energy") for y in (2013, 2015)))
+    add(x15, "growth in 2025, %", *(n("growth in 2025", x, "official", year=2025) for x in ("primary energy", "final energy", "GDP")),
+        n("growth in 2025", "GDP", "model", year=2025), *(n("growth in 2025", x, ba, dm, 2025) for x in ("primary energy", "final energy") for dm in DEMAND))
+    add(x15, "natural gas 2024", n("natural gas", "use", year=2024))
+    add(x15, "Energy 2013 and 2014", years[2013], years[2014])
+    for code in ("1.A.1.a", "1.A.2", "1.A.4.b"):
+        add(x15, f"{code} 2021-2024", *(h[y, code] / 1000 for y in range(2021, 2025)))
     slow = lambda dm: [n("GDP growth of 2% after 2035", x + ": change from 2008", of, dm) for x in INTENSITY]
     for demand in DEMAND:
         add(x15, f"energy intensity at GDP growth of 2%, {demand}", min(slow(demand)), max(slow(demand)))
@@ -1007,7 +1042,7 @@ def check_references(texts):
                     for kind in word}
         sections = set(re.findall(r"^#{2,3} (S?\d+(?:\.\d+)?)\.", "\n".join(files.values()), re.M))
         sections |= {s.split(".")[0] for s in sections if not s.startswith("S")}
-        for kind, last in (("table", 29), ("figure", 6)):
+        for kind, last in (("table", 31), ("figure", 6)):
             found = [int(n[1:]) for n in captions[kind] if n.startswith("S")]
             if found != list(range(1, last + 1)):
                 problems.append(f"supplement ({language}): {kind} captions S1-S{last} expected in order, found {found}")

@@ -18,17 +18,17 @@ None of the seven Energy scenarios is compatible with the reference levels of th
 
 Source: President of the Republic of Kazakhstan (2023, Table 2, p. 17 of the English text); authors' calculations. In the Strategy, the 2030 level is the unconditional NDC target; the 2040 and 2050 levels are indicative.
 
-**2030.** Official plans and Combined are below the reference level under both demand variants, but this does not imply compliance: the other sectors are not part of the comparison. If the other sectors stay near their 2020 level, 70.4 Mt (President of the Republic of Kazakhstan, 2023, Table 1, p. 8), Official plans together with them would give 387.7 and 410.2 Mt and Combined 361.9 and 383.2 Mt, which is more than 344.7 Mt. This is conditional arithmetic on two different inventories, not a forecast and not an assessment of the NDC.
+**2030.** Official plans and Combined are below the reference level under both demand variants, but this does not imply compliance: the other sectors are not part of the comparison. If the other sectors stay near their 2020 level, 70.4 Mt (President of the Republic of Kazakhstan, 2023, Table 1, p. 8), Official plans together with them would give 387.7 and 410.2 Mt and Combined 361.9 and 383.2 Mt, which is more than 344.7 Mt. This is conditional arithmetic on two different inventories.
 
 **2040 and 2050.** The directions diverge. The reference level falls by 208.9 Mt between 2030 and 2050, whereas Energy emissions in Official plans rise by 63.8–119.0 Mt over the same period and in 2050 exceed it by a factor of 2.8–3.4. In Combined, emissions fall, but more slowly than the reference level, and in 2050 they exceed it by a factor of 1.8–2.2.
 
-Industrial process emissions take up part of the same level: in 2050 the IPPU model gives between 10.0 Mt (Ambitious at constant production) and 47.5 Mt (Baseline under high demand). We do not add them to Energy (Section 2.2), but they can only strengthen the conclusion. Thus the measurable official targets for the generation mix do not put Energy on the pathway of the Strategy, and extending the measures to the Combined set is not enough either.
+Industrial process emissions take up part of the same level: in 2050 the IPPU model gives between 10.0 Mt (Ambitious at constant production) and 47.5 Mt (Baseline under high demand). We do not add them to Energy (Section 2.2), but they can only strengthen the conclusion.
 
 ## 3.7. Kazakhstan and six countries
 
 **Present position.** Electricity in Kazakhstan remains coal-based: in 2025 coal supplied 58.2% of generation, against 50.6% in Poland, 81.3% in South Africa and 17.7% in Russia (Figure 6; Table S17). Greenhouse gas emissions excluding land use were 15.7 t CO2eq per person in 2024, against a world average of 5.4 t; Russia has a similar value, 15.4 t.
 
-Since 2000 the coal share in Kazakhstan has fallen by 11.3 percentage points, but coal generation has doubled, from 35.9 to 72.5 TWh, because total generation grew faster than its mix changed. Emissions per kilowatt-hour did not fall: 781 g CO2eq in 2000 and 812 g in 2025. These are life-cycle values from Ember; in our model the direct emissions of power plants in 2024 are 571 g, or 822 g if heat is given fuel at an efficiency of 75%. In Poland, both the coal share and coal generation itself declined over the same years, and emissions per kilowatt-hour fell from 955 to 591 g (Table S18).
+Since 2000 the coal share in Kazakhstan has fallen by 11.3 percentage points, but coal generation has doubled, from 35.9 to 72.5 TWh, because total generation grew faster than its mix changed. Emissions per kilowatt-hour did not fall: 781 g CO2eq in 2000 and 812 g in 2025. These are life-cycle values from Ember (Section S15 of the supplement compares them with the model). In Poland, both the coal share and coal generation itself declined over the same years, and emissions per kilowatt-hour fell from 955 to 591 g (Table S18).
 
 ![Figure 6](../../figures/figure_10_country_coal_share_and_intensity_2000_2025.png)
 
@@ -55,13 +55,12 @@ Note: "not found" refers only to the documents collected and does not mean that 
 - **Poland.** In the projection of the plan, coal generation falls between 2025 and 2030 by 42% with existing measures (from 97.7 to 56.5 TWh) and by 49% with additional measures (from 88.2 to 44.9 TWh). The percentages are relative to the plan's own values for 2025; actual generation, according to Ember, was 87.3 TWh, from which the fall would be 35% and 49%. By 2040, 12.4 TWh and zero remain. The plan itself makes the exit from coal dependent on the development of other sources (Ministerstwo Energii, 2026, p. 123).
 - **South Africa.** Under the 2022 investment plan, Eskom's operating coal capacity falls by 41% over 2025–2035 (The Presidency, 2022, p. 183). The 2025 power system plan shows slower retirement: about 27 GW in 2035 (read from a chart) against 23.5 GW (Department of Electricity and Energy, 2025, PDF p. 21, Fig. 3).
 - **Russia.** Coal generation rises by 19% by 2036 and returns to the 2023 level in 2042 (Government of the Russian Federation, 2024, p. 30).
-- **Uzbekistan, Kyrgyzstan, Azerbaijan.** Coal plays a small role here or is absent.
 
 ![Figure 7](../../figures/figure_11_country_coal_plans_index.png)
 
 *Figure 7. Change in coal-fired power between the first and the last year of each plan or scenario, %. For South Africa, capacity under the 2022 plan is shown. Periods differ. The Kazakhstan series are model scenarios, not an official forecast. Sources: country documents (Table S19); authors' calculations.*
 
-In Official plans, coal generation in Kazakhstan in 2050 is below the 2024 level by 38% under low demand and by 19% under high demand, although the coal share falls from 58.6% to 21.9%. Only the Low-carbon power mix gives a deep reduction: 96% and 94% by 2050. Even there, the decline to 2030 is only 13.5% and 0.5%, partly because coal covers the nuclear share in the model until the nuclear plant starts.
+In Official plans, coal generation in Kazakhstan in 2050 is below the 2024 level by 38% under low demand and by 19% under high demand, although the coal share falls from 58.6% to 21.9%. Only the Low-carbon power mix gives a deep reduction: 96% and 94% by 2050. Even there, the decline to 2030 is only 13.5% and 0.5%.
 
 **Industrial processes.** In IPPU emissions per person, Kazakhstan is second only to Russia among the seven countries: 1.25 t CO2eq against 1.67 t (Table 8). The IPPU share of national emissions does not stand out: 7.2%, against 4.3 to 11.3% in the other countries. Years and GWPs coincide only for Kazakhstan, Russia and South Africa; the rows for Uzbekistan and Azerbaijan show only the order of magnitude.
 
@@ -83,8 +82,8 @@ Metals give almost half of IPPU emissions in Kazakhstan (47.6%), as in South Afr
 
 ![Figure 8](../../figures/figure_16_country_ippu_per_person_and_structure.png)
 
-*Figure 8. IPPU emissions per person and their structure. The structure of Poland is for 2020; its fluorinated gases are obtained as a residual. Sources: Tables 8 and S23; authors' calculations.*
+*Figure 8. IPPU emissions per person and their structure, whole per cents (metals in Poland: 7.48%). The structure of Poland is for 2020; its fluorinated gases are obtained as a residual. Sources: Tables 8 and S23; authors' calculations.*
 
 We found a projection for the whole IPPU sector only in the documents of Poland (20.3–23.7 Mt in 2030 and 12.8–22.0 Mt in 2040) and Kyrgyzstan, where emissions grow; the documents of the other four countries name technologies but no target (Table S25).
 
-The comparison illustrates that a growing share of other sources does not by itself guarantee a fall in coal generation: demand growth and a retirement plan for coal plants matter. It is not a proof and does not assess which country performs better: their economic conditions, fuel resources and commitments differ.
+The comparison illustrates that a growing share of other sources does not by itself guarantee a fall in coal generation: demand growth and a retirement plan for coal plants matter. It is not a proof.

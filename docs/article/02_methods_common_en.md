@@ -48,7 +48,7 @@ $$E_{i}(t) = E_{i}(2024) \cdot A_{i}(t) \cdot f_{i}(t)$$
 
 Here i is the branch and A the production index (2024 = 1). Factors change linearly between 2024, 2030 and 2050; their values are given in Table 2.
 
-The factors are author assumptions about the depth of reduction, not technological potentials, official targets or the result of cost optimisation. They represent portfolios of known measures: clinker substitution and CO2 capture in the mineral industry; use of scrap, low-carbon reduction and capture in metallurgy; N2O abatement and process change in the chemical industry. Section S4 of the supplement compares them with the literature.
+The factors are author assumptions about the depth of reduction, not technological potentials, official targets or the result of cost optimisation. They represent portfolios of known measures: clinker substitution and CO2 capture in the mineral industry; low-carbon reduction, capture and, in part, scrap in metallurgy; N2O abatement and process change in the chemical industry. Large amounts of scrap are not expected in Kazakhstan (Holtz et al., 2025, p. 34). Section S4 of the supplement compares them with the literature.
 
 No reduction is assumed for category 2.A.4. Almost all of it (97.3%) is the use of limestone and dolomite, which the inventory defines as a residual: domestic sales less known consumption in other production (Republic of Kazakhstan, 2026b, pp. 203–204). The final consumers are not identified, so no specific measure can be assigned to them.
 
@@ -65,7 +65,7 @@ The common-growth index is taken from the Energy model (Table 3), where it is de
 The comparison follows three rules.
 
 1. Energy alone is compared with the reference level for all sectors. If Energy alone is above it, the scenario is incompatible with that level. If it is below, no conclusion about compliance can be drawn, because the other sectors are not included.
-2. The difference is not interpreted as an exact gap. The Strategy rests on an earlier inventory: it gives Energy emissions of 316.92 Mt in 1990 (Table 1 of the Strategy), against 324.2 Mt in CRT 2026. The Strategy itself calls the 2040 and 2050 levels indicative.
+2. The difference is not interpreted as an exact gap. The Strategy rests on an earlier inventory: it gives Energy emissions of 316.92 Mt in 1990 (Table 1 of the Strategy), against 324.2 Mt in CRT 2026.
 3. Implementation of the NDC is not assessed: the models do not cover the whole economy.
 
 **Six countries.** Kazakhstan is compared with Poland and South Africa (coal-based power systems with transition plans), Russia and Azerbaijan (commodity exporters), and Uzbekistan and Kyrgyzstan (neighbouring countries). The authors chose the countries by these features; they are not a statistical sample. Power sector indicators are taken from the Ember (2026) dataset, and emissions per person and the energy intensity of GDP from the Our World in Data (2026a, 2026b) datasets; they do not equal the totals of national inventories. Targets and plans are taken from official documents.
@@ -74,7 +74,7 @@ The comparison is descriptive: countries are not ranked and compliance with comm
 
 ## 2.8. How the calculations were performed
 
-**Energy.** All seven scenarios under two demand variants were calculated twice: in Python with the formulas of the model and in LEAP 2027.1.0.2 (Heaps, 2022), where demand, electricity and heat production, networks and fugitive emissions were built. The totals for 2024, 2030, 2040 and 2050 differ by no more than 0.023%, and individual process-level rows by up to 0.101%: in the source, the generation shares for 2030 add up to 100.08%. The shares of plants in generation and the fugitive emissions from coal mining were entered in LEAP as ready series from the Python calculation.
+**Energy.** All seven scenarios under two demand variants were calculated twice: in Python with the formulas of the model and in LEAP 2027.1.0.2 (Heaps, 2022), where demand, electricity and heat production, networks and fugitive emissions were built. The totals for 2024, 2030, 2040 and 2050 differ by no more than 0.023%, and individual process-level rows by up to 0.101%. The shares of plants in generation and the fugitive emissions from coal mining were entered in LEAP as ready series from the Python calculation.
 
 **IPPU.** The three main scenarios were calculated in LEAP 2027.1.0.2 and in Python; the totals differ by no more than 0.001%. The variants with common growth were calculated only in Python.
 
