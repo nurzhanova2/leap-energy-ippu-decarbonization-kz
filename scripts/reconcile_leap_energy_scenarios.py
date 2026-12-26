@@ -290,14 +290,14 @@ def main():
                                 ("Heat production", "Heat")):
             into = bridge.values("Transformation\\Transmission and distribution",
                                  "Inputs", batch, unit="Terajoule", fuel=carrier)
-            out = bridge.values("Transformation\\Transmission and distribution",
-                                "Outputs by Output Fuel", batch,
-                                unit="Terajoule", fuel=carrier)
+            delivered = bridge.values("Transformation\\Transmission and distribution",
+                                      "Outputs by Output Fuel", batch,
+                                      unit="Terajoule", fuel=carrier)
             for scenario in batch:
                 for year in YEARS:
                     compare(scenario, year, "losses", f"network losses {carrier}",
                             losses[(scenario, year, module)],
-                            into[scenario][year] - out[scenario][year])
+                            into[scenario][year] - delivered[scenario][year])
 
         groups = {"demand": ["Demand"],
                   "plants": ["Transformation\\Electricity generation",
