@@ -66,17 +66,17 @@ The comparison follows three rules.
 
 1. Energy alone is compared with the reference level for all sectors. If Energy alone is above it, the scenario is incompatible with that level. If it is below, no conclusion about compliance can be drawn, because the other sectors are not included.
 2. The difference is not interpreted as an exact gap. The Strategy rests on an earlier inventory: it gives Energy emissions of 316.92 Mt in 1990 (Table 1 of the Strategy), against 324.2 Mt in CRT 2026.
-3. Implementation of the NDC is not assessed: the models do not cover the whole economy.
+3. The overall NDC target is not tested: the models do not cover the whole economy.
 
 **Coverage and sufficiency of the targets.** We gave each Energy branch a class: A, an official numerical target of its own to 2050; B, a target that ends in 2035; C, a source touched indirectly; D, no target found; E, too little information. A target may concern energy or technology rather than emissions. Heat production is in class C; two other readings are also shown, counting all heat or only the heat for buildings and industry. The shares are weighted by emissions, as in Nascimento et al. (2022, p. 165). All numerical targets are then met at the same time: the targets for methane, buildings, industry and coal are added to Official plans (Section S16 of the supplement). Fransen et al. (2023, p. 752) divide the gap in implementing pledges into a lack of adopted policy and a lack of policy outcome. We study an earlier step: whether the targets themselves would be enough if they were met. Having a target does not mean meeting it.
 
-**Six countries.** Kazakhstan is compared with Poland and South Africa (coal-based power systems with transition plans), Russia and Azerbaijan (commodity exporters), and Uzbekistan and Kyrgyzstan (neighbouring countries). They are not a statistical sample. Power sector indicators are taken from the Ember (2026) dataset, and emissions per person and the energy intensity of GDP from the Our World in Data (2026a, 2026b) datasets; they do not equal the totals of national inventories. Targets and plans are taken from official documents.
+**Six countries.** Kazakhstan is compared with Poland and South Africa (coal-based power systems with transition plans), Russia and Azerbaijan (commodity exporters), and Uzbekistan and Kyrgyzstan (neighbouring countries). Power sector indicators are taken from the Ember (2026) dataset, and emissions per person and the energy intensity of GDP from the Our World in Data (2026a, 2026b) datasets; they do not equal the totals of national inventories. Targets and plans are taken from official documents.
 
 Countries are not ranked. Coal plans are compared by the change within each series, because some countries plan generation and others capacity.
 
 ## 2.8. How the calculations were performed
 
-**Energy.** All 14 scenario variants were calculated in LEAP 2027.1.0.2 (Heaps, 2022) and in Python with the same structure: demand, electricity and heat production, networks and fugitive emissions. The totals for 2024, 2030, 2040 and 2050 differ by no more than 0.027%, and individual process-level rows by up to 0.101%. The generation shares of plants and the methane from coal mining were entered into LEAP as ready-made series from the Python calculation; the program computes the rest itself.
+**Energy.** All 14 scenario variants were calculated in LEAP 2027.1.0.2 (Heaps, 2022) and in Python with the same structure. The totals for 2024, 2030, 2040 and 2050 differ by no more than 0.027%, and individual process-level rows by up to 0.101%. The generation shares of plants and the methane from coal mining were entered into LEAP as ready-made series from the Python calculation; the program computes the rest itself.
 
 **IPPU.** The three main scenarios were calculated in LEAP 2027.1.0.2 and in Python; the totals differ by no more than 0.001%. The variants with common growth were calculated only in Python.
 

@@ -23,15 +23,25 @@ of buildings per person (from 2021), energy intensity of industry, and exit from
 coal-fired generation. Emissions of the targets that are met are an upper bound of the
 effect (see scripts/analyze_energy_supporting_checks.py, check 14).
 
+Targets of NDC 3.0 for 2035 (as described in BTR2/NC9, PDF p. 73): renewable sources at least
+20% and low-carbon sources at least 35% of generation. They are not in Official plans, so
+they are checked here. Renewable sources = wind and solar (small hydro is not a separate
+process of the model, so the share is slightly understated). Rule: the wind and solar share
+missing in 2035 is added in 2035; the addition starts from zero in 2030 and is back at zero
+in 2050, on straight lines, and replaces coal. The targets of 2030 and 2050 are therefore
+unchanged. Second reading: the share of 2035 does not fall afterwards.
+Methane -42% is a conditional target (PDF p. 94); the exit from coal applies "where such
+technologies are available". The sum of targets is also given without them.
+
 Blocks of the output data/processed/policy_target_coverage_crt2026.csv:
   coverage by class, coverage by source, readings of heat, all targets met,
-  remainder without targets, robustness.
+  remainder without targets, robustness, NDC 3.0 shares in 2035, NDC 3.0 targets met.
 data/processed/policy_document_compatibility_crt2026.csv: whether the official numbers
 for nuclear power, alternative sources, gas, exit from coal and the national coal
 project fit together, in TWh and in emissions.
 Figures 17 and 18 are drawn from these files by scripts/plot_article_figures.py.
 
-Run from the repository root (about 6 s):
+Run from the repository root (about 15 s):
     python scripts/analyze_policy_coverage.py
 """
 
@@ -211,6 +221,66 @@ for variant in VARIANTS:
         for name, value in (("classes C, D and E", base["C"] + base["D"] + base["E"]), ("classes D and E (heat and methane counted as covered)", base["D"] + base["E"])):
             add(block, "Baseline", variant, year, f"Energy, {name}", value, MT, "all sources with a target set to zero")
             add(block, "Baseline", variant, year, f"Energy and IPPU, {name}", value + process, MT, "all sources with a target set to zero")
+
+# ---- targets of NDC 3.0 for 2035 -------------------------------------------------------------------------
+RES_2035, LOW_CARBON_2035 = builder.K("K429"), builder.K("K430")
+
+
+def ndc_shares(series, variant, held=False):
+    """Wind and solar raised to the shares of 2035; coal, which takes the rest, gives way."""
+    shares = checks.shares_of(series)
+    if "Coal" in shares:
+        raise SystemExit("Coal is expected to take the rest of generation")
+    variable = {y: shares["Wind"][y] + shares["Solar"][y] for y in sens.ALL_YEARS}
+    low_carbon = variable[2035] + shares["Hydro"][2035] + shares["Nuclear"][2035]
+    extra = max(0.0, RES_2035 - variable[2035], LOW_CARBON_2035 - low_carbon)
+    for y in sens.ALL_YEARS:
+        more = extra * model.interpolate({2024: 0.0, 2030: 0.0, 2035: 1.0, 2050: 0.0}, y, 0.0)
+        if held and y >= 2035:
+            more = max(0.0, variable[2035] + extra - variable[y])
+        for name in ("Wind", "Solar"):
+            shares[name][y] += more * shares[name][y] / variable[y] if variable[y] else 0.0
+
+
+def ndc_shares_held(series, variant):
+    ndc_shares(series, variant, held=True)
+
+
+def mix_of(functions, variant, year):
+    """Emissions, Mt, and output of the plants, TWh, in one run."""
+    emissions = checks.changed("Official plans", variant, year, *functions)
+    output = {fuel: tj / 3600 for r in model.calculate("sensitivity")[1] if r[1] == year
+              for flow, branch, fuel, tj in (r[2:],) if flow == "output" and branch == "Electricity generation"}
+    return emissions, output
+
+
+SUMS = {"Official plans": (), FULL_NAME: ALL_TARGETS,
+        "all targets without methane": (checks.buildings, checks.industry, checks.coal_exit),
+        "all targets without methane and without the exit from coal": (checks.buildings, checks.industry)}
+for case, functions in SUMS.items():
+    for variant in VARIANTS:
+        for year in (2030, 2035, 2040, 2050):
+            before, output = mix_of(functions, variant, year)
+            if not functions and abs(before - stored(f"Official plans ({variant})", year) / 1000) > 1e-3:
+                raise SystemExit("Control: Official plans differ from the stored scenario")
+            if year == 2035:
+                whole, variable = sum(output.values()), output["Wind"] + output["Solar"]
+                for name, value in (("wind and solar", variable), ("wind, solar and hydro", variable + output["Hydro"]),
+                                    ("wind, solar, hydro and nuclear", variable + output["Hydro"] + output["Nuclear"])):
+                    add("NDC 3.0 shares in 2035", case, variant, year, name, 100 * value / whole, "% of generation")
+                add("NDC 3.0 shares in 2035", case, variant, year, "wind and solar missing to the renewable target",
+                    max(0.0, RES_2035 / 100 * whole - variable), "TWh")
+            add("NDC 3.0 targets met", case, variant, year, "Energy without them", before, MT)
+            for label, function in (("Energy", ndc_shares), ("Energy, wind and solar share held after 2035", ndc_shares_held)):
+                after, new = mix_of((*functions, function), variant, year)
+                if abs(sum(new.values()) - sum(output.values())) > 1e-6 or new["Coal"] < 0:
+                    raise SystemExit("Control: the added output has to replace coal only")
+                if year in (2030, 2050) and function is ndc_shares and abs(after - before) > 1e-6:
+                    raise SystemExit("Control: 2030 and 2050 have to stay as they are")
+                add("NDC 3.0 targets met", case, variant, year, label, after, MT, "check, not a scenario")
+                add("NDC 3.0 targets met", case, variant, year, f"{label}: change", after - before, MT)
+                add("NDC 3.0 targets met", case, variant, year, f"{label}: wind and solar", new["Wind"] + new["Solar"], "TWh")
+                add("NDC 3.0 targets met", case, variant, year, f"{label}: coal", new["Coal"], "TWh")
 
 # ---- robustness ----------------------------------------------------------------------------------------------
 TESTS = [("reference", v, {}) for v in VARIANTS]

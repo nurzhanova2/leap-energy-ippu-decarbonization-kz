@@ -105,7 +105,7 @@ Transport electrification raises generation: 308.8 billion kWh in 2050 against 2
 
 ### Methane
 
-- By 2035 fugitive methane falls by 42% — the NDC target as reported by the IEA Global Methane Tracker 2026 (N117). It needs to be checked against the NDC text.
+- By 2035 fugitive methane falls by 42% — the NDC 3.0 target as reported by the IEA Global Methane Tracker 2026 (N117). Kazakhstan's second Biennial Transparency Report (PDF p. 94) gives the same number and calls the target conditional (K431); the full text of NDC 3.0 was not opened.
 - By 2050, 25% of fugitive methane remains in oil and gas and 50% in coal — the share abatable with existing technology according to the same IEA publication (N104, N105). These are global estimates; reaching them by 2050 is an author assumption.
 
 ## Results
@@ -205,7 +205,7 @@ The shared rules of the generation mix are in `scripts/energy_power_mix.py`.
 
 | File | Content |
 |---|---|
-| `data/metadata/energy_scenario_levers_kz.csv` | 426 values from Kazakhstan documents (K001–K426) |
+| `data/metadata/energy_scenario_levers_kz.csv` | 433 values from Kazakhstan documents (K001–K433) |
 | `data/metadata/energy_scenario_levers_international.csv` | 321 values from international sources and earlier models (N001–N321) |
 | `data/metadata/leap_energy_scenario_parameters.csv` | 6,884 parameter rows; each names its basis (100 are for reference: nuclear capacity, hydro limit, missing output) |
 | `data/processed/leap_energy_scenario_results_2024_2050_crt2026.csv` | emissions by scenario, year and branch |

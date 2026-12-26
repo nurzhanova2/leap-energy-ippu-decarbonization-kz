@@ -24,16 +24,16 @@ Source: President of the Republic of Kazakhstan (2023, Table 2, p. 17 of the Eng
 
 ## 3.7. Coverage, sufficiency and compatibility of the official targets
 
-If all the numerical targets that we found and could convert to emissions are met, Energy emits 300.5 Mt CO2eq in 2050 under low demand and 338.2 Mt under high demand. This is more than in 2024 (290.0 Mt) and 164.7 and 202.4 Mt above the reference level of 135.8 Mt for all sectors.
+If all the numerical targets found that can be converted to emissions are met, Energy emits 300.5 Mt CO2eq in 2050 under low demand and 338.2 Mt under high demand. This is more than in 2024 (290.0 Mt) and 164.7 and 202.4 Mt above the reference level of 135.8 Mt for all sectors.
 
-**Coverage.** Sources with a numerical target of their own to 2050 (class A) accounted for 42.9% of Energy emissions in 2024 (Table 7, Figure 6). Another 9.8% is fugitive methane, whose target ends in 2035. Heat production (23.3%) has no target of its own, although the targets for buildings and industry lower the demand for it. For 23.1% of emissions no target was found, and for 1.0% there is too little information. For the 15 IPPU processes we found none. Without new measures the share of class A hardly changes by 2050 (44.7 and 45.8%). It depends on the reading: if the heat used by buildings and industry is counted, it is 62.9%, and if all heat is counted, 66.2%.
+**Coverage.** Sources with a numerical target of their own to 2050 (class A) accounted for 42.9% of Energy emissions in 2024 (Table 7, Figure 6). Another 9.8% is fugitive methane; its target is conditional and ends in 2035. Heat production (23.3%) has no target of its own, although the targets for buildings and industry lower the demand for it. For 23.1% of emissions no target was found, and for 1.0% there is too little information. For the 15 IPPU processes we found none. Without new measures the share of class A hardly changes by 2050 (44.7 and 45.8%). It depends on the reading: if the heat used by buildings and industry is counted, it is 62.9%, and if all heat is counted, 66.2%.
 
 **Table 7. Official numerical targets by emission source, Mt CO2eq (AR5 GWP100).**
 
 | Class | Sources | 2024, Mt | 2024, % | No new measures, 2050, low | No new measures, 2050, high | All targets met, 2050, low | All targets met, 2050, high |
 |---|---|---:|---:|---:|---:|---:|---:|
 | A. Own target to 2050 | electricity; fuel of industry; housing and services | 124.4 | 42.9 | 196.1 | 245.6 | 91.2 | 94.3 |
-| B. Target to 2035 | fugitive methane | 28.4 | 9.8 | 35.3 | 37.7 | 17.8 | 18.0 |
+| B. Target to 2035 (conditional) | fugitive methane | 28.4 | 9.8 | 35.3 | 37.7 | 17.8 | 18.0 |
 | C. Covered indirectly | heat production | 67.5 | 23.3 | 98.1 | 113.7 | 82.0 | 86.8 |
 | D. No target found | transport; own use of energy industries; CO2 of fugitive sources and flaring; agriculture | 66.9 | 23.1 | 105.0 | 133.2 | 104.9 | 133.1 |
 | E. Too little information | other fuel combustion | 2.8 | 1.0 | 4.7 | 6.1 | 4.7 | 6.1 |
@@ -53,14 +53,16 @@ Source: authors' calculations; documents and pages are in Section S17 of the sup
 
 *Figure 7. Emissions of Energy and 15 IPPU processes if all numerical targets are met, and the reference level of the Strategy, 2030–2050. Source: authors' calculations.*
 
-Missing coverage alone does not explain the gap. Without new measures, the sources of classes C, D and E emit 207.8 and 253.0 Mt in 2050, more than the reference level. But if heat is counted as covered, 109.7 and 139.3 Mt remain, which under low demand is below that level. We therefore rely on the result with all targets met: both coverage and stringency fall short.
+**The NDC 3.0 targets for 2035** are not met in Official plans: wind and solar give 13.6 and 15.6% of generation against 20%, and all low-carbon sources 33.5 and 33.2% against 35%. If wind and solar rise to 20% in place of coal, 2035 emissions are 8.1 and 6.8 Mt lower, but those of 2050 do not change, because the target for that year is the same (Table S41). When all targets are met, both shares are already reached. The methane target depends on international support; without it, 313.4 and 351.3 Mt remain in 2050.
+
+Missing coverage alone does not explain the gap. Without new measures, the sources of classes C, D and E emit 207.8 and 253.0 Mt in 2050, more than the reference level. But if heat is counted as covered, 109.7 and 139.3 Mt remain, which under low demand is below that level. Both coverage and stringency fall short.
 
 **Compatibility.** The documents do not fully agree (Table S37).
 
 - **Nuclear and renewable energy.** The target for 2040, 30% alternative sources, is 49.3 and 60.7 TWh, while 6.0 GW of nuclear power together with hydropower would give 58.8 and 61.5 TWh. The target would be met without wind and solar.
-- **The coal project and the exit from coal.** The official shares leave 43.2 and 56.5 TWh for coal in 2050, and after an exit from 80% without CO2 capture, 8.6 and 11.3 TWh. The new 5.3 GW would give 27.9 TWh at a capacity factor of 0.6. These documents are hard to reconcile without capture, early closure or a capacity factor no higher than 19% and 24%. The premises are ours: the gas share of 27% is kept, the exit is counted from the coal output of Official plans, and there are no other coal plants.
+- **The coal project and the exit from coal.** The official shares leave 43.2 and 56.5 TWh for coal in 2050, and after an exit from 80% without CO2 capture, 8.6 and 11.3 TWh. The new 5.3 GW would give 27.9 TWh at a capacity factor of 0.6. These documents are hard to reconcile without capture, early closure or a capacity factor no higher than 19% and 24%. The premises are ours (Section S17 of the supplement).
 
-In the Combined scenario the coal project, displacing gas, would raise 2050 emissions to 251.5–259.0 Mt under low demand and 313.5–321.0 Mt under high demand (Table S38).
+Displacing gas, the coal project would raise 2050 emissions of Combined to 251.5–259.0 and 313.5–321.0 Mt (Table S38).
 
 ## 3.10. Kazakhstan and six countries
 

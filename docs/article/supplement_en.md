@@ -662,14 +662,17 @@ V is fugitive emissions, C coal use in the model, B a given production index, h 
 | Green Economy Concept in IEA (2022a, p. 109) | power sector CO2 −15% by 2030 and −40% by 2050 from 2012; 30% alternative sources in 2030 | no | a result for emissions, not a measure; later NDC targets are used for the shares |
 | Targets to 2025 in IEA (2022a, p. 131) | energy intensity −25% from 2008; electricity savings of 10%; public sector −15% | no | the period has ended |
 | Government meeting materials, 16 January 2024 (Government of the Republic of Kazakhstan, 2024a), p. 3 | installed capacity in 2035: renewables 24.4%, hydropower 10.8%, gas 25.8%, coal 34.3%, nuclear 4.7%; −44 Mt CO2 per year | no | capacity, not output; the base of the reduction is not named |
-| Government meeting materials, 7 April 2026 (Government of the Republic of Kazakhstan, 2026a), pp. 1, 3, 5–6 | 7.8 GW of coal-fired generation: 5.3 new and 2.5 modernised | no | no load given; dates: units 3 and 4 of Ekibastuz GRES-2 in September 2028 and 2030, the CHP plant in Kokshetau in the first quarter and those in Semey and Ust-Kamenogorsk in the fourth quarter of 2029; may raise emissions (Section 4.1 of the main text) |
+| Government meeting materials, 7 April 2026 (Government of the Republic of Kazakhstan, 2026a), pp. 1, 3, 5–6 | 7.8 GW of coal-fired generation: 5.3 new and 2.5 modernised | no | no load given; dates: units 3 and 4 of Ekibastuz GRES-2 in September 2028 and 2030, the CHP plant in Kokshetau in the first quarter and those in Semey and Ust-Kamenogorsk in the fourth quarter of 2029; may raise emissions (Section 3.7 of the main text) |
 | Forecast electricity balance for 2026–2032 (Ministry of Energy, 2026a), p. 3 | in 2032 consumption of 163.6, generation of 182.0, renewables 25.1 billion kWh | partly | a forecast, not a target; consumption sets high demand |
 | National project for modernising energy and utilities (Government of the Republic of Kazakhstan, 2024b) | wear by 2029: heat networks 42%, power networks 45%, assets on average 40%; 1,622 km of heat networks | no | wear does not convert into losses; there is no loss target |
 | Oil Refining Concept (Government of the Republic of Kazakhstan, 2025b), Section 6 | 39.2 Mt of oil refined in 2040 | no | growth of activity; energy use is not given |
 | Strategy, pp. 25–26 | to develop a vision for retiring coal capacity older than 30 years and for CO2 capture at capacity that runs after 2035; energy class C for new buildings | no | an intention, not a retirement plan: no schedule, capacities or size of savings |
-| NDC 3.0 as given by IEA (2026a, pp. 61–62) and Kazakhstan's presentation (Republic of Kazakhstan, 2025b, slide 7) | fugitive methane −42% by 2035 | no | no measures given; the scope differs: energy and waste in IEA, oil and gas in the presentation; tested in the Methane scenario and in Table S33 |
+| NDC 3.0 (Republic of Kazakhstan, 2026c, PDF pp. 66–67, 94, 286) | net emissions of all sectors −17% by 2035 from 1990 unconditionally, up to −25% with international support | no | a result for the whole economy, not a measure |
+| NDC 3.0 (ibid., PDF p. 73) | at least 20% renewables in generation in 2035 | no | found after the scenario was built; tested separately (Table S41) |
+| NDC 3.0 (ibid., PDF p. 73) | at least 35% low-carbon sources (renewables, nuclear, hydropower) in 2035 | no | the same |
+| NDC 3.0 (ibid., PDF p. 94); also IEA (2026a, pp. 61–62) and Kazakhstan's presentation (Republic of Kazakhstan, 2025b, slide 7) | fugitive methane −42% by 2035, conditional | no | no measures given; the scope differs: energy and waste in the report and in IEA, oil and gas in the presentation; tested in the Methane scenario and in Tables S33 and S41 |
 
-Source: the documents named in the table; NDC: Government of the Republic of Kazakhstan (2023a), Strategy: President of the Republic of Kazakhstan (2023); the registry `data/metadata/energy_scenario_levers_kz.csv`, which gives the document, page and original wording for every row. The Green Economy Concept was read in an unofficial copy of the decree; the date and number of the decree are blank in the published file of the Nuclear Industry Strategy. The text of NDC 3.0 could not be obtained; of its targets for Energy only the methane target, known from two other sources, is included.
+Source: the documents named in the table; NDC: Government of the Republic of Kazakhstan (2023a), Strategy: President of the Republic of Kazakhstan (2023); the registry `data/metadata/energy_scenario_levers_kz.csv`, which gives the document, page and original wording for every row. The Green Economy Concept was read in an unofficial copy of the decree; the date and number of the decree are blank in the published file of the Nuclear Industry Strategy. The NDC 3.0 targets are taken from their description in the second Biennial Transparency Report; the full text of NDC 3.0 was not opened.
 
 **Energy intensity of GDP.** The Green Economy Concept requires a cut of 35% from the 2021 level by 2050 but does not say which energy and which GDP it means, so Table S27 gives three indicators. The 2024 value is multiplied by the ratio of the energy index of the model to the GDP index of the scenarios. Primary energy in the model is 103.3% of the official value for 2024 and final energy 99.5%. Nuclear output is converted to primary energy at an efficiency of 33% (IEA, 2023, PDF p. 210).
 
@@ -721,7 +724,9 @@ Source: `data/processed/energy_supporting_checks_crt2026.csv`; authors' calculat
 
 **Effects under other splits of fuel.** With a heat efficiency of 75%, 2050 emissions are below the Baseline by 122.4–157.3 Mt in Low-carbon power, 81.8–107.0 in Official plans, 54.6–67.3 in Coal to gas, 30.5–34.2 in Efficiency and 23.5–24.8 in Methane. With one efficiency they are lower by 85.1–109.3, 56.8–74.3, 51.9–62.7, 50.6–58.7 and 23.4–24.6 Mt. The order of the five groups is the same in all three splits, but the distances between them differ.
 
-The main split, by plant type, starts from the 2024 balance: boiler houses keep their own fuel (149.5 PJ of heat from 218.4 PJ of fuel, efficiency 68%; this is 38% of all heat), condensing plants keep theirs, and the fuel of CHP plants is divided in proportion to the output of the two kinds of energy (joint efficiency 41.8%). The efficiency of heat is then 49.0% and that of electricity 40.9%. With one efficiency the remainder of Combined in 2050 is divided differently: 69.7 and 81.3 Mt for heat and 38.4 and 58.8 Mt for electricity. The division of CHP fuel is a convention: electricity and heat come there from the same fuel, and another method would give other numbers.
+The main split, by plant type, starts from the 2024 balance: boiler houses keep their own fuel (149.5 PJ of heat from 218.4 PJ of fuel, efficiency 68%; this is 38% of all heat), condensing plants keep theirs, and the fuel of CHP plants is divided in proportion to the output of the two kinds of energy (joint efficiency 41.8%). The efficiency of heat is then 49.0% and that of electricity 40.9%. With one efficiency the remainder of Combined in 2050 is divided differently: 69.7 and 81.3 Mt for heat and 38.4 and 58.8 Mt for electricity. For comparison, the second Biennial Transparency Report (Republic of Kazakhstan, 2026c, PDF p. 76) names about 75% for boilers and 58% for the heat supply system as a whole. Our 68% refers to boiler houses in the balance, and 49.0% to all heat including CHP plants, without network losses. The report does not state the year and coverage of its values, so they cannot be compared directly. They are higher than ours; if they are right, heat accounts for less of the emissions than in our split (compare the 75% case).
+
+The division of CHP fuel is a convention: electricity and heat come there from the same fuel, and another method would give other numbers.
 
 **Hydrogen for power plants.** The energy for producing it is not in the model. As a rough estimate, the 10.4 and 13.6 TWh generated from hydrogen in Combined in 2050 need about 36 and 47 TWh of electricity, 15% of all generation (plant efficiency 40.91%, electrolysis 70%, no storage losses). If gas replaces the hydrogen, emissions are 5.1 and 6.7 Mt higher (Table S21).
 
@@ -794,7 +799,7 @@ On the published series the target is met in the Baseline as well. If the change
 | The same, buildings by the target per floor area, floor area per person constant | 278.9 | 302.4 | 281.0 | 318.7 |
 | The same, buildings by the target per floor area, floor area per person on its trend | 299.5 | 323.1 | 313.1 | 350.7 |
 
-Source: President of the Republic of Kazakhstan (2024); for methane, IEA (2026a, pp. 61–62); `data/processed/energy_supporting_checks_crt2026.csv`; authors' calculations. These are checks, not scenarios. The reference level of the Strategy for all sectors is 238.3 Mt in 2040 and 135.8 Mt in 2050.
+Source: President of the Republic of Kazakhstan (2024); for methane, Republic of Kazakhstan (2026c, PDF p. 94) and IEA (2026a, pp. 61–62), a conditional target; `data/processed/energy_supporting_checks_crt2026.csv`; authors' calculations. These are checks, not scenarios. The reference level of the Strategy for all sectors is 238.3 Mt in 2040 and 135.8 Mt in 2050.
 
 Even all four targets together leave Energy in 2050 above the 2024 level and at more than twice the reference level.
 
@@ -832,6 +837,7 @@ In the first report the scenario with measures is below Official plans, although
 | Country | Target | Treatment of removals | Conditions | Long-term goal | Source |
 |---|---|---|---|---|---|
 | Kazakhstan | 324.4 Mt CO2eq in 2030, −15% from 1990; 286.3 Mt, −25% | net | −15% unconditional; −25% with international support | carbon neutrality by 2060 | President of the Republic of Kazakhstan (2023, p. 17); Government of the Republic of Kazakhstan (2023a, p. 4) |
+| Kazakhstan, NDC 3.0 | −17% from 1990 in 2035; up to −25% | net | −17% unconditional; −25% with international support | carbon neutrality by 2060 | Republic of Kazakhstan (2026c, PDF pp. 66–67, 286) |
 | Poland | −43.3 to −52.7% from 1990 in 2030 | net | the ends are the scenarios with existing and with additional measures | net neutrality in the long term, no year given | Ministerstwo Energii (2026, pp. 29, 32, 302) |
 | South Africa | 350–420 Mt CO2eq in 2030; 320–380 Mt in 2035 | net | — | net zero CO2 emissions by 2050 | Republic of South Africa (2021, p. 16; 2025, p. 22) |
 | Russia | to 70% of the 1990 level in 2030; to 65–67% in 2035 | removals taken into account | subject to sustainable socio-economic development | balance of emissions and removals no later than 2060 | President of the Russian Federation (2020, 2025); Government of the Russian Federation (2021, p. 28) |
@@ -839,7 +845,7 @@ In the first report the scenario with measures is below Official plans, although
 | Uzbekistan | −35% emissions per unit of GDP from 2010 in 2030 | not specified for the indicator | — | not found | Republic of Uzbekistan (2021, p. 11) |
 | Kyrgyzstan | −18% and −30% from the baseline projection in 2030; −16% and −39% in 2035 | net | first value unconditional, second conditional | carbon neutrality by 2050 | Kyrgyz Republic (2025, pp. 7, 32, 88) |
 
-Note: "not found" refers only to the documents collected and does not mean that no commitment exists; the common EU targets that apply to Poland are not included. Pages are those of the PDF files. The texts of the NDCs of Russia and Azerbaijan and of the NDC 3.0 of Uzbekistan were not examined. For Kazakhstan the table reflects the 2023 documents. The newer NDC 3.0 was approved on 31 December 2025: −17% from 1990 by 2035 unconditionally and up to −25% with support, net (Republic of Kazakhstan, 2026b, p. 19); its text itself could not be obtained.
+Note: "not found" refers only to the documents collected and does not mean that no commitment exists; the common EU targets that apply to Poland are not included. Pages are those of the PDF files. The texts of the NDCs of Russia and Azerbaijan and of the NDC 3.0 of Uzbekistan were not examined. The NDC 3.0 targets of Kazakhstan are taken from the second Biennial Transparency Report; the full text was not opened. The dates in the sources differ: NDC 3.0 was submitted to the UNFCCC secretariat on 26 November 2025 (Republic of Kazakhstan, 2026c, PDF p. 66), adopted in December 2025 (ibid., p. 44) and approved on 31 December 2025 (Republic of Kazakhstan, 2026b, p. 19). Probably it was first submitted and then approved within the country; the sources give no direct explanation.
 
 ## S17. Coverage and compatibility of the official targets
 
@@ -849,10 +855,10 @@ Note: "not found" refers only to the documents collected and does not mean that 
 
 | Source | Class | Numerical target (last year) | 2024 | Baseline 2050, low demand | Baseline 2050, high demand | All targets met, 2050, low demand | All targets met, 2050, high demand |
 |---|---|---|---:|---:|---:|---:|---:|
-| Electricity generation | A | 50% alternative sources, nuclear 8.4 GW, 80% exit from coal (2050) | 74.2 | 123.2 | 161.2 | 29.0 | 32.1 |
+| Electricity generation | A | 50% alternative sources, nuclear 8.4 GW, 80% exit from coal (2050); 20% renewable and 35% low-carbon sources (2035) | 74.2 | 123.2 | 161.2 | 29.0 | 32.1 |
 | Industry, fuel combustion | A | energy intensity of production −40% (2050) | 18.4 | 30.4 | 39.6 | 28.3 | 28.3 |
 | Housing and services | A | energy per floor area −40%, per person −20% (2050) | 31.7 | 42.5 | 44.7 | 33.9 | 33.9 |
-| Fugitive emissions: methane | B | −42% (2035) | 28.4 | 35.3 | 37.7 | 17.8 | 18.0 |
+| Fugitive emissions: methane | B | −42% (2035), conditional | 28.4 | 35.3 | 37.7 | 17.8 | 18.0 |
 | Heat production | C | no target of its own; demand is touched by targets for buildings and industry | 67.5 | 98.1 | 113.7 | 82.0 | 86.8 |
 | Transport | D | not found | 33.0 | 54.4 | 71.0 | 54.4 | 71.0 |
 | Energy industries own use | D | not found | 17.9 | 29.4 | 38.4 | 29.4 | 38.4 |
@@ -940,3 +946,21 @@ Source: `data/processed/energy_supporting_checks_crt2026.csv`; authors' calculat
 | Final use | 2017–2024 | 1.11 | 1.13 | 1.21 | +1.4 | +8.3 |
 
 Source: series of the Bureau of National Statistics; `data/processed/energy_supporting_checks_crt2026.csv`; authors' calculations. A break in the series is likely in 2015 (Table S32), so the check neither confirms nor rejects the rule for good.
+
+**NDC 3.0 targets for 2035.** The report counts wind, solar and small hydropower as renewables (Republic of Kazakhstan, 2026c, PDF p. 73). Small hydropower is not separate in the model, so the share of wind and solar slightly understates the indicator. Even with all hydropower counted, 2035 gives 20.6% under low demand and 22.6% under high demand, but the target is not defined in this way. The output missing to 20% is 9.4 and 7.9 TWh.
+
+The rule of the check is as follows. The missing share of wind and solar is added in 2035 and replaces coal. The addition grows linearly from zero in 2030 and returns linearly to zero in 2050, so the targets of 2030 and 2050 do not change. Under low demand wind and solar output then falls after 2035 from 29.4 to 18.6 TWh, which is unlikely. A second case is therefore shown: the share reached does not fall, and alternative sources exceed 50% in 2050. When all targets are met, the 2035 targets add nothing: the exit from coal already raises wind and solar to 22.3 and 23.3% (we assumed that they replace coal; with CO2 capture this would not happen).
+
+**Table S41. Energy emissions with the NDC 3.0 targets for 2035, Mt CO2eq (AR5 GWP100).**
+
+| What is met | 2030, low demand | 2030, high demand | 2035, low demand | 2035, high demand | 2040, low demand | 2040, high demand | 2050, low demand | 2050, high demand |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Official plans (scenario) | 316.2 | 339.3 | 330.8 | 368.8 | 334.1 | 382.2 | 377.1 | 455.0 |
+| Official plans and the 2035 shares | 316.2 | 339.3 | 322.7 | 362.0 | 328.0 | 377.0 | 377.1 | 455.0 |
+| The same, share of wind and solar does not fall after 2035 | 316.2 | 339.3 | 322.7 | 362.0 | 323.1 | 375.5 | 359.1 | 449.0 |
+| All numerical targets | 303.9 | 318.2 | 294.9 | 315.6 | 288.5 | 312.1 | 300.5 | 338.2 |
+| All targets except methane | 311.2 | 325.6 | 308.1 | 328.9 | 301.4 | 325.2 | 313.4 | 351.3 |
+| All targets except methane and the exit from coal | 311.2 | 325.6 | 310.9 | 333.4 | 311.4 | 337.4 | 340.3 | 381.0 |
+| The same, share of wind and solar does not fall after 2035 | 311.2 | 325.6 | 310.9 | 333.4 | 304.4 | 331.5 | 316.8 | 361.1 |
+
+Source: `data/processed/policy_target_coverage_crt2026.csv`; authors' calculations. These are checks, not scenarios. The 2035 shares are met in all rows except the first. The methane target depends on international support, the exit from coal on the availability of technologies. The report does not say that the 2035 shares are conditional.

@@ -1093,6 +1093,326 @@ remainder without targets,Baseline,high demand,2050,"Energy, classes C, D and E"
 remainder without targets,Baseline,high demand,2050,"Energy and IPPU, classes C, D and E",300.4900,Mt CO2eq (AR5),all sources with a target set to zero
 remainder without targets,Baseline,high demand,2050,"Energy, classes D and E (heat and methane counted as covered)",139.3108,Mt CO2eq (AR5),all sources with a target set to zero
 remainder without targets,Baseline,high demand,2050,"Energy and IPPU, classes D and E (heat and methane counted as covered)",186.8100,Mt CO2eq (AR5),all sources with a target set to zero
+NDC 3.0 targets met,Official plans,low demand,2030,Energy without them,316.1831,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans,low demand,2030,Energy,316.1831,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,Official plans,low demand,2030,Energy: change,0.0000,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans,low demand,2030,Energy: wind and solar,19.5243,TWh,
+NDC 3.0 targets met,Official plans,low demand,2030,Energy: coal,61.8017,TWh,
+NDC 3.0 targets met,Official plans,low demand,2030,"Energy, wind and solar share held after 2035",316.1831,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,Official plans,low demand,2030,"Energy, wind and solar share held after 2035: change",0.0000,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans,low demand,2030,"Energy, wind and solar share held after 2035: wind and solar",19.5243,TWh,
+NDC 3.0 targets met,Official plans,low demand,2030,"Energy, wind and solar share held after 2035: coal",61.8017,TWh,
+NDC 3.0 shares in 2035,Official plans,low demand,2035,wind and solar,13.6034,% of generation,
+NDC 3.0 shares in 2035,Official plans,low demand,2035,"wind, solar and hydro",20.6034,% of generation,
+NDC 3.0 shares in 2035,Official plans,low demand,2035,"wind, solar, hydro and nuclear",33.4561,% of generation,
+NDC 3.0 shares in 2035,Official plans,low demand,2035,wind and solar missing to the renewable target,9.4171,TWh,
+NDC 3.0 targets met,Official plans,low demand,2035,Energy without them,330.7726,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans,low demand,2035,Energy,322.6594,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,Official plans,low demand,2035,Energy: change,-8.1132,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans,low demand,2035,Energy: wind and solar,29.4438,TWh,
+NDC 3.0 targets met,Official plans,low demand,2035,Energy: coal,46.4694,TWh,
+NDC 3.0 targets met,Official plans,low demand,2035,"Energy, wind and solar share held after 2035",322.6594,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,Official plans,low demand,2035,"Energy, wind and solar share held after 2035: change",-8.1132,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans,low demand,2035,"Energy, wind and solar share held after 2035: wind and solar",29.4438,TWh,
+NDC 3.0 targets met,Official plans,low demand,2035,"Energy, wind and solar share held after 2035: coal",46.4694,TWh,
+NDC 3.0 targets met,Official plans,low demand,2040,Energy without them,334.0849,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans,low demand,2040,Energy,328.0495,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,Official plans,low demand,2040,Energy: change,-6.0354,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans,low demand,2040,Energy: wind and solar,27.0581,TWh,
+NDC 3.0 targets met,Official plans,low demand,2040,Energy: coal,32.4340,TWh,
+NDC 3.0 targets met,Official plans,low demand,2040,"Energy, wind and solar share held after 2035",323.0551,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,Official plans,low demand,2040,"Energy, wind and solar share held after 2035: change",-11.0298,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans,low demand,2040,"Energy, wind and solar share held after 2035: wind and solar",32.8552,TWh,
+NDC 3.0 targets met,Official plans,low demand,2040,"Energy, wind and solar share held after 2035: coal",26.9137,TWh,
+NDC 3.0 targets met,Official plans,low demand,2050,Energy without them,377.0604,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans,low demand,2050,Energy,377.0604,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,Official plans,low demand,2050,Energy: change,0.0000,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans,low demand,2050,Energy: wind and solar,18.5613,TWh,
+NDC 3.0 targets met,Official plans,low demand,2050,Energy: coal,43.1860,TWh,
+NDC 3.0 targets met,Official plans,low demand,2050,"Energy, wind and solar share held after 2035",359.0762,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,Official plans,low demand,2050,"Energy, wind and solar share held after 2035: change",-17.9841,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans,low demand,2050,"Energy, wind and solar share held after 2035: wind and solar",39.4358,TWh,
+NDC 3.0 targets met,Official plans,low demand,2050,"Energy, wind and solar share held after 2035: coal",23.3082,TWh,
+NDC 3.0 targets met,Official plans,high demand,2030,Energy without them,339.3069,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans,high demand,2030,Energy,339.3069,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,Official plans,high demand,2030,Energy: change,0.0000,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans,high demand,2030,Energy: wind and solar,22.4546,TWh,
+NDC 3.0 targets met,Official plans,high demand,2030,Energy: coal,71.0771,TWh,
+NDC 3.0 targets met,Official plans,high demand,2030,"Energy, wind and solar share held after 2035",339.3069,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,Official plans,high demand,2030,"Energy, wind and solar share held after 2035: change",0.0000,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans,high demand,2030,"Energy, wind and solar share held after 2035: wind and solar",22.4546,TWh,
+NDC 3.0 targets met,Official plans,high demand,2030,"Energy, wind and solar share held after 2035: coal",71.0771,TWh,
+NDC 3.0 shares in 2035,Official plans,high demand,2035,wind and solar,15.5829,% of generation,
+NDC 3.0 shares in 2035,Official plans,high demand,2035,"wind, solar and hydro",22.5829,% of generation,
+NDC 3.0 shares in 2035,Official plans,high demand,2035,"wind, solar, hydro and nuclear",33.1569,% of generation,
+NDC 3.0 shares in 2035,Official plans,high demand,2035,wind and solar missing to the renewable target,7.9042,TWh,
+NDC 3.0 targets met,Official plans,high demand,2035,Energy without them,368.7998,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans,high demand,2035,Energy,361.9901,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,Official plans,high demand,2035,Energy: change,-6.8097,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans,high demand,2035,Energy: wind and solar,35.7888,TWh,
+NDC 3.0 targets met,Official plans,high demand,2035,Energy: coal,60.3663,TWh,
+NDC 3.0 targets met,Official plans,high demand,2035,"Energy, wind and solar share held after 2035",361.9901,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,Official plans,high demand,2035,"Energy, wind and solar share held after 2035: change",-6.8097,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans,high demand,2035,"Energy, wind and solar share held after 2035: wind and solar",35.7888,TWh,
+NDC 3.0 targets met,Official plans,high demand,2035,"Energy, wind and solar share held after 2035: coal",60.3663,TWh,
+NDC 3.0 targets met,Official plans,high demand,2040,Energy without them,382.1575,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans,high demand,2040,Energy,377.0279,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,Official plans,high demand,2040,Energy: change,-5.1296,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans,high demand,2040,Energy: wind and solar,38.6394,TWh,
+NDC 3.0 targets met,Official plans,high demand,2040,Energy: coal,45.2339,TWh,
+NDC 3.0 targets met,Official plans,high demand,2040,"Energy, wind and solar share held after 2035",375.4784,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,Official plans,high demand,2040,"Energy, wind and solar share held after 2035: change",-6.6790,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans,high demand,2040,"Energy, wind and solar share held after 2035: wind and solar",40.4379,TWh,
+NDC 3.0 targets met,Official plans,high demand,2040,"Energy, wind and solar share held after 2035: coal",43.5213,TWh,
+NDC 3.0 targets met,Official plans,high demand,2050,Energy without them,454.9540,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans,high demand,2050,Energy,454.9540,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,Official plans,high demand,2050,Energy: change,0.0000,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans,high demand,2050,Energy: wind and solar,44.7159,TWh,
+NDC 3.0 targets met,Official plans,high demand,2050,Energy: coal,56.5078,TWh,
+NDC 3.0 targets met,Official plans,high demand,2050,"Energy, wind and solar share held after 2035",449.0224,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,Official plans,high demand,2050,"Energy, wind and solar share held after 2035: change",-5.9315,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans,high demand,2050,"Energy, wind and solar share held after 2035: wind and solar",51.6007,TWh,
+NDC 3.0 targets met,Official plans,high demand,2050,"Energy, wind and solar share held after 2035: coal",49.9517,TWh,
+NDC 3.0 targets met,Official plans and four further targets,low demand,2030,Energy without them,303.9267,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans and four further targets,low demand,2030,Energy,303.9267,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,Official plans and four further targets,low demand,2030,Energy: change,0.0000,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans and four further targets,low demand,2030,Energy: wind and solar,19.2286,TWh,
+NDC 3.0 targets met,Official plans and four further targets,low demand,2030,Energy: coal,60.8658,TWh,
+NDC 3.0 targets met,Official plans and four further targets,low demand,2030,"Energy, wind and solar share held after 2035",303.9267,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,Official plans and four further targets,low demand,2030,"Energy, wind and solar share held after 2035: change",0.0000,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans and four further targets,low demand,2030,"Energy, wind and solar share held after 2035: wind and solar",19.2286,TWh,
+NDC 3.0 targets met,Official plans and four further targets,low demand,2030,"Energy, wind and solar share held after 2035: coal",60.8658,TWh,
+NDC 3.0 shares in 2035,Official plans and four further targets,low demand,2035,wind and solar,22.3020,% of generation,
+NDC 3.0 shares in 2035,Official plans and four further targets,low demand,2035,"wind, solar and hydro",29.3020,% of generation,
+NDC 3.0 shares in 2035,Official plans and four further targets,low demand,2035,"wind, solar, hydro and nuclear",42.7747,% of generation,
+NDC 3.0 shares in 2035,Official plans and four further targets,low demand,2035,wind and solar missing to the renewable target,0.0000,TWh,
+NDC 3.0 targets met,Official plans and four further targets,low demand,2035,Energy without them,294.9243,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans and four further targets,low demand,2035,Energy,294.9243,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,Official plans and four further targets,low demand,2035,Energy: change,0.0000,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans and four further targets,low demand,2035,Energy: wind and solar,31.3217,TWh,
+NDC 3.0 targets met,Official plans and four further targets,low demand,2035,Energy: coal,40.4230,TWh,
+NDC 3.0 targets met,Official plans and four further targets,low demand,2035,"Energy, wind and solar share held after 2035",294.9243,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,Official plans and four further targets,low demand,2035,"Energy, wind and solar share held after 2035: change",0.0000,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans and four further targets,low demand,2035,"Energy, wind and solar share held after 2035: wind and solar",31.3217,TWh,
+NDC 3.0 targets met,Official plans and four further targets,low demand,2035,"Energy, wind and solar share held after 2035: coal",40.4230,TWh,
+NDC 3.0 targets met,Official plans and four further targets,low demand,2040,Energy without them,288.5048,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans and four further targets,low demand,2040,Energy,288.5048,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,Official plans and four further targets,low demand,2040,Energy: change,0.0000,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans and four further targets,low demand,2040,Energy: wind and solar,33.9022,TWh,
+NDC 3.0 targets met,Official plans and four further targets,low demand,2040,Energy: coal,18.5501,TWh,
+NDC 3.0 targets met,Official plans and four further targets,low demand,2040,"Energy, wind and solar share held after 2035",288.4027,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,Official plans and four further targets,low demand,2040,"Energy, wind and solar share held after 2035: change",-0.1021,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans and four further targets,low demand,2040,"Energy, wind and solar share held after 2035: wind and solar",34.0227,TWh,
+NDC 3.0 targets met,Official plans and four further targets,low demand,2040,"Energy, wind and solar share held after 2035: coal",18.4353,TWh,
+NDC 3.0 targets met,Official plans and four further targets,low demand,2050,Energy without them,300.5495,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans and four further targets,low demand,2050,Energy,300.5495,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,Official plans and four further targets,low demand,2050,Energy: change,0.0000,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans and four further targets,low demand,2050,Energy: wind and solar,37.7903,TWh,
+NDC 3.0 targets met,Official plans and four further targets,low demand,2050,Energy: coal,7.4207,TWh,
+NDC 3.0 targets met,Official plans and four further targets,low demand,2050,"Energy, wind and solar share held after 2035",300.5495,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,Official plans and four further targets,low demand,2050,"Energy, wind and solar share held after 2035: change",0.0000,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans and four further targets,low demand,2050,"Energy, wind and solar share held after 2035: wind and solar",37.7903,TWh,
+NDC 3.0 targets met,Official plans and four further targets,low demand,2050,"Energy, wind and solar share held after 2035: coal",7.4207,TWh,
+NDC 3.0 targets met,Official plans and four further targets,high demand,2030,Energy without them,318.1900,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans and four further targets,high demand,2030,Energy,318.1900,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,Official plans and four further targets,high demand,2030,Energy: change,0.0000,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans and four further targets,high demand,2030,Energy: wind and solar,20.8704,TWh,
+NDC 3.0 targets met,Official plans and four further targets,high demand,2030,Energy: coal,66.0626,TWh,
+NDC 3.0 targets met,Official plans and four further targets,high demand,2030,"Energy, wind and solar share held after 2035",318.1900,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,Official plans and four further targets,high demand,2030,"Energy, wind and solar share held after 2035: change",0.0000,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans and four further targets,high demand,2030,"Energy, wind and solar share held after 2035: wind and solar",20.8704,TWh,
+NDC 3.0 targets met,Official plans and four further targets,high demand,2030,"Energy, wind and solar share held after 2035: coal",66.0626,TWh,
+NDC 3.0 shares in 2035,Official plans and four further targets,high demand,2035,wind and solar,23.3203,% of generation,
+NDC 3.0 shares in 2035,Official plans and four further targets,high demand,2035,"wind, solar and hydro",30.3203,% of generation,
+NDC 3.0 shares in 2035,Official plans and four further targets,high demand,2035,"wind, solar, hydro and nuclear",42.5332,% of generation,
+NDC 3.0 shares in 2035,Official plans and four further targets,high demand,2035,wind and solar missing to the renewable target,0.0000,TWh,
+NDC 3.0 targets met,Official plans and four further targets,high demand,2035,Energy without them,315.6198,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans and four further targets,high demand,2035,Energy,315.6198,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,Official plans and four further targets,high demand,2035,Energy: change,0.0000,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans and four further targets,high demand,2035,Energy: wind and solar,36.1306,TWh,
+NDC 3.0 targets met,Official plans and four further targets,high demand,2035,Energy: coal,44.9494,TWh,
+NDC 3.0 targets met,Official plans and four further targets,high demand,2035,"Energy, wind and solar share held after 2035",315.6198,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,Official plans and four further targets,high demand,2035,"Energy, wind and solar share held after 2035: change",0.0000,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans and four further targets,high demand,2035,"Energy, wind and solar share held after 2035: wind and solar",36.1306,TWh,
+NDC 3.0 targets met,Official plans and four further targets,high demand,2035,"Energy, wind and solar share held after 2035: coal",44.9494,TWh,
+NDC 3.0 targets met,Official plans and four further targets,high demand,2040,Energy without them,312.1127,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans and four further targets,high demand,2040,Energy,312.1127,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,Official plans and four further targets,high demand,2040,Energy: change,0.0000,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans and four further targets,high demand,2040,Energy: wind and solar,40.5622,TWh,
+NDC 3.0 targets met,Official plans and four further targets,high demand,2040,Energy: coal,20.7082,TWh,
+NDC 3.0 targets met,Official plans and four further targets,high demand,2040,"Energy, wind and solar share held after 2035",312.1127,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,Official plans and four further targets,high demand,2040,"Energy, wind and solar share held after 2035: change",0.0000,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans and four further targets,high demand,2040,"Energy, wind and solar share held after 2035: wind and solar",40.5622,TWh,
+NDC 3.0 targets met,Official plans and four further targets,high demand,2040,"Energy, wind and solar share held after 2035: coal",20.7082,TWh,
+NDC 3.0 targets met,Official plans and four further targets,high demand,2050,Energy without them,338.2269,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans and four further targets,high demand,2050,Energy,338.2269,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,Official plans and four further targets,high demand,2050,Energy: change,0.0000,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans and four further targets,high demand,2050,Energy: wind and solar,48.8314,TWh,
+NDC 3.0 targets met,Official plans and four further targets,high demand,2050,Energy: coal,8.2084,TWh,
+NDC 3.0 targets met,Official plans and four further targets,high demand,2050,"Energy, wind and solar share held after 2035",338.2269,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,Official plans and four further targets,high demand,2050,"Energy, wind and solar share held after 2035: change",0.0000,Mt CO2eq (AR5),
+NDC 3.0 targets met,Official plans and four further targets,high demand,2050,"Energy, wind and solar share held after 2035: wind and solar",48.8314,TWh,
+NDC 3.0 targets met,Official plans and four further targets,high demand,2050,"Energy, wind and solar share held after 2035: coal",8.2084,TWh,
+NDC 3.0 targets met,all targets without methane,low demand,2030,Energy without them,311.2292,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane,low demand,2030,Energy,311.2292,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,all targets without methane,low demand,2030,Energy: change,0.0000,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane,low demand,2030,Energy: wind and solar,19.2286,TWh,
+NDC 3.0 targets met,all targets without methane,low demand,2030,Energy: coal,60.8658,TWh,
+NDC 3.0 targets met,all targets without methane,low demand,2030,"Energy, wind and solar share held after 2035",311.2292,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,all targets without methane,low demand,2030,"Energy, wind and solar share held after 2035: change",0.0000,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane,low demand,2030,"Energy, wind and solar share held after 2035: wind and solar",19.2286,TWh,
+NDC 3.0 targets met,all targets without methane,low demand,2030,"Energy, wind and solar share held after 2035: coal",60.8658,TWh,
+NDC 3.0 shares in 2035,all targets without methane,low demand,2035,wind and solar,22.3020,% of generation,
+NDC 3.0 shares in 2035,all targets without methane,low demand,2035,"wind, solar and hydro",29.3020,% of generation,
+NDC 3.0 shares in 2035,all targets without methane,low demand,2035,"wind, solar, hydro and nuclear",42.7747,% of generation,
+NDC 3.0 shares in 2035,all targets without methane,low demand,2035,wind and solar missing to the renewable target,0.0000,TWh,
+NDC 3.0 targets met,all targets without methane,low demand,2035,Energy without them,308.1000,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane,low demand,2035,Energy,308.1000,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,all targets without methane,low demand,2035,Energy: change,0.0000,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane,low demand,2035,Energy: wind and solar,31.3217,TWh,
+NDC 3.0 targets met,all targets without methane,low demand,2035,Energy: coal,40.4230,TWh,
+NDC 3.0 targets met,all targets without methane,low demand,2035,"Energy, wind and solar share held after 2035",308.1000,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,all targets without methane,low demand,2035,"Energy, wind and solar share held after 2035: change",0.0000,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane,low demand,2035,"Energy, wind and solar share held after 2035: wind and solar",31.3217,TWh,
+NDC 3.0 targets met,all targets without methane,low demand,2035,"Energy, wind and solar share held after 2035: coal",40.4230,TWh,
+NDC 3.0 targets met,all targets without methane,low demand,2040,Energy without them,301.4298,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane,low demand,2040,Energy,301.4298,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,all targets without methane,low demand,2040,Energy: change,0.0000,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane,low demand,2040,Energy: wind and solar,33.9022,TWh,
+NDC 3.0 targets met,all targets without methane,low demand,2040,Energy: coal,18.5501,TWh,
+NDC 3.0 targets met,all targets without methane,low demand,2040,"Energy, wind and solar share held after 2035",301.3259,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,all targets without methane,low demand,2040,"Energy, wind and solar share held after 2035: change",-0.1039,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane,low demand,2040,"Energy, wind and solar share held after 2035: wind and solar",34.0227,TWh,
+NDC 3.0 targets met,all targets without methane,low demand,2040,"Energy, wind and solar share held after 2035: coal",18.4353,TWh,
+NDC 3.0 targets met,all targets without methane,low demand,2050,Energy without them,313.4262,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane,low demand,2050,Energy,313.4262,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,all targets without methane,low demand,2050,Energy: change,0.0000,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane,low demand,2050,Energy: wind and solar,37.7903,TWh,
+NDC 3.0 targets met,all targets without methane,low demand,2050,Energy: coal,7.4207,TWh,
+NDC 3.0 targets met,all targets without methane,low demand,2050,"Energy, wind and solar share held after 2035",313.4262,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,all targets without methane,low demand,2050,"Energy, wind and solar share held after 2035: change",0.0000,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane,low demand,2050,"Energy, wind and solar share held after 2035: wind and solar",37.7903,TWh,
+NDC 3.0 targets met,all targets without methane,low demand,2050,"Energy, wind and solar share held after 2035: coal",7.4207,TWh,
+NDC 3.0 targets met,all targets without methane,high demand,2030,Energy without them,325.5619,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane,high demand,2030,Energy,325.5619,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,all targets without methane,high demand,2030,Energy: change,0.0000,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane,high demand,2030,Energy: wind and solar,20.8704,TWh,
+NDC 3.0 targets met,all targets without methane,high demand,2030,Energy: coal,66.0626,TWh,
+NDC 3.0 targets met,all targets without methane,high demand,2030,"Energy, wind and solar share held after 2035",325.5619,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,all targets without methane,high demand,2030,"Energy, wind and solar share held after 2035: change",0.0000,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane,high demand,2030,"Energy, wind and solar share held after 2035: wind and solar",20.8704,TWh,
+NDC 3.0 targets met,all targets without methane,high demand,2030,"Energy, wind and solar share held after 2035: coal",66.0626,TWh,
+NDC 3.0 shares in 2035,all targets without methane,high demand,2035,wind and solar,23.3203,% of generation,
+NDC 3.0 shares in 2035,all targets without methane,high demand,2035,"wind, solar and hydro",30.3203,% of generation,
+NDC 3.0 shares in 2035,all targets without methane,high demand,2035,"wind, solar, hydro and nuclear",42.5332,% of generation,
+NDC 3.0 shares in 2035,all targets without methane,high demand,2035,wind and solar missing to the renewable target,0.0000,TWh,
+NDC 3.0 targets met,all targets without methane,high demand,2035,Energy without them,328.9494,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane,high demand,2035,Energy,328.9494,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,all targets without methane,high demand,2035,Energy: change,0.0000,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane,high demand,2035,Energy: wind and solar,36.1306,TWh,
+NDC 3.0 targets met,all targets without methane,high demand,2035,Energy: coal,44.9494,TWh,
+NDC 3.0 targets met,all targets without methane,high demand,2035,"Energy, wind and solar share held after 2035",328.9494,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,all targets without methane,high demand,2035,"Energy, wind and solar share held after 2035: change",0.0000,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane,high demand,2035,"Energy, wind and solar share held after 2035: wind and solar",36.1306,TWh,
+NDC 3.0 targets met,all targets without methane,high demand,2035,"Energy, wind and solar share held after 2035: coal",44.9494,TWh,
+NDC 3.0 targets met,all targets without methane,high demand,2040,Energy without them,325.1781,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane,high demand,2040,Energy,325.1781,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,all targets without methane,high demand,2040,Energy: change,0.0000,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane,high demand,2040,Energy: wind and solar,40.5622,TWh,
+NDC 3.0 targets met,all targets without methane,high demand,2040,Energy: coal,20.7082,TWh,
+NDC 3.0 targets met,all targets without methane,high demand,2040,"Energy, wind and solar share held after 2035",325.1781,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,all targets without methane,high demand,2040,"Energy, wind and solar share held after 2035: change",0.0000,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane,high demand,2040,"Energy, wind and solar share held after 2035: wind and solar",40.5622,TWh,
+NDC 3.0 targets met,all targets without methane,high demand,2040,"Energy, wind and solar share held after 2035: coal",20.7082,TWh,
+NDC 3.0 targets met,all targets without methane,high demand,2050,Energy without them,351.2972,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane,high demand,2050,Energy,351.2972,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,all targets without methane,high demand,2050,Energy: change,0.0000,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane,high demand,2050,Energy: wind and solar,48.8314,TWh,
+NDC 3.0 targets met,all targets without methane,high demand,2050,Energy: coal,8.2084,TWh,
+NDC 3.0 targets met,all targets without methane,high demand,2050,"Energy, wind and solar share held after 2035",351.2972,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,all targets without methane,high demand,2050,"Energy, wind and solar share held after 2035: change",0.0000,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane,high demand,2050,"Energy, wind and solar share held after 2035: wind and solar",48.8314,TWh,
+NDC 3.0 targets met,all targets without methane,high demand,2050,"Energy, wind and solar share held after 2035: coal",8.2084,TWh,
+NDC 3.0 targets met,all targets without methane and without the exit from coal,low demand,2030,Energy without them,311.2292,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane and without the exit from coal,low demand,2030,Energy,311.2292,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,all targets without methane and without the exit from coal,low demand,2030,Energy: change,0.0000,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane and without the exit from coal,low demand,2030,Energy: wind and solar,19.2286,TWh,
+NDC 3.0 targets met,all targets without methane and without the exit from coal,low demand,2030,Energy: coal,60.8658,TWh,
+NDC 3.0 targets met,all targets without methane and without the exit from coal,low demand,2030,"Energy, wind and solar share held after 2035",311.2292,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,all targets without methane and without the exit from coal,low demand,2030,"Energy, wind and solar share held after 2035: change",0.0000,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane and without the exit from coal,low demand,2030,"Energy, wind and solar share held after 2035: wind and solar",19.2286,TWh,
+NDC 3.0 targets met,all targets without methane and without the exit from coal,low demand,2030,"Energy, wind and solar share held after 2035: coal",60.8658,TWh,
+NDC 3.0 shares in 2035,all targets without methane and without the exit from coal,low demand,2035,wind and solar,12.2268,% of generation,
+NDC 3.0 shares in 2035,all targets without methane and without the exit from coal,low demand,2035,"wind, solar and hydro",19.2268,% of generation,
+NDC 3.0 shares in 2035,all targets without methane and without the exit from coal,low demand,2035,"wind, solar, hydro and nuclear",32.6996,% of generation,
+NDC 3.0 shares in 2035,all targets without methane and without the exit from coal,low demand,2035,wind and solar missing to the renewable target,10.9169,TWh,
+NDC 3.0 targets met,all targets without methane and without the exit from coal,low demand,2035,Energy without them,320.2906,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane and without the exit from coal,low demand,2035,Energy,310.8853,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,all targets without methane and without the exit from coal,low demand,2035,Energy: change,-9.4053,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane and without the exit from coal,low demand,2035,Energy: wind and solar,28.0887,TWh,
+NDC 3.0 targets met,all targets without methane and without the exit from coal,low demand,2035,Energy: coal,43.5016,TWh,
+NDC 3.0 targets met,all targets without methane and without the exit from coal,low demand,2035,"Energy, wind and solar share held after 2035",310.8853,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,all targets without methane and without the exit from coal,low demand,2035,"Energy, wind and solar share held after 2035: change",-9.4053,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane and without the exit from coal,low demand,2035,"Energy, wind and solar share held after 2035: wind and solar",28.0887,TWh,
+NDC 3.0 targets met,all targets without methane and without the exit from coal,low demand,2035,"Energy, wind and solar share held after 2035: coal",43.5016,TWh,
+NDC 3.0 targets met,all targets without methane and without the exit from coal,low demand,2040,Energy without them,318.2126,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane and without the exit from coal,low demand,2040,Energy,311.4017,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,all targets without methane and without the exit from coal,low demand,2040,Energy: change,-6.8109,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane and without the exit from coal,low demand,2040,Energy: wind and solar,22.3276,TWh,
+NDC 3.0 targets met,all targets without methane and without the exit from coal,low demand,2040,Energy: coal,29.5721,TWh,
+NDC 3.0 targets met,all targets without methane and without the exit from coal,low demand,2040,"Energy, wind and solar share held after 2035",304.3514,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,all targets without methane and without the exit from coal,low demand,2040,"Energy, wind and solar share held after 2035: change",-13.8612,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane and without the exit from coal,low demand,2040,"Energy, wind and solar share held after 2035: wind and solar",30.5110,TWh,
+NDC 3.0 targets met,all targets without methane and without the exit from coal,low demand,2040,"Energy, wind and solar share held after 2035: coal",21.7794,TWh,
+NDC 3.0 targets met,all targets without methane and without the exit from coal,low demand,2050,Energy without them,340.2811,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane and without the exit from coal,low demand,2050,Energy,340.2811,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,all targets without methane and without the exit from coal,low demand,2050,Energy: change,0.0000,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane and without the exit from coal,low demand,2050,Energy: wind and solar,6.6194,TWh,
+NDC 3.0 targets met,all targets without methane and without the exit from coal,low demand,2050,Energy: coal,37.1034,TWh,
+NDC 3.0 targets met,all targets without methane and without the exit from coal,low demand,2050,"Energy, wind and solar share held after 2035",316.7939,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,all targets without methane and without the exit from coal,low demand,2050,"Energy, wind and solar share held after 2035: change",-23.4872,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane and without the exit from coal,low demand,2050,"Energy, wind and solar share held after 2035: wind and solar",33.8814,TWh,
+NDC 3.0 targets met,all targets without methane and without the exit from coal,low demand,2050,"Energy, wind and solar share held after 2035: coal",11.1430,TWh,
+NDC 3.0 targets met,all targets without methane and without the exit from coal,high demand,2030,Energy without them,325.5619,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane and without the exit from coal,high demand,2030,Energy,325.5619,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,all targets without methane and without the exit from coal,high demand,2030,Energy: change,0.0000,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane and without the exit from coal,high demand,2030,Energy: wind and solar,20.8704,TWh,
+NDC 3.0 targets met,all targets without methane and without the exit from coal,high demand,2030,Energy: coal,66.0626,TWh,
+NDC 3.0 targets met,all targets without methane and without the exit from coal,high demand,2030,"Energy, wind and solar share held after 2035",325.5619,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,all targets without methane and without the exit from coal,high demand,2030,"Energy, wind and solar share held after 2035: change",0.0000,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane and without the exit from coal,high demand,2030,"Energy, wind and solar share held after 2035: wind and solar",20.8704,TWh,
+NDC 3.0 targets met,all targets without methane and without the exit from coal,high demand,2030,"Energy, wind and solar share held after 2035: coal",66.0626,TWh,
+NDC 3.0 shares in 2035,all targets without methane and without the exit from coal,high demand,2035,wind and solar,13.1647,% of generation,
+NDC 3.0 shares in 2035,all targets without methane and without the exit from coal,high demand,2035,"wind, solar and hydro",20.1647,% of generation,
+NDC 3.0 shares in 2035,all targets without methane and without the exit from coal,high demand,2035,"wind, solar, hydro and nuclear",32.3775,% of generation,
+NDC 3.0 shares in 2035,all targets without methane and without the exit from coal,high demand,2035,wind and solar missing to the renewable target,10.5901,TWh,
+NDC 3.0 targets met,all targets without methane and without the exit from coal,high demand,2035,Energy without them,342.5050,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane and without the exit from coal,high demand,2035,Energy,333.3813,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,all targets without methane and without the exit from coal,high demand,2035,Energy: change,-9.1237,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane and without the exit from coal,high demand,2035,Energy: wind and solar,30.9864,TWh,
+NDC 3.0 targets met,all targets without methane and without the exit from coal,high demand,2035,Energy: coal,49.8480,TWh,
+NDC 3.0 targets met,all targets without methane and without the exit from coal,high demand,2035,"Energy, wind and solar share held after 2035",333.3813,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,all targets without methane and without the exit from coal,high demand,2035,"Energy, wind and solar share held after 2035: change",-9.1237,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane and without the exit from coal,high demand,2035,"Energy, wind and solar share held after 2035: wind and solar",30.9864,TWh,
+NDC 3.0 targets met,all targets without methane and without the exit from coal,high demand,2035,"Energy, wind and solar share held after 2035: coal",49.8480,TWh,
+NDC 3.0 targets met,all targets without methane and without the exit from coal,high demand,2040,Energy without them,343.9134,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane and without the exit from coal,high demand,2040,Energy,337.3932,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,all targets without methane and without the exit from coal,high demand,2040,Energy: change,-6.5201,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane and without the exit from coal,high demand,2040,Energy: wind and solar,26.3839,TWh,
+NDC 3.0 targets met,all targets without methane and without the exit from coal,high demand,2040,Energy: coal,34.2096,TWh,
+NDC 3.0 targets met,all targets without methane and without the exit from coal,high demand,2040,"Energy, wind and solar share held after 2035",331.5072,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,all targets without methane and without the exit from coal,high demand,2040,"Energy, wind and solar share held after 2035: change",-12.4062,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane and without the exit from coal,high demand,2040,"Energy, wind and solar share held after 2035: wind and solar",33.2159,TWh,
+NDC 3.0 targets met,all targets without methane and without the exit from coal,high demand,2040,"Energy, wind and solar share held after 2035: coal",27.7037,TWh,
+NDC 3.0 targets met,all targets without methane and without the exit from coal,high demand,2050,Energy without them,381.0026,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane and without the exit from coal,high demand,2050,Energy,381.0026,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,all targets without methane and without the exit from coal,high demand,2050,Energy: change,0.0000,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane and without the exit from coal,high demand,2050,Energy: wind and solar,14.3518,TWh,
+NDC 3.0 targets met,all targets without methane and without the exit from coal,high demand,2050,Energy: coal,41.0419,TWh,
+NDC 3.0 targets met,all targets without methane and without the exit from coal,high demand,2050,"Energy, wind and solar share held after 2035",361.0787,Mt CO2eq (AR5),"check, not a scenario"
+NDC 3.0 targets met,all targets without methane and without the exit from coal,high demand,2050,"Energy, wind and solar share held after 2035: change",-19.9240,Mt CO2eq (AR5),
+NDC 3.0 targets met,all targets without methane and without the exit from coal,high demand,2050,"Energy, wind and solar share held after 2035: wind and solar",37.4779,TWh,
+NDC 3.0 targets met,all targets without methane and without the exit from coal,high demand,2050,"Energy, wind and solar share held after 2035: coal",19.0199,TWh,
 robustness,reference,low demand,2050,"class A in 2024, share",42.8834,% of Energy,
 robustness,reference,low demand,2050,"class C (heat) in 2024, share",23.2707,% of Energy,
 robustness,reference,low demand,2050,"class A in 2050, share",44.6514,% of Energy,

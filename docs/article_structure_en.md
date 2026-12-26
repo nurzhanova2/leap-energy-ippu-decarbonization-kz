@@ -10,7 +10,7 @@
 - The Energy numbers in the plan below are the earlier ones; the current ones are in the manuscript.
 - The main text has 10 tables: 1 boundary, 2 scenarios, 3 growth, 4 Energy, 5 IPPU, 6 reference levels of the Strategy, 7 targets by source, 8 gap, 9 robustness, 10 IPPU of the countries. The targets of the countries are in Table S35.
 - The main text has 11 figures: 1 past emissions, 2 Energy scenarios, 3 from the Baseline to Combined, 4 avoided IPPU emissions, 5 IPPU with growth, 6 targets by source, 7 all targets together, 8 removal of groups, 9 sensitivity, 10 coal plans, 11 IPPU of the countries.
-- Supplement: Sections S1–S17, Tables S1–S40, Figures S1–S7.
+- Supplement: Sections S1–S17, Tables S1–S41, Figures S1–S7.
 
 ## In brief
 

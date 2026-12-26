@@ -1,7 +1,7 @@
 """Check the numbers and cross-references of the joint article (docs/article).
 
 Checks:
-1. Tables 1-8 and 10 of the main text and S14-S21, S23, S24, S27-S34, S36-S40 of the supplement:
+1. Tables 1-8 and 10 of the main text and S14-S21, S23, S24, S27-S34, S36-S41 of the supplement:
    every number of a checked cell is compared with the value computed from the CSV
    files, at the precision printed, in both languages.
 2. Key claims in the text of Sections 2-3 and in 08_discussion_conclusion: the value computed from the CSV files must
@@ -16,7 +16,7 @@ Checks:
    in seven countries or in SUPPLEMENT_EXTERNAL. Table S26: in the registry of official
    targets (energy_scenario_levers_kz.csv) or in TARGETS_EXTERNAL.
 5. RU/EN parity: the same numbers, the same number of times, in both files of a pair.
-6. References: Tables S1-S40 and Figures S1-S7 are in order, and references to
+6. References: Tables S1-S41 and Figures S1-S7 are in order, and references to
    tables, figures and sections point to something that exists.
 7. The assembled files docs/article_full_*: equal to the current output of
    scripts/build_article_full.py; tables and figures numbered in the order of first
@@ -451,6 +451,15 @@ def expected_tables(d):
         {1: [float(e)], **{2 + i: [c("elasticity and nuclear output", f"elasticity {e}, {gw} GW ({twh} TWh)", sc, "low")]
                            for i, (gw, twh) in enumerate(capacities)}}
         for sc in ("Official plans", "Combined") for e in ("0.200", "0.400", "0.533", "0.816", "1.000", "1.200")]
+
+    # S41: targets of NDC 3.0 for 2035
+    ndc = lambda case, item: {1 + i: [d.cover("NDC 3.0 targets met", item, case, dm, y)]
+                              for i, (y, dm) in enumerate((y, dm) for y in (2030, 2035, 2040, 2050) for dm in DEMAND)}
+    bare = "all targets without methane"
+    held = "Energy, wind and solar share held after 2035"
+    out["supplement", "S41"] = [ndc("Official plans", "Energy without them"), ndc("Official plans", "Energy"), ndc("Official plans", held),
+                                ndc(met, "Energy"), ndc(bare, "Energy"), ndc(bare + " and without the exit from coal", "Energy"),
+                                ndc(bare + " and without the exit from coal", held)]
 
     # S40: the demand rule on past data
     past = lambda first, energy, item, dm="": c("demand rule on the past", f"{first}-2024: {energy}, {item}", "", dm, 2024)
@@ -982,6 +991,25 @@ def key_claims(d):
     if not min(tested) < min(variants) <= max(variants) < max(tested) or min(tested) < STRATEGY[2050][0]:
         raise ValueError("the text says that the other readings of the targets stay inside the range of the robustness check")
     add(c, "all targets, lowest and highest of the tested cases", min(tested), max(tested))
+    ndc = lambda x, item, year=2035, case=of: d.cover("NDC 3.0 targets met", item, case, x, year)
+    share = lambda x, item, case=of: d.cover("NDC 3.0 shares in 2035", item, case, x, 2035)
+    pair(c, "Official plans, wind and solar 2035, %", lambda x: share(x, "wind and solar"))
+    pair(c, "Official plans, low-carbon sources 2035, %", lambda x: share(x, "wind, solar, hydro and nuclear"))
+    pair(c, "Official plans with the 2035 shares, change in 2035", lambda x: -ndc(x, "Energy: change"))
+    pair(c, "all targets without methane 2050", lambda x: ndc(x, "Energy", 2050, "all targets without methane"))
+    pair("supplement", "Official plans, wind, solar and hydro 2035, %", lambda x: share(x, "wind, solar and hydro"))
+    pair("supplement", "missing to 20% in 2035, TWh", lambda x: share(x, "wind and solar missing to the renewable target"))
+    pair("supplement", "all targets, wind and solar 2035, %", lambda x: share(x, "wind and solar", met))
+    add("supplement", "wind and solar output after 2035, low demand, TWh", *(ndc("low", "Energy: wind and solar", y) for y in (2035, 2050)))
+    for x in DEMAND:
+        if share(x, "wind and solar") >= 20 or share(x, "wind, solar, hydro and nuclear") >= 35 or share(x, "wind and solar", met) < 20:
+            raise ValueError("the text says that Official plans miss the 2035 shares and that all targets together reach them")
+        if abs(ndc(x, "Energy: change", 2050)) > 1e-6 or abs(ndc(x, "Energy: change", 2035, met)) > 1e-6:
+            raise ValueError("the text says that the 2035 shares change neither 2050 nor the sum of all targets")
+        for case in ("all targets without methane", "all targets without methane and without the exit from coal"):
+            for item in ("Energy", "Energy, wind and solar share held after 2035"):
+                if not min(tested) < ndc(x, item, 2050, case) < max(tested):
+                    raise ValueError("the text says that no tested case leaves the range of the robustness check")
     for text in ("alternative sources by the official share", "nuclear and hydro together"):
         pair(c, f"{text}, 2040, TWh", lambda x: d.compatibility[x, 2040, text])
     pair(c, "coal without CCS 2050, TWh", lambda x: d.compatibility[x, 2050, "coal without CCS after the exit from coal"])
@@ -1068,8 +1096,6 @@ def key_claims(d):
     pair(k, "Combined, nuclear capacity 2050, GW", lambda x: n("nuclear", "capacity at a factor of 0.9", co, x))
     pair(k, "Combined with 2.4 GW, gas for the rest", lambda x: n("nuclear", "emissions with 2.4 GW, gas for the rest", co, x))
     x15 = "supplement"
-    add(k, "Official plans, emissions outside electricity 2050", *(rest(x) for x in DEMAND), decimals=0)
-    pair(k, "Official plans with the methane target", lambda x: n("targets outside the scenario", "methane", of, x))
     pair(k, "Official plans with the four other targets", lambda x: n("targets outside the scenario", "all four", of, x))
     pair("00_front_matter", "Official plans with the four other targets", lambda x: n("targets outside the scenario", "all four", of, x), decimals=0)
     add("00_front_matter", "sources with a target of their own in 2024, %", d.cover("coverage by class", "Energy, class A, share", ba, "low", 2024), decimals=0)
@@ -1255,7 +1281,7 @@ def check_references(texts):
                     for kind in word}
         sections = set(re.findall(r"^#{2,3} (S?\d+(?:\.\d+)?)\.", "\n".join(files.values()), re.M))
         sections |= {s.split(".")[0] for s in sections if not s.startswith("S")}
-        for kind, last in (("table", 40), ("figure", 7)):
+        for kind, last in (("table", 41), ("figure", 7)):
             found = [int(n[1:]) for n in captions[kind] if n.startswith("S")]
             if found != list(range(1, last + 1)):
                 problems.append(f"supplement ({language}): {kind} captions S1-S{last} expected in order, found {found}")

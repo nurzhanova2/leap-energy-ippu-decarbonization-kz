@@ -208,8 +208,17 @@ The work was done in LEAP 2027.1.0.2 on the author's computer through LEAP's MCP
 - Control: fuel use and emissions of 2024 did not change (289,997.8 kt); with the previous assumptions restored the previous results are obtained with a difference of 0.0.
 - The coverage classes of official targets were recorded in `data/metadata/policy_target_coverage.csv` from documents already stored. The methane target comes from an IEA publication and was not checked against the NDC text.
 - The new version was entered into LEAP 2027.1.0.2 and calculated on the same day: efficiencies of eight processes and 14 scenarios (1,068 expressions). Reconciliation: 2,968 comparisons, totals within 0.027%, 14 process-level rows of 2030 at 0.100–0.101%. The files are in `outputs/leap_energy/recalculated/`; the earlier files in `outputs/leap_energy/` belong to the version of 25.12.2026.
+- Backups (outside git): `outputs/leap_energy/backups/full_model_2026-12-26_pre_recalc.zip` — the area before the new values were entered, SHA-256 `387B528C595212B5A69CD2DB775E06B833EA9A79CEAB9353A6ED868382DBD7F1`; `outputs/leap_energy/backups/Kazakhstan_Energy_full_model_2026-12-26.zip` — the finished area with the recalculated scenarios, SHA-256 `E8009DCF8BFF2CBE418AA9B452C98DE27B519305C89628F5BBB2056DBF7E7B84`.
 
 ### Second Biennial Transparency Report of Kazakhstan (26 December 2026)
 
 - `data/raw/official/kazakhstan_btr2/kz_btr2_nc9_en.pdf`: Second Biennial Transparency Report and Ninth National Communication (BTR2/NC9), English text, 288 pages; PDF pp. 103, 106 and 108–112 were read. The projection starts from 2024; energy was calculated in LEAP and the scenario with additional measures outside LEAP.
 - Rows K409–K426 were added to `data/metadata/energy_scenario_levers_kz.csv` and one record to `energy_source_manifest.csv`. These values are not used in the scenarios; they serve for comparison.
+
+### NDC 3.0 targets from the second Biennial Transparency Report (26 December 2026)
+
+- In the same file `kz_btr2_nc9_en.pdf`, PDF pp. 44, 66–68, 73, 76, 94 and 286–287 were also read. The full text of NDC 3.0 was not opened: the targets are taken from this description.
+- Rows K427–K433 were added to `data/metadata/energy_scenario_levers_kz.csv`: −17% and up to −25% of emissions, at least 20% renewable and 35% low-carbon sources, −42% methane (a conditional target), and, for comparison, efficiencies of 75% for boilers and 58% for the heat supply system.
+- In `data/metadata/policy_target_coverage.csv` the 2035 targets were added to electricity, and the report became the basis of the methane target (IEA is the second source). The classes did not change.
+- The dates differ: submission to the UNFCCC on 26 November 2025 (pp. 66, 68), "adopted in December 2025" (p. 44), approval on 31 December 2025 (NID 2026, p. 19). Probably the document was first submitted and then approved; the sources give no direct explanation.
+- The check of the 2035 targets was added to `scripts/analyze_policy_coverage.py`; the earlier rows of the result did not change. The scenarios and the LEAP files were not changed.
