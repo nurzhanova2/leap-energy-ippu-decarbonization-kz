@@ -34,9 +34,9 @@ Source: CRT 2026 (Republic of Kazakhstan, 2026a); authors' calculations. Within 
 
 We do not draw a boundary of our own but keep that of the inventory. Energy includes fuel combustion (1.A), also in industrial furnaces and boilers, and fugitive emissions (1.B). IPPU includes the emissions of the processes themselves: decomposition of carbonates, use of carbon as a reductant, and chemical reactions. A cement plant therefore appears in both models: its fuel in 1.A.2 and the CO2 from limestone in 2.A.1.
 
-The flows that could enter both sectors are metallurgical coke, blast furnace and coke oven gas for sinter, and natural gas for ammonia and pellets. According to NID 2026, they are counted only in IPPU (Republic of Kazakhstan, 2026b, pp. 81, 210, 230, 233; details in Section S1 of the supplement). There is thus no double counting between the two models in the base year. For pellets this is stated, but discrepancies in the NID text leave it not fully confirmed; the amount concerned is 363.8 kt, or 1.6% of the IPPU boundary.
+The flows that could enter both sectors are metallurgical coke, blast furnace and coke oven gas for sinter, and natural gas for ammonia and pellets. According to NID 2026, they are counted only in IPPU (Republic of Kazakhstan, 2026b, pp. 81, 210, 230, 233; details in Section S1 of the supplement). There is thus no double counting between the two models in the base year. For pellets (363.8 kt, 1.6% of the IPPU boundary) this is not fully confirmed because of discrepancies in the NID text.
 
-A shared boundary does not make the sectors independent. The models do not describe the links between them (Section 4.4). The results of the two sectors are therefore shown side by side and not added up; the exception is the approximate sum under equal growth in Section 3.7.
+The models do not describe the links between the sectors (Section 4.4), so the results are shown side by side and not added up; the exception is the approximate sum under equal growth in Section 3.7.
 
 ## 2.5. IPPU model and scenarios
 
@@ -56,23 +56,28 @@ No reduction is assumed for category 2.A.4. Almost all of it (97.3%) is the use 
 
 In the main IPPU scenarios production stays at the 2024 level. This isolates the effect of the factors, but it makes the scenarios incomparable with the Energy model, in which industry grows. The three scenarios were therefore calculated again with the growth used in Energy, separately for low and high demand; the factors were not changed.
 
-The common-growth index is taken from the Energy model (Table 3), where it is derived from the GDP forecast and describes the energy use of the producing sectors. It corresponds to an average of 1.9% per year under low demand and 3.0% under high demand. Applying it to the physical output of all 15 branches (for 2.A.4, to the emissions themselves) is an author assumption. For comparison, in 2012–2024 the physical output of the branches with data grew by 2.2% per year on average, but the rates of individual industries differed widely (Table S7).
+The common-growth index is taken from the Energy model (Table 3), where it is derived from the GDP forecast and describes the energy use of the producing sectors. It corresponds to an average of 1.9% per year under low demand and 3.0% under high demand. Applying it to the physical output of all 15 branches (for 2.A.4, to the emissions themselves) is an author assumption. In 2012–2024 the output of the branches with data grew by 2.2% per year on average (Table S7).
 
 ## 2.7. Comparison with the Strategy, check of the targets and country comparison
 
-**Reference levels of the Strategy.** The model ends in 2050 and does not show whether carbon neutrality is reached in 2060. The scenarios are linked to the 2060 goal by the intermediate levels of the Strategy on Achieving Carbon Neutrality (President of the Republic of Kazakhstan, 2023, Table 2). The main reference is emissions of all sectors excluding land use: 344.7 Mt CO2eq in 2030, 238.3 Mt in 2040 and 135.8 Mt in 2050. The models do not include removals, so this indicator is closer to them in coverage. The net levels, including removals, are given alongside: 324.4, 209.9 and 95.4 Mt.
+**Reference levels of the Strategy.** The model ends in 2050 and does not show whether carbon neutrality is reached in 2060. The scenarios are linked to the 2060 goal by the intermediate levels of the Strategy on Achieving Carbon Neutrality (President of the Republic of Kazakhstan, 2023, Table 2). The main reference is emissions of all sectors excluding land use: 344.7 Mt CO2eq in 2030, 238.3 Mt in 2040 and 135.8 Mt in 2050. The net levels, including removals, are 324.4, 209.9 and 95.4 Mt.
 
-The comparison follows three rules.
+The comparison follows two rules.
 
 1. Energy alone is compared with the reference level for all sectors. If Energy alone is above it, the scenario is incompatible with that level. If it is below, no conclusion about compliance can be drawn, because the other sectors are not included.
 2. The difference is not interpreted as an exact gap. The Strategy rests on an earlier inventory: it gives Energy emissions of 316.92 Mt in 1990 (Table 1 of the Strategy), against 324.2 Mt in CRT 2026.
-3. The overall NDC target is not tested: the models do not cover the whole economy.
 
-**Coverage and sufficiency of the targets.** We gave each Energy branch a class: A, an official numerical target of its own to 2050; B, a target that ends in 2035; C, a source touched indirectly; D, no target found; E, too little information. A target may concern energy or technology rather than emissions. Heat production is in class C; two other readings are also shown, counting all heat or only the heat for buildings and industry. The shares are weighted by emissions, as in Nascimento et al. (2022, p. 165). All numerical targets are then met at the same time: the targets for methane, buildings, industry and coal are added to Official plans (Section S16 of the supplement). Fransen et al. (2023, p. 752) divide the gap in implementing pledges into a lack of adopted policy and a lack of policy outcome. We study an earlier step: whether the targets themselves would be enough if they were met. Having a target does not mean meeting it.
+**What counts as a target.** A target is a date and a number in an official document that concern the energy, technology or emissions of a named source and show how deep the change is.
+
+- Conditional targets are counted, but the result without them is given alongside. There are two: methane (with international support) and the exit from coal ("where such technologies are available").
+- Targets and limits for the whole economy (the NDC, the Strategy, the energy intensity of GDP, the limit of the emissions trading system) name no source and are not in the classes.
+- CO2 capture at all operating thermal plants by 2050 (President of the Republic of Kazakhstan, 2024, Section 3.4) is stated "taking into account" technical and economic possibility and without a capture rate. It is a measure, not a target; its effect is shown separately.
+
+**Coverage and sufficiency.** Each Energy branch has a class: A, a numerical target of its own to 2050; B, a target to 2035; C, a source touched indirectly; D, no target found; E, a source not named separately. Heat is in class C; readings that count all heat, or only the heat for buildings and industry, are also shown. The shares are weighted by emissions, as in Nascimento et al. (2022, p. 165). All targets are then met at the same time: added to Official plans are methane −42% by 2035 and, by 2050, energy use of buildings −20% per person, energy intensity of industry −40% and an exit from 80% of coal-fired output (Section S16 of the supplement). Unlike work on whether policy is enough to fulfil pledges (Fransen et al., 2023, p. 752), we check whether the targets themselves would be enough.
 
 **Six countries.** Kazakhstan is compared with Poland and South Africa (coal-based power systems with transition plans), Russia and Azerbaijan (commodity exporters), and Uzbekistan and Kyrgyzstan (neighbouring countries). Power sector indicators are taken from the Ember (2026) dataset, and emissions per person and the energy intensity of GDP from the Our World in Data (2026a, 2026b) datasets; they do not equal the totals of national inventories. Targets and plans are taken from official documents.
 
-Countries are not ranked. Coal plans are compared by the change within each series, because some countries plan generation and others capacity.
+Coal plans are compared by the change within each series: some countries plan generation, others capacity.
 
 ## 2.8. How the calculations were performed
 

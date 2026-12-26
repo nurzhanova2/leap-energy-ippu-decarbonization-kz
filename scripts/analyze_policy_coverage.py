@@ -9,11 +9,15 @@ Classes of a source (branch of the model and gas)
   A  numerical target for energy use, output or technology that reaches 2050;
   B  numerical target that ends before 2050;
   C  no target of its own, demand touched by targets of class A (heat production);
-  D  intention or measure without a number;
-  E  no separate mention found.
+  D  no numerical target found (there may be an intention or a measure without a number);
+  E  the source is not named separately in the documents.
 A target need not be a target for emissions, and having one does not mean it will be met.
 Targets for the whole economy (NDC, Strategy levels, energy intensity of GDP, quotas) do
-not name a source and are left out of the classes.
+not name a source and are left out of the classes. The same holds for CO2 capture at all
+thermal plants by 2050 (Green Economy Concept): it has a date but no capture rate and is stated
+subject to technical and economic possibility. Both are tested apart: "CO2 capture" (90% capture,
+an assumption from the literature) and "emissions trading, upper bound" (own use of the energy
+industries and CO2 of fugitive emissions counted as covered; the limit by industry was not found).
 
 Three readings of heat production: counted as covered; covered only in the part that
 buildings and industry use; not covered.
@@ -35,7 +39,9 @@ technologies are available". The sum of targets is also given without them.
 
 Blocks of the output data/processed/policy_target_coverage_crt2026.csv:
   coverage by class, coverage by source, readings of heat, all targets met,
-  remainder without targets, robustness, NDC 3.0 shares in 2035, NDC 3.0 targets met.
+  remainder without targets, robustness, NDC 3.0 shares in 2035, NDC 3.0 targets met,
+  CO2 capture, emissions trading (upper bound), nuclear capacity as in BTR2, mix and demand
+  (why a target for demand can raise emissions of 2040), all targets with other assumptions.
 data/processed/policy_document_compatibility_crt2026.csv: whether the official numbers
 for nuclear power, alternative sources, gas, exit from coal and the national coal
 project fit together, in TWh and in emissions.
@@ -214,6 +220,13 @@ for variant in VARIANTS:
                                    ("buildings counted from 2024", (checks.methane, checks.buildings_from_2024, checks.industry, checks.coal_exit)),
                                    ("buildings per floor area, constant area per person", (checks.methane, checks.buildings_area, checks.industry, checks.coal_exit)),
                                    ("buildings per floor area, area per person on its trend", (checks.methane, checks.buildings_area_trend, checks.industry, checks.coal_exit)),
+                                   ("both targets for buildings, constant area per person",
+                                    (checks.methane, checks.buildings, checks.buildings_area, checks.industry, checks.coal_exit)),
+                                   ("both targets for buildings, area per person on its trend",
+                                    (checks.methane, checks.buildings, checks.buildings_area_trend, checks.industry, checks.coal_exit)),
+                                   ("industry, output as in the IPPU model", (checks.methane, checks.buildings, checks.industry_output_index, checks.coal_exit)),
+                                   ("both targets for buildings, constant area, and industry output as in the IPPU model",
+                                    (checks.methane, checks.buildings, checks.buildings_area, checks.industry_output_index, checks.coal_exit)),
                                    ("without the exit from coal (conditional target)", (checks.methane, checks.buildings, checks.industry))):
             add(block, FULL_NAME, variant, year, f"Energy: {reading}", checks.changed("Official plans", variant, year, *functions), MT)
         # sources without a target alone, in the Baseline: does not depend on how strict the targets are
@@ -228,7 +241,7 @@ RES_2035, LOW_CARBON_2035 = builder.K("K429"), builder.K("K430")
 
 def ndc_shares(series, variant, held=False):
     """Wind and solar raised to the shares of 2035; coal, which takes the rest, gives way."""
-    shares = checks.shares_of(series)
+    shares = checks.coal_takes_the_rest(series)
     if "Coal" in shares:
         raise SystemExit("Coal is expected to take the rest of generation")
     variable = {y: shares["Wind"][y] + shares["Solar"][y] for y in sens.ALL_YEARS}
@@ -281,6 +294,148 @@ for case, functions in SUMS.items():
                 add("NDC 3.0 targets met", case, variant, year, f"{label}: change", after - before, MT)
                 add("NDC 3.0 targets met", case, variant, year, f"{label}: wind and solar", new["Wind"] + new["Solar"], "TWh")
                 add("NDC 3.0 targets met", case, variant, year, f"{label}: coal", new["Coal"], "TWh")
+
+# ---- CO2 capture at thermal plants -----------------------------------------------------------------------------
+# Green Economy Concept (Decree No. 568), section 3.4, measure 3: capture at all operating thermal plants by 2050 "taking into
+# account the availability of the technology and the technical, technological and economic possibility". No capture rate is given.
+# Rate 90%: World Bank (2022), PDF p. 31. Energy for capture: the efficiency of a power plant falls by 7-10 percentage points,
+# IEA (2012), PDF p. 21; the same relative growth of fuel is assumed for CHP heat. Only CO2 is captured, and only from the fuel
+# that is left after the other targets, so the exit from coal is not counted twice. Boiler houses are not power plants.
+CAPTURE_RATE = 0.90
+CHP_PART = {fuel: checks.by_type["CHP", fuel] * checks.heat_part / (checks.by_type["CHP", fuel] * checks.heat_part + checks.by_type["boiler", fuel])
+            for fuel in ("Coal", "Natural gas")}
+for fuel, part in CHP_PART.items():
+    add("CO2 capture", "", "", 2024, f"part of the {fuel.lower()} for heat that CHP plants burn", 100 * part, "%", "BNS balance; CHP fuel divided in proportion to output")
+
+
+def with_capture(functions, variant, chp_heat, penalty, changes=None):
+    """Emissions of 2050, Mt, and captured CO2, Mt."""
+    growth = sens.POWER_EFFICIENCY / (sens.POWER_EFFICIENCY - penalty)
+    whole = sum(checks.by_type[k, f] for k in ("CHP", "boiler") for f in CHP_PART if k == "boiler") + sum(checks.by_type["CHP", f] * checks.heat_part for f in CHP_PART)
+    chp_all = sum(checks.by_type["CHP", f] * checks.heat_part for f in CHP_PART) / whole
+
+    def less_efficient(series, variant):
+        for module, factor in ((sens.E, growth), (sens.H, 1 + chp_all * (growth - 1) if chp_heat else 1.0)):
+            key = ("efficiency", module, "", "")
+            start = model.base_efficiency[(module, "Coal")]
+            now = series.get(key, dict.fromkeys(sens.ALL_YEARS, start))
+            series[key] = {y: v / (factor if y == 2050 else 1.0) for y, v in now.items()}
+    emissions = checks.changed("Official plans", variant, 2050, *functions, less_efficient, changes=changes)
+    captured = 0.0
+    for r in model.calculate("sensitivity")[1]:
+        if r[1] == 2050 and r[2] == "plant fuel input" and r[4] != "Biomass":
+            module, fuel, tj = r[3], r[4], r[5]
+            if module == sens.E:
+                part = 1.0
+            else:
+                part = CHP_PART.get(fuel, 0.0) if chp_heat else 0.0
+                part = part * growth / (1 + part * (growth - 1))
+            captured += CAPTURE_RATE * part * tj * model.process_factors[(module, fuel)][0] / 1e6
+    return emissions - captured, captured
+
+
+CAPTURE = {("electricity only", penalty): (False, penalty) for penalty in (0.0, 7.0, 10.0)}
+CAPTURE.update({("electricity and heat of CHP plants", penalty): (True, penalty) for penalty in (0.0, 7.0, 10.0)})
+for case, functions in ((FULL_NAME, ALL_TARGETS), ("Official plans", ())):
+    for variant in VARIANTS:
+        for (scope, penalty), (chp_heat, _) in CAPTURE.items():
+            value, captured = with_capture(functions, variant, chp_heat, penalty)
+            label = f"{scope}, " + ("energy for capture not counted" if not penalty else f"efficiency lower by {penalty:.0f} points")
+            add("CO2 capture", case, variant, 2050, f"Energy: {label}", value, MT, "check, not a scenario; capture rate 90%")
+            add("CO2 capture", case, variant, 2050, f"captured: {label}", captured, "Mt CO2")
+
+# ---- emissions trading system -------------------------------------------------------------------------------------
+# BTR2/NC9, PDF p. 71 and 77: limit of about 163.6 Mt CO2 in 2026, decreasing; installations above 20,000 t CO2 in power, oil and
+# gas, mining, metallurgy, chemistry and building materials. The limits by year and sector were not found in the documents read,
+# so only an upper bound of coverage is given: all energy industries' own use and all fugitive CO2 are counted as covered.
+for variant in VARIANTS:
+    for year in (2024, 2050):
+        found_now, all_now = source["Baseline", variant, year], total["Baseline", variant, year]
+        own = sum(v for (b, g), v in found_now.items() if class_of(b, g) == "D" and "own use" in b)
+        fugitive_co2 = sum(v for (b, g), v in found_now.items() if class_of(b, g) == "D" and b.startswith("Non Energy"))
+        d = classes["Baseline", variant, year]["D"]
+        for name, value, unit in (("own use of energy industries", own, MT), ("CO2 of fugitive emissions and flares", fugitive_co2, MT),
+                                  ("class D", d, MT), ("class D, share", 100 * d / all_now, "% of Energy"),
+                                  ("class D without them, share", 100 * (d - own - fugitive_co2) / all_now, "% of Energy")):
+            add("emissions trading, upper bound", "Baseline", variant, year, name, value, unit)
+
+# ---- nuclear capacity as in the projections of BTR2/NC9 --------------------------------------------------------------
+def nuclear_as_in_btr(second):
+    """1.2 GW in 2035 (PDF p. 74, 107, 108); in 2040 a second unit of 1.2 GW (p. 74) or a second plant of 2.4 GW (p. 107, 108)."""
+    def function(series, variant):
+        output = sens.generation(series, sens.ratio_of[f"Official plans ({variant})"])
+        gw = {2035: 1.2, 2040: 1.2 + second, 2050: builder.K("K364") / 1000}
+        checks.shares_of(series)["Nuclear"].update({y: 100 * model.interpolate(gw, y, 0.0) * checks.FACTOR * 8.76 / output[y] if y >= 2035 else 0.0
+                                                    for y in sens.ALL_YEARS})
+    return function
+
+
+for case, before_exit, after in (("Official plans", (), ()), (FULL_NAME, (checks.methane, checks.buildings, checks.industry), (checks.coal_exit,))):
+    for variant in VARIANTS:
+        for year in (2035, 2040, 2050):
+            for label, middle in (("Strategy: 2.4 GW in 2035, 6.0 GW in 2040", ()), ("BTR2: 1.2 GW in 2035, 2.4 GW in 2040", (nuclear_as_in_btr(1.2),)),
+                                  ("BTR2: 1.2 GW in 2035, 3.6 GW in 2040", (nuclear_as_in_btr(2.4),))):
+                value, output = mix_of((*before_exit, *middle, *after), variant, year)
+                whole = sum(output.values())
+                add("nuclear capacity as in BTR2", case, variant, year, f"Energy: {label}", value, MT, "8.4 GW in 2050 in every row; coal covers the difference")
+                add("nuclear capacity as in BTR2", case, variant, year, f"low-carbon share: {label}",
+                    100 * sum(output[p] for p in ("Hydro", "Wind", "Solar", "Nuclear")) / whole, "% of generation")
+
+# ---- why less demand can raise emissions --------------------------------------------------------------------------------
+# Nuclear output is fixed in GW. With less generation it takes a larger part of the 50% of 2050, wind and solar are left with less, and
+# their path from 15% in 2030 falls in every year between. Before 2050 coal takes the difference.
+def shares_of_the_scenario(series, variant):
+    """Wind and solar keep the shares of Official plans."""
+    for process in ("Wind", "Solar"):
+        series[("process_share", f"{sens.E}\\{process}", "", "")] = dict(sens.reference[f"Official plans ({variant})"][("process_share", f"{sens.E}\\{process}", "", "")])
+
+
+for name, functions in (("Official plans", ()), ("industry", (checks.industry,)), ("buildings", (checks.buildings,)),
+                        ("buildings and industry", (checks.buildings, checks.industry))):
+    for variant in VARIANTS:
+        for year in (2035, 2040, 2045):
+            for label, last in (("mix found again", ()), ("wind and solar shares of the scenario", (shares_of_the_scenario,))):
+                value, output = mix_of((*functions, *last), variant, year)
+                add("mix and demand", name, variant, year, f"Energy: {label}", value, MT)
+                add("mix and demand", name, variant, year, f"wind and solar: {label}", 100 * (output["Wind"] + output["Solar"]) / sum(output.values()), "% of generation")
+                add("mix and demand", name, variant, year, f"generation: {label}", sum(output.values()), "TWh")
+
+# ---- all targets under the assumptions of the sensitivity analysis -------------------------------------------------------
+# Assumptions that do not change the targets themselves; the others (gas, wind and solar, alternative sources, nuclear) are targets.
+FREE = ("elasticity", "gdp_2029", "gdp_after_2035", "residential", "own_use", "oil", "coal_link", "efficiency", "heat_split", "heat_losses", "power_losses")
+DEMAND = ("elasticity", "gdp_2029", "gdp_after_2035", "residential", "own_use")
+base_2024 = total["Baseline", VARIANTS[0], 2024]
+
+
+def full_with(variant, changes):
+    return checks.changed("Official plans", variant, 2050, *ALL_TARGETS, changes=changes)
+
+
+for variant in VARIANTS:
+    add("all targets, assumptions", "reference", variant, 2050, "Energy", full_with(variant, {}), MT)
+    for key in FREE:
+        label, unit, base, lower, upper, bounds, _ = sens.A[key]
+        for side, value in (("lowers emissions", lower), ("raises emissions", upper)):
+            if abs(value - base) > 1e-12:
+                add("all targets, assumptions", label, variant, 2050, f"{side}: {value:.4g} {unit}", full_with(variant, {key: value}), MT)
+        for name, level in (("the level of 2024", base_2024), ("twice the Strategy level", 2 * LEVEL[2050]), ("the Strategy level", LEVEL[2050])):
+            for end in bounds:                # value of the assumption at which emissions cross the level
+                if abs(end - base) > 1e-12 and full_with(variant, {key: end}) < level < full_with(variant, {}):
+                    a, b = base, end
+                    for _ in range(12):
+                        middle = (a + b) / 2
+                        a, b = (middle, b) if full_with(variant, {key: middle}) > level else (a, middle)
+                    add("all targets, assumptions", label, variant, 2050, f"value at which emissions fall to {name}", b, unit, "reference " + f"{base:.4g}")
+    for side, column in (("favourable", 3), ("unfavourable", 4)):
+        together = {key: sens.A[key][column] for key in FREE}
+        add("all targets, assumptions", "all of them together", variant, 2050, side, full_with(variant, together), MT, "extreme case, not a likely interval")
+        add("all targets, assumptions", "all of them except demand growth", variant, 2050, side,
+            full_with(variant, {k: v for k, v in together.items() if k not in DEMAND}), MT, "extreme case, not a likely interval")
+        if side == "favourable":              # together with the furthest reading of CO2 capture
+            add("all targets, assumptions", "all of them together and CO2 capture at power and CHP plants", variant, 2050, side,
+                with_capture(ALL_TARGETS, variant, True, 0.0, together)[0], MT, "extreme case, energy for capture not counted")
+    for label, changes in (("no nuclear output, coal and the exit from coal in its place", {"nuclear": 0.0}),):
+        add("all targets, assumptions", label, variant, 2050, "Energy", full_with(variant, changes), MT, "the target for nuclear capacity is not met")
 
 # ---- robustness ----------------------------------------------------------------------------------------------
 TESTS = [("reference", v, {}) for v in VARIANTS]

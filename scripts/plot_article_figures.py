@@ -188,28 +188,42 @@ def all_targets_met() -> None:
             left = {c: number(rows, block="all targets met", case=case, demand_variant=variant, year=year, item=f"left in class {c}") for c in "ABCDE"}
             process = number(rows, block="coverage by class", case="Baseline", demand_variant=variant, year=year, item="IPPU (15 branches), class D")
             x, bottom = i + (k - 0.5) * 0.4, 0.0
-            for value, color, label in ((left["A"] + left["B"], BLUE, "Energy: sources with a numerical target"),
-                                        (left["C"] + left["D"] + left["E"], ORANGE, "Energy: sources without a target of their own"),
-                                        (process, GREY, "IPPU, 15 processes, no new measures")):
-                ax.bar(x, value, bottom=bottom, width=0.36, color=color, edgecolor=SURFACE, linewidth=0.8, label=label if not ticks else None)
-                ax.text(x, bottom + value / 2, f"{value:.1f}", ha="center", va="center", fontsize=8, color="white" if color == BLUE else INK)
+            for value, color, label, hatch in ((left["A"], BLUE, "Energy: own target to 2050", None),
+                                               (left["B"] + left["C"], GREY, "Energy: target to 2035, or covered indirectly", None),
+                                               (left["D"] + left["E"], ORANGE, "Energy: no numerical target found", None),
+                                               (process, SURFACE, "IPPU, 15 processes, no new measures", "////")):
+                ax.bar(x, value, bottom=bottom, width=0.36, color=color, edgecolor=ORANGE if hatch else SURFACE, linewidth=0.8, hatch=hatch,
+                       label=label if not ticks else None)
+                line = number(rows, block="all targets met", case="Strategy level, all sectors without land use", year=year, item="level")
+                middle = bottom + value / 2
+                if abs(middle - line) < 14 and value > 60:                               # keep the label off the dashed line
+                    middle = line + 18
+                ax.text(x, middle, f"{value:.1f}", ha="center", va="center", fontsize=8, color="white" if color == BLUE else INK,
+                        bbox={"facecolor": SURFACE, "edgecolor": "none", "pad": 0.6} if hatch else None)
                 bottom += value
             level = number(rows, block="all targets met", case="Strategy level, all sectors without land use", year=year, item="level")
             above = level + 6 if level - 22 < bottom < level else bottom + 5          # keep the total off the dashed line
-            ax.text(x, above, f"{bottom:.1f}", ha="center", va="bottom", fontsize=8.5, color=INK)
+            ax.text(x - (0.06 if year == "2050" else 0), above, f"{bottom:.1f}", ha="center", va="bottom", fontsize=8.5, color=INK)
+            firm = process + number(rows, block="NDC 3.0 targets met", case="all targets without methane and without the exit from coal",
+                                    demand_variant=variant, year=year, item="Energy")
+            if year == "2050":   # earlier years: Table S41; the marks would hide the totals
+                ax.plot(x + 0.11, firm, marker="D", markersize=5, color=INK, markerfacecolor=SURFACE, linestyle="none", zorder=6,
+                        label="Total without conditional targets, 2050" if k == 0 else None)
+                ax.text(x + 0.11, firm + 11, f"{firm:.1f}", ha="center", va="bottom", fontsize=8, color=INK)
             ticks.append(x)
-            names.append(f"{year}\n{variant}")
+            names.append(f"{year}\n{variant.split()[0]}")
             print(year, variant, round(bottom, 1))
         ax.plot((i - 0.41, i + 0.5), (level, level), color=INK, linewidth=1.3, linestyle="--", zorder=4)
         ax.text(i + 0.41, level + 4, f"{level:.1f}", ha="left", va="bottom", fontsize=8, color=INK, zorder=5)
     ax.plot([], [], color=INK, linewidth=1.3, linestyle="--", label="Strategy level, all sectors without land use")
     ax.set_xlim(-0.55, 2.65)
-    ax.set_ylim(0, 480)
+    ax.set_ylim(0, 600)
+    ax.set_xlabel("Year and demand variant", color=INK2, fontsize=8.5)
     ax.set_xticks(ticks, names, fontsize=8)
     ax.set_ylabel("Mt CO$_2$eq (AR5)", color=INK2, fontsize=8.5)
-    ax.legend(facecolor=SURFACE, edgecolor="none", framealpha=1, fontsize=8, loc="upper left", ncol=2, labelcolor=INK2)
+    ax.legend(facecolor=SURFACE, edgecolor="none", framealpha=1, fontsize=7, loc="upper left", ncol=2, labelcolor=INK2, borderaxespad=0.1, columnspacing=1.0)
     fig.suptitle("Emissions of Energy and IPPU if all numerical targets are met, against the Strategy level", x=0.02, ha="left", fontsize=10, color=INK)
-    fig.text(0.02, 0.02, "Official plans plus targets for methane, buildings (per person), industry and exit from coal-fired power.\n"
+    fig.text(0.02, 0.02, "Official plans plus targets for methane, buildings (per person), industry and exit from coal-fired power; CO$_2$ capture is not counted.\n"
                          "A check, not a scenario or forecast. The Strategy level also has to hold agriculture and waste, which are not shown.",
              fontsize=7.5, color=INK2, ha="left", va="bottom", linespacing=1.4)
     fig.tight_layout(rect=(0, 0.09, 1, 0.98))

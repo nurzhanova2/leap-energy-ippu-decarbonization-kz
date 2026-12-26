@@ -1,7 +1,7 @@
 """Check the numbers and cross-references of the joint article (docs/article).
 
 Checks:
-1. Tables 1-8 and 10 of the main text and S14-S21, S23, S24, S27-S34, S36-S41 of the supplement:
+1. Tables 1-8 and 10 of the main text and S14-S21, S23, S24, S27-S34, S36-S42 of the supplement:
    every number of a checked cell is compared with the value computed from the CSV
    files, at the precision printed, in both languages.
 2. Key claims in the text of Sections 2-3 and in 08_discussion_conclusion: the value computed from the CSV files must
@@ -16,7 +16,7 @@ Checks:
    in seven countries or in SUPPLEMENT_EXTERNAL. Table S26: in the registry of official
    targets (energy_scenario_levers_kz.csv) or in TARGETS_EXTERNAL.
 5. RU/EN parity: the same numbers, the same number of times, in both files of a pair.
-6. References: Tables S1-S41 and Figures S1-S7 are in order, and references to
+6. References: Tables S1-S42 and Figures S1-S7 are in order, and references to
    tables, figures and sections point to something that exists.
 7. The assembled files docs/article_full_*: equal to the current output of
    scripts/build_article_full.py; tables and figures numbered in the order of first
@@ -74,7 +74,7 @@ EXTERNAL = {
     "03_energy": {
         4.5: "MNE (2025), average GDP growth 2026-2035", 3.90: "GDP growth to 2035, model input",
         163.6: "Ministry of Energy (2026a, p. 3)",
-        120.0: "KEGOC (2025, p. 21)", 7.8: "national coal project, GW, Government (2026a, p. 1)",
+        120.0: "KEGOC (2025, p. 21)", 5.3: "new coal plants, GW, Government (2026a, p. 1)", 7.8: "national coal project, GW, Government (2026a, p. 1)",
         0.9: "capacity factor, Zhakiyev et al. (2023, p. 9)", 2.4: "nuclear capacity, Ministry of Energy (2026b)",
         3.0: "GDP growth after 2035, author assumption",
         27.4: "marketable gas 2025, Government meeting materials of 7 July 2026, p. 1",
@@ -92,6 +92,8 @@ EXTERNAL = {
         2.7: "Table S13", 1.5: "growth rate of Table S13", 2.0: "growth rate of Table S13",
     },
     "05_strategy_countries": {
+        163.6: "limit of the emissions trading system in 2026, BTR2, PDF p. 77", 1.2: "nuclear capacity in 2035, GW, BTR2, PDF p. 74",
+        2.4: "nuclear capacity in 2035, GW, Ministry of Energy (2026b)",
         70.4: "Strategy, Table 1, p. 8", 6.0: "nuclear capacity in 2040, GW, Nuclear Industry Strategy",
         0.1: "rounding of the Azerbaijan source", 1.5: "Azerbaijan 1990", 0.5: "Azerbaijan 2000",
         5.3: "new coal plants, GW, Government (2026a, p. 1)", 0.6: "capacity factor, illustrative",
@@ -378,6 +380,9 @@ def expected_tables(d):
         if scenario != "Baseline":
             row.update({7: [d.difference("low", scenario, 2050)], 8: [d.difference("high", scenario, 2050)]})
         rows.append(row)
+    every = lambda demand, year: d.cover("all targets met", "Energy", "Official plans and four further targets", demand, year)
+    rows.append({**{i + 1: [every(demand, y)] for i, (y, demand) in enumerate(years)},     # a check, not a scenario
+                 **{7 + i: [every(demand, 2050) - d.total(demand, "Baseline", 2050)] for i, demand in enumerate(DEMAND)}})
     out["03_energy", "4"] = rows
 
     rows = []
@@ -459,7 +464,26 @@ def expected_tables(d):
     held = "Energy, wind and solar share held after 2035"
     out["supplement", "S41"] = [ndc("Official plans", "Energy without them"), ndc("Official plans", "Energy"), ndc("Official plans", held),
                                 ndc(met, "Energy"), ndc(bare, "Energy"), ndc(bare + " and without the exit from coal", "Energy"),
-                                ndc(bare + " and without the exit from coal", held)]
+                                ndc(bare + " and without the exit from coal", held)] + [
+        {1: [], 2: [], **{3 + i: [d.cover("nuclear capacity as in BTR2", f"Energy: BTR2: 1.2 GW in 2035, {gw} GW in 2040", case, dm, y)]
+                          for i, (y, dm) in enumerate((y, dm) for y in (2035, 2040, 2050) for dm in DEMAND)}}
+        for case in ("Official plans", met) for gw in ("2.4", "3.6")]
+
+    # S42: all targets met, other assumptions
+    def tested(start, item, demand, block="all targets, assumptions"):
+        return [float(r["value"]) for r in d.coverage if r["block"] == block and r["case"].startswith(start)
+                and r["item"].startswith(item) and r["demand_variant"].startswith(demand) and r["year"] == "2050"]
+    out["supplement", "S42"] = [
+        {**{2 + i: tested(x, "lowers", dm) + tested(x, "raises", dm) for i, dm in enumerate(DEMAND)},
+         4: [v for dm in DEMAND for v in tested(x, "value at which emissions fall to the level of 2024", dm)]}
+        for x in ("Energy demand growth", "GDP growth in 2025", "GDP growth after 2035", "Own use of refining", "Oil production", "Share of coal mining",
+                  "Efficiency of thermal", "Efficiency given", "Heat network", "Electricity network")] + [
+        {2 + i: [d.cover("all targets, assumptions", side, x, dm) for side in ("favourable", "unfavourable")] for i, dm in enumerate(DEMAND)}
+        for x in ("all of them together", "all of them except demand growth")] + [
+        {2 + i: tested("no nuclear", "Energy", dm) for i, dm in enumerate(DEMAND)}] + [
+        {2 + i: tested(met, f"Energy: {part}, {loss}", dm, "CO2 capture") for i, dm in enumerate(DEMAND)}
+        for part in ("electricity only", "electricity and heat of CHP plants") for loss in ("energy for capture", "efficiency lower by 10")] + [
+        {2 + i: tested("all of them together and CO2", "favourable", dm) for i, dm in enumerate(DEMAND)}]
 
     # S40: the demand rule on past data
     past = lambda first, energy, item, dm="": c("demand rule on the past", f"{first}-2024: {energy}, {item}", "", dm, 2024)
@@ -627,8 +651,13 @@ def expected_tables(d):
         return [factor * d.limit((conclusion, assumption), dm, side) for dm in demand]
     elasticity, nuclear, side2024 = "Energy demand growth", "Nuclear output", "Combined in 2050 is on the same side"
     strongest, heat = "Low-carbon power is the lowest", "Heat is the largest"
+    def all_targets(start, factor=1):
+        return [factor * float(r["value"]) for dm in DEMAND for r in d.coverage if r["block"] == "all targets, assumptions" and r["case"].startswith(start)
+                and r["item"] == "value at which emissions fall to the level of 2024" and r["demand_variant"].startswith(dm)]
     out["07_sensitivity", "9"] = [
-        {2: cases}, {}, {2: limits("Official plans in 2050 is above", elasticity, "0")},
+        {2: cases},
+        {2: [d.cover("all targets, assumptions", "favourable", "all of them together", dm) for dm in DEMAND]},
+        {2: all_targets("Energy demand growth", 100) + [2035] + all_targets("GDP growth after 2035") + all_targets("Efficiency given")}, {}, {2: limits("Official plans in 2050 is above", elasticity, "0")},
         {2: limits(strongest, nuclear, "0") + limits(strongest, "Official plans: alternative sources", "73", 1)},
         {2: limits(heat, "Efficiency given", "90", 1) + limits(heat, nuclear, "0") + [limits(heat, elasticity, "2", demand=("high",))[0] - 100]},
         {2: limits("Full order", nuclear, "0")},
@@ -654,7 +683,12 @@ def expected_tables(d):
         for x in ("methane", "buildings", "industry", "coal", "methane, buildings and industry", "all four")] + [
         {1 + i: [d.cover("all targets met", f"Energy: {x}", met, dm, y)] for i, (y, dm) in enumerate(years)}
         for x in ("methane target without coal mines", "buildings counted from 2024",
-                  "buildings per floor area, constant area per person", "buildings per floor area, area per person on its trend")]
+                  "buildings per floor area, constant area per person", "buildings per floor area, area per person on its trend",
+                  "industry, output as in the IPPU model",
+                  "both targets for buildings, constant area, and industry output as in the IPPU model",
+                  "without the exit from coal (conditional target)")] + [
+        {1 + i: [d.cover("NDC 3.0 targets met", "Energy", x, dm, y)] for i, (y, dm) in enumerate(years)}
+        for x in ("all targets without methane", "all targets without methane and without the exit from coal")]
     out["supplement", "S34"] = [{2: [levers[f"K{a}"]], 3: [levers[f"K{a + 1}"]]} for a in (383, 385, 387, 409, 411, 413)] + [
         {2 + i: [d.total(dm, sc, y) for dm in DEMAND] for i, y in enumerate((2030, 2040))} for sc in ("Baseline", of, "Combined")] + [
         {2: [levers["K389"]], 3: [levers["K390"]]}, *({2: [levers[f"K{a}"]], 3: [levers[f"K{a + 1}"]]} for a in (415, 417, 419)),
@@ -819,7 +853,7 @@ def key_claims(d):
     add(e, "natural gas 2024", k("natural gas", "use", year=2024))
     pair(e, "Combined, natural gas 2050", lambda x: k("natural gas", "use", co, x))
     for first in (2016, 2017, 2018):
-        add(e, f"historical elasticity {first}-2024", k("historical elasticity", f"{first}-2024", year=2024), decimals=2)
+        add("supplement", f"historical elasticity {first}-2024", k("historical elasticity", f"{first}-2024", year=2024), decimals=2)
     pair(e, "Official plans, primary energy intensity from 2021", lambda x: k("target from 2021", INTENSITY[0] + ": change from 2021", of, x))
     if not (k("target from 2021", INTENSITY[0] + ": change from 2021", of, "low") < -35 < k("target from 2021", INTENSITY[0] + ": change from 2021", of, "high")):
         raise ValueError("the text says that Official plans meets the target of 35% only under low demand")
@@ -849,7 +883,7 @@ def key_claims(d):
     add(e, "official nuclear output, TWh", *(k("official nuclear", "output at a capacity factor of 0.9", year=y) for y in (2040, 2050)),
         k("nuclear", "output of 2.4 GW at a capacity factor of 0.9", year=2035))
     for energy in ("primary", "final"):
-        pair(e, f"demand rule on 2015-2024, {energy} energy, %", lambda x: k("demand rule on the past", f"2015-2024: {energy} energy, rule against actual", "", x, 2024))
+        pair(e if energy == "primary" else "supplement", f"demand rule on 2015-2024, {energy} energy, %", lambda x: k("demand rule on the past", f"2015-2024: {energy} energy, rule against actual", "", x, 2024))
     add(e, "official nuclear capacity, GW", *(k("official nuclear", "official capacity", year=y) for y in (2040, 2050)))
     for year in (2040, 2050):
         for x in DEMAND:
@@ -977,7 +1011,6 @@ def key_claims(d):
     heat = ("heat counted as covered", "heat covered in the part used by buildings and industry")
     add(c, "sources with a target, other readings of heat, %",
         *(d.cover("readings of heat", x + ": sources with a target to 2050", ba, "low", 2024) for x in heat))
-    pair(c, "class A in the Baseline of 2050, %", lambda x: d.cover("coverage by class", "Energy, class A, share", ba, x))
     energy_met = lambda x, y=2050: d.cover("all targets met", "Energy", met, x, y)
     pair(c, "all targets, Energy 2050", energy_met)
     pair(c, "all targets, Energy above the Strategy", lambda x: energy_met(x) - STRATEGY[2050][0])
@@ -986,17 +1019,57 @@ def key_claims(d):
     pair(c, "all targets, Energy and IPPU in Ambitious 2050", lambda x: d.cover("all targets met", "Energy and IPPU in Ambitious", met, x))
     pair(c, "without a target of their own, Baseline 2050", lambda x: d.cover("remainder without targets", "Energy, classes C, D and E", ba, x))
     pair(c, "without a target, heat and methane covered, 2050", lambda x: d.cover("remainder without targets", "Energy, classes D and E (heat and methane counted as covered)", ba, x))
+    capture = lambda x, part, loss: d.cover("CO2 capture", f"Energy: {part}, {loss}", met, x)
+    without, ten = "energy for capture not counted", "efficiency lower by 10 points"
+    power, plants = "electricity only", "electricity and heat of CHP plants"
+    pair(c, "all targets and capture at power plants", lambda x: capture(x, power, without))
+    pair(c, "all targets and capture at power and CHP plants", lambda x: capture(x, plants, without))
+    pair(c, "the same with energy for capture", lambda x: capture(x, plants, ten))
+    case = lambda x, item, start: d.cover("all targets, assumptions", item, start, x)
+    best = "all of them together and CO2 capture at power and CHP plants"
+    pair(c, "all favourable assumptions and capture", lambda x: case(x, "favourable", best))
+    reading = lambda x, name: d.cover("all targets met", f"Energy: {name}", met, x)
+    dry = "buildings per floor area, constant area per person"
+    ippu_index = "industry, output as in the IPPU model"
+    low = [r for r in d.coverage if r["block"] == "all targets, assumptions" and r["demand_variant"].startswith("low") and r["year"] == "2050"]
+    single = lambda start: next(float(r["value"]) for r in low if r["case"].startswith(start) and r["item"].startswith("lowers"))
+    add(c, "all targets, low demand, single assumptions", reading("low", dry), reading("low", ippu_index), single("GDP growth after 2035"), single("Efficiency given"))
+    if max(reading("low", dry), reading("low", ippu_index), single("GDP growth after 2035"), single("Efficiency given")) >= base:
+        raise ValueError("the text says that under low demand these cases are below the level of 2024")
+    high = [float(r["value"]) for r in d.coverage if r["block"] == "all targets, assumptions" and r["demand_variant"].startswith("high")
+            and r["year"] == "2050" and r["item"].startswith(("lowers", "raises"))] + [reading("high", dry), reading("high", ippu_index)]
+    if min(high) <= base:
+        raise ValueError("the text says that under high demand single assumptions keep Energy above the level of 2024")
+    every_value = [float(r["value"]) for r in d.coverage if r["year"] == "2050" and r["unit"].startswith("Mt") and (
+        r["block"] == "robustness" and r["item"] == "all targets met in 2050, Energy" or r["block"] == "all targets met" and r["item"].startswith("Energy: ")
+        or r["block"] == "CO2 capture" and r["item"].startswith("Energy") or r["block"] == "all targets, assumptions" and not r["item"].startswith("value"))]
+    if min(every_value) <= STRATEGY[2050][0]:
+        raise ValueError("the text says that the level of 135.8 Mt is exceeded in every tested case")
+    quota = lambda item, dm="low", y=2024: d.cover("emissions trading, upper bound", item, ba, dm, y)
+    add(c, "class D without the sources under the trading limit, %", quota("class D, share"), quota("class D without them, share"))
+    add("supplement", "sources under the trading limit, Mt", quota("own use of energy industries"), quota("CO2 of fugitive emissions and flares"))
+    pair("supplement", "class D without them in 2050, %", lambda x: quota("class D without them, share", x, 2050))
+    btr = lambda x, y, item="Energy", gw="2.4": d.cover("nuclear capacity as in BTR2", f"{item}: BTR2: 1.2 GW in 2035, {gw} GW in 2040", of, x, y)
+    pair(c, "nuclear as in BTR2, low-carbon share 2035, %", lambda x: btr(x, 2035, "low-carbon share"))
+    pair("supplement", "nuclear as in BTR2, low-carbon share 2040, %", lambda x: btr(x, 2040, "low-carbon share"))
+    pair(c, "nuclear as in BTR2, more emissions in 2035", lambda x: btr(x, 2035) - d.total(x, of, 2035))
+    rule = lambda x, y, measure: (d.cover("mix and demand", "Energy: mix found again", measure, x, y)
+                                  - d.cover("mix and demand", "Energy: wind and solar shares of the scenario", measure, x, y))
+    pair("supplement", "rule of the mix, industry 2040", lambda x: rule(x, 2040, "industry"))
+    for y in (2040, 2045):
+        pair("supplement", f"rule of the mix, buildings and industry {y}", lambda x: rule(x, y, "buildings and industry"))
     tested = [float(r["value"]) for r in d.coverage if r["block"] == "robustness" and r["item"] == "all targets met in 2050, Energy"]
-    variants = [float(r["value"]) for r in d.coverage if r["block"] == "all targets met" and r["year"] == "2050" and r["item"].startswith("Energy: ")]
-    if not min(tested) < min(variants) <= max(variants) < max(tested) or min(tested) < STRATEGY[2050][0]:
-        raise ValueError("the text says that the other readings of the targets stay inside the range of the robustness check")
-    add(c, "all targets, lowest and highest of the tested cases", min(tested), max(tested))
     ndc = lambda x, item, year=2035, case=of: d.cover("NDC 3.0 targets met", item, case, x, year)
     share = lambda x, item, case=of: d.cover("NDC 3.0 shares in 2035", item, case, x, 2035)
     pair(c, "Official plans, wind and solar 2035, %", lambda x: share(x, "wind and solar"))
     pair(c, "Official plans, low-carbon sources 2035, %", lambda x: share(x, "wind, solar, hydro and nuclear"))
     pair(c, "Official plans with the 2035 shares, change in 2035", lambda x: -ndc(x, "Energy: change"))
-    pair(c, "all targets without methane 2050", lambda x: ndc(x, "Energy", 2050, "all targets without methane"))
+    firm = lambda x: ndc(x, "Energy", 2050, "all targets without methane and without the exit from coal")
+    pair(c, "all targets without the conditional ones 2050", firm)
+    pair("08_discussion_conclusion", "all targets without the conditional ones 2050", firm)
+    pair("00_front_matter", "all targets without the conditional ones 2050", firm, decimals=0)
+    for place in ("00_front_matter", "08_discussion_conclusion"):
+        add(place, "all targets and capture, range", capture("low", plants, without), capture("high", plants, ten), decimals=0)
     pair("supplement", "Official plans, wind, solar and hydro 2035, %", lambda x: share(x, "wind, solar and hydro"))
     pair("supplement", "missing to 20% in 2035, TWh", lambda x: share(x, "wind and solar missing to the renewable target"))
     pair("supplement", "all targets, wind and solar 2035, %", lambda x: share(x, "wind and solar", met))
@@ -1006,19 +1079,12 @@ def key_claims(d):
             raise ValueError("the text says that Official plans miss the 2035 shares and that all targets together reach them")
         if abs(ndc(x, "Energy: change", 2050)) > 1e-6 or abs(ndc(x, "Energy: change", 2035, met)) > 1e-6:
             raise ValueError("the text says that the 2035 shares change neither 2050 nor the sum of all targets")
-        for case in ("all targets without methane", "all targets without methane and without the exit from coal"):
-            for item in ("Energy", "Energy, wind and solar share held after 2035"):
-                if not min(tested) < ndc(x, item, 2050, case) < max(tested):
-                    raise ValueError("the text says that no tested case leaves the range of the robustness check")
     for text in ("alternative sources by the official share", "nuclear and hydro together"):
         pair(c, f"{text}, 2040, TWh", lambda x: d.compatibility[x, 2040, text])
     pair(c, "coal without CCS 2050, TWh", lambda x: d.compatibility[x, 2050, "coal without CCS after the exit from coal"])
     add(c, "coal project, output, TWh", d.compatibility["low", 2050, "coal project, 5.3 GW at 0.6: output"])
     pair(c, "coal project, capacity factor left in 2050, %", lambda x: d.compatibility[x, 2050, "capacity factor of 5.3 GW of new coal units at that output"], decimals=0)
     pair(c, "coal left by the shares 2050, TWh", lambda x: d.compatibility[x, 2050, "coal left by the shares"])
-    project = lambda capacity, factor, x: k("coal project limit", f"{capacity} GW at {factor}, gas gives way first: emissions", co, x)
-    pair(c, "coal project in Combined, lowest", lambda x: project(5.3, 0.6, x))
-    pair(c, "coal project in Combined, highest", lambda x: project(7.8, 0.7, x))
 
     # 06 Gap
     g = "06_gap"
@@ -1098,7 +1164,8 @@ def key_claims(d):
     x15 = "supplement"
     pair(k, "Official plans with the four other targets", lambda x: n("targets outside the scenario", "all four", of, x))
     pair("00_front_matter", "Official plans with the four other targets", lambda x: n("targets outside the scenario", "all four", of, x), decimals=0)
-    add("00_front_matter", "sources with a target of their own in 2024, %", d.cover("coverage by class", "Energy, class A, share", ba, "low", 2024), decimals=0)
+    add("00_front_matter", "sources with a target of their own in 2024, lowest and highest reading, %", min(float(r["value"]) for r in d.coverage if r["item"] == "class A in 2024, share"),
+        d.cover("readings of heat", "heat counted as covered: sources with a target to 2050", ba, "low", 2024), decimals=0)
     pair(k, "Official plans 2040", lambda x: d.total(x, of, 2040))
     add(k, "Combined, 8.4 GW, gas for the rest, high demand", n("official nuclear", "emissions with official capacity, gas for a shortfall", co, "high"))
     pair(k, "Combined, natural gas", lambda x: n("natural gas", "use", co, x))
@@ -1130,11 +1197,13 @@ def key_claims(d):
         add(x15, f"{code} 2021-2024", *(h[y, code] / 1000 for y in range(2021, 2025)))
     add(x15, "output of 2.4 GW, TWh", n("nuclear", "output of 2.4 GW at a capacity factor of 0.9", year=2035))
     # Abstract
+    for text, start in ((c, "heat efficiency 75%"), (c, "one efficiency for heat")):
+        add(text, f"class A in 2024 with another fuel split, {start}, %", next(float(r["value"]) for r in d.coverage
+            if r["block"] == "robustness" and r["case"].startswith(start) and r["item"] == "class A in 2024, share"))
     f = "00_front_matter"
     add(f, "Energy 2024 and the Strategy level 2050", base, STRATEGY[2050][0], decimals=0)
-    for scenario in (ba, of, co):
+    for scenario in (ba, co):
         pair(f, f"{scenario} 2050", lambda x: d.total(x, scenario, 2050), decimals=0)
-    add(f, "assumptions that affect Combined in 2050", number_affecting(d), decimals=0)
     rise = [float(d.common[x, "Moderate", 2050]["change_from_2024_percent"]) for x in DEMAND]
     if not (15 <= rise[0] < 16 and 50 <= rise[1] < 51):
         raise ValueError(f"the abstract says about 15-50%, the CSV gives {rise}")
@@ -1281,7 +1350,7 @@ def check_references(texts):
                     for kind in word}
         sections = set(re.findall(r"^#{2,3} (S?\d+(?:\.\d+)?)\.", "\n".join(files.values()), re.M))
         sections |= {s.split(".")[0] for s in sections if not s.startswith("S")}
-        for kind, last in (("table", 41), ("figure", 7)):
+        for kind, last in (("table", 42), ("figure", 7)):
             found = [int(n[1:]) for n in captions[kind] if n.startswith("S")]
             if found != list(range(1, last + 1)):
                 problems.append(f"supplement ({language}): {kind} captions S1-S{last} expected in order, found {found}")

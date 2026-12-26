@@ -212,6 +212,39 @@ def set_power_mix(out, ratios, scenario, v=None):
         out[("process_share", f"{E}\\{process}", "", "")] = series
 
 
+def gdp_path(v):
+    """GDP index (2024 = 1) with the growth assumptions of v."""
+    gdp, position = {BASE: 1.0}, v["gdp_2029"]
+    for year in range(BASE + 1, LAST + 1):
+        growth = builder.gdp[year] / builder.gdp[year - 1]
+        if year <= 2029:
+            other = official_gdp[-1 if position < 0 else 1][year - 2025]
+            growth += abs(position) * (other - official_gdp[0][year - 2025])
+        elif year > 2035:
+            growth += (v["gdp_after_2035"] - 3.0) / 100
+        gdp[year] = gdp[year - 1] * growth
+    return gdp
+
+
+def official_changes(out, changes):
+    """Changed gas share and nuclear output of Official plans; applied after set_power_mix, which would overwrite them."""
+    def share(process):
+        return out[("process_share", f"{E}\\{process}", "", "")]
+
+    if "official_gas" in changes:
+        for year in range(2030, LAST + 1):
+            share("Natural gas")[year] = linear(27.0, changes["official_gas"], year, 2029)
+    if "nuclear" in changes:
+        for year in ALL_YEARS:
+            share("Nuclear")[year] *= changes["nuclear"]
+    if changes:                              # combined values can exceed 100%: gas then takes only what is left
+        fixed = [series for key, series in out.items() if key[0] == "process_share" and key[1].startswith(E)]
+        for year in ALL_YEARS:
+            excess = sum(series[year] for series in fixed) - 100.0
+            if excess > 0:
+                share("Natural gas")[year] -= excess
+
+
 def build(scenario, variant, changes):
     """Series of a scenario with the given assumption values; untouched ones keep the reference series."""
     name = f"{scenario} ({variant})"
@@ -222,15 +255,7 @@ def build(scenario, variant, changes):
     # demand -------------------------------------------------------------------
     e = ELASTICITY[variant]
     if any(key in changes for key in ("elasticity", "gdp_2029", "gdp_after_2035", "residential", "own_use", "oil")):
-        gdp, position = {BASE: 1.0}, v["gdp_2029"]
-        for year in range(BASE + 1, LAST + 1):
-            growth = builder.gdp[year] / builder.gdp[year - 1]
-            if year <= 2029:
-                other = official_gdp[-1 if position < 0 else 1][year - 2025]
-                growth += abs(position) * (other - official_gdp[0][year - 2025])
-            elif year > 2035:
-                growth += (v["gdp_after_2035"] - 3.0) / 100
-            gdp[year] = gdp[year - 1] * growth
+        gdp = gdp_path(v)
         oil = {year: OIL_INDEX[year] if year <= 2029 else linear(OIL_INDEX[2029], v["oil"], year, 2029) for year in ALL_YEARS}
         for key in [key for key in out if key[0] == "activity_index"]:
             path = key[1]
@@ -309,18 +334,7 @@ def build(scenario, variant, changes):
     if changes:
         set_power_mix(out, ratios, scenario, v)
     if scenario == "Official plans":
-        if "official_gas" in changes:
-            for year in range(2030, LAST + 1):
-                share(E, "Natural gas")[year] = linear(27.0, v["official_gas"], year, 2029)
-        if "nuclear" in changes:
-            for year in ALL_YEARS:
-                share(E, "Nuclear")[year] *= v["nuclear"]
-        if changes:                              # combined values can exceed 100%: gas then takes only what is left
-            fixed = [series for key, series in out.items() if key[0] == "process_share" and key[1].startswith(E)]
-            for year in ALL_YEARS:
-                excess = sum(series[year] for series in fixed) - 100.0
-                if excess > 0:
-                    share(E, "Natural gas")[year] -= excess
+        official_changes(out, changes)
     if scenario in LOW_CARBON:
         for year in ALL_YEARS:
             coal, gas = share(E, "Coal"), share(E, "Natural gas")

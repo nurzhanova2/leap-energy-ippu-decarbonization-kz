@@ -175,7 +175,7 @@ For every source it is recorded whether the documents read contain a numerical t
 | Baseline 2050, high demand | 45.8 | 7.0 | 21.2 | 24.8 | 1.1 |
 
 - With the 15 IPPU processes the share of class A in 2024 is 39.8%. If heat is counted as covered, sources with a target to 2050 make up 66.2% of Energy. With a heat efficiency of 75%, class A is 51.0%.
-- **All numerical targets together** (Official plans, methane, buildings, industry, exit from coal): Energy in 2050 gives 300.5 Mt under low and 338.2 under high demand; with IPPU 337.0 and 385.7 Mt against the Strategy level of 135.8 Mt. In 2030 with IPPU the values are 329.9 and 346.5 Mt against 344.7.
+- **All numerical targets together** (Official plans, methane, buildings, industry, exit from coal): Energy in 2050 gives 301.1 Mt under low and 338.8 under high demand (340.3 and 381.0 without the conditional targets for methane and the exit from coal); with IPPU 337.5 and 386.3 Mt against the Strategy level of 135.8 Mt. In 2030 with IPPU the values are 329.9 and 346.5 Mt against 344.7.
 - Sources without a target of their own (classes C, D, E) give 207.8 and 253.0 Mt in the 2050 baseline, more than the whole Strategy level. Classes D and E without heat give 109.7 and 139.3 Mt: under low demand this is below the level.
 
 **Compatibility of the documents.** In 2040 nuclear and hydro together give 58.8–61.5 TWh, while the 30% target corresponds to 49.3–60.7 TWh. After the 80% exit from coal in 2050, 8.6–11.3 TWh of coal generation without CO2 capture remain, while 5.3 GW of new plants at a load of 0.6 give 27.9 TWh. These documents are hard to combine without CO2 capture, early closure or low load. The calculation is in `data/processed/policy_document_compatibility_crt2026.csv`.
@@ -205,7 +205,7 @@ The shared rules of the generation mix are in `scripts/energy_power_mix.py`.
 
 | File | Content |
 |---|---|
-| `data/metadata/energy_scenario_levers_kz.csv` | 433 values from Kazakhstan documents (K001–K433) |
+| `data/metadata/energy_scenario_levers_kz.csv` | 446 values from Kazakhstan documents (K001–K446) |
 | `data/metadata/energy_scenario_levers_international.csv` | 321 values from international sources and earlier models (N001–N321) |
 | `data/metadata/leap_energy_scenario_parameters.csv` | 6,884 parameter rows; each names its basis (100 are for reference: nuclear capacity, hydro limit, missing output) |
 | `data/processed/leap_energy_scenario_results_2024_2050_crt2026.csv` | emissions by scenario, year and branch |

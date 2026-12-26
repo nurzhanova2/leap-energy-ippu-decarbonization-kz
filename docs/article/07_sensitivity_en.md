@@ -15,6 +15,8 @@ The main conclusion is robust: none of the 24 assumptions that affect Combined i
 | Conclusion | When one assumption changes | What changes it |
 |---|---|---|
 | Combined is above 135.8 Mt | holds | only all favourable values at once: 128.8 Mt under low demand; under high demand 138.2 Mt, and the conclusion holds. If everything except demand growth changes, 167.5 and 214.3 Mt remain |
+| All targets met: Energy is above 135.8 Mt | holds | not even all favourable values at once change it: 216.0 and 223.8 Mt |
+| All targets met: Energy is above the 2024 level | does not hold under low demand | elasticity below 83% and 54% of the reference; GDP growth after 2035 below 2.4% and 1.0% per year; under low demand also a heat efficiency above 60.9% |
 | Combined is the lowest of the seven scenarios | holds | unchanged in the extreme cases as well |
 | Official plans is above the 2024 level | holds in the tested range | an elasticity of demand to GDP below 25% and 16% of the reference, that is, almost no demand growth; or all favourable values at once |
 | Low-carbon power has the largest effect among single scenarios | holds as long as nuclear plants are built | nuclear output below 11% and 5% of the assumed one; or 68% and 67% of alternative sources in Official plans |

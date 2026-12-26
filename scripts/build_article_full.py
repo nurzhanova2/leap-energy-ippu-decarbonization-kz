@@ -36,6 +36,7 @@ CHAPTERS = {
 # Letters are shared by the article and the supplement.
 CITE = {
     "zhakiyev2023optimization": (["Zhakiyev et al."], "2023"),
+    "zhakiyev2024pypsa": (["Zhakiyev et al."], "2024"),
     "zhakiyev2025forecasting": (["Zhakiyev, Kayisli, et al."], "2025"),
     "demiglio2024risk": (["De Miglio and Bakdolotov"], "2024"),
     "cassetti2023reinforcing": (["Cassetti et al."], "2023"),
@@ -55,6 +56,7 @@ CITE = {
     "kazakhstan2023strategy2060": (["President of the Republic of Kazakhstan"], "2023"),
     "kazakhstan2024green": (["President of the Republic of Kazakhstan"], "2024"),
     "kazakhstan2026nuclear": (["President of the Republic of Kazakhstan"], "2026"),
+    "iea2012hele": (["IEA"], "2012"),
     "iea2018cement": (["IEA and Cement Sustainability Initiative"], "2018"),
     "iea2020steel": (["IEA"], "2020"),
     "iea2021ammonia": (["IEA"], "2021"),
@@ -86,6 +88,8 @@ CITE = {
     "moe2026balance": (["Ministry of Energy"], "2026a"),
     "moe2026report": (["Ministry of Energy"], "2026b"),
     "unlu2024messageix": (["Ünlü et al."], "2024"),
+    "agora2025kazakhstan": (["Agora Energiewende"], "2025"),
+    "cat2024kazakhstan": (["Climate Action Tracker"], "2024"),
     "worldbank2022ccdr": (["World Bank Group"], "2022"),
     "kegoc2025annual": (["KEGOC"], "2025"),
     "un2024wpp": (["United Nations"], "2024"),

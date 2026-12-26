@@ -472,15 +472,22 @@ for variant in VARIANTS:
 
 
 # ---- changed series of a scenario ------------------------------------------------------------------------------------
+GDP = {}                                     # filled by changed_rows
+
+
 def changed_rows(scenario, variant, year, *modify, changes=None):
     """Emission rows of one year after functions change the yearly series of a scenario in memory."""
     sens.cache.clear()
     series, ratios = sens.build(scenario, variant, changes or {})
     on_demand = [function for function in modify if function in ON_DEMAND]
+    GDP.clear()                              # the limit of industry follows the GDP of the run
+    GDP.update(sens.gdp_path({**sens.REFERENCE, **(changes or {})}))
     for function in on_demand:
         function(series, variant)
     if on_demand:                            # nuclear and hydro are limits in GW and TWh: find the shares again
         sens.set_power_mix(series, ratios, scenario, changes)
+        if scenario == "Official plans":
+            sens.official_changes(series, changes or {})
     for function in modify:
         if function not in on_demand:
             function(series, variant)
@@ -568,13 +575,45 @@ def buildings_area_trend(series, variant):
 def industry(series, variant):
     """Energy use per unit of GDP falls by 11, 25 and 40% from 2024; output of industry is assumed to follow GDP."""
     cut = path({2030: builder.K("K380"), 2040: builder.K("K381"), 2050: builder.K("K382")})
-    limit_use(series, ("Demand\\Industry",), {y: builder.gdp[y] * (1 - cut[y]) if y > 2024 else 1.0 for y in sens.ALL_YEARS})
+    limit_use(series, ("Demand\\Industry",), {y: GDP[y] * (1 - cut[y]) if y > 2024 else 1.0 for y in sens.ALL_YEARS})
+
+
+OUTPUT_INDEX = {}                            # output of industry in the IPPU model, one index for all processes
+for r in table("leap_ippu_common_growth_results_2024_2050_crt2026.csv"):
+    if r["scenario"] == "Baseline":
+        value = float(r["activity_index_vs_2024"])
+        if abs(OUTPUT_INDEX.setdefault((r["demand_variant"], int(r["year"])), value) - value) > 1e-9:
+            raise SystemExit("The IPPU model has more than one output index")
+
+
+def industry_output_index(series, variant):
+    """The same percentages per unit of output, with output growing as in the IPPU model instead of GDP."""
+    cut = path({2030: builder.K("K380"), 2040: builder.K("K381"), 2050: builder.K("K382")})
+    index = {y: OUTPUT_INDEX[variant, y] for y in sens.ALL_YEARS if (variant, y) in OUTPUT_INDEX}
+    limit_use(series, ("Demand\\Industry",), {y: model.interpolate(index, y, 1.0) * (1 - cut[y]) if y > 2024 else 1.0 for y in sens.ALL_YEARS})
+
+
+def shares_of(series):
+    return {k[1].split("\\")[1]: v for k, v in series.items() if k[0] == "process_share" and k[1].startswith(E)}
+
+
+def coal_takes_the_rest(series):
+    """Oil products, biomass and biogas keep their output, so that later changes of the shares move coal only."""
+    shares, output = shares_of(series), model.process_output[E]
+    if "Coal" in shares:
+        return shares
+    free = {name: tj for name, tj in output.items() if name not in shares}
+    rest = {y: 100 - sum(v[y] for v in shares.values()) for y in sens.ALL_YEARS}
+    for name, tj in free.items():
+        if name != "Coal":
+            series[("process_share", f"{E}\\{name}", "", "")] = {y: rest[y] * tj / sum(free.values()) for y in sens.ALL_YEARS}
+    return shares_of(series)
 
 
 def coal_exit(series, variant):
-    """50 and 80% of coal-fired output replaced by sources without emissions; full capture would leave coal mining."""
+    """50 and 80% of coal-fired output, and of nothing else, replaced by sources without emissions; capture would leave coal mining."""
     cut = path({2030: builder.K("K371"), 2040: builder.K("K372"), 2050: builder.K("K373")})
-    shares = {k[1].split("\\")[1]: v for k, v in series.items() if k[0] == "process_share" and k[1].startswith(E)}
+    shares = coal_takes_the_rest(series)
     for y in sens.ALL_YEARS:
         coal = 100 - sum(v[y] for v in shares.values()) if "Coal" not in shares else shares["Coal"][y]
         if "Coal" in shares:
@@ -582,11 +621,14 @@ def coal_exit(series, variant):
         shares["Wind"][y] += cut[y] * coal
 
 
-ON_DEMAND = (buildings, buildings_from_2024, buildings_area, buildings_area_trend, industry)
+ON_DEMAND = (buildings, buildings_from_2024, buildings_area, buildings_area_trend, industry, industry_output_index)
 CHECKS = {"methane": (methane,), "buildings": (buildings,), "buildings, counted from 2024": (buildings_from_2024,),
           "buildings per floor area, constant area per person": (buildings_area,),
           "buildings per floor area, area per person on its trend": (buildings_area_trend,), "industry": (industry,), "coal": (coal_exit,),
           "methane, buildings and industry": (methane, buildings, industry),
+          "both targets for buildings, constant area per person": (buildings, buildings_area),
+          "both targets for buildings, area per person on its trend": (buildings, buildings_area_trend),
+          "industry, output as in the IPPU model": (industry_output_index,),
           "all four": (methane, buildings, industry, coal_exit)}
 for name, value in (("energy use of housing and services in 2024 against 2021", USE_CHANGE), ("use per person in 2021 against 2024", PER_PERSON_2021),
                     ("use per floor area in 2021 against 2024", PER_AREA_2021), ("floor area per person in 2050 on the trend of 2012-2024", 1 + 26 * AREA_GROWTH)):
@@ -651,10 +693,6 @@ for module, value in emitted.items():
     add("plant types by fuel", "Baseline", "low demand", 2024, module, value, MT, "each fuel of the inventory divided by its own part")
 
 # ---- other readings of the alternative sources in Official plans ------------------------------------------------------
-def shares_of(series):
-    return {k[1].split("\\")[1]: v for k, v in series.items() if k[0] == "process_share" and k[1].startswith(E)}
-
-
 def earlier_wind_and_solar(series, variant):
     """Wind and solar as if only 2.4 GW of nuclear capacity were counted in the 50%; more nuclear output replaces coal."""
     shares, output = shares_of(series), sens.generation(series, sens.ratio_of[f"Official plans ({variant})"])

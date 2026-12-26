@@ -222,3 +222,11 @@ The work was done in LEAP 2027.1.0.2 on the author's computer through LEAP's MCP
 - In `data/metadata/policy_target_coverage.csv` the 2035 targets were added to electricity, and the report became the basis of the methane target (IEA is the second source). The classes did not change.
 - The dates differ: submission to the UNFCCC on 26 November 2025 (pp. 66, 68), "adopted in December 2025" (p. 44), approval on 31 December 2025 (NID 2026, p. 19). Probably the document was first submitted and then approved; the sources give no direct explanation.
 - The check of the 2035 targets was added to `scripts/analyze_policy_coverage.py`; the earlier rows of the result did not change. The scenarios and the LEAP files were not changed.
+
+### CO2 capture, emissions trading and nuclear power: new checks of the targets (26 December 2026)
+
+- In `kz_btr2_nc9_en.pdf`, PDF pp. 71, 74, 77 and 107–108 were also read, and in Decree No. 568 Section 3.4 (unofficial copy). Rows K434–K446 were added to `data/metadata/energy_scenario_levers_kz.csv`: CO2 capture at thermal plants, the trading limit of 163.6 Mt and the threshold of 20 thousand t, the second nuclear unit, indicators of the scenarios of the Concept and building classes. These values are not used in the scenarios.
+- New source: `data/raw/literature/agora_2025/agora_energiewende_kazakhstan_power_2035.pdf` (Agora Energiewende, 5 May 2025; PDF p. 3 read). The Climate Action Tracker page (version of 31.01.2024) was read online and not stored. Only the abstract of the PyPSA-KZ article (DOI 10.30919/es1085) was read.
+- `scripts/analyze_energy_supporting_checks.py`: the exit from coal now changes only coal and not the whole remainder of generation (before, minor fuels too). All numerical targets together: 301.1 and 338.8 Mt in 2050 instead of 300.5 and 338.2.
+- `scripts/analyze_policy_coverage.py`: added CO2 capture (90%, an assumption from the literature), the upper bound of coverage by emissions trading, nuclear power as in the report, the reason why the target for industry raises emissions, and all targets under other assumptions.
+- The scenarios, their results and the LEAP files were not changed.
