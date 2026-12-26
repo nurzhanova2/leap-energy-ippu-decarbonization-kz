@@ -6,7 +6,7 @@
 
 ## 2.1. Inventory and base year
 
-Both models are built on one source, Kazakhstan's greenhouse gas inventory submitted to the UNFCCC in 2026. We use the Common Reporting Tables for 1990–2024 (CRT 2026; Republic of Kazakhstan, 2026a) and the National Inventory Document (NID 2026; Republic of Kazakhstan, 2026b). The base year is 2024, the latest inventory year.
+Both models are built on Kazakhstan's greenhouse gas inventory submitted to the UNFCCC in 2026. We use the Common Reporting Tables for 1990–2024 (CRT 2026; Republic of Kazakhstan, 2026a) and the National Inventory Document (NID 2026; Republic of Kazakhstan, 2026b). The base year is 2024, the latest inventory year.
 
 All totals are in CO2eq with 100-year global warming potentials (GWP100) from the IPCC Fifth Assessment Report (AR5): CO2 = 1, CH4 = 28, N2O = 265 (Myhre et al., 2013, Table 8.7). The same GWPs are prescribed for reporting by Parties (UNFCCC, 2019, annex, para. 37).
 
@@ -69,11 +69,11 @@ The comparison follows two rules.
 
 **What counts as a target.** A target is a date and a number in an official document that concern the energy, technology or emissions of a named source and show how deep the change is.
 
-- Conditional targets are counted, but the result without them is given alongside. There are two: methane (with international support) and the exit from coal ("where such technologies are available").
+- Conditional targets are counted, but the result without them is given alongside. There are two: methane (with international support) and the coal phase-out ("where such technologies are available").
 - Targets and limits for the whole economy (the NDC, the Strategy, the energy intensity of GDP, the limit of the emissions trading system) name no source and are not in the classes.
 - CO2 capture at all operating thermal plants by 2050 (President of the Republic of Kazakhstan, 2024, Section 3.4) is stated "taking into account" technical and economic possibility and without a capture rate. It is a measure, not a target; its effect is shown separately.
 
-**Coverage and sufficiency.** Each Energy branch has a class: A, a numerical target of its own to 2050; B, a target to 2035; C, a source covered indirectly; D, no target found; E, a source not named separately. Heat is in class C; readings that count all heat, or only the heat for buildings and industry, are also shown. The shares are weighted by emissions, as in Nascimento et al. (2022, p. 165). All targets are then met at the same time: added to Official plans are methane −42% by 2035 and, by 2050, energy use of buildings −20% per person, energy intensity of industry −40% and an exit from 80% of coal-fired output (Section S16 of the supplement). Unlike work on whether policy is enough to fulfil pledges (Fransen et al., 2023, p. 752), we check whether the targets themselves would be enough.
+**Coverage and sufficiency.** Each Energy branch has a class: A, a numerical target of its own to 2050; B, a target to 2035; C, a source covered indirectly; D, no target found; E, a source not named separately. Heat is in class C; readings that count all heat, or only the heat for buildings and industry, are also shown. The shares are weighted by emissions, as in Nascimento et al. (2022, p. 165). All targets are then met at the same time: added to Official plans are methane −42% by 2035 and, by 2050, energy use of buildings −20% per person, energy intensity of industry −40% and a phase-out of 80% of coal-fired output (Section S16 of the supplement). Unlike work on whether policy is enough to fulfil pledges (Fransen et al., 2023, p. 752), we check whether the targets themselves would be enough.
 
 **Six countries.** Kazakhstan is compared with Poland and South Africa (coal-based power systems with transition plans), Russia and Azerbaijan (commodity exporters), and Uzbekistan and Kyrgyzstan (neighbouring countries). Power sector indicators are taken from the Ember (2026) dataset, and emissions per person and the energy intensity of GDP from the Our World in Data (2026a, 2026b) datasets; they do not equal the totals of national inventories. Targets and plans are taken from official documents.
 
@@ -85,6 +85,6 @@ Coal plans are compared by the change within each series: some countries plan ge
 
 **IPPU.** The three main scenarios were calculated in LEAP 2027.1.0.2 and in Python; the totals differ by no more than 0.001%. The variants with common growth were calculated only in Python.
 
-**Only in Python** were the check of the targets (Section 3.7), the gap to the Strategy reference level (Section 3.8), the sensitivity analysis (Section 3.9) and the country comparison also carried out.
+The check of the targets (Section 3.7), the gap to the Strategy reference level (Section 3.8), the sensitivity analysis (Section 3.9) and the country comparison were also carried out only in Python.
 
-The tables and figures give the Python results. A reconciliation with LEAP tests only the arithmetic, not the assumptions.
+The tables and figures give the Python results. Agreement with LEAP confirms the arithmetic; it says nothing about the assumptions.

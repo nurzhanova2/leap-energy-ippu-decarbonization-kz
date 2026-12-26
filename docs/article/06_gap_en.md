@@ -6,7 +6,7 @@
 
 ## 3.8. The gap to the 2050 reference level
 
-In 2050 the measures of Combined would need a further cut of 106.6 and 169.0 Mt, which is 44.0% and 55.4% of the emissions that remain in Combined. The reference level can be reached in different ways: by cutting all groups of sources by 44–66%, or by removing at least three groups fully.
+To reach the reference level in 2050, emissions would have to fall by a further 106.6 and 169.0 Mt beyond Combined, which is 44.0% and 55.4% of the emissions that remain in Combined. This could be done by cutting all groups of sources by 44–66%, or by removing at least three groups fully.
 
 **Method.** The least strict condition assigns the whole reference level to Energy. We then left 20, 40 and 60 Mt to the other sectors (illustrative values).
 
@@ -36,6 +36,6 @@ Replacing heat fully lowers the emissions of Combined by 64.4 and 75.1 Mt, or by
 
 *Figure 8. Energy emissions in 2050 when groups of sources are removed fully and one after another beyond Combined. The order of the groups is illustrative. Fugitive emissions remain in the last step. The Strategy level is without land use. Source: authors' calculations.*
 
-**Electrification of industry** without clean generation hardly lowers emissions: with the Combined mix, by 0.1 and 3.0 Mt instead of 25.9 and 33.9 Mt with a carrier without emissions. The load on the power system also rises: from 236.3 and 309.0 TWh in Combined to 380.0 and 479.9 TWh if heat, transport and buildings move to electricity.
+Electrifying industry without clean generation hardly lowers emissions: with the Combined mix, by 0.1 and 3.0 Mt instead of 25.9 and 33.9 Mt with a carrier without emissions. The load on the power system also rises: from 236.3 and 309.0 TWh in Combined to 380.0 and 479.9 TWh if heat, transport and buildings move to electricity.
 
-**The role of demand.** The absence of demand growth alone does not close the gap: with demand at its 2024 level, the measures of Combined leave 173.6 Mt. They would reach the reference level if demand were 36% below 2024.
+Holding demand constant would not close the gap either: with demand at its 2024 level, the measures of Combined leave 173.6 Mt. They would reach the reference level if demand were 36% below 2024.

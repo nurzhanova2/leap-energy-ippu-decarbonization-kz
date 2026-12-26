@@ -79,13 +79,13 @@ Without new measures, Energy emissions rise from 290.0 Mt CO2eq in 2024 to 327.1
 
 Official plans slow the growth but do not stop it: emissions reach 316.2–339.3 Mt in 2030 and 377.1–455.0 Mt in 2050, 30.0–56.9% above 2024. Relative to the Baseline, 2050 emissions are 62.1–81.3 Mt lower. This is less than the difference between the demand variants of the Baseline (97.1 Mt).
 
-Growth in generation absorbs the improvement in its mix: the coal share of electricity falls from 58.6% to 21.9%, but generation rises from 118.7 to 197.2–258.0 TWh. Power plants emit 63.8–83.4 Mt, against 74.2 Mt in 2024. In addition, the scenario by design leaves the other sources as in the Baseline. Their emissions reach 313.3–371.5 Mt in 2050 and alone exceed the 2024 level of the whole sector.
+The cleaner mix is largely offset by growth in generation: the coal share of electricity falls from 58.6% to 21.9%, but generation rises from 118.7 to 197.2–258.0 TWh. Power plants emit 63.8–83.4 Mt, against 74.2 Mt in 2024. The scenario also leaves all other sources as in the Baseline by design. Their emissions reach 313.3–371.5 Mt in 2050 and alone exceed the 2024 level of the whole sector.
 
-**The target for the energy intensity of GDP** does not change this conclusion. The Green Economy Concept requires cuts of 15, 25 and 35% from the 2021 level by 2030, 2040 and 2050 (President of the Republic of Kazakhstan, 2024, Table 1). In Official plans, primary energy intensity in 2050 is lower by 40.5% under low demand and by 27.8% under high demand (Table S27), so under high demand additional measures are needed. But the target is relative: it allows about 411 Mt in 2050.
+The target for the energy intensity of GDP does not change this conclusion. The Green Economy Concept requires cuts of 15, 25 and 35% from the 2021 level by 2030, 2040 and 2050 (President of the Republic of Kazakhstan, 2024, Table 1). In Official plans, primary energy intensity in 2050 is lower by 40.5% under low demand and by 27.8% under high demand (Table S27), so under high demand additional measures are needed. But because the target is relative, it still allows about 411 Mt in 2050.
 
 ## 3.3. Contribution of the groups of measures
 
-By 2050 Low-carbon power reduces emissions most and Methane least, whatever the split of plant fuel. The split changes the distance between the measures: with a heat efficiency of 75%, the effect of Low-carbon power is 122.4–157.3 Mt instead of 93.0–119.6 Mt (Table S29). The order of the three middle groups also depends on other assumptions (Section 3.9). No single group returns emissions to the 2024 level (Tables 4 and S15).
+By 2050 Low-carbon power reduces emissions most and Methane least, whatever the split of plant fuel. The split does change the distance between the measures: with a heat efficiency of 75%, the effect of Low-carbon power is 122.4–157.3 Mt instead of 93.0–119.6 Mt (Table S29). The order of the three middle groups also depends on other assumptions (Section 3.9). No single group returns emissions to the 2024 level (Tables 4 and S15).
 
 **Table 4. Energy emissions by scenario, Mt CO2eq (AR5 GWP100); 290.0 in 2024.**
 
@@ -102,13 +102,13 @@ By 2050 Low-carbon power reduces emissions most and Methane least, whatever the 
 
 Source: authors' calculations. The effects of individual scenarios are not additive. The last row is not a scenario but Official plans with the other targets (Section 3.7).
 
-**Low-carbon power** lowers 2050 emissions by 93.0–119.6 Mt. Power plant emissions fall from 123.2–161.2 Mt in the Baseline to 34.4–47.1 Mt with the same generation. But emissions of the whole sector remain 19.4–43.7% above the 2024 level: heat, transport and direct fuel combustion grow.
+Low-carbon power lowers 2050 emissions by 93.0–119.6 Mt. Power plant emissions fall from 123.2–161.2 Mt in the Baseline to 34.4–47.1 Mt with the same generation. Emissions of the whole sector nevertheless remain 19.4–43.7% above the 2024 level, because heat, transport and direct fuel combustion grow.
 
-In 2030 the same scenario is the weakest of the single ones: emissions are only 6.2 and 5.6 Mt below the Baseline. Nuclear power is not yet running, hydropower output hardly grows in the official projection (11.6 TWh, against 11.3 in 2024), there is no hydrogen, and coal supplies 53.3–54.5% of generation. The effect of the mix comes after 2035.
+In 2030, however, it is the weakest of the single-measure scenarios, with emissions only 6.2 and 5.6 Mt below the Baseline. Nuclear power is not yet running, hydropower output hardly grows in the official projection (11.6 TWh, against 11.3 in 2024), there is no hydrogen, and coal supplies 53.3–54.5% of generation. The effect of the mix comes after 2035.
 
-**The other measures:**
+The other measures have smaller effects:
 
-- **Coal to gas** lowers emissions by 52.4–63.7 Mt but needs 70.5 and 85.4 billion m³ of natural gas in 2050, against 24.8 in 2024. Marketable gas output was 27.4 billion m³ in 2025 (Table S30). This means large imports or new production. The model leaves out additional gas leaks.
+- **Coal to gas** lowers emissions by 52.4–63.7 Mt but needs 70.5 and 85.4 billion m³ of natural gas in 2050, against 24.8 in 2024. Marketable gas output was 27.4 billion m³ in 2025 (Table S30). The difference would have to come from large imports or new production. The model leaves out additional gas leaks.
 - **Efficiency** lowers emissions by 46.3–53.5 Mt. Transport emissions fall by 27.5–35.9 Mt, but the additional electricity, generated with the 2024 mix, adds 24.3–31.7 Mt.
 - **Methane** lowers emissions by 23.4–24.6 Mt.
 

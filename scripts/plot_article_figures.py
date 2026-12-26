@@ -223,7 +223,7 @@ def all_targets_met() -> None:
     ax.set_ylabel("Mt CO$_2$eq (AR5)", color=INK2, fontsize=8.5)
     ax.legend(facecolor=SURFACE, edgecolor="none", framealpha=1, fontsize=7, loc="upper left", ncol=2, labelcolor=INK2, borderaxespad=0.1, columnspacing=1.0)
     fig.suptitle("Emissions of Energy and IPPU if all numerical targets are met, against the Strategy level", x=0.02, ha="left", fontsize=10, color=INK)
-    fig.text(0.02, 0.02, "Official plans plus targets for methane, buildings (per person), industry and exit from coal-fired power; CO$_2$ capture is not counted.\n"
+    fig.text(0.02, 0.02, "Official plans plus targets for methane, buildings (per person), industry and coal phase-out; CO$_2$ capture is not counted.\n"
                          "A check, not a scenario or forecast. The Strategy level also has to hold agriculture and waste, which are not shown.",
              fontsize=7.5, color=INK2, ha="left", va="bottom", linespacing=1.4)
     fig.tight_layout(rect=(0, 0.09, 1, 0.98))

@@ -8,15 +8,15 @@
 
 ### 4.1. Are the official plans sufficient?
 
-Meeting all the targets found is not enough: Energy emits 301.1 and 338.8 Mt in 2050, against a reference level of 135.8 Mt for all sectors (Section 3.7). The class A targets are not weak in themselves. Relative to the Baseline they lower the emissions of their sources by 53% and 61%, but because demand grows, the cut relative to 2024 is only about a quarter: from 124.4 to 91.7 and 94.9 Mt. The rest comes from sources without a target of their own.
+Meeting all the targets found is not enough: Energy emits 301.1 and 338.8 Mt in 2050, against a reference level of 135.8 Mt for all sectors (Section 3.7). The class A targets do have a strong effect: relative to the Baseline they lower the emissions of their sources by 53% and 61%. But because demand grows, the cut relative to 2024 is only about a quarter: from 124.4 to 91.7 and 94.9 Mt. The rest comes from sources without a target of their own.
 
 This agrees with the Green Economy Concept itself, which considers 50% alternative sources insufficient for neutrality (Section 1.2). But in its calculation emissions of the "energy sector" in that scenario fall from 87 to 50 Mt by 2050 (President of the Republic of Kazakhstan, 2024, Section 3.4), while in ours power plants with the same 50% emit 63.8 and 83.4 Mt.
 
-**The official projections** lead to the same conclusion. The second Biennial Transparency Report (Republic of Kazakhstan, 2026c, PDF p. 109) gives 350.7 Mt for Energy in 2040 with adopted measures; our Official plans gives 334.1 and 382.2 Mt. With additional measures the two reports give 262.9 and 260.0 Mt. All of these exceed the reference level, 238.3 Mt. The agreement is not an independent test of the model (Table S34).
+The official projections lead to the same conclusion. The second Biennial Transparency Report (Republic of Kazakhstan, 2026c, PDF p. 109) puts Energy emissions in 2040 at 350.7 Mt with adopted measures, compared with 334.1 and 382.2 Mt in our Official plans. With additional measures, the two reports arrive at 262.9 and 260.0 Mt. All of these values exceed the reference level, 238.3 Mt. The agreement is not an independent test of the model (Table S34).
 
 The Energy Baseline is an accounting reference, not a forecast. Its fuel mix, plant efficiency and emission factors are constant, but the energy intensity of GDP falls because the elasticity is below one; part of the saving in Efficiency may therefore be counted twice.
 
-**The documents need to be reconciled.** The project for new coal plants is hard to reconcile with the conditional exit from coal (Section 3.7). The target for alternative sources does not say whether nuclear power is added to wind and solar or replaces them; 34–35 Mt in 2050 depend on this. It would help to set volumes as well: in Official plans the coal share of generation falls from 58.6% to 21.9%, but coal generation itself falls by only 38% and 19%, because demand grows.
+The documents also need to be brought into line with each other. The project for new coal plants is hard to square with the conditional coal phase-out (Section 3.7). The target for alternative sources does not say whether nuclear power is added to wind and solar or replaces them; 34–35 Mt in 2050 depend on this. It would help to set volumes as well: in Official plans the coal share of generation falls from 58.6% to 21.9%, but coal generation itself falls by only 38% and 19%, because demand grows.
 
 The NDC 3.0 targets are taken from the official description (Republic of Kazakhstan, 2026c); the full text, which we did not examine, may contain others.
 
@@ -34,8 +34,8 @@ Clean energy does not remove the CO2 released by limestone decomposition or by c
 
 Measures in industry affect Energy emissions, but the models do not account for this.
 
-- **Hydrogen and electric furnaces increase demand.** Hydrogen-based reduction for 5 Mt of steel per year requires 11.5 TWh of hydrogen (Holtz et al., 2025, p. 36). At an electrolysis efficiency of 70% (ibid., p. 37), this is about 16.4 TWh of electricity, or 5.3–7.0% of Combined generation in 2050.
-- **Lower coke use reduces emissions** from coking and coal mining, which are reported in Energy. This gain is not included in our results.
+- Hydrogen and electric furnaces increase demand. Hydrogen-based reduction for 5 Mt of steel per year requires 11.5 TWh of hydrogen (Holtz et al., 2025, p. 36). At an electrolysis efficiency of 70% (ibid., p. 37), this is about 16.4 TWh of electricity, or 5.3–7.0% of Combined generation in 2050.
+- Lower coke use reduces emissions from coking and coal mining, which are reported in Energy. This gain is not included in our results.
 
 ### 4.5. Inventory uncertainty
 
@@ -43,7 +43,7 @@ Within the 2024 base, the weakest item is other uses of carbonates: 17.7% of the
 
 ### 4.6. Limitations
 
-- **There are no costs, capacities, load curve or construction times.** We show the size of an effect, not feasibility.
+- **There are no costs, capacities, load curve or construction times.** The results show how large an effect could be; whether it is feasible is a separate question.
 - **Much is set by the authors:** GDP growth after 2035, the pace of the switch of heat to gas, the IPPU factors, and a single growth index for 15 production processes. Low demand rests on one series from one study, and the demand rule understates the growth of primary energy in 2015–2024 (Section 2.4).
 - **The target classes were assigned by one person without an independent check,** and converting targets to emissions is our reading of the documents.
 - **Heat networks are simplified.** Losses in the balance are 7.97% of supply, but other sources give from 17% (IEA, 2022a, p. 81) to 36% (World Bank Group, 2022, p. 33).
@@ -51,13 +51,13 @@ Within the 2024 base, the weakest item is other uses of carbonates: 17.7% of the
 
 ## 5. Conclusion
 
-The official numerical targets found in documents of 2023–2026 are not sufficient to bring Kazakhstan's Energy sector to the levels of the Strategy. The sources with a target of their own to 2050 account for 42.9% of its present emissions, and up to 66.2% if heat is counted. If all the targets are met at once, 301.1 Mt remains in 2050 under low demand and 338.8 Mt under high demand; without the conditional targets for methane and the exit from coal, 340.3 and 381.0 Mt.
+The official numerical targets found in documents of 2023–2026 are not sufficient to bring Kazakhstan's Energy sector to the levels of the Strategy. The sources with a target of their own to 2050 account for 42.9% of its present emissions, and up to 66.2% if heat is counted. If all the targets are met at once, 301.1 Mt remains in 2050 under low demand and 338.8 Mt under high demand; without the conditional targets for methane and the coal phase-out, 340.3 and 381.0 Mt.
 
-The reference level of 135.8 Mt for all sectors is exceeded in every tested case, even if all power and CHP plants capture CO2 (218–254 Mt). Whether emissions will exceed the 2024 level (290.0 Mt), however, depends on the assumptions. New coal plants fit the official generation shares, but not the conditional exit from coal.
+The reference level of 135.8 Mt for all sectors is exceeded in every tested case, even if all power and CHP plants capture CO2 (218–254 Mt). Whether emissions will exceed the 2024 level (290.0 Mt), however, depends on the assumptions. New coal plants fit the official generation shares, but not the conditional coal phase-out.
 
 1. **Past changes.** According to CRT 2026, Energy emissions in 2024 were 10.5% below 1990, and IPPU emissions were 43.1% above.
 2. **Official plans.** With the targets for the generation mix, Energy emissions are 377.1–455.0 Mt in 2050. For sources with 23.1% of emissions, including transport, no target was found; some of them are under the emissions trading limit.
-3. **Groups of measures.** By 2050 low-carbon generation has the largest individual effect, provided that nuclear generates as much as the scenario assumes; in 2030 its effect is the smallest. The combined scenario, with 7.8–8.4 GW of nuclear power and gas use at least doubled, leaves 242.4–304.8 Mt: below 2024 under low demand and 5.1% above it under high demand. With another link between demand and GDP it gives from 188 to 382 Mt. Reaching the reference level requires removing at least three more groups of sources or cutting all of them by 44–66%, and by 69–82% if other sectors are left 60 Mt.
+3. **Groups of measures.** By 2050 low-carbon generation has the largest individual effect, provided that nuclear generates as much as the scenario assumes; in 2030 its effect is the smallest. The combined scenario, with 7.8–8.4 GW of nuclear power and gas use at least doubled, leaves 242.4–304.8 Mt: below 2024 under low demand and 5.1% above it under high demand. With another link between demand and GDP this becomes 188 to 382 Mt. Reaching the reference level requires removing at least three more groups of sources or cutting all of them by 44–66%, and by 69–82% if other sectors are left 60 Mt.
 4. **IPPU.** No targets were found for individual processes. Without process changes, emissions follow production. Under growth shared with Energy, Moderate does not keep them at the 2024 level, although under low demand the excess comes mainly from 2.A.4; Ambitious lowers them noticeably only under low demand.
 5. **Country comparison.** The Polish plan projects a fall in coal-fired generation of 35–49% in five years; in Official plans it falls in 26 years by 38% and 19%.
 

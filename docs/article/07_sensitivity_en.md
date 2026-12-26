@@ -34,8 +34,8 @@ Source: authors' calculations. Nuclear output is compared with that assumed in t
 
 **Heat.** If fuel is allocated to heat at an efficiency of 75%, the average for boilers in the Electricity Sector Concept (Government of the Republic of Kazakhstan, 2023b, Section 2.5), emissions in 2024 do not change, but electricity becomes the largest remainder of Combined: 55.2 and 84.6 Mt against 41.6 and 48.5 Mt for heat. The sum of the two groups changes less: 96.8 and 133.1 Mt instead of 105.6 and 138.6 Mt.
 
-**Historical elasticity.** With an elasticity of 0.14 or 1.08 (Section 2.4), the demand variants coincide in 2050. Combined then gives 188.3 Mt, 52.5 Mt above the reference level, or 382.5 Mt. In the first case Low-carbon power, at 277.1 Mt, is below the 2024 level; in the second, all seven scenarios exceed it (Table S29).
+**Historical elasticity.** With an elasticity of 0.14 or 1.08 (Section 2.4), the demand variants coincide in 2050. Combined then emits 188.3 Mt, 52.5 Mt above the reference level, or 382.5 Mt. In the first case Low-carbon power, at 277.1 Mt, is below the 2024 level; in the second, all seven scenarios exceed it (Table S29).
 
-**Extreme cases.** If all assumptions are unfavourable at once, Combined gives 566.7 and 825.3 Mt; this is not a likely interval.
+If all assumptions are unfavourable at once, Combined emits 566.7 and 825.3 Mt, but such a coincidence is unlikely.
 
-**Limitations.** The assumptions were changed independently, although in reality they are linked; the structure of the model was not tested.
+The assumptions were varied independently, although in reality they are linked, and the structure of the model itself was not tested.

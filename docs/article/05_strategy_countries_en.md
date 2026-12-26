@@ -18,13 +18,13 @@ None of the seven Energy scenarios is compatible with the reference levels of th
 
 Source: President of the Republic of Kazakhstan (2023, Table 2, p. 17 of the English text); authors' calculations. In the Strategy, the 2030 level is the unconditional NDC target; the 2040 and 2050 levels are indicative.
 
-**2030.** Official plans and Combined are below the reference level, but the other sectors are not part of the comparison. If they stay near their 2020 level, 70.4 Mt (President of the Republic of Kazakhstan, 2023, Table 1, p. 8), Official plans together with them would give 386.6 and 409.7 Mt and Combined 370.0 and 394.8 Mt, which is more than 344.7 Mt.
+**2030.** Official plans and Combined are below the reference level, but the other sectors are not part of the comparison. If they stay near their 2020 level, 70.4 Mt (President of the Republic of Kazakhstan, 2023, Table 1, p. 8), the total would be 386.6 and 409.7 Mt in Official plans and 370.0 and 394.8 Mt in Combined, which is more than 344.7 Mt.
 
 **2040 and 2050.** The reference level falls by 208.9 Mt between 2030 and 2050, whereas Energy emissions in Official plans rise by 60.9–115.6 Mt over the same period and in 2050 exceed it by a factor of 2.8–3.4. In Combined, emissions fall, but more slowly than the reference level, and in 2050 they exceed it by a factor of 1.8–2.2.
 
 ## 3.7. Coverage, sufficiency and compatibility of the official targets
 
-If all the numerical targets found are met, Energy emits 301.1 Mt CO2eq in 2050 under low demand and 338.8 Mt under high demand. This is 165.3 and 203.0 Mt above the reference level of 135.8 Mt for all sectors. Without the two conditional targets, for methane and the exit from coal, 340.3 and 381.0 Mt remain.
+If all the numerical targets found are met, Energy emits 301.1 Mt CO2eq in 2050 under low demand and 338.8 Mt under high demand. This is 165.3 and 203.0 Mt above the reference level of 135.8 Mt for all sectors. Without the two conditional targets, for methane and the coal phase-out, 340.3 and 381.0 Mt remain.
 
 **Coverage.** Sources with a numerical target of their own to 2050 (class A) accounted for 42.9% of Energy emissions in 2024 (Table 7, Figure 6). Another 9.8% is fugitive methane, with a conditional target to 2035. Heat production (23.3%) has no target of its own, although the targets for buildings and industry lower the demand for it. For 23.1% of emissions no target was found, and another 1.0% is not named separately in the documents. The share of class A depends on the reading: if the heat used by buildings and industry is counted, it is 62.9%, if all heat is counted, 66.2%, and with another split of plant fuel, 40.7–51.0%.
 
@@ -49,7 +49,7 @@ Source: authors' calculations; documents and pages are in Section S17 of the sup
 
 *Figure 6. Emission sources of Energy and 15 IPPU processes by whether a numerical target exists, 2024 and 2050 without new measures. The percentages above the panels are the share of sources with a target to 2050 including IPPU, so they are lower than in the text. Source: authors' calculations.*
 
-**Sufficiency.** The reference level of 135.8 Mt is exceeded in every tested case. Even if all favourable assumptions coincide and all power and CHP plants capture CO2, 165.3 and 172.1 Mt remain (Table S42).
+**Sufficiency.** The reference level of 135.8 Mt is exceeded in every tested case. Even when all favourable assumptions coincide and all power and CHP plants capture CO2, Energy still emits 165.3 and 172.1 Mt (Table S42).
 
 The finding that emissions exceed the 2024 level (290.0 Mt) is less robust. Under high demand it holds with almost any single changed assumption. Under low demand it fails if floor area per person does not grow and the target per floor area is met (281.5 Mt), if industrial output lags behind GDP (280.2 Mt), if GDP grows by 2% per year after 2035 (284.1 Mt), or if the efficiency of heat is 75% (281.4 Mt; Tables S33 and S42).
 
@@ -61,20 +61,20 @@ Together with the IPPU processes without new measures, emissions in 2030 are clo
 
 *Figure 7. Emissions of Energy and 15 IPPU processes if all numerical targets are met, and the reference level of the Strategy, 2030–2050. The colours are those of Figure 6; IPPU is hatched. Diamond: total without the conditional targets in 2050. Source: authors' calculations.*
 
-**The NDC 3.0 targets for 2035** are not met in Official plans: wind and solar give 13.6 and 15.6% of generation against 20%, and all low-carbon sources 33.5 and 33.2% against 35%. If wind and solar rise to 20% in place of coal, 2035 emissions are 8.3 and 7.0 Mt lower, but those of 2050 do not change, because the target for that year is the same (Table S41). When all targets are met, both shares are already reached. The report itself assumes only 1.2 GW of nuclear power by 2035 instead of 2.4; low-carbon sources then give 27.0 and 27.9%, and emissions are 8.2 Mt higher (Section S17 of the supplement).
+The NDC 3.0 targets for 2035 are not met in Official plans: wind and solar supply 13.6 and 15.6% of generation against 20%, and all low-carbon sources together 33.5 and 33.2% against 35%. If wind and solar rise to 20% in place of coal, 2035 emissions are 8.3 and 7.0 Mt lower, but those of 2050 do not change, because the target for that year is the same (Table S41). When all targets are met, both shares are already reached. The report itself assumes only 1.2 GW of nuclear power by 2035 instead of 2.4; low-carbon sources then supply 27.0 and 27.9%, and emissions are 8.2 Mt higher (Section S17 of the supplement).
 
-Missing coverage alone does not explain the gap. Without new measures, the sources of classes C, D and E emit 207.8 and 253.0 Mt in 2050, more than the reference level. But if heat is counted as covered, 109.7 and 139.3 Mt remain, which under low demand is below that level. The gap reflects both incomplete coverage and targets that fall short as demand grows.
+Incomplete coverage explains only part of the gap. Without new measures, the sources of classes C, D and E emit 207.8 and 253.0 Mt in 2050, more than the reference level. But if heat is counted as covered, 109.7 and 139.3 Mt remain, which under low demand is below that level. The rest arises because the existing targets fall short as demand grows.
 
 **Compatibility.** The documents do not fully agree (Table S37). The premises of the conversion are ours (Section S17 of the supplement).
 
 - **Nuclear and renewable energy.** The target for 2040, 30% alternative sources, is 49.3 and 60.7 TWh, while 6.0 GW of nuclear power together with hydropower would give 58.8 and 61.5 TWh. The target would be met without wind and solar.
-- **The coal project and the exit from coal.** The official shares leave 43.2 and 56.5 TWh for coal in 2050, and the new 5.3 GW at a capacity factor of 0.6 (27.9 TWh) fit into them. The conflict comes from the conditional target: after an exit from 80% of coal-fired output without CO2 capture, 8.6 and 11.3 TWh remain. The plants then need capture, early closure or a capacity factor no higher than 19% and 24%. The effect of the project on the scenarios is in Table S38.
+- **The coal project and the coal phase-out.** The official shares leave 43.2 and 56.5 TWh for coal in 2050, and the new 5.3 GW at a capacity factor of 0.6 (27.9 TWh) fit into them. The conflict comes from the conditional target: after a phase-out of 80% of coal-fired output without CO2 capture, 8.6 and 11.3 TWh remain. The plants then need capture, early closure or a capacity factor no higher than 19% and 24%. The effect of the project on the scenarios is in Table S38.
 
 ## 3.10. Kazakhstan and six countries
 
 **Electricity.** In 2025 coal supplied 58.2% of generation in Kazakhstan, against 50.6% in Poland, 81.3% in South Africa and 17.7% in Russia (Table S17, Figure S7). Greenhouse gas emissions excluding land use were 15.7 t CO2eq per person in 2024, against a world average of 5.4 t and 15.4 t in Russia. Since 2000 the coal share in Kazakhstan has fallen by 11.3 percentage points, but coal generation has doubled, from 35.9 to 72.5 TWh; in Poland both declined (Table S18).
 
-**Coal plans.** In none of the adopted documents collected did we find a fixed date for a complete exit from coal-fired generation. The Strategy of Kazakhstan speaks of a steady phase-out but gives no schedule (President of the Republic of Kazakhstan, 2023, p. 41). The exit from 80% by 2050 in the Green Economy Concept is conditional (Section 2.7). The overall targets of the countries take different forms, and their percentages cannot be compared (Table S35). The plans differ in direction and pace (Figure 10, Table S19).
+**Coal plans.** In none of the adopted documents collected did we find a fixed date for a complete phase-out of coal-fired generation. The Strategy of Kazakhstan speaks of a steady phase-out but sets no schedule (President of the Republic of Kazakhstan, 2023, p. 41). The 80% phase-out by 2050 in the Green Economy Concept is conditional (Section 2.7). The overall targets of the countries take different forms, and their percentages cannot be compared (Table S35). The plans differ in direction and pace (Figure 10, Table S19).
 
 - **Poland.** Between 2025 and 2030 coal generation falls by 42% with existing measures (from 97.7 to 56.5 TWh) and by 49% with additional measures (from 88.2 to 44.9 TWh). From the actual 87.3 TWh of 2025 (Ember), this is 35% and 49%. By 2040, 12.4 TWh and zero remain.
 - **South Africa.** Under the 2022 investment plan, Eskom's operating coal capacity falls by 41% over 2025–2035 (The Presidency, 2022, p. 183); the 2025 plan shows slower retirement.
@@ -84,7 +84,7 @@ Missing coverage alone does not explain the gap. Without new measures, the sourc
 
 *Figure 10. Change in coal-fired power between the first and the last year of each plan or scenario, %. For South Africa, capacity under the 2022 plan is shown. Periods differ. The Kazakhstan series are model scenarios, not an official forecast. Sources: country documents (Table S19); authors' calculations.*
 
-In Kazakhstan, only the Low-carbon power mix gives a deep reduction of coal generation: 96% and 94% by 2050. By 2030 even this mix brings almost no decline: −0.1% and +17.4%.
+In Kazakhstan, only the Low-carbon power mix cuts coal generation deeply: 96% and 94% by 2050. By 2030 even this mix brings almost no decline: −0.1% and +17.4%.
 
 **Industrial processes.** In IPPU emissions per person, Kazakhstan is second only to Russia among the seven countries: 1.25 t CO2eq against 1.67 t (Table 10). The IPPU share of national emissions does not stand out: 7.2%, against 4.3 to 11.3% in the other countries.
 
