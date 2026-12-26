@@ -91,7 +91,7 @@ The target length of the main text is 8,000–9,000 words without references (a 
 | 3.5 IPPU | three scenarios; the same under common growth | manuscript, 3.5–3.6 | shorten; add the new calculation |
 | 3.6 Comparison with the Strategy's reference levels | the table of Section 1 | `energy_scenario_levers_kz.csv` | write anew |
 | 3.7 Kazakhstan and six countries | current position, targets, coal plans, industrial processes | `country_comparison_en.md` | shorten; indicator tables go to the supplement |
-| 3.8 What is missing to reach the 2050 reference level | back-calculation beyond Combined; not a scenario | `energy_gap_to_strategy_2040_2050_crt2026.csv` | draft ready: `article/06_gap_en.md` |
+| 3.8 The gap to the 2050 reference level | back-calculation beyond Combined; not a scenario | `energy_gap_to_strategy_2040_2050_crt2026.csv` | draft ready: `article/06_gap_en.md` |
 | 3.9 Robustness of the Energy conclusions | which conclusions hold under other assumptions | `energy_scenario_sensitivity_2030_2050_crt2026.csv` | draft ready: `article/07_sensitivity_en.md` |
 | **4. Discussion** | | | |
 | 4.1 Are the official plans enough | demand growth offsets the effect | 3.2, 3.6, 3.7 | write anew |
