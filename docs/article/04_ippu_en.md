@@ -8,9 +8,9 @@
 
 **Energy.** According to CRT 2026, emissions of the sector fell from 324.2 Mt CO2eq in 1990 to 156.5 Mt in 1999, then rose to a maximum of 366.1 Mt in 2018 and were 290.1 Mt in 2024, 10.5% below 1990 (Figure 1). Electricity and heat production (1.A.1.a) remains the largest source: 141.7 Mt, or 48.8% of the sector's emissions in 2024.
 
-The fall of 76.0 Mt after 2018 cannot be treated entirely as an emission reduction. The category "Other" (1.A.5) decreased from 72.6 to 2.8 Mt, and accounting plays a visible part in this change: in 2018 it contained an unusually high emission factor for liquid fuel and a balancing estimate of gas use. Without 1.A.5 and the motor fuel of the population, emissions rose from 279.0 to 287.2 Mt. The available data do not show which part of the fall is real (Section S14 of the supplement).
+The fall of 76.0 Mt after 2018 cannot be treated entirely as an emission reduction. The category "Other" (1.A.5) decreased from 72.6 to 2.8 Mt, and accounting plays a visible part in this. Without 1.A.5 and the motor fuel of the population, emissions rose from 279.0 to 287.2 Mt. The available data do not show which part of the fall is real (Section S14 of the supplement).
 
-For the scenarios, the reliability of the base year matters more. In 2024, 1.A.5 accounts for 1.0% of the sector's emissions, and the sectoral and reference approaches of the inventory differ by 1.3% in CO2, less than in any other year since 2010.
+For the scenarios, the reliability of the base year matters more. In 2024, 1.A.5 accounts for 1.0% of the sector's emissions, and the sectoral and reference approaches of the inventory differ by 1.3% in CO2.
 
 ![Figure 1](../../figures/figure_12_energy_ippu_emissions_1990_2024_crt2026.png)
 
@@ -18,7 +18,7 @@ For the scenarios, the reliability of the base year matters more. In 2024, 1.A.5
 
 **IPPU.** According to CRT 2026, emissions of the sector fell from 18,018.3 kt CO2eq in 1990 to 7,705.1 kt in 1996 and then rose to 25,789.9 kt in 2024. This is the highest value of the whole series: 43.1% above 1990 and 8.0% above 2023. The composition changed at the same time. Metal industry remained the largest category, but its share fell from 76.3% to 47.6%; the share of mineral industry rose from 16.1% to 35.8%; and F-gases, absent from the inventory in 1990, reached 12.0% (Figures S1 and S2).
 
-The historical series depends markedly on the inventory version. CRT 2026 gives lower IPPU emissions than the previous submission, CRT 2025 (Republic of Kazakhstan, 2025a), in every year of 1990–2023: by 20.8% in 1990 and by 10.8% in 2023 (Figure S3). The GWPs are the same, so the difference is a recalculation. Its main cause is sinter: to remove double counting, the inventory recalculated the whole series, which accounts for 94.1% of the difference in 1990 and 85.2% in 2023 (Table S9). Growth from 1996 to 2023 is 210.0% in CRT 2026 against 118.4% in CRT 2025. Series and base levels are therefore comparable only within one submission: on the CRT 2026 base, the Moderate and Ambitious values are 6.5–8.6% lower than on the CRT 2025 base (Table S11).
+The historical series depends markedly on the inventory version. CRT 2026 gives lower IPPU emissions than the previous submission, CRT 2025 (Republic of Kazakhstan, 2025a), in every year of 1990–2023: by 20.8% in 1990 and by 10.8% in 2023 (Figure S3). The GWPs are the same, so the difference is a recalculation. Its main cause is sinter: to remove double counting, the inventory recalculated the whole series, which accounts for 94.1% of the difference in 1990 and 85.2% in 2023 (Table S9). Series and base levels are therefore comparable only within one submission: on the CRT 2026 base, the Moderate and Ambitious values are 6.5–8.6% lower than on the CRT 2025 base (Table S11).
 
 ## 3.5. IPPU scenarios
 
@@ -41,7 +41,7 @@ Source: authors' calculations. The 15 model branches only; no reduction is assum
 
 *Figure 4. Avoided emissions relative to the Baseline by process group in 2030 and 2050 with constant production, kt CO2eq (AR5 GWP100). Source: authors' calculations.*
 
-**With the same growth as in Energy**, the conclusion changes (Figure 5). In the Baseline, emissions in 2050 reach 36,403 kt under low demand and 47,499 kt under high demand. The factors reduce them in the same proportion as before, but from a higher level.
+**With the same growth as in Energy**, the conclusion changes (Figure 5). In the IPPU Baseline, emissions in 2050 reach 36,403 kt under low demand (growth of 1.9% per year) and 47,499 kt under high demand (3.0% per year). The factors reduce them in the same proportion as before, but from a higher level.
 
 - **Moderate does not hold emissions at the 2024 level** under either demand variant: in 2050 they are 15.4% and 50.5% higher. Under low demand the excess comes mainly from other uses of carbonates (2.A.4), for which no measures are assumed: without them, with them constant or with the factors of the mineral group it would be 3.7–4.7% (30.1–36.6% under high demand; Table S31).
 - **Ambitious lowers them markedly only under low demand**, by 25.5%. Under high demand, emissions rise to 23,146 kt in 2037 and by 2050 return almost to the initial level (−2.9%). 2.A.4 then makes up 39.3% of the remainder under either demand variant.
@@ -50,6 +50,4 @@ Source: authors' calculations. The 15 model branches only; no reduction is assum
 
 *Figure 5. IPPU emissions in 2050 in the three scenarios with constant production and with common growth with Energy, kt CO2eq (AR5 GWP100). The dashed line is the 2024 level (22,088). Only the 15 model branches; applying the energy-use index to output is an author assumption. Source: authors' calculations.*
 
-The condition can be expressed as a growth rate. Emissions in 2050 stay at the 2024 level if production grows on average by 1.4% per year with the Moderate factors and by 3.1% with the Ambitious factors. Common growth is 1.9% and 3.0% per year.
-
-The sensitivity analysis (Tables S12 and S13) shows the same limit: if production grows by 2.0% per year, the factors matter 1.6 times more than growth, and at 2.8% both have the same effect.
+The condition can be expressed as a growth rate. Emissions in 2050 stay at the 2024 level if production grows on average by 1.4% per year with the Moderate factors and by 3.1% with the Ambitious factors.

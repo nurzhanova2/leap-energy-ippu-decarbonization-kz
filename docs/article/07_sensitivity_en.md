@@ -6,11 +6,11 @@
 
 ## 3.9. Robustness of the Energy conclusions
 
-The main conclusion is robust: none of the 22 assumptions that affect Combined in 2050 alone brings it down to the reference level of 135.8 Mt CO2eq (27 were tested in all). The growth of emissions in Official plans is robust too: among single assumptions, only an almost complete absence of demand growth stops it. The order of the middle scenarios and the leading role of heat are less certain (Table 10).
+The main conclusion is robust: none of the 22 assumptions that affect Combined in 2050 alone brings it down to the reference level of 135.8 Mt CO2eq (27 were tested in all). The growth of emissions in Official plans is robust too: among single assumptions, only an almost complete absence of demand growth stops it. The order of the middle scenarios and the leading role of heat are less certain (Table 9).
 
-**Method.** We changed one assumption at a time and recalculated the scenarios with the same model under both demand variants. Almost all ranges are illustrative author assumptions; five rest partly or fully on sources (Table S21). For each conclusion we found the nearest value at which it stops holding. No probabilities were assigned.
+**Method.** We changed one assumption at a time and recalculated the scenarios with the same model under both demand variants. Almost all ranges are illustrative author assumptions; five rest partly or fully on sources (Table S21). For each conclusion we found the nearest value at which it stops holding.
 
-**Table 10. Which conclusions about 2050 hold.** The first value is for low demand and the second for high demand.
+**Table 9. Which conclusions about 2050 hold.** The first value is for low demand and the second for high demand.
 
 | Conclusion | When one assumption changes | What changes it |
 |---|---|---|
@@ -30,10 +30,10 @@ Source: authors' calculations. "Nuclear share of the assumed one" is the ratio t
 
 *Figure 10. Change in Energy emissions in 2050 when one assumption changes, high demand, Mt CO2eq (GWP100 AR5). The nine largest effects are shown. Under each name: the value that lowers emissions, the reference and the value that raises them. The ranges are mostly illustrative. Source: authors' calculations.*
 
-**Heat.** The conclusion about heat depends on how plant fuel is split, because the inventory gives it as one sum. If heat is given fuel at an efficiency of 75%, the average for boilers in the Electricity Sector Concept (Government of the Republic of Kazakhstan, 2023b, Section 2.5), emissions in 2024 do not change, but electricity becomes the largest remainder of Combined: 54.1 and 70.8 Mt against 41.6 and 48.5 Mt for heat. The sum of the two groups changes less: 95.7 and 119.3 Mt instead of 107.3 and 130.5 Mt. The effects of the middle scenarios then differ more (Table S29).
+**Heat.** If heat is given fuel at an efficiency of 75%, the average for boilers in the Electricity Sector Concept (Government of the Republic of Kazakhstan, 2023b, Section 2.5), emissions in 2024 do not change, but electricity becomes the largest remainder of Combined: 54.1 and 70.8 Mt against 41.6 and 48.5 Mt for heat. The sum of the two groups changes less: 95.7 and 119.3 Mt instead of 107.3 and 130.5 Mt.
 
-**Historical elasticity.** With an elasticity of 0.14 or 1.08 (Section 2.4), the demand variants coincide in 2050. In the first case Combined gives 190.9 Mt, 55.1 Mt above the reference level, and Low-carbon power, at 283.1 Mt, falls slightly below the 2024 level. In the second, Combined gives 360.1 Mt and Official plans 552.1 Mt, and all seven scenarios exceed the 2024 level (Table S29).
+**Historical elasticity.** With an elasticity of 0.14 or 1.08 (Section 2.4), the demand variants coincide in 2050. Combined then gives 190.9 Mt, 55.1 Mt above the reference level, or 360.1 Mt. In the first case Low-carbon power, at 283.1 Mt, is slightly below the 2024 level; in the second, all seven scenarios exceed it (Table S29).
 
-**Extreme cases.** If all assumptions take their unfavourable values at once, Combined gives 554.0 and 799.3 Mt. This is not a likely interval.
+**Extreme cases.** If all assumptions are unfavourable at once, Combined gives 554.0 and 799.3 Mt; this is not a likely interval.
 
-**Limitations.** The assumptions were changed independently, although in reality they are linked: GDP growth, for example, affects the pace of plant construction. We tested parameter values, not the structure of the model. Net electricity imports are held constant; they, population growth and inventory recalculations were not tested. Sources support the ratios for replacing fuels with electricity only in part (Section S12 of the supplement).
+**Limitations.** The assumptions were changed independently, although in reality they are linked: GDP growth, for example, affects the pace of plant construction. We tested parameter values, not the structure of the model. Net electricity imports are held constant; they, population growth and inventory recalculations were not tested.

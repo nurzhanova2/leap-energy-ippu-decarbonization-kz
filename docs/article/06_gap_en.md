@@ -6,13 +6,13 @@
 
 ## 3.8. What is missing to reach the 2050 reference level
 
-To reach the reference level, both electricity and heat have to become clean and, under high demand, one more group of sources. In 2050 the measures of Combined would need a further cut of 108.4 and 161.0 Mt. This is 44.4% and 54.2% of the emissions that remain in Combined.
+In 2050 the measures of Combined would need a further cut of 108.4 and 161.0 Mt, which is 44.4% and 54.2% of the emissions that remain in Combined. The reference level can be reached in different ways: by cutting all groups of sources by 44–59%, or by removing fully at least two groups under low demand and three under high demand.
 
 **Method.** The reference level covers all sectors. The weakest condition gives this whole level to Energy. We then left 20, 40 and 60 Mt to the other sectors (illustrative values).
 
-The extra cuts are placed on top of Combined and recalculated with the same model. Two extreme methods are used. In the first, an energy carrier without emissions, supplied from outside the model boundary, replaces the emitting source. In the second, electricity generated with the Combined mix replaces fuels and heat. The ranges in Table 9 are the difference between them; the assumptions are in Section S12 of the supplement.
+The extra cuts are placed on top of Combined and recalculated with the same model. Two extreme methods are used. In the first, an energy carrier without emissions, supplied from outside the model boundary, replaces the emitting source. In the second, electricity generated with the Combined mix replaces fuels and heat. The ranges in Table 8 are the difference between them; the assumptions are in Section S12 of the supplement.
 
-**Table 9. Conditions under which Energy falls to the reference level in 2050, by the amount taken by other sectors.**
+**Table 8. Conditions under which Energy falls to the reference level in 2050, by the amount taken by other sectors.**
 
 | Indicator | Demand | 0 Mt | 20 Mt | 40 Mt | 60 Mt |
 |---|---|---:|---:|---:|---:|
@@ -28,7 +28,9 @@ The extra cuts are placed on top of Combined and recalculated with the same mode
 
 Source: authors' calculations. Groups: electricity, heat, energy industries' own use, industry, transport, buildings and other sectors, fugitive emissions from coal, fugitive emissions from oil and gas. The percentage cut is the share of emitting energy that is replaced and, for fugitive emissions, the share of the emissions themselves. The full table is Table S20.
 
-**Which groups matter most.** Under the adopted split of plant fuel, heat gives the most: replacing it fully lowers the emissions of Combined by 70.4 and 82.2 Mt, or by 63.8 and 74.5 Mt if electricity with the Combined mix replaces it. With a heat efficiency of 75%, electricity is the larger remainder (Section 3.9), so the conclusion about their sum is firmer. If both electricity and heat are free of emissions, the result depends on demand (Figure 9). Under low demand, 136.0 Mt remains, which is about at the reference level. Under high demand, 165.3 Mt remains, and a third group is needed; transport, buildings, industry or own use would do, but fugitive emissions would not. If other sectors need 60 Mt, four groups have to be removed fully under low demand and five under high demand.
+**Which groups matter most.** If a carrier without emissions replaces the sources, heat and buildings are enough under low demand (135.1 Mt remains), and heat, transport and buildings under high demand (135.3 Mt). If electricity with the Combined mix replaces them, three groups are needed already under low demand; hence "2–3" in Table 8. Another way is electricity and heat together (Figure 9): under low demand 136.0 Mt remains, slightly above the reference level, and under high demand 165.3 Mt remains, so a third group is needed. If other sectors need 60 Mt, four groups have to be removed fully under low demand and five under high demand.
+
+Under the adopted split of plant fuel, heat gives the most: replacing it fully lowers the emissions of Combined by 70.4 and 82.2 Mt, or by 63.8 and 74.5 Mt if electricity with the Combined mix replaces it. With a heat efficiency of 75%, electricity is the larger remainder (Section 3.9), so it is safer to speak of the two together.
 
 ![Figure 9](../../figures/figure_14_energy_gap_to_strategy_2050_crt2026.png)
 

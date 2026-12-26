@@ -46,9 +46,15 @@ CITE = {
     "heaps2022leap": (["Heaps"], "2022"),
     "kazakhstan2023ndc": (["Government of the Republic of Kazakhstan"], "2023a"),
     "kazakhstan2023powerconcept": (["Government of the Republic of Kazakhstan"], "2023b"),
-    "kazakhstan2025gasplan": (["Government of the Republic of Kazakhstan"], "2025"),
-    "kazakhstan2026coal": (["Government of the Republic of Kazakhstan"], "2026"),
+    "kazakhstan2025gasplan": (["Government of the Republic of Kazakhstan"], "2025a"),
+    "kazakhstan2025refining": (["Government of the Republic of Kazakhstan"], "2025b"),
+    "kazakhstan2024power": (["Government of the Republic of Kazakhstan"], "2024a"),
+    "kazakhstan2024natproject": (["Government of the Republic of Kazakhstan"], "2024b"),
+    "kazakhstan2026coal": (["Government of the Republic of Kazakhstan"], "2026a"),
+    "kazakhstan2026gas": (["Government of the Republic of Kazakhstan"], "2026b"),
     "kazakhstan2023strategy2060": (["President of the Republic of Kazakhstan"], "2023"),
+    "kazakhstan2024green": (["President of the Republic of Kazakhstan"], "2024"),
+    "kazakhstan2026nuclear": (["President of the Republic of Kazakhstan"], "2026"),
     "iea2018cement": (["IEA and Cement Sustainability Initiative"], "2018"),
     "iea2020steel": (["IEA"], "2020"),
     "iea2021ammonia": (["IEA"], "2021"),
@@ -69,6 +75,7 @@ CITE = {
     "kazakhstan2025crt": (["Republic of Kazakhstan"], "2025a"),
     "kazakhstan2025fmcp": (["Republic of Kazakhstan"], "2025b"),
     "kazakhstan2025nid": (["Republic of Kazakhstan"], "2025c"),
+    "kazakhstan2025btr1": (["Republic of Kazakhstan"], "2025d"),
     "kazakhstan2026crt": (["Republic of Kazakhstan"], "2026a"),
     "kazakhstan2026nid": (["Republic of Kazakhstan"], "2026b"),
     "bns2025industrial": (["BNS", "Bureau of National Statistics"], "2022–2026"),
@@ -108,7 +115,7 @@ CITE = {
     "laegreid2023coal": (["Lægreid et al."], "2023"),
     "muttitt2023coal": (["Muttitt et al."], "2023"),
 }
-YEAR = r"(?<![\w–.])(?:19|20)\d\d(?:–(?:19|20)\d\d)?[a-c]?(?![\w%])"
+YEAR = r"(?<![\w–.])(?:19|20)\d\d(?:–(?:19|20)\d\d)?[a-d]?(?![\w%])"
 
 
 def citations(text: str) -> tuple[set[str], list[str]]:
@@ -141,7 +148,7 @@ def citations(text: str) -> tuple[set[str], list[str]]:
             else:
                 unknown.append(f"{name} {y}")
     # Any other "Name (2024" or "Name, 2024)" is a citation that the table above does not know.
-    for m in re.finditer(r"([A-ZÜ][\w.’'-]+(?: et al\.)?)(?: \((20\d\d[a-c]?)[,);]|, (20\d\d[a-c]?)(?:\)|, (?:с|pp?|табл|Table|рис|Fig)\b))", text):
+    for m in re.finditer(r"([A-ZÜ][\w.’'-]+(?: et al\.)?)(?: \((20\d\d[a-d]?)[,);]|, (20\d\d[a-d]?)(?:\)|, (?:с|pp?|табл|Table|рис|Fig)\b))", text):
         if not any(n.endswith(m[1]) for n in names) and not re.match(r"(CRT|CRF|NID|LEAP|CO2)", m[1]):
             unknown.append(m[0])
     return found, unknown

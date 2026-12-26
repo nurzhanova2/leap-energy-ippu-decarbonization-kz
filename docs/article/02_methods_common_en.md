@@ -34,7 +34,7 @@ Source: CRT 2026 (Republic of Kazakhstan, 2026a); authors' calculations. Within 
 
 We do not draw a boundary of our own but keep that of the inventory. Energy includes fuel combustion (1.A), also in industrial furnaces and boilers, and fugitive emissions (1.B). IPPU includes the emissions of the processes themselves: decomposition of carbonates, use of carbon as a reductant, and chemical reactions. A cement plant therefore appears in both models: its fuel in 1.A.2 and the CO2 from limestone in 2.A.1.
 
-The flows that could enter both sectors are metallurgical coke, blast furnace and coke oven gas for sinter, and natural gas for ammonia and pellets. According to NID 2026, they are counted only in IPPU (Republic of Kazakhstan, 2026b, pp. 81, 210, 230, 233; details in Section S1 of the supplement). There is thus no double counting between the two models in the base year. For pellets this is stated, but discrepancies in the NID text leave it not fully confirmed; the amount concerned is 363.8 kt, or 1.6% of the IPPU boundary. The "process" emissions of the inventory therefore include some fuel combustion.
+The flows that could enter both sectors are metallurgical coke, blast furnace and coke oven gas for sinter, and natural gas for ammonia and pellets. According to NID 2026, they are counted only in IPPU (Republic of Kazakhstan, 2026b, pp. 81, 210, 230, 233; details in Section S1 of the supplement). There is thus no double counting between the two models in the base year. For pellets this is stated, but discrepancies in the NID text leave it not fully confirmed; the amount concerned is 363.8 kt, or 1.6% of the IPPU boundary.
 
 A shared boundary does not make the sectors independent. The models do not describe the links between them: the additional demand for electricity and hydrogen if metallurgy is transformed, and the lower emissions from coke making and coal mining if less coke is used. For this reason, and because coverage differs, the results of the two sectors are shown side by side and are not summed.
 
@@ -48,7 +48,7 @@ $$E_{i}(t) = E_{i}(2024) \cdot A_{i}(t) \cdot f_{i}(t)$$
 
 Here i is the branch and A the production index (2024 = 1). Factors change linearly between 2024, 2030 and 2050; their values are given in Table 2.
 
-The factors are author assumptions about the depth of reduction, not technological potentials, official targets or the result of cost optimisation. They represent portfolios of known measures: clinker substitution and CO2 capture in the mineral industry; low-carbon reduction, capture and, in part, scrap in metallurgy; N2O abatement and process change in the chemical industry. Large amounts of scrap are not expected in Kazakhstan (Holtz et al., 2025, p. 34). Section S4 of the supplement compares them with the literature.
+The factors are author assumptions about the depth of reduction, not technological potentials, official targets or the result of cost optimisation. They represent portfolios of known measures: clinker substitution and CO2 capture in the mineral industry; low-carbon reduction, capture and, in part, scrap in metallurgy; N2O abatement and process change in the chemical industry. Section S4 of the supplement compares them with the literature.
 
 No reduction is assumed for category 2.A.4. Almost all of it (97.3%) is the use of limestone and dolomite, which the inventory defines as a residual: domestic sales less known consumption in other production (Republic of Kazakhstan, 2026b, pp. 203–204). The final consumers are not identified, so no specific measure can be assigned to them.
 
@@ -74,10 +74,10 @@ The comparison is descriptive: countries are not ranked and compliance with comm
 
 ## 2.8. How the calculations were performed
 
-**Energy.** All seven scenarios under two demand variants were calculated twice: in Python with the formulas of the model and in LEAP 2027.1.0.2 (Heaps, 2022), where demand, electricity and heat production, networks and fugitive emissions were built. The totals for 2024, 2030, 2040 and 2050 differ by no more than 0.023%, and individual process-level rows by up to 0.101%. The shares of plants in generation and the fugitive emissions from coal mining were entered in LEAP as ready series from the Python calculation.
+**Energy.** All seven scenarios under two demand variants were calculated twice: in Python with the formulas of the model and in LEAP 2027.1.0.2 (Heaps, 2022), where demand, electricity and heat production, networks and fugitive emissions were built. The totals for 2024, 2030, 2040 and 2050 differ by no more than 0.023%, and individual process-level rows by up to 0.101%. LEAP itself calculated demand, generation, network losses, fuel use and combustion emissions. It received the shares of plants in generation and the fugitive emissions from coal mining as ready series from Python.
 
 **IPPU.** The three main scenarios were calculated in LEAP 2027.1.0.2 and in Python; the totals differ by no more than 0.001%. The variants with common growth were calculated only in Python.
 
-**Only in Python** were the sensitivity analysis (Section 3.9), the gap to the Strategy reference level (Section 3.8) and the country comparison also carried out.
+**Only in Python** were the sensitivity analysis (Section 3.9), the supporting checks, the gap to the Strategy reference level (Section 3.8) and the country comparison also carried out.
 
-The tables and figures give the Python results. The reconciliation with LEAP confirms that the arithmetic is correct, not the assumptions themselves: the two calculations share their input data.
+The tables and figures give the Python results. The reconciliation confirms the arithmetic only of what LEAP calculated itself; it tests neither the ready series nor the assumptions.
