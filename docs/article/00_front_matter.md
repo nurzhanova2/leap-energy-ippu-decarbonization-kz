@@ -14,8 +14,6 @@ English version: [00_front_matter_en.md](00_front_matter_en.md).
 
 Astana IT University, Астана, Казахстан
 
-[Порядок авторов предварительный; контактного автора и ORCID заполняют авторы]
-
 ## abstract
 
 ## Аннотация

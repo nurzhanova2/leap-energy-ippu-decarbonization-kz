@@ -14,8 +14,6 @@ Zarina Nurzhanova, Ayagoz Khamzina, Nurkhat Zhakiyev
 
 Astana IT University, Astana, Kazakhstan
 
-[The order of authors is preliminary; corresponding author and ORCID to be completed by the authors]
-
 ## abstract
 
 ## Abstract
