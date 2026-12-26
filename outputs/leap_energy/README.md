@@ -9,7 +9,7 @@ LEAP 2027.1.0.2, the transformation modules (1.A.1.a), the 16 fugitive branches
 entered by `scripts/build_leap_energy_scenarios.py` and reconciled by
 `scripts/reconcile_leap_energy_scenarios.py` (2026-12-25 log entry).
 
-> **The Energy reconciliation files belong to the previous version of the scenarios (25.12.2026).** On 26.12.2026 the scenarios were recalculated in Python (plant efficiencies, nuclear, hydropower, hydrogen) and have not been entered into LEAP yet, so the Python columns of these files do not match the current files in `data/processed/`. What to change in LEAP is in the [runbook](../../docs/leap_energy_build_runbook_en.md#what-to-change-in-leap-after-the-recalculation-of-26122026). The IPPU reconciliation is not affected.
+> **The current Energy reconciliation is in `recalculated/`.** On 26.12.2026 the scenarios were recalculated in Python (plant efficiencies, nuclear, hydropower, hydrogen), entered into LEAP and calculated: totals differ by no more than 0.027%. The Energy files in this folder itself belong to the previous version of 25.12.2026 and do not match the current files in `data/processed/`. The IPPU reconciliation is not affected.
 
 Files:
 

@@ -30,7 +30,7 @@ Kazakhstan aims at carbon neutrality by 2060, but depends on coal and a growing 
 
 **Data availability.** The input data come from the sources given in the reference list. The calculated tables and scenario parameters are kept in the project repository, which is currently private. [Terms of access and link to be completed by the authors]
 
-**Code availability.** The numbers given were calculated in Python; the main IPPU scenarios were also calculated in LEAP 2027.1.0.2. LEAP calculated the previous version of the Energy scenarios, but not yet the present one [to be updated after a new calculation]. The scripts are in the same repository. [Terms of access and link to be completed by the authors]
+**Code availability.** The numbers given were calculated in Python; the Energy scenarios and the main IPPU scenarios were also calculated in LEAP 2027.1.0.2. The scripts are in the same repository. [Terms of access and link to be completed by the authors]
 
 **Author contributions.** [To be completed by the authors]
 

@@ -111,7 +111,7 @@ The model is implemented in LEAP 2027.1.0.2 (initially in 2026.5.0.1); results a
 
 ### Status and rules
 
-- The Energy scenarios are calculated in Python by a script that repeats the formulas of the LEAP model, and in LEAP 2027.1.0.2; the totals differ by no more than 0.023%. The sensitivity analysis, the gap to the Strategy and the country comparison were done only in Python. Texts must say so directly.
+- The Energy scenarios are calculated in Python by a script that repeats the formulas of the LEAP model, and in LEAP 2027.1.0.2; the totals differ by no more than 0.027%. The sensitivity analysis, the gap to the Strategy and the country comparison were done only in Python. Texts must say so directly.
 - Scenario values come from sources that were opened, with page or table; anything else is marked as an author assumption in the parameter table.
 - The comparison is descriptive: it does not assess compliance and does not rank countries.
 - Documents: [energy scenario protocol](docs/leap_energy_scenarios_2024_2050_en.md), [model structure](docs/leap_energy_model_structure_en.md), [inventory methods](docs/energy_methodology_review_en.md), [country comparison](docs/country_comparison_en.md).

@@ -30,4 +30,4 @@
 
 Figures 1–5 without a suffix use the CRT 2025 submission and are kept for the comparison of submissions; the versions with the suffix `_crt2026` are the main ones. Figures 4–7 cover only the explicit process-emissions boundary described in [the scenario protocol](../docs/leap_scenarios_2023_2050_en.md); they are not national-total IPPU projections.
 
-Figures 8–9 cover the Energy sector (IPCC sector 1) and are drawn from the Python calculation; LEAP 2027.1.0.2 gives the same totals within 0.023%; see [the energy scenario protocol](../docs/leap_energy_scenarios_2024_2050_en.md). Figures 10–11 belong to the [country comparison](../docs/country_comparison_en.md).
+Figures 8–9 cover the Energy sector (IPCC sector 1) and are drawn from the Python calculation; LEAP 2027.1.0.2 gives the same totals within 0.027%; see [the energy scenario protocol](../docs/leap_energy_scenarios_2024_2050_en.md). Figures 10–11 belong to the [country comparison](../docs/country_comparison_en.md).

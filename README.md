@@ -30,7 +30,7 @@ It also compares Kazakhstan with Poland, South Africa, Russia, Azerbaijan, Uzbek
 | IPPU scenarios, 2024–2050 | Baseline, Moderate, Ambitious; literature-based factors; growth variants; sensitivity | computed with LEAP `Interp()` expressions, reproduced in Python |
 | Energy sector data | CRT 2026 (1990–2024), BNS energy balance 2021–2025, demand drivers | complete |
 | Energy base year 2024 | 81 demand fuel branches in 19 subsectors, power and heat modules, 16 fugitive branches | calculated in full in LEAP 2027.1.0.2 |
-| Energy scenarios, 2024–2050 | seven scenarios under two demand variants (14 runs) | calculated in Python and in LEAP 2027.1.0.2; totals differ by no more than 0.023% |
+| Energy scenarios, 2024–2050 | seven scenarios under two demand variants (14 runs) | calculated in Python and in LEAP 2027.1.0.2; totals differ by no more than 0.027% |
 | Country comparison | six countries and the world: indicators, targets, coal plans | first pass complete |
 | Manuscript | IPPU part: sections 1–5, tables, Figures 1–7, references | draft in English and Russian |
 | Manuscript | Energy part and country comparison | not written yet; material is in the protocols |

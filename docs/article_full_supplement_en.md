@@ -331,7 +331,7 @@ Among single assumptions (Figure S6), the stress test has the largest effect on 
 
 ## S11. Energy and the country comparison
 
-Table S14 gives the values needed to repeat the scenarios; the full list, with the basis of every row, is in the parameter file. Demand growth, plant efficiency and network losses are described in Sections 2.3 and 2.4 of the main text. Values change linearly between the years shown and stay constant after the last one. These values were calculated in Python only. LEAP 2027.1.0.2 calculated the previous version of the scenarios, with other assumptions about the split of plant fuel, nuclear power, hydropower and hydrogen; its reconciliation is in `outputs/leap_energy/leap_scenario_reconciliation_2024_2050.csv`. It does not confirm the present numbers; the text will be updated after a new LEAP calculation.
+Table S14 gives the values needed to repeat the scenarios; the full list, with the basis of every row, is in the parameter file. Demand growth, plant efficiency and network losses are described in Sections 2.3 and 2.4 of the main text. Values change linearly between the years shown and stay constant after the last one. The scenarios with these values were calculated in Python and in LEAP 2027.1.0.2; the reconciliation (2,968 comparisons) is in `outputs/leap_energy/recalculated/leap_scenario_reconciliation_2024_2050.csv`. The largest difference, 0.101%, is in 2030 in Low-carbon power and Combined: the generation shares of the source table sum to 100.08%.
 
 **Table S14. Parameters of the Energy scenarios.** Shares are in per cent of output. Where two values are given, the first is for low and the second for high demand.
 

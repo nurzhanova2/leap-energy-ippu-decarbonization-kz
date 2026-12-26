@@ -207,7 +207,7 @@ The work was done in LEAP 2027.1.0.2 on the author's computer through LEAP's MCP
 - Now used in the calculation: the split of plant fuel by plant type (efficiencies 40.9112% and 48.9654% instead of 44.7478%), rows K363–K364 (nuclear 6.0 and 8.4 GW), K369–K370 and K399–K408. The set of 7 scenarios and two demand variants did not change.
 - Control: fuel use and emissions of 2024 did not change (289,997.8 kt); with the previous assumptions restored the previous results are obtained with a difference of 0.0.
 - The coverage classes of official targets were recorded in `data/metadata/policy_target_coverage.csv` from documents already stored. The methane target comes from an IEA publication and was not checked against the NDC text.
-- The new version has not been entered into LEAP; the Energy reconciliation files in `outputs/leap_energy/` belong to the previous version.
+- The new version was entered into LEAP 2027.1.0.2 and calculated on the same day: efficiencies of eight processes and 14 scenarios (1,068 expressions). Reconciliation: 2,968 comparisons, totals within 0.027%, 14 process-level rows of 2030 at 0.100–0.101%. The files are in `outputs/leap_energy/recalculated/`; the earlier files in `outputs/leap_energy/` belong to the version of 25.12.2026.
 
 ### Second Biennial Transparency Report of Kazakhstan (26 December 2026)
 

@@ -183,7 +183,7 @@ Countries are not ranked. Coal plans are compared by the change within each seri
 
 ### 2.8. How the calculations were performed
 
-**Energy.** The numbers given here were calculated in Python with the formulas of the model. LEAP 2027.1.0.2 (Heaps, 2022) contains the same structure (demand, electricity and heat production, networks and fugitive emissions), but it calculated the previous version of the scenarios, with other assumptions about the split of plant fuel, nuclear power, hydropower and hydrogen. For that version the totals of Python and LEAP differed by no more than 0.023%, and individual process-level rows by up to 0.101%. That reconciliation does not confirm the present numbers. [To be updated after a new LEAP calculation]
+**Energy.** All 14 scenario variants were calculated in LEAP 2027.1.0.2 (Heaps, 2022) and in Python with the same structure: demand, electricity and heat production, networks and fugitive emissions. The totals for 2024, 2030, 2040 and 2050 differ by no more than 0.027%, and individual process-level rows by up to 0.101%. The generation shares of plants and the methane from coal mining were entered into LEAP as ready-made series from the Python calculation; the program computes the rest itself.
 
 **IPPU.** The three main scenarios were calculated in LEAP 2027.1.0.2 and in Python; the totals differ by no more than 0.001%. The variants with common growth were calculated only in Python.
 
@@ -517,13 +517,13 @@ The official numerical targets found in documents of 2023–2026 (without NDC 3.
 4. **IPPU.** Without process changes, emissions follow production. Under growth shared with Energy, Moderate does not keep them at the 2024 level, although under low demand the excess comes mainly from 2.A.4; Ambitious lowers them noticeably only under low demand.
 5. **Country comparison.** The Polish plan projects a fall in coal-fired generation of 35–49% in five years; in Official plans it falls in 26 years by 38% and 19%. In IPPU emissions per person, Kazakhstan is second to Russia among the seven countries.
 
-We suggest three directions. The first is measurable targets for the sources that have none: heat, transport, own use of the energy industries and industrial processes. The second is agreed volumes of coal, nuclear, wind and solar generation, not only shares. The third is separate measures for industrial processes. The next research steps are to repeat the calculation in LEAP, to check the classes of the targets independently, to link the two sectors through hydrogen, electricity and coke, and to add F-gases.
+We suggest three directions. The first is measurable targets for the sources that have none: heat, transport, own use of the energy industries and industrial processes. The second is agreed volumes of coal, nuclear, wind and solar generation, not only shares. The third is separate measures for industrial processes. The next research steps are to check the classes of the targets independently, to link the two sectors through hydrogen, electricity and coke, and to add F-gases.
 
 ## Declarations
 
 **Data availability.** The input data come from the sources given in the reference list. The calculated tables and scenario parameters are kept in the project repository, which is currently private. [Terms of access and link to be completed by the authors]
 
-**Code availability.** The numbers given were calculated in Python; the main IPPU scenarios were also calculated in LEAP 2027.1.0.2. LEAP calculated the previous version of the Energy scenarios, but not yet the present one [to be updated after a new calculation]. The scripts are in the same repository. [Terms of access and link to be completed by the authors]
+**Code availability.** The numbers given were calculated in Python; the Energy scenarios and the main IPPU scenarios were also calculated in LEAP 2027.1.0.2. The scripts are in the same repository. [Terms of access and link to be completed by the authors]
 
 **Author contributions.** [To be completed by the authors]
 

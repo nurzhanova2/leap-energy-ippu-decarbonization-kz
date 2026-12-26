@@ -205,7 +205,7 @@ demand, LEAP exactly the demand).
 
 ### What to change in LEAP after the recalculation of 26.12.2026
 
-Status: the new scenarios are calculated only in Python; they have not been entered into LEAP or checked there. A trial run of the entry script without LEAP passed: 1,068 expressions for the same branches and variables.
+Status: done on 26.12.2026. 1,068 expressions were entered and the area was calculated; 2,968 comparisons, totals differ by no more than 0.027%, and 14 process-level rows of 2030 by 0.100–0.101% (shares sum to 100.08%). The files are in `outputs/leap_energy/recalculated/`. The steps below describe what was done.
 
 1. Make a backup of the area `Kazakhstan Energy`.
 2. In Current Accounts change the efficiency of 8 processes: in `Electricity generation` Coal, Natural gas, Oil products and Biomass from 44.7478 to **40.9112**; in `Heat production` the same four to **48.9654**. The script does not enter efficiencies, it only prints these values. Other base-year data do not change.

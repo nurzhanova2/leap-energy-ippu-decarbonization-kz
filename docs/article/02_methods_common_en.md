@@ -76,7 +76,7 @@ Countries are not ranked. Coal plans are compared by the change within each seri
 
 ## 2.8. How the calculations were performed
 
-**Energy.** The numbers given here were calculated in Python with the formulas of the model. LEAP 2027.1.0.2 (Heaps, 2022) contains the same structure (demand, electricity and heat production, networks and fugitive emissions), but it calculated the previous version of the scenarios, with other assumptions about the split of plant fuel, nuclear power, hydropower and hydrogen. For that version the totals of Python and LEAP differed by no more than 0.023%, and individual process-level rows by up to 0.101%. That reconciliation does not confirm the present numbers. [To be updated after a new LEAP calculation]
+**Energy.** All 14 scenario variants were calculated in LEAP 2027.1.0.2 (Heaps, 2022) and in Python with the same structure: demand, electricity and heat production, networks and fugitive emissions. The totals for 2024, 2030, 2040 and 2050 differ by no more than 0.027%, and individual process-level rows by up to 0.101%. The generation shares of plants and the methane from coal mining were entered into LEAP as ready-made series from the Python calculation; the program computes the rest itself.
 
 **IPPU.** The three main scenarios were calculated in LEAP 2027.1.0.2 and in Python; the totals differ by no more than 0.001%. The variants with common growth were calculated only in Python.
 

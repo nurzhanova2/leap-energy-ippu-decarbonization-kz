@@ -713,7 +713,7 @@ def key_claims(d):
     def pair(stem, name, function, decimals=1):
         add(stem, name, *(function(demand) for demand in DEMAND), decimals=decimals)
 
-    reconciliation = max(abs(float(r["diff_pct"])) for r in read(RECONCILIATION / "leap_scenario_reconciliation_2024_2050.csv")
+    reconciliation = max(abs(float(r["diff_pct"])) for r in read(RECONCILIATION / "recalculated" / "leap_scenario_reconciliation_2024_2050.csv")
                          if r["group"] == "total")
 
     # 02 Methods
@@ -737,7 +737,7 @@ def key_claims(d):
     add(m, "Strategy levels", *(v for level in STRATEGY.values() for v in level))
     add(m, "Energy 1990", h[1990, "1"] / 1000)
     add(m, "largest LEAP/Python difference, Energy totals, %", reconciliation, decimals=3)
-    process = max(abs(float(r["diff_pct"])) for r in read(RECONCILIATION / "leap_scenario_reconciliation_2024_2050.csv"))
+    process = max(abs(float(r["diff_pct"])) for r in read(RECONCILIATION / "recalculated" / "leap_scenario_reconciliation_2024_2050.csv"))
     add(m, "largest LEAP/Python difference, process rows, %", process, decimals=3)
     ippu_difference = max(abs(float(r["diff_pct"])) for r in read(RECONCILIATION / "leap_ippu_scenario_reconciliation_2024_2050.csv"))
     if ippu_difference <= 0.001:   # the text says "not more than 0.001%"
