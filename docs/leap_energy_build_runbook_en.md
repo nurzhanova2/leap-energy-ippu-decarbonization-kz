@@ -164,8 +164,8 @@ The structure (created with the MCP tools; every call is recorded in LEAP's
    `Heat production` (detailed modules, output fuels Electricity and Heat;
    `AddBranch(..., "Process", "Fuel=...")`). The Current Accounts process
    shares are exact, from the plan's `Historical Production` (the plan's
-   `Process Share` column is rounded); thermal efficiency 44.7478, renewables
-   100. Effects are `AddBranch(..., "Effect", "Effect=...")` on the process's
+   `Process Share` column is rounded); thermal efficiency 44.7478 (previous
+   version, new values below), renewables 100. Effects are `AddBranch(..., "Effect", "Effect=...")` on the process's
    feedstock-fuel branch; the CH4 and N2O units switched to kg/TJ
    (`EffectNumUnitID=1`). Electricity imports are the generation module's
    output-fuel `Import Target`, 8,593.801 TJ in every year (the module's import
@@ -202,6 +202,23 @@ LEAP's own results. The LEAP and Python totals differ by at most 0.023%;
 16 process-level rows (Low-carbon power and Combined, 2030) reach 0.101%
 because the source share table sums to 100.08% (Python produces more than
 demand, LEAP exactly the demand).
+
+### What to change in LEAP after the recalculation of 26.12.2026
+
+Status: the new scenarios are calculated only in Python; they have not been entered into LEAP or checked there. A trial run of the entry script without LEAP passed: 1,068 expressions for the same branches and variables.
+
+1. Make a backup of the area `Kazakhstan Energy`.
+2. In Current Accounts change the efficiency of 8 processes: in `Electricity generation` Coal, Natural gas, Oil products and Biomass from 44.7478 to **40.9112**; in `Heat production` the same four to **48.9654**. The script does not enter efficiencies, it only prints these values. Other base-year data do not change.
+3. Enter the scenarios again. 86 of the 1,068 expressions change: 30 generation shares (Official plans, Low-carbon power, Combined) and 56 coal fugitive series (all scenarios). No new branches or processes are needed.
+4. Calculate the area and reconcile. Another folder keeps the previous reconciliation files; the calculation in LEAP is started between the first and the second command:
+
+```bash
+python scripts/build_leap_energy_scenarios.py --all --output-dir outputs/leap_energy/recalculated
+python scripts/reconcile_leap_energy_scenarios.py --output-dir outputs/leap_energy/recalculated
+python scripts/export_leap_scenario_summary.py --output-dir outputs/leap_energy/recalculated
+```
+
+5. Control: 2024 is about 289,981 kt, as before; for 2050 see the table of the [scenario protocol](leap_energy_scenarios_2024_2050_en.md#results).
 
 The Freedonia template scenarios (`Mitigation`, `Efficient Lighting` and the
 rest) do not belong to the model; they were not deleted because deleting

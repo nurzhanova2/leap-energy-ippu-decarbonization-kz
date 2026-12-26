@@ -160,7 +160,7 @@ Digestion`.
    модули, выходные топлива Electricity и Heat; `AddBranch(..., "Process",
    "Fuel=...")`). Доли процессов в Current Accounts — точные, из
    `Historical Production` плана (колонка `Process Share` плана округлена);
-   КПД тепловых процессов 44.7478, у ВИЭ 100. Эффекты — `AddBranch(...,
+   КПД тепловых процессов 44.7478 (прежняя версия, новые значения ниже), у ВИЭ 100. Эффекты — `AddBranch(...,
    "Effect", "Effect=...")` на ветви feedstock-топлива процесса; единицы CH4 и
    N2O переведены в кг/ТДж (`EffectNumUnitID=1`). Импорт электроэнергии —
    `Import Target` выходного топлива модуля генерации, 8 593.801 ТДж во все
@@ -195,6 +195,23 @@ python scripts/export_leap_scenario_summary.py           # сводка в outpu
 Итоги LEAP и Python расходятся ≤0.023%; 16 строк уровня процессов (Low-carbon
 power и Combined, 2030) достигают 0.101% из-за суммы долей 100.08% в исходной
 таблице (Python выпускает больше спроса, LEAP — ровно спрос).
+
+### Что изменить в LEAP после пересчёта 26.12.2026
+
+Состояние: новые сценарии посчитаны только в Python; в LEAP они не вводились и не проверялись. Пробный запуск скрипта ввода без LEAP прошёл: 1 068 выражений по тем же ветвям и переменным.
+
+1. Сделать резервную копию области `Kazakhstan Energy`.
+2. В Current Accounts поменять КПД 8 процессов: в `Electricity generation` — Coal, Natural gas, Oil products, Biomass с 44.7478 на **40.9112**; в `Heat production` — те же четыре на **48.9654**. Скрипт КПД не вводит, только печатает эти значения. Остальные данные базового года не меняются.
+3. Ввести сценарии заново. Изменятся 86 выражений из 1 068: 30 долей выработки (Official plans, Low-carbon power, Combined) и 56 рядов утечек угля (все сценарии). Новых ветвей и процессов не нужно.
+4. Рассчитать область и сверить. Другая папка сохраняет прежние файлы сверки; расчёт в LEAP запускается между первой и второй командой:
+
+```bash
+python scripts/build_leap_energy_scenarios.py --all --output-dir outputs/leap_energy/recalculated
+python scripts/reconcile_leap_energy_scenarios.py --output-dir outputs/leap_energy/recalculated
+python scripts/export_leap_scenario_summary.py --output-dir outputs/leap_energy/recalculated
+```
+
+5. Контроль: 2024 г. — около 289 981 кт, как раньше; 2050 г. — по таблице [протокола сценариев](leap_energy_scenarios_2024_2050.md#результаты).
 
 Шаблонные сценарии Freedonia (`Mitigation`, `Efficient Lighting` и другие) к
 модели не относятся; они не удалены, потому что удаление сценариев в 2026.5

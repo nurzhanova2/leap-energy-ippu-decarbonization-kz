@@ -5,15 +5,19 @@ by scripts/reconcile_leap_energy_scenarios.py from live LEAP values) and writes
 outputs/leap_energy/leap_energy_scenario_results_leap_2024_2050.csv: per
 scenario and year, the gas masses of the three groups as LEAP calculated them,
 the CO2-equivalent (AR5: CO2 = 1, CH4 = 28, N2O = 265) and the difference from
-the Python reference in percent.
+the Python reference in percent. --output-dir names another folder for both files.
 """
 
+import argparse
 import csv
 from collections import defaultdict
 from pathlib import Path
 
-SOURCE = Path("outputs/leap_energy/leap_scenario_reconciliation_2024_2050.csv")
-TARGET = Path("outputs/leap_energy/leap_energy_scenario_results_leap_2024_2050.csv")
+parser = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+parser.add_argument("--output-dir", type=Path, default=Path("outputs/leap_energy"))
+OUT_DIR = parser.parse_args().output_dir
+SOURCE = OUT_DIR / "leap_scenario_reconciliation_2024_2050.csv"
+TARGET = OUT_DIR / "leap_energy_scenario_results_leap_2024_2050.csv"
 
 rows = list(csv.DictReader(SOURCE.open(encoding="utf-8")))
 masses = defaultdict(dict)

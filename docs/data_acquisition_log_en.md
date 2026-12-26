@@ -200,3 +200,16 @@ The work was done in LEAP 2027.1.0.2 on the author's computer through LEAP's MCP
 - `data/raw/official/kazakhstan_btr1/kz_btr1_ru.pdf`: first Biennial Transparency Report, copy from the UNDP website; PDF pp. 111–120 were read.
 - Rows K363–K398 were added to `data/metadata/energy_scenario_levers_kz.csv` and three records to `energy_source_manifest.csv`. These values are not used in the scenarios.
 - `scripts/analyze_energy_supporting_checks.py` has new checks: energy intensity from the 2021 level, the split of fuel by plant type, the official nuclear target for 2040 and 2050, numerical targets outside Official plans, hydropower and hydrogen, and the last year of the step in the statistics. The scenarios and their results were not changed.
+
+### Recalculation of the Energy scenarios (26 December 2026)
+
+- No new sources were downloaded. Rows K399–K408 from `kz_btr1_ru.pdf` (Table 2.31, PDF pp. 119–120) were added to `energy_scenario_levers_kz.csv`: output of large and small hydropower for 2025–2040 and zero hydrogen output in 2035 and 2040.
+- Now used in the calculation: the split of plant fuel by plant type (efficiencies 40.9112% and 48.9654% instead of 44.7478%), rows K363–K364 (nuclear 6.0 and 8.4 GW), K369–K370 and K399–K408. The set of 7 scenarios and two demand variants did not change.
+- Control: fuel use and emissions of 2024 did not change (289,997.8 kt); with the previous assumptions restored the previous results are obtained with a difference of 0.0.
+- The coverage classes of official targets were recorded in `data/metadata/policy_target_coverage.csv` from documents already stored. The methane target comes from an IEA publication and was not checked against the NDC text.
+- The new version has not been entered into LEAP; the Energy reconciliation files in `outputs/leap_energy/` belong to the previous version.
+
+### Second Biennial Transparency Report of Kazakhstan (26 December 2026)
+
+- `data/raw/official/kazakhstan_btr2/kz_btr2_nc9_en.pdf`: Second Biennial Transparency Report and Ninth National Communication (BTR2/NC9), English text, 288 pages; PDF pp. 103, 106 and 108–112 were read. The projection starts from 2024; energy was calculated in LEAP and the scenario with additional measures outside LEAP.
+- Rows K409–K426 were added to `data/metadata/energy_scenario_levers_kz.csv` and one record to `energy_source_manifest.csv`. These values are not used in the scenarios; they serve for comparison.

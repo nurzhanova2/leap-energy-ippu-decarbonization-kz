@@ -1,10 +1,12 @@
-"""Draw the two new figures of the joint article (Energy and IPPU).
+"""Draw the figures of the joint article that cover both sectors (Energy and IPPU).
 
 1. Emissions of the Energy and IPPU sectors in selected years, 1990-2024
    (complete sectors, CRT 2026, AR5). The sectors are shown in two panels with
    different scales and are not added up.
 2. The three IPPU scenarios in 2050 with constant production and with the
    industrial growth of the Energy model (low and high demand).
+3. Emission sources by the kind of official target they have, 2024 and 2050.
+4. Emissions if all numerical targets are met, against the Strategy level.
 
 The script only reads CSV files; it does not calculate new results.
 """
@@ -119,6 +121,104 @@ def ippu_common_growth() -> None:
     plt.close(fig)
 
 
+def number(rows: list[dict], **keys) -> float:
+    found = [float(r["value"]) for r in rows if all(r[k] == v for k, v in keys.items())]
+    if len(found) != 1:
+        raise SystemExit(f"{len(found)} values for {keys}")
+    return found[0]
+
+
+def target_coverage() -> None:
+    """Three panels with the same scale; the colour shows whether a source has its own numerical target to 2050."""
+    rows = read("policy_target_coverage_crt2026.csv")
+    groups = (("Electricity generation", "A", ("Transformation\\Electricity",)), ("Industry (fuel combustion)", "A", ("Demand\\Industry",)),
+              ("Housing and services", "A", ("Demand\\Other sectors\\Residential", "Demand\\Other sectors\\Commercial")),
+              ("Fugitive methane (target to 2035)", "B", ("Non Energy",)), ("Heat production", "C", ("Transformation\\Heat",)),
+              ("Transport", "D", ("Demand\\Transport",)), ("Energy industries own use", "D", ("Demand\\Energy industries",)),
+              ("Fugitive and flaring CO$_2$", "D", ("Non Energy",)), ("Agriculture and other fuel use", "DE", ("Demand\\Other sectors\\Agriculture", "Demand\\Other sectors\\Not specified")),
+              ("IPPU, 15 processes", "D", ()))
+    colors = {"A": BLUE, "B": GREY, "C": GREY, "D": ORANGE, "DE": ORANGE}
+    panels = (("2024", "low demand", "2024"), ("2050 Baseline, low demand", "low demand", "2050"), ("2050 Baseline, high demand", "high demand", "2050"))
+    fig, axes = plt.subplots(1, 3, figsize=(7.2, 4.4), sharey=True, sharex=True)
+    fig.patch.set_facecolor(SURFACE)
+    for ax, (title, variant, year) in zip(axes, panels):
+        style_axes(ax)
+        ax.grid(axis="x", color=GRID, linewidth=0.6, visible=True)
+        ax.grid(axis="y", visible=False)
+        covered = whole = 0.0
+        for i, (label, kind, prefixes) in enumerate(groups):
+            if prefixes:
+                value = sum(float(r["value"]) for r in rows if r["block"] == "coverage by source" and r["case"] == "Baseline"
+                            and r["demand_variant"] == variant and r["year"] == year and r["item"].startswith(prefixes)
+                            and r["item"][-1] in kind)
+            else:
+                value = number(rows, block="coverage by class", case="Baseline", demand_variant=variant, year=year, item="IPPU (15 branches), class D")
+            whole += value
+            covered += value if kind == "A" else 0.0
+            ax.barh(i, value, height=0.66, color=colors[kind])
+            ax.text(value + 3, i, f"{value:.1f}", va="center", ha="left", fontsize=8, color=INK)
+        ax.set_title(f"{title}\n{whole:.1f} Mt, {100 * covered / whole:.0f}% with target", loc="left", fontsize=8, color=INK)
+        ax.set_xlim(0, 195)
+        ax.set_xticks((0, 50, 100, 150))
+        print(title, round(whole, 1), round(100 * covered / whole, 1))
+    axes[0].set_yticks(range(len(groups)), [g[0] for g in groups], fontsize=8, color=INK)
+    axes[0].invert_yaxis()
+    axes[1].set_xlabel("Mt CO$_2$eq (AR5)", color=INK2, fontsize=8.5)
+    handles = [plt.Rectangle((0, 0), 1, 1, color=c) for c in (BLUE, GREY, ORANGE)]
+    fig.legend(handles, ["Own numerical target to 2050", "Target to 2035, or covered indirectly", "No numerical target found"],
+               loc="upper left", ncol=3, fontsize=8, frameon=False, labelcolor=INK2, bbox_to_anchor=(0.005, 0.95))
+    fig.suptitle("Emission sources with and without an official numerical target, Kazakhstan", x=0.015, ha="left", fontsize=10, color=INK)
+    fig.text(0.015, 0.015, "Targets found in the documents read; a target may concern energy use or technology, not emissions. Heat has no target of its own,\n"
+                           "but its demand is touched by targets for buildings and industry. IPPU without F-gases and product use.",
+             fontsize=7.5, color=INK2, ha="left", va="bottom", linespacing=1.4)
+    fig.tight_layout(rect=(0, 0.08, 1, 0.92), w_pad=0.8)
+    fig.savefig(FIGURES / "figure_17_policy_target_coverage_2024_2050_crt2026.png", dpi=300, facecolor=SURFACE)
+    plt.close(fig)
+
+
+def all_targets_met() -> None:
+    rows = read("policy_target_coverage_crt2026.csv")
+    case = "Official plans and four further targets"
+    fig, ax = plt.subplots(figsize=(7.2, 4.3))
+    fig.patch.set_facecolor(SURFACE)
+    style_axes(ax)
+    ticks, names = [], []
+    for i, year in enumerate(("2030", "2040", "2050")):
+        for k, variant in enumerate(("low demand", "high demand")):
+            left = {c: number(rows, block="all targets met", case=case, demand_variant=variant, year=year, item=f"left in class {c}") for c in "ABCDE"}
+            process = number(rows, block="coverage by class", case="Baseline", demand_variant=variant, year=year, item="IPPU (15 branches), class D")
+            x, bottom = i + (k - 0.5) * 0.4, 0.0
+            for value, color, label in ((left["A"] + left["B"], BLUE, "Energy: sources with a numerical target"),
+                                        (left["C"] + left["D"] + left["E"], ORANGE, "Energy: sources without a target of their own"),
+                                        (process, GREY, "IPPU, 15 processes, no new measures")):
+                ax.bar(x, value, bottom=bottom, width=0.36, color=color, edgecolor=SURFACE, linewidth=0.8, label=label if not ticks else None)
+                ax.text(x, bottom + value / 2, f"{value:.1f}", ha="center", va="center", fontsize=8, color="white" if color == BLUE else INK)
+                bottom += value
+            level = number(rows, block="all targets met", case="Strategy level, all sectors without land use", year=year, item="level")
+            above = level + 6 if level - 22 < bottom < level else bottom + 5          # keep the total off the dashed line
+            ax.text(x, above, f"{bottom:.1f}", ha="center", va="bottom", fontsize=8.5, color=INK)
+            ticks.append(x)
+            names.append(f"{year}\n{variant}")
+            print(year, variant, round(bottom, 1))
+        ax.plot((i - 0.41, i + 0.5), (level, level), color=INK, linewidth=1.3, linestyle="--", zorder=4)
+        ax.text(i + 0.41, level + 4, f"{level:.1f}", ha="left", va="bottom", fontsize=8, color=INK, zorder=5)
+    ax.plot([], [], color=INK, linewidth=1.3, linestyle="--", label="Strategy level, all sectors without land use")
+    ax.set_xlim(-0.55, 2.65)
+    ax.set_ylim(0, 480)
+    ax.set_xticks(ticks, names, fontsize=8)
+    ax.set_ylabel("Mt CO$_2$eq (AR5)", color=INK2, fontsize=8.5)
+    ax.legend(facecolor=SURFACE, edgecolor="none", framealpha=1, fontsize=8, loc="upper left", ncol=2, labelcolor=INK2)
+    fig.suptitle("Emissions of Energy and IPPU if all numerical targets are met, against the Strategy level", x=0.02, ha="left", fontsize=10, color=INK)
+    fig.text(0.02, 0.02, "Official plans plus targets for methane, buildings (per person), industry and exit from coal-fired power.\n"
+                         "A check, not a scenario or forecast. The Strategy level also has to hold agriculture and waste, which are not shown.",
+             fontsize=7.5, color=INK2, ha="left", va="bottom", linespacing=1.4)
+    fig.tight_layout(rect=(0, 0.09, 1, 0.98))
+    fig.savefig(FIGURES / "figure_18_all_numerical_targets_2030_2050_crt2026.png", dpi=300, facecolor=SURFACE)
+    plt.close(fig)
+
+
 if __name__ == "__main__":
     sector_history()
     ippu_common_growth()
+    target_coverage()
+    all_targets_met()

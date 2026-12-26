@@ -10,17 +10,17 @@ Both models are built on one source, Kazakhstan's greenhouse gas inventory submi
 
 All totals are in CO2eq with 100-year global warming potentials (GWP100) from the IPCC Fifth Assessment Report (AR5): CO2 = 1, CH4 = 28, N2O = 265 (Myhre et al., 2013, Table 8.7). The same GWPs are prescribed for reporting by Parties (UNFCCC, 2019, annex, para. 37).
 
-The coverage of the sectors differs (Table 1). The Energy model reproduces 289,997.7 of 290,056.5 kt CO2eq, or 99.98% of the sector. The IPPU model covers 15 process-emission branches: 22,088.3 of 25,789.9 kt, or 85.6%. Inventory recalculations and the comparison with national statistics are described in the supplement (Sections S7 and S8).
+The coverage of the sectors differs (Table 1). The Energy model reproduces 289,997.8 of 290,056.5 kt CO2eq, or 99.98% of the sector. The IPPU model covers 15 process-emission branches: 22,088.3 of 25,789.9 kt, or 85.6%. Inventory recalculations and the comparison with national statistics are described in the supplement (Sections S7 and S8).
 
 **Table 1. Model boundary and base year 2024, kt CO2eq (AR5 GWP100).**
 
 | Category | Content | Inventory | Model |
 |---|---|---:|---:|
 | **Energy** | | | |
-| 1.A.1.a | power plants and heat production | 141,672.5 | 141,672.3 |
+| 1.A.1.a | power plants and heat production | 141,672.5 | 141,672.4 |
 | 1.A, other | other energy industries, industry, transport, buildings and other sectors | 109,132.4 | 109,080.9 |
 | 1.B | fugitive emissions from coal, oil and gas production and handling | 39,251.6 | 39,244.5 |
-| **Energy, total** | | **290,056.5** | **289,997.7** |
+| **Energy, total** | | **290,056.5** | **289,997.8** |
 | **IPPU** | | | |
 | 2.A | mineral industry: clinker, lime, glass, other process uses of carbonates | 9,225.0 | 9,225.0 |
 | 2.B | chemical industry: ammonia, nitric acid, calcium carbide | 665.7 | 665.7 |
@@ -36,7 +36,7 @@ We do not draw a boundary of our own but keep that of the inventory. Energy incl
 
 The flows that could enter both sectors are metallurgical coke, blast furnace and coke oven gas for sinter, and natural gas for ammonia and pellets. According to NID 2026, they are counted only in IPPU (Republic of Kazakhstan, 2026b, pp. 81, 210, 230, 233; details in Section S1 of the supplement). There is thus no double counting between the two models in the base year. For pellets this is stated, but discrepancies in the NID text leave it not fully confirmed; the amount concerned is 363.8 kt, or 1.6% of the IPPU boundary.
 
-A shared boundary does not make the sectors independent. The models do not describe the links between them: the additional demand for electricity and hydrogen if metallurgy is transformed, and the lower emissions from coke making and coal mining if less coke is used. For this reason, and because coverage differs, the results of the two sectors are shown side by side and are not summed.
+A shared boundary does not make the sectors independent. The models do not describe the links between them (Section 4.4). The results of the two sectors are therefore shown side by side and not added up; the exception is the approximate sum under equal growth in Section 3.7.
 
 ## 2.5. IPPU model and scenarios
 
@@ -58,7 +58,7 @@ In the main IPPU scenarios production stays at the 2024 level. This isolates the
 
 The common-growth index is taken from the Energy model (Table 3), where it is derived from the GDP forecast and describes the energy use of the producing sectors. It corresponds to an average of 1.9% per year under low demand and 3.0% under high demand. Applying it to the physical output of all 15 branches (for 2.A.4, to the emissions themselves) is an author assumption. For comparison, in 2012–2024 the physical output of the branches with data grew by 2.2% per year on average, but the rates of individual industries differed widely (Table S7).
 
-## 2.7. Comparison with the Strategy and with other countries
+## 2.7. Comparison with the Strategy, check of the targets and country comparison
 
 **Reference levels of the Strategy.** The model ends in 2050 and does not show whether carbon neutrality is reached in 2060. The scenarios are linked to the 2060 goal by the intermediate levels of the Strategy on Achieving Carbon Neutrality (President of the Republic of Kazakhstan, 2023, Table 2). The main reference is emissions of all sectors excluding land use: 344.7 Mt CO2eq in 2030, 238.3 Mt in 2040 and 135.8 Mt in 2050. The models do not include removals, so this indicator is closer to them in coverage. The net levels, including removals, are given alongside: 324.4, 209.9 and 95.4 Mt.
 
@@ -68,16 +68,18 @@ The comparison follows three rules.
 2. The difference is not interpreted as an exact gap. The Strategy rests on an earlier inventory: it gives Energy emissions of 316.92 Mt in 1990 (Table 1 of the Strategy), against 324.2 Mt in CRT 2026.
 3. Implementation of the NDC is not assessed: the models do not cover the whole economy.
 
-**Six countries.** Kazakhstan is compared with Poland and South Africa (coal-based power systems with transition plans), Russia and Azerbaijan (commodity exporters), and Uzbekistan and Kyrgyzstan (neighbouring countries). The authors chose the countries by these features; they are not a statistical sample. Power sector indicators are taken from the Ember (2026) dataset, and emissions per person and the energy intensity of GDP from the Our World in Data (2026a, 2026b) datasets; they do not equal the totals of national inventories. Targets and plans are taken from official documents.
+**Coverage and sufficiency of the targets.** We gave each Energy branch a class: A, an official numerical target of its own to 2050; B, a target that ends in 2035; C, a source touched indirectly; D, no target found; E, too little information. A target may concern energy or technology rather than emissions. Heat production is in class C; two other readings are also shown, counting all heat or only the heat for buildings and industry. The shares are weighted by emissions, as in Nascimento et al. (2022, p. 165). All numerical targets are then met at the same time: the targets for methane, buildings, industry and coal are added to Official plans (Section S16 of the supplement). Fransen et al. (2023, p. 752) divide the gap in implementing pledges into a lack of adopted policy and a lack of policy outcome. We study an earlier step: whether the targets themselves would be enough if they were met. Having a target does not mean meeting it.
 
-The comparison is descriptive: countries are not ranked and compliance with commitments is not assessed. Coal plans are compared by the change within each series, because some countries plan generation and others capacity.
+**Six countries.** Kazakhstan is compared with Poland and South Africa (coal-based power systems with transition plans), Russia and Azerbaijan (commodity exporters), and Uzbekistan and Kyrgyzstan (neighbouring countries). They are not a statistical sample. Power sector indicators are taken from the Ember (2026) dataset, and emissions per person and the energy intensity of GDP from the Our World in Data (2026a, 2026b) datasets; they do not equal the totals of national inventories. Targets and plans are taken from official documents.
+
+Countries are not ranked. Coal plans are compared by the change within each series, because some countries plan generation and others capacity.
 
 ## 2.8. How the calculations were performed
 
-**Energy.** All seven scenarios under two demand variants were calculated twice: in Python with the formulas of the model and in LEAP 2027.1.0.2 (Heaps, 2022), where demand, electricity and heat production, networks and fugitive emissions were built. The totals for 2024, 2030, 2040 and 2050 differ by no more than 0.023%, and individual process-level rows by up to 0.101%. LEAP itself calculated demand, generation, network losses, fuel use and combustion emissions. It received the shares of plants in generation and the fugitive emissions from coal mining as ready series from Python.
+**Energy.** The numbers given here were calculated in Python with the formulas of the model. LEAP 2027.1.0.2 (Heaps, 2022) contains the same structure (demand, electricity and heat production, networks and fugitive emissions), but it calculated the previous version of the scenarios, with other assumptions about the split of plant fuel, nuclear power, hydropower and hydrogen. For that version the totals of Python and LEAP differed by no more than 0.023%, and individual process-level rows by up to 0.101%. That reconciliation does not confirm the present numbers. [To be updated after a new LEAP calculation]
 
 **IPPU.** The three main scenarios were calculated in LEAP 2027.1.0.2 and in Python; the totals differ by no more than 0.001%. The variants with common growth were calculated only in Python.
 
-**Only in Python** were the sensitivity analysis (Section 3.9), the supporting checks, the gap to the Strategy reference level (Section 3.8) and the country comparison also carried out.
+**Only in Python** were the check of the targets (Section 3.7), the gap to the Strategy reference level (Section 3.8), the sensitivity analysis (Section 3.9) and the country comparison also carried out.
 
-The tables and figures give the Python results. The reconciliation confirms the arithmetic only of what LEAP calculated itself; it tests neither the ready series nor the assumptions.
+The tables and figures give the Python results. A reconciliation with LEAP tests only the arithmetic, not the assumptions.

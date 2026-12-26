@@ -11,10 +11,16 @@ base-year value and emission factors:
 - Non Energy: fugitive emissions (CRT 1.B) as effect loadings, in the same
   form as the existing IPPU branches.
 
-Fuel of thermal plants is split between electricity and heat in proportion to
-their output (energy-content allocation), so both modules have the same
-efficiency. Thermal output is split between fuels in proportion to fuel input.
-These are modelling assumptions, not source data.
+Fuel of thermal plants (CRT 1.A.1.a) is split between electricity and heat by
+the types of plants in the balance: boiler houses keep their own fuel, fuel of
+combined heat and power plants is divided in proportion to their output of
+electricity and heat, and electricity takes the rest of the inventory fuel, that
+is the fuel of the condensing plants and the difference between the inventory
+and the balance. Total fuel and emissions stay equal to the inventory. The
+balance gives fuel by plant type, but the inventory total by fuel differs from
+it, so one fuel mix is kept for both modules: thermal output is split between
+fuels in proportion to fuel input. These are modelling assumptions, not source
+data.
 
 Usage: python scripts/build_leap_energy_branch_plan.py [year] --inventory crt2026
 """
@@ -183,10 +189,30 @@ renewable = {name: sum(number(row["value_tj"]) for row in base if row["flow"] ==
              for name in ("Hydro", "Wind", "Solar", "Biogas")}
 thermal_electricity = electricity - sum(renewable.values())
 fuel_input = sum(tj for tj, _ in plants.values())
-efficiency = (thermal_electricity + heat) / fuel_input
+
+
+
+def by_type(flow, fuel, word):
+    """Balance flow of one type of plant, TJ; renewable electricity is not a fuel input."""
+    return sum(number(row["value_tj"]) for row in base
+               if row["flow"] == flow and word in row["branch_group"].lower() and row["leap_module"] != "Demand"
+               and (row["model_fuel"] == fuel if fuel else row["model_fuel"] not in renewable))
+
+
+boiler_fuel, chp_fuel = by_type("input", None, "boiler"), by_type("input", None, "combined heat")
+chp_heat, chp_power = by_type("output", "Heat", "combined heat"), by_type("output", "Electricity", "combined heat")
+if abs(by_type("output", "Heat", "boiler") + chp_heat - heat) > 1:
+    raise SystemExit("Heat output of boiler houses and CHP plants does not add up to the total")
+heat_fuel = boiler_fuel + chp_fuel * chp_heat / (chp_heat + chp_power)
+module_efficiency = {"Electricity generation": thermal_electricity / (fuel_input - heat_fuel), "Heat production": heat / heat_fuel}
+EFFICIENCY_NOTE = {
+    "Electricity generation": "thermal electricity / fuel of 1.A.1.a that heat does not take",
+    "Heat production": "heat output / (fuel of boiler houses + fuel of CHP plants x share of heat in their output), BNS balance",
+}
 module_output = {"Electricity": electricity, "Heat": heat}
 for module, output, carrier in (("Electricity generation", thermal_electricity, "Electricity"),
                                 ("Heat production", heat, "Heat")):
+    efficiency = module_efficiency[module]
     for fuel, (tj, factors) in plants.items():
         share = tj / fuel_input
         path = f"Transformation\\{module}\\Processes\\{fuel}"
@@ -194,7 +220,7 @@ for module, output, carrier in (("Electricity generation", thermal_electricity, 
             f"{VERSIONS[VERSION]['source']}, Table1.A(a)s1; BNS fuel and energy balance, sheet 2",
             "Thermal output split between fuels by fuel input")
         add("Transformation", path, "process", fuel, "Efficiency", 100 * efficiency, "percent", "1.A.1.a",
-            note="(thermal electricity + heat) / fuel input of 1.A.1.a; the same for both modules")
+            note=EFFICIENCY_NOTE[module])
         add("Transformation", path, "process", fuel, "Process Share", 100 * output * share / module_output[carrier],
             "percent of module output")
         add("Transformation", path, "process", fuel, "Feedstock fuel use (check)", output * share / efficiency, "TJ",
@@ -241,4 +267,6 @@ with OUTPUT.open("w", encoding="utf-8", newline="") as handle:
 co2eq = lambda gases: sum(gases[gas] * GWP[gas] for gas in GWP)
 print(f"Wrote {len(plan)} records to {OUTPUT}")
 print(f"Combustion covered: {co2eq(check):.1f} kt CO2eq; fugitive covered: {co2eq(fugitive_total):.1f} kt CO2eq")
-print(f"Thermal electricity {thermal_electricity:.0f} TJ, heat {heat:.0f} TJ, fuel {fuel_input:.0f} TJ, efficiency {100 * efficiency:.2f}%")
+print(f"Thermal electricity {thermal_electricity:.0f} TJ, heat {heat:.0f} TJ, fuel {fuel_input:.0f} TJ, "
+      f"together {100 * (thermal_electricity + heat) / fuel_input:.2f}%")
+print("Efficiency by module: " + ", ".join(f"{module} {100 * value:.4f}%" for module, value in module_efficiency.items()))

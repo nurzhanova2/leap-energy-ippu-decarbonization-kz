@@ -1,0 +1,105 @@
+demand_variant,year,item,value,unit,note
+low demand,2040,generation in Official plans,164.2760,TWh,"depends on demand; the documents state shares, capacity or output"
+low demand,2040,alternative sources by the official share,49.2828,TWh,"30% in 2040, 50% in 2050; read as wind, solar, hydro and nuclear (author reading)"
+low demand,2040,nuclear by the official capacity,47.3040,TWh,6.0 and 8.4 GW at a capacity factor of 0.9
+low demand,2040,nuclear and hydro together,58.8033,TWh,
+low demand,2040,left for wind and solar inside the official share,-9.5205,TWh,negative: nuclear and hydro alone exceed the share
+low demand,2040,wind and solar in Official plans,20.0527,TWh,
+low demand,2040,all alternative sources in Official plans,78.8560,TWh,
+low demand,2040,gas by the official share,44.3545,TWh,"27%, target of 2029 held"
+low demand,2040,coal left by the shares,39.1049,TWh,
+low demand,2040,coal without CCS after the exit from coal,19.5525,TWh,"50% in 2040 and 80% in 2050, applied to the output left by the shares (author reading)"
+low demand,2040,capacity factor of 5.3 GW of new coal units at that output,42.1135,%,if no other coal plant runs
+low demand,2040,"coal project, 5.3 GW at 0.6: output",27.8568,TWh,
+low demand,2040,"coal project, 5.3 GW at 0.6: emissions at the plants",23.6552,Mt CO2eq (AR5),"efficiency of the model, without coal mining"
+low demand,2040,"coal project, 5.3 GW at 0.6: output that needs CCS or early closure",8.3043,TWh,
+low demand,2040,"coal project, 5.3 GW at 0.7: output",32.4996,TWh,
+low demand,2040,"coal project, 5.3 GW at 0.7: emissions at the plants",27.5978,Mt CO2eq (AR5),"efficiency of the model, without coal mining"
+low demand,2040,"coal project, 5.3 GW at 0.7: output that needs CCS or early closure",12.9471,TWh,
+low demand,2040,"coal project, 7.8 GW at 0.6: output",40.9968,TWh,
+low demand,2040,"coal project, 7.8 GW at 0.6: emissions at the plants",34.8134,Mt CO2eq (AR5),"efficiency of the model, without coal mining"
+low demand,2040,"coal project, 7.8 GW at 0.6: output that needs CCS or early closure",21.4443,TWh,
+low demand,2040,"coal project, 7.8 GW at 0.7: output",47.8296,TWh,
+low demand,2040,"coal project, 7.8 GW at 0.7: emissions at the plants",40.6156,Mt CO2eq (AR5),"efficiency of the model, without coal mining"
+low demand,2040,"coal project, 7.8 GW at 0.7: output that needs CCS or early closure",28.2771,TWh,
+low demand,2040,emissions of Official plans,334.0849,Mt CO2eq (AR5),
+low demand,2040,emissions if new nuclear output replaces coal and not wind and solar,319.4126,Mt CO2eq (AR5),wind and solar as with 2.4 GW of nuclear capacity
+low demand,2040,emissions with the exit from coal,316.3952,Mt CO2eq (AR5),sources without emissions in its place
+high demand,2040,generation in Official plans,202.1896,TWh,"depends on demand; the documents state shares, capacity or output"
+high demand,2040,alternative sources by the official share,60.6569,TWh,"30% in 2040, 50% in 2050; read as wind, solar, hydro and nuclear (author reading)"
+high demand,2040,nuclear by the official capacity,47.3040,TWh,6.0 and 8.4 GW at a capacity factor of 0.9
+high demand,2040,nuclear and hydro together,61.4573,TWh,
+high demand,2040,left for wind and solar inside the official share,-0.8004,TWh,negative: nuclear and hydro alone exceed the share
+high demand,2040,wind and solar in Official plans,32.6855,TWh,
+high demand,2040,all alternative sources in Official plans,94.1427,TWh,
+high demand,2040,gas by the official share,54.5912,TWh,"27%, target of 2029 held"
+high demand,2040,coal left by the shares,50.9036,TWh,
+high demand,2040,coal without CCS after the exit from coal,25.4518,TWh,"50% in 2040 and 80% in 2050, applied to the output left by the shares (author reading)"
+high demand,2040,capacity factor of 5.3 GW of new coal units at that output,54.8200,%,if no other coal plant runs
+high demand,2040,"coal project, 5.3 GW at 0.6: output",27.8568,TWh,
+high demand,2040,"coal project, 5.3 GW at 0.6: emissions at the plants",23.6552,Mt CO2eq (AR5),"efficiency of the model, without coal mining"
+high demand,2040,"coal project, 5.3 GW at 0.6: output that needs CCS or early closure",2.4050,TWh,
+high demand,2040,"coal project, 5.3 GW at 0.7: output",32.4996,TWh,
+high demand,2040,"coal project, 5.3 GW at 0.7: emissions at the plants",27.5978,Mt CO2eq (AR5),"efficiency of the model, without coal mining"
+high demand,2040,"coal project, 5.3 GW at 0.7: output that needs CCS or early closure",7.0478,TWh,
+high demand,2040,"coal project, 7.8 GW at 0.6: output",40.9968,TWh,
+high demand,2040,"coal project, 7.8 GW at 0.6: emissions at the plants",34.8134,Mt CO2eq (AR5),"efficiency of the model, without coal mining"
+high demand,2040,"coal project, 7.8 GW at 0.6: output that needs CCS or early closure",15.5450,TWh,
+high demand,2040,"coal project, 7.8 GW at 0.7: output",47.8296,TWh,
+high demand,2040,"coal project, 7.8 GW at 0.7: emissions at the plants",40.6156,Mt CO2eq (AR5),"efficiency of the model, without coal mining"
+high demand,2040,"coal project, 7.8 GW at 0.7: output that needs CCS or early closure",22.3778,TWh,
+high demand,2040,emissions of Official plans,382.1575,Mt CO2eq (AR5),
+high demand,2040,emissions if new nuclear output replaces coal and not wind and solar,369.0106,Mt CO2eq (AR5),wind and solar as with 2.4 GW of nuclear capacity
+high demand,2040,emissions with the exit from coal,359.1304,Mt CO2eq (AR5),sources without emissions in its place
+low demand,2050,generation in Official plans,197.1789,TWh,"depends on demand; the documents state shares, capacity or output"
+low demand,2050,alternative sources by the official share,98.5895,TWh,"30% in 2040, 50% in 2050; read as wind, solar, hydro and nuclear (author reading)"
+low demand,2050,nuclear by the official capacity,66.2256,TWh,6.0 and 8.4 GW at a capacity factor of 0.9
+low demand,2050,nuclear and hydro together,80.0281,TWh,
+low demand,2050,left for wind and solar inside the official share,18.5613,TWh,negative: nuclear and hydro alone exceed the share
+low demand,2050,wind and solar in Official plans,18.5613,TWh,
+low demand,2050,all alternative sources in Official plans,98.5895,TWh,
+low demand,2050,gas by the official share,53.2383,TWh,"27%, target of 2029 held"
+low demand,2050,coal left by the shares,43.1860,TWh,
+low demand,2050,coal without CCS after the exit from coal,8.6372,TWh,"50% in 2040 and 80% in 2050, applied to the output left by the shares (author reading)"
+low demand,2050,capacity factor of 5.3 GW of new coal units at that output,18.6034,%,if no other coal plant runs
+low demand,2050,"coal project, 5.3 GW at 0.6: output",27.8568,TWh,
+low demand,2050,"coal project, 5.3 GW at 0.6: emissions at the plants",23.6552,Mt CO2eq (AR5),"efficiency of the model, without coal mining"
+low demand,2050,"coal project, 5.3 GW at 0.6: output that needs CCS or early closure",19.2196,TWh,
+low demand,2050,"coal project, 5.3 GW at 0.7: output",32.4996,TWh,
+low demand,2050,"coal project, 5.3 GW at 0.7: emissions at the plants",27.5978,Mt CO2eq (AR5),"efficiency of the model, without coal mining"
+low demand,2050,"coal project, 5.3 GW at 0.7: output that needs CCS or early closure",23.8624,TWh,
+low demand,2050,"coal project, 7.8 GW at 0.6: output",40.9968,TWh,
+low demand,2050,"coal project, 7.8 GW at 0.6: emissions at the plants",34.8134,Mt CO2eq (AR5),"efficiency of the model, without coal mining"
+low demand,2050,"coal project, 7.8 GW at 0.6: output that needs CCS or early closure",32.3596,TWh,
+low demand,2050,"coal project, 7.8 GW at 0.7: output",47.8296,TWh,
+low demand,2050,"coal project, 7.8 GW at 0.7: emissions at the plants",40.6156,Mt CO2eq (AR5),"efficiency of the model, without coal mining"
+low demand,2050,"coal project, 7.8 GW at 0.7: output that needs CCS or early closure",39.1924,TWh,
+low demand,2050,emissions of Official plans,377.0604,Mt CO2eq (AR5),
+low demand,2050,emissions if new nuclear output replaces coal and not wind and solar,341.8383,Mt CO2eq (AR5),wind and solar as with 2.4 GW of nuclear capacity
+low demand,2050,emissions with the exit from coal,345.8030,Mt CO2eq (AR5),sources without emissions in its place
+high demand,2050,generation in Official plans,258.0035,TWh,"depends on demand; the documents state shares, capacity or output"
+high demand,2050,alternative sources by the official share,129.0017,TWh,"30% in 2040, 50% in 2050; read as wind, solar, hydro and nuclear (author reading)"
+high demand,2050,nuclear by the official capacity,66.2256,TWh,6.0 and 8.4 GW at a capacity factor of 0.9
+high demand,2050,nuclear and hydro together,84.2858,TWh,
+high demand,2050,left for wind and solar inside the official share,44.7159,TWh,negative: nuclear and hydro alone exceed the share
+high demand,2050,wind and solar in Official plans,44.7159,TWh,
+high demand,2050,all alternative sources in Official plans,129.0017,TWh,
+high demand,2050,gas by the official share,69.6609,TWh,"27%, target of 2029 held"
+high demand,2050,coal left by the shares,56.5078,TWh,
+high demand,2050,coal without CCS after the exit from coal,11.3016,TWh,"50% in 2040 and 80% in 2050, applied to the output left by the shares (author reading)"
+high demand,2050,capacity factor of 5.3 GW of new coal units at that output,24.3421,%,if no other coal plant runs
+high demand,2050,"coal project, 5.3 GW at 0.6: output",27.8568,TWh,
+high demand,2050,"coal project, 5.3 GW at 0.6: emissions at the plants",23.6552,Mt CO2eq (AR5),"efficiency of the model, without coal mining"
+high demand,2050,"coal project, 5.3 GW at 0.6: output that needs CCS or early closure",16.5552,TWh,
+high demand,2050,"coal project, 5.3 GW at 0.7: output",32.4996,TWh,
+high demand,2050,"coal project, 5.3 GW at 0.7: emissions at the plants",27.5978,Mt CO2eq (AR5),"efficiency of the model, without coal mining"
+high demand,2050,"coal project, 5.3 GW at 0.7: output that needs CCS or early closure",21.1980,TWh,
+high demand,2050,"coal project, 7.8 GW at 0.6: output",40.9968,TWh,
+high demand,2050,"coal project, 7.8 GW at 0.6: emissions at the plants",34.8134,Mt CO2eq (AR5),"efficiency of the model, without coal mining"
+high demand,2050,"coal project, 7.8 GW at 0.6: output that needs CCS or early closure",29.6952,TWh,
+high demand,2050,"coal project, 7.8 GW at 0.7: output",47.8296,TWh,
+high demand,2050,"coal project, 7.8 GW at 0.7: emissions at the plants",40.6156,Mt CO2eq (AR5),"efficiency of the model, without coal mining"
+high demand,2050,"coal project, 7.8 GW at 0.7: output that needs CCS or early closure",36.5280,TWh,
+high demand,2050,emissions of Official plans,454.9540,Mt CO2eq (AR5),
+high demand,2050,emissions if new nuclear output replaces coal and not wind and solar,421.4020,Mt CO2eq (AR5),wind and solar as with 2.4 GW of nuclear capacity
+high demand,2050,emissions with the exit from coal,414.0545,Mt CO2eq (AR5),sources without emissions in its place

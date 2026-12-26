@@ -82,9 +82,9 @@ Kazakhstan in the model scenarios (coal generation, 2024 = 69.5 TWh):
 
 | Scenario | 2030 | 2040 | 2050 | 2050 against 2024 |
 |---|---:|---:|---:|---:|
-| Official plans, high demand | 71.1 | 61.0 | 56.5 | −19% |
-| Official plans, low demand | 61.8 | 47.8 | 43.2 | −38% |
-| Low-carbon power, high demand | 69.2 | 25.8 | 3.9 | −94% |
+| Official plans, high demand | 71.1 | 50.9 | 56.5 | −19% |
+| Official plans, low demand | 61.8 | 39.1 | 43.2 | −38% |
+| Low-carbon power, high demand | 81.7 | 25.8 | 3.9 | −94% |
 
 See [figure 11](../figures/figure_11_country_coal_plans_index.png).
 
@@ -114,7 +114,7 @@ See [figure 16](../figures/figure_16_country_ippu_per_person_and_structure.png).
 - **Kazakhstan's official plans are closer to Russia's than to Poland's.** In the official-plans scenario coal generation falls by 19–38% by 2050. Poland plans such a fall within five years (by 42–49% by 2030), South Africa within ten (capacity by 41% by 2035 under the 2022 plan).
 - **The coal share falls, the volume hardly does.** In the official-plans scenario the coal share falls from 58.6% to 21.9% by 2050, but generation grows 1.7–2.2 times, and absolute coal generation stays at 43–57 TWh. The same happened in 2000–2025.
 - **A trajectory comparable with Poland's exists in the model** — the low-carbon power scenario (after Zhakiyev et al. 2023). It reaches the level of the Polish plan ten years later: 37% of the starting level in 2040 against 13–0% for Poland.
-- **Kazakhstan's 2060 strategy requires more than the sector plans deliver.** The 2050 target is 95.4 Mt net for the whole economy, while in the official-plans scenario the energy sector alone gives 381–459 Mt.
+- **Kazakhstan's 2060 strategy requires more than the sector plans deliver.** The 2050 target is 95.4 Mt net for the whole economy, while in the official-plans scenario the energy sector alone gives 377–455 Mt.
 
 ## Limitations
 

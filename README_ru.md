@@ -125,6 +125,7 @@ python scripts/analyze_leap_energy_scenario_summary.py
 python scripts/analyze_energy_gap_to_strategy.py
 python scripts/analyze_energy_scenario_sensitivity.py
 python scripts/analyze_energy_supporting_checks.py
+python scripts/analyze_policy_coverage.py
 
 # IPPU при том же росте промышленности, что в энергетике
 python scripts/analyze_leap_ippu_common_growth.py

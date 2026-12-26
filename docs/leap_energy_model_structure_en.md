@@ -61,7 +61,7 @@ Electricity output in 2024 is 427.4 PJ (118.7 billion kWh), of which thermal pla
 
 Two assumptions are needed to split the balance into modules:
 
-1. Fuel of thermal plants is divided between electricity and heat in proportion to their output. The efficiency of both modules is therefore the same: 44.75%.
+1. Plant fuel is divided between electricity and heat by the plant types of the 2024 balance: boiler houses keep their fuel, condensing plants keep theirs, and the fuel of CHP plants is divided in proportion to their output of electricity and heat. The efficiency of heat production is 48.97% and of electricity 40.91%; together still 44.75%. The difference between inventory and balance fuel (3.2%) is assigned to electricity. One efficiency and one fuel mix are used for all processes of a module. Before 26.12.2026 fuel was divided in proportion to total output and both efficiencies were 44.75%; the LEAP area still holds these values.
 2. Output of thermal plants is divided between fuels in proportion to fuel input.
 
 Oil refining, coke production and gas processing are not created as modules: their own fuel use is counted in demand (Energy industries own use), and feedstock flows are not needed to calculate emissions. Fuel exports and imports are therefore not reproduced in the model.

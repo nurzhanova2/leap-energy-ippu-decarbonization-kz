@@ -24,6 +24,10 @@ Usage (LEAP must be running with the area open and AI assistants allowed):
   python scripts/build_leap_energy_scenarios.py --scenario "Baseline (high demand)"
   python scripts/build_leap_energy_scenarios.py --all
   python scripts/build_leap_energy_scenarios.py --all --dry-run   # JSONL only
+
+Plant efficiencies are base-year data and are NOT entered here: the script
+prints the values of the branch plan, and they must be set in Current Accounts
+of the area first. --output-dir keeps the change log of an earlier run.
 """
 
 import argparse
@@ -123,8 +127,11 @@ demand_base = {}       # (subsector path, fuel branch) -> TJ
 fugitive_base = {}     # (source, gas) -> loading in the branch's own unit
 plan_paths = {}        # (subsector path, fuel branch) -> full branch path
 
+plant_efficiency = {}
 for row in read(PLAN):
     parts = row["branch_path"].split("\\")
+    if row["branch_type"] == "process" and row["variable"] == "Efficiency" and float(row["value"]) < 100:
+        plant_efficiency[row["branch_path"]] = float(row["value"])
     if row["branch_type"] == "technology":
         path, fuel = "\\".join(parts[:-1]), parts[-1]
         demand_base[(path, fuel)] = float(row["value"])
@@ -346,6 +353,8 @@ def main():
                         help="changes per set_expressions call (default 100)")
     parser.add_argument("--bridge", default=BRIDGE,
                         help="path to LEAPMCPBridge.exe (default: under LOCALAPPDATA)")
+    parser.add_argument("--output-dir", type=Path, default=OUT_DIR,
+                        help="folder for the change log (default outputs/leap_energy)")
     options = parser.parse_args()
 
     wanted = SCENARIOS if options.all else options.scenario
@@ -355,8 +364,12 @@ def main():
     if unknown:
         parser.error(f"unknown scenarios: {unknown}")
 
-    OUT_DIR.mkdir(parents=True, exist_ok=True)
-    log_path = OUT_DIR / "build_leap_energy_scenarios_changes.jsonl"
+    print("Efficiencies that Current Accounts must hold, percent (not entered by this script):")
+    for branch, percent in sorted(plant_efficiency.items()):
+        print(f"  {branch}: {percent}")
+
+    options.output_dir.mkdir(parents=True, exist_ok=True)
+    log_path = options.output_dir / "build_leap_energy_scenarios_changes.jsonl"
     bridge = None if options.dry_run else Bridge(options.bridge)
 
     with log_path.open("w", encoding="utf-8") as log:

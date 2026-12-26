@@ -11,14 +11,26 @@ not cost-optimal pathways and not an assessment of NDC compliance.
 
 Scenarios
 1 Baseline           demand grows; technology and fuel mix as in 2024
-2 Official plans     baseline demand; power mix from official documents
+2 Official plans     baseline demand; power mix from official documents:
+                     nuclear 2.4 GW in 2035, 6.0 GW in 2040, 8.4 GW in 2050;
+                     wind and solar take what nuclear and hydro leave of the
+                     50% of alternative sources in 2050
 3 Coal to gas        gas replaces coal in power, heat and buildings
 4 Low-carbon power   generation mix of the carbon-neutral scenario of
-                     Zhakiyev et al. (2023); nuclear output starts in 2035,
-                     as in scenario 2, and coal covers its share before that
+                     Zhakiyev et al. (2023) within physical limits: nuclear
+                     starts in 2035 and stays within the capacity of scenario
+                     2, hydropower stays within the output projected in the
+                     first biennial transparency report, hydrogen is used
+                     after 2035 only; coal covers the missing output before
+                     2035 and gas from 2035 on
 5 Efficiency         building retrofits, efficiency, road electrification
 6 Methane            abatement of fugitive methane
 7 Combined           3 (buildings and heat), 4, 5 and 6 together
+
+The limits are in GW and TWh, so the shares of generation depend on demand.
+scripts/energy_power_mix.py finds them for every year; the parameter file holds
+yearly shares and, for information, the limits themselves (nuclear_capacity_gw,
+hydro_limit_twh, missing_output_twh; the scenario model does not read them).
 
 Demand growth. Every scenario is built twice, as "<name> (high demand)" and
 "<name> (low demand)"; the two variants differ only in the growth of energy
@@ -45,6 +57,8 @@ from math import log
 from pathlib import Path
 import re
 
+import energy_power_mix as mix
+
 
 META = Path("data/metadata")
 PROCESSED = Path("data/processed")
@@ -52,8 +66,8 @@ OUTPUT = META / "leap_energy_scenario_parameters.csv"
 BASE_YEAR, LAST_YEAR = 2024, 2050
 POINTS = [2025, 2026, 2027, 2028, 2029, 2030, 2032, 2035, 2040, 2045, 2050]
 GDP_GROWTH_AFTER_2035 = 3.0      # % per year, author assumption
-NUCLEAR_HOURS = 8760
-NUCLEAR_FIRST_YEAR = 2035          # year of the 2.4 GW plan (K197); start in that year is an author assumption
+HYDROGEN_FULL_YEAR = 2040         # hydrogen is back on the source path, author assumption
+NUCLEAR_FIRST_YEAR = 2035          # year of the 2.4 GW plan (K197); no output before it is an author assumption
 EV_ENERGY_RATIO = 0.33           # electricity per unit of motor fuel replaced, author assumption
 SCENARIOS = ["Baseline", "Official plans", "Coal to gas", "Low-carbon power", "Efficiency", "Methane", "Combined"]
 
@@ -215,28 +229,63 @@ heat_share = {row["branch_path"].split("\\")[-1]: float(row["value"]) for row in
 E, H = "Electricity generation", "Heat production"
 
 
+MIX_RULES = {
+    "first_year": NUCLEAR_FIRST_YEAR,
+    "nuclear_gw": {NUCLEAR_FIRST_YEAR: K("K197"), 2040: K("K363") / 1000, LAST_YEAR: K("K364") / 1000},
+    "capacity_factor": N("N285"),
+    "official_gas": K("K165"), "official_hydro": K("K297"),
+    "official_res_2030": K("K368"), "official_alternative": K("K370"),
+    # large and small hydropower, scenario with additional measures; held after 2040
+    "hydro_twh": {BASE_YEAR: generation_twh * base_share["Hydro"] / 100, 2025: K("K399") + K("K403"),
+                  2030: K("K400") + K("K404"), 2035: K("K401") + K("K405"), 2040: K("K402") + K("K406")},
+    "hydrogen_full_from": HYDROGEN_FULL_YEAR,
+    "gas_fill_before": 0.0, "gas_fill_after": 1.0,        # share of missing output that gas covers; coal covers the rest
+}
+LOSSES = next(float(row["value"]) for row in plan if row["variable"] == "Losses" and row["branch_path"].endswith("Electricity"))
+NET_IMPORTS = next(float(row["value"]) for row in plan if row["variable"] == "Net imports")
+BASE_DEMAND = {(row["branch_path"].rsplit("\\", 1)[0], row["fuel"]): float(row["value"]) for row in plan
+               if row["branch_type"] == "technology"}
+BASE_DEMAND.update({("Demand\\Energy industries own use\\Not allocated", row["fuel"]): float(row["value"])
+                    for row in plan if row["branch_type"] == "note"})
+
+
+def generation(scenario):
+    """Electricity output by year, TWh, from the demand rows already written for the scenario."""
+    given, ratios = {}, {}
+    for row in rows:
+        if row["scenario"] == scenario:
+            key = (row["parameter"], row["target"], row["from_fuel"], row["to_fuel"])
+            given.setdefault(key, {})[row["year"]] = row["value"]
+            if row["substitution_ratio"] != "":
+                ratios[key] = row["substitution_ratio"]
+    return mix.generation_twh(given, ratios, BASE_DEMAND, LOSSES, NET_IMPORTS)
+
+
+def add_limits(scenario, limits):
+    for name, (unit, series, basis, note) in limits.items():
+        for year, value in series.items():
+            add(scenario, name, f"{E}\\{unit}", year, value, basis, f"for information, not read by the scenario model; {note}")
+
+
+NUCLEAR_BASIS = "K197, K363, K364; N285"
+NUCLEAR_NOTE = "2.4 GW in 2035, 6.0 GW in 2040, 8.4 GW in 2050, linear between; no output before 2035 (author assumption)"
+
+
 def official_plans(scenario):
-    gas = K("K165")
-    for year in (2029, LAST_YEAR):
-        add(scenario, "process_share", f"{E}\\Natural gas", year, gas, "K165, K166",
-            "gas plan 2025-2029; held after 2029 (no later official target)")
-    res_2030 = K("K047")
-    variable = base_share["Wind"] + base_share["Solar"]
-    nuclear = K("K197") * NUCLEAR_HOURS * N("N285") / 1000 / (generation_twh * electricity[2035]) * 100
-    hydro = K("K297")
-    alternative_2050 = K("K048")
-    for name in ("Wind", "Solar"):
-        part = base_share[name] / variable
-        add(scenario, "process_share", f"{E}\\{name}", 2030, res_2030 * part, "K047",
-            "15% RES target for 2030, split between wind and solar in 2024 proportions; small hydro and bio not separated. "
-            "The RES line of the Ministry balance (K205) is not used: it is unclear whether it covers new plants only")
-        add(scenario, "process_share", f"{E}\\{name}", LAST_YEAR, (alternative_2050 - hydro - nuclear) * part, "K048",
-            "50% alternative sources by 2050 read as wind + solar + hydro + nuclear (author reading)")
-    for year in (NUCLEAR_FIRST_YEAR, LAST_YEAR):
-        add(scenario, "process_share", f"{E}\\Nuclear", year, nuclear, "K197; N285",
-            "2.4 GW at capacity factor 0.9 over the generation of 2035 (derived); first year 2035 is an author assumption")
-        add(scenario, "process_share", f"{E}\\Hydro", year, hydro, "K297", "Energy Balance to 2035 as cited by IEA (2022)")
-    add(scenario, "process_share", f"{E}\\Nuclear", NUCLEAR_FIRST_YEAR - 1, 0.0, "author assumption", "no nuclear output before 2035")
+    output = generation(scenario)
+    shares = mix.official_mix(output, base_share, MIX_RULES)
+    text = {
+        "Natural gas": ("K165, K166", "gas plan 2025-2029; held after 2029 (no later official target)"),
+        "Hydro": ("K297", "Energy Balance to 2035 as cited by IEA (2022); held after 2035"),
+        "Nuclear": (NUCLEAR_BASIS, f"{NUCLEAR_NOTE}; capacity factor 0.9; share of the generation of this scenario (derived)"),
+        "Wind": ("K368, K370; author assumption", "wind and solar: 15% in 2030, then linear to what nuclear and hydro leave of the "
+                 "50% of alternative sources in 2050 (author reading); split in 2024 proportions"),
+    }
+    text["Solar"] = text["Wind"]
+    for name, series in shares.items():
+        for year in range(BASE_YEAR + 1, LAST_YEAR + 1):
+            add(scenario, "process_share", f"{E}\\{name}", year, series[year], *text[name])
+    add_limits(scenario, {"nuclear_capacity_gw": ("Nuclear", {NUCLEAR_FIRST_YEAR - 1: 0.0, **MIX_RULES["nuclear_gw"]}, NUCLEAR_BASIS, NUCLEAR_NOTE)})
 
 
 def coal_to_gas_power(scenario):
@@ -261,38 +310,45 @@ def coal_to_gas_buildings(scenario):
                 from_fuel="Coal", to_fuel="Natural gas", ratio=1.0)
 
 
+def source_mix():
+    """Zhakiyev et al. (2023), Table 3, carbon-neutral scenario: share of generation, %, and the rows used."""
+    table = {"Coal": ((168,), (169,), (170,)), "Natural gas": ((180,), (181,), (182,)), "Nuclear": ((216,), (217,), (218,)),
+             "Solar": ((228,), (229,), (230,)), "Wind": ((240,), (241,), (242,)), "Hydrogen": ((264,), (265,), (266,)),
+             "Hydro": ((192, 204), (193, 205), (194, 206))}
+    share = {name: {year: 100 * sum(N(f"N{i}") for i in ids[position]) / N(f"N{276 + position}")
+                    for position, year in enumerate((2030, 2040, 2050))} for name, ids in table.items()}
+    basis = {name: ", ".join(f"N{i}" for group in ids for i in group) + ", N276-N278" for name, ids in table.items()}
+    return share, basis
+
+
+SOURCE_SHARE, SOURCE_BASIS = source_mix()
+
+
 def low_carbon_power(scenario):
-    table = {"Coal": (168, 169, 170), "Natural gas": (180, 181, 182), "Nuclear": (216, 217, 218),
-             "Solar": (228, 229, 230), "Wind": (240, 241, 242), "Hydrogen": (264, 265, 266)}
-    hydro = ((192, 204), (193, 205), (194, 206))
-    share = {(name, year): 100 * N(f"N{ids[position]}") / N(f"N{276 + position}")
-             for name, ids in table.items() for position, year in enumerate((2030, 2040, 2050))}
-
-    def on_source_path(name, year):              # linear between the 2030 and 2040 columns
-        return share[(name, 2030)] + (year - 2030) / 10 * (share[(name, 2040)] - share[(name, 2030)])
-
-    # The source has nuclear output in 2030; no plant can run by then, so it starts in the year of the
-    # official plan and coal covers the missing share until then (author assumption).
-    first = NUCLEAR_FIRST_YEAR
-    delay = "nuclear output starts in 2035 as in Official plans, coal covers its share before that (author assumption)"
-    add(scenario, "process_share", f"{E}\\Nuclear", first - 1, 0.0, "author assumption", delay)
-    add(scenario, "process_share", f"{E}\\Nuclear", first, on_source_path("Nuclear", first),
-        "N216, N217, N276, N277; author assumption", f"interpolated between 2030 and 2040 of the source; {delay}")
-    for year in (2030, first - 1):
-        add(scenario, "process_share", f"{E}\\Coal", year, on_source_path("Coal", year) + on_source_path("Nuclear", year),
-            "N168, N169, N216, N217, N276, N277; author assumption", f"coal and nuclear shares of the source together; {delay}")
-    add(scenario, "process_share", f"{E}\\Coal", first, on_source_path("Coal", first),
-        "N168, N169, N276, N277", "interpolated between 2030 and 2040 of the source")
-    for position, year in enumerate((2030, 2040, 2050)):
-        total = N(f"N{276 + position}")
-        for name, ids in table.items():
-            if year < first and name in ("Nuclear", "Coal"):
-                continue                         # set above
-            add(scenario, "process_share", f"{E}\\{name}", year, 100 * N(f"N{ids[position]}") / total,
-                f"N{ids[position]}, N{276 + position}", "Zhakiyev et al. (2023), Table 3, carbon-neutral scenario: share of generation")
-        large, small = hydro[position]
-        add(scenario, "process_share", f"{E}\\Hydro", year, 100 * (N(f"N{large}") + N(f"N{small}")) / total,
-            f"N{large}, N{small}, N{276 + position}", "large and small hydropower together")
+    """Call last: the shares depend on the demand of the scenario."""
+    shares, missing = mix.low_carbon_mix(generation(scenario), base_share, SOURCE_SHARE, MIX_RULES)
+    path = "Zhakiyev et al. (2023), Table 3, carbon-neutral scenario: share of generation, linear between table years"
+    extra = {
+        "Nuclear": (f"; {NUCLEAR_BASIS}; author assumption", "; not above the capacity of Official plans and zero before 2035"),
+        "Hydro": ("; K399-K406; author assumption", "; large and small together; not above the BTR1 projection with additional "
+                  "measures, held after 2040"),
+        "Hydrogen": ("; author assumption", "; zero through 2035, then linear to the source share of 2040"),
+        "Coal": ("; author assumption", "; before 2035 plus the output that nuclear, hydro and hydrogen do not give"),
+        "Natural gas": ("; author assumption", "; from 2035 plus the output that nuclear, hydro and hydrogen do not give"),
+    }
+    for name, series in shares.items():
+        more_basis, more_note = extra.get(name, ("", ""))
+        for year in range(BASE_YEAR + 1, LAST_YEAR + 1):
+            add(scenario, "process_share", f"{E}\\{name}", year, series[year], SOURCE_BASIS[name] + more_basis, path + more_note)
+    add_limits(scenario, {
+        "nuclear_capacity_gw": ("Nuclear", {NUCLEAR_FIRST_YEAR - 1: 0.0, **MIX_RULES["nuclear_gw"]}, NUCLEAR_BASIS, "upper limit; " + NUCLEAR_NOTE),
+        "hydro_limit_twh": ("Hydro", {y: v for y, v in MIX_RULES["hydro_twh"].items() if y > BASE_YEAR}, "K399-K406",
+                            "upper limit; large and small hydropower; held after 2040 (author assumption)"),
+    })
+    for name, series in missing.items():
+        for year in (2030, 2035, 2040, 2045, 2050):
+            add(scenario, "missing_output_twh", f"{E}\\{name}", year, series[year], "derived",
+                "for information, not read by the scenario model; output of the source path above the limit")
 
 
 def efficiency(scenario):
@@ -357,9 +413,9 @@ for variant, settings in VARIANTS.items():
     low_carbon_power(label("Low-carbon power"))
     efficiency(label("Efficiency"))
     methane(label("Methane"))
-    low_carbon_power(label("Combined"))
     coal_to_gas_buildings(label("Combined"))
     efficiency(label("Combined"))
+    low_carbon_power(label("Combined"))
     methane(label("Combined"))
     step = (K("K295") - base_share["Natural gas"]) / (2035 - BASE_YEAR)
     for year in (2035, LAST_YEAR):

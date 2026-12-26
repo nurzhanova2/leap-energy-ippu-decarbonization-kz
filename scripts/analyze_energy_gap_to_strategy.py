@@ -20,6 +20,10 @@ and electrification raises electricity demand. Two methods bound the result:
   electrification fuels and heat are replaced by electricity (TJ of electricity
                   per TJ replaced: RATIO, author assumptions).
 
+The mix of power plants follows the rules of Combined at the demand of each run:
+nuclear stays within the official capacity and hydropower within its limit, so
+additional electricity demand is not met by more nuclear or hydro output.
+
 Cuts in electricity generation (emitting plants replaced by plants without
 emissions) and in fugitive emissions are the same in both methods.
 
@@ -59,7 +63,8 @@ def without_writing(names):
         plt.close("all")
 
 
-model, summary = without_writing(["analyze_leap_energy_scenarios", "analyze_leap_energy_scenario_summary"])
+model, summary, builder = without_writing(["analyze_leap_energy_scenarios", "analyze_leap_energy_scenario_summary",
+                                           "build_leap_energy_scenario_parameters"])
 
 LEVERS = Path("data/metadata/energy_scenario_levers_kz.csv")
 OUTPUT = Path("data/processed/energy_gap_to_strategy_2040_2050_crt2026.csv")
@@ -147,7 +152,7 @@ def with_cuts(variant, year, cuts, method, growth=None):
             for path, fuel in model.demand:
                 if fuel == "Heat":
                     shift(path, "Heat", "Electricity", cut, RATIO[HEAT])
-        elif group in (ELECTRICITY, HEAT):
+        elif group == HEAT:
             output = {p: tj for flow, branch, p, tj in base_runs[(variant, year)][1] if flow == "output" and branch == group}
             required = sum(tj for flow, _, fuel, tj in base_runs[(variant, year)][1]
                            if flow == "final energy use" and fuel == model.MODULES[group])
@@ -160,12 +165,24 @@ def with_cuts(variant, year, cuts, method, growth=None):
                     replaced, share = replaced + share * cut, share * (1 - cut)
                 given[("process_share", f"{group}\\{process}", "", "")] = {year: share}
             given[("process_share", f"{group}\\{CLEAN}", "", "")] = {year: replaced}
-        else:
+        elif group != ELECTRICITY:
             for origin, gas in model.fugitive:
                 if summary.group_of(f"Non Energy\\Fugitive\\{origin}") == group:
                     whole = model.interpolate(given.get(("fugitive_factor", origin, "", "")), year, 1.0)
                     before = model.interpolate(given.get(("fugitive_factor", f"{origin}\\{gas}", "", "")), year, whole)
                     given[("fugitive_factor", f"{origin}\\{gas}", "", "")] = {year: before * (1 - cut)}
+
+    # power plants come last: the limits in GW and TWh depend on the electricity demand of this run
+    output = builder.mix.generation_twh(given, ratios, builder.BASE_DEMAND, builder.LOSSES, builder.NET_IMPORTS, (year,))
+    shares = builder.mix.low_carbon_mix(output, builder.base_share, builder.SOURCE_SHARE, builder.MIX_RULES)[0]
+    cut, replaced = cuts.get(ELECTRICITY, 0.0), 0.0
+    for process, series in shares.items():
+        share = series[year]
+        if (ELECTRICITY, process) in model.THERMAL:
+            replaced, share = replaced + share * cut, share * (1 - cut)
+        given[("process_share", f"{ELECTRICITY}\\{process}", "", "")] = {year: share}
+    if replaced:
+        given[("process_share", f"{ELECTRICITY}\\{CLEAN}", "", "")] = {year: replaced}
 
     model.points[name] = given
     for key in [key for key in model.ratios if key[0] == name]:

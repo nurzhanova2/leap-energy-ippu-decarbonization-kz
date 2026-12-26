@@ -1,0 +1,282 @@
+"""Which emission sources have a dated numerical official target, and is it enough if all targets are met.
+
+NOT scenarios: the seven Energy and three IPPU scenarios are not changed. The classes
+are read from data/metadata/policy_target_coverage.csv (document, page, basis, and an
+empty field for a second expert). They describe the documents read: "no target" means
+that a target was not found in them, not that none exists.
+
+Classes of a source (branch of the model and gas)
+  A  numerical target for energy use, output or technology that reaches 2050;
+  B  numerical target that ends before 2050;
+  C  no target of its own, demand touched by targets of class A (heat production);
+  D  intention or measure without a number;
+  E  no separate mention found.
+A target need not be a target for emissions, and having one does not mean it will be met.
+Targets for the whole economy (NDC, Strategy levels, energy intensity of GDP, quotas) do
+not name a source and are left out of the classes.
+
+Three readings of heat production: counted as covered; covered only in the part that
+buildings and industry use; not covered.
+
+"All numerical targets" = scenario Official plans with methane -42% by 2035, energy use
+of buildings per person (from 2021), energy intensity of industry, and exit from
+coal-fired generation. Emissions of the targets that are met are an upper bound of the
+effect (see scripts/analyze_energy_supporting_checks.py, check 14).
+
+Blocks of the output data/processed/policy_target_coverage_crt2026.csv:
+  coverage by class, coverage by source, readings of heat, all targets met,
+  remainder without targets, robustness.
+data/processed/policy_document_compatibility_crt2026.csv: whether the official numbers
+for nuclear power, alternative sources, gas, exit from coal and the national coal
+project fit together, in TWh and in emissions.
+Figures 17 and 18 are drawn from these files by scripts/plot_article_figures.py.
+
+Run from the repository root (about 6 s):
+    python scripts/analyze_policy_coverage.py
+"""
+
+import contextlib
+import csv
+import io
+from collections import defaultdict
+from pathlib import Path
+
+import matplotlib
+
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+
+
+
+def without_writing(name):
+    """Import a script that writes its files on import, without writing them."""
+    path_open, savefig = Path.open, plt.Figure.savefig
+
+    def guarded(self, mode="r", *args, **kwargs):
+        return io.StringIO() if "w" in mode else path_open(self, mode, *args, **kwargs)
+
+    Path.open, plt.Figure.savefig = guarded, lambda *args, **kwargs: None
+    try:
+        with contextlib.redirect_stdout(io.StringIO()):
+            return __import__(name)
+    finally:
+        Path.open, plt.Figure.savefig = path_open, savefig
+        plt.close("all")
+
+
+checks = without_writing("analyze_energy_supporting_checks")
+sens, model, builder = checks.sens, checks.model, checks.builder
+
+CLASSES = Path("data/metadata/policy_target_coverage.csv")
+COVERAGE = Path("data/processed/policy_target_coverage_crt2026.csv")
+COMPATIBILITY = Path("data/processed/policy_document_compatibility_crt2026.csv")
+IPPU = Path("data/processed/leap_ippu_common_growth_results_2024_2050_crt2026.csv")
+VARIANTS = ("low demand", "high demand")
+LEVEL = {2030: builder.K("K015"), 2040: builder.K("K016"), 2050: builder.K("K017")}      # all sectors without land use
+ALL_TARGETS = (checks.methane, checks.buildings, checks.industry, checks.coal_exit)
+MT = "Mt CO2eq (AR5)"
+FULL_NAME = "Official plans and four further targets"
+HEAT = "Transformation\\Heat production"
+rows = []
+
+
+def add(block, case, variant, year, item, value, unit, note=""):
+    rows.append({"block": block, "case": case, "demand_variant": variant, "year": year, "item": item,
+                 "value": f"{value:.4f}", "unit": unit, "note": note})
+
+
+register = list(csv.DictReader(CLASSES.open(encoding="utf-8")))
+ENERGY_CLASS = {(r["model_branch"], r["gas"]): r["class"] for r in register if r["sector"] == "Energy"}
+IPPU_CLASS = {r["model_branch"]: r["class"] for r in register if r["sector"] == "IPPU"}
+
+
+def class_of(branch, gas):
+    """The longest branch of the register that contains the branch of the model."""
+    found = [key for key in ENERGY_CLASS if key[1] == gas and (branch + "\\").startswith(key[0] + "\\")]
+    if not found:
+        raise SystemExit(f"No class for {branch}, {gas}")
+    return ENERGY_CLASS[max(found, key=lambda key: len(key[0]))]
+
+
+def by_source(emission_rows):
+    """(branch, gas) -> Mt; methane and the other gases are separate for fugitive emissions."""
+    out = defaultdict(float)
+    for r in emission_rows:
+        total, ch4 = r["co2eq_kt_ar5"] / 1000, r["ch4_kt"] * model.GWP["ch4"] / 1000
+        if r["branch"].startswith("Non Energy"):
+            out[r["branch"], "CH4"] += ch4
+            out[r["branch"], "CO2"] += total - ch4
+        else:
+            out[r["branch"], "all"] += total
+    return out
+
+
+def by_class(sources):
+    out = dict.fromkeys("ABCDE", 0.0)
+    for (branch, gas), value in sources.items():
+        out[class_of(branch, gas)] += value
+    return out
+
+
+def methane_without_coal(series, variant):
+    """The methane target applied to oil and gas only."""
+    checks.methane(series, variant)
+    for key in [k for k in series if k[0] == "fugitive_factor" and k[1].startswith(("Coal mining", "Solid fuel"))]:
+        del series[key]
+
+
+# ---- IPPU: 15 branches with the growth of the same demand variant, no new measures ---------------------
+ippu, ippu_by_class = defaultdict(float), defaultdict(float)
+for r in csv.DictReader(IPPU.open(encoding="utf-8")):
+    value, year = float(r["emissions_kt_co2eq_ar5"]) / 1000, int(r["year"])
+    ippu[r["scenario"], r["demand_variant"], year] += value
+    if r["scenario"] == "Baseline":
+        ippu_by_class[r["demand_variant"], year, IPPU_CLASS[r["process"]]] += value
+
+# ---- coverage and all targets met -----------------------------------------------------------------------
+CASES = {"Baseline": ("Baseline", ()), "Official plans": ("Official plans", ()), FULL_NAME: ("Official plans", ALL_TARGETS)}
+total, classes, source = {}, {}, {}
+for case, (scenario, functions) in CASES.items():
+    for variant in VARIANTS:
+        for year in (2024, 2030, 2040, 2050):
+            if year == 2024 and case != "Baseline":
+                continue
+            found = by_source(checks.changed_rows(scenario, variant, year, *functions))
+            key = case, variant, year
+            source[key], classes[key], total[key] = found, by_class(found), sum(found.values())
+            for name, value in classes[key].items():
+                add("coverage by class", case, variant, year, f"Energy, class {name}", value, MT)
+                add("coverage by class", case, variant, year, f"Energy, class {name}, share", 100 * value / total[key], "% of Energy")
+            add("coverage by class", case, variant, year, "Energy, total", total[key], MT)
+            for (branch, gas), value in found.items():
+                if abs(value) > 1e-9:
+                    add("coverage by source", case, variant, year, f"{branch} ({gas}): class {class_of(branch, gas)}", value, MT)
+stored = sens.summary.total
+for variant in VARIANTS:
+    for case in ("Baseline", "Official plans"):
+        for year in (2030, 2040, 2050):
+            if abs(total[case, variant, year] - stored(f"{case} ({variant})", year) / 1000) > 1e-3:
+                raise SystemExit("Control: the run differs from the stored scenario")
+for (variant, year, name), value in sorted(ippu_by_class.items()):
+    if year in (2024, 2030, 2040, 2050):
+        add("coverage by class", "Baseline", variant, year, f"IPPU (15 branches), class {name}", value, MT, "growth shared with Energy")
+        both = total["Baseline", variant, year] + value
+        add("coverage by class", "Baseline", variant, year, "Energy and IPPU, class A, share", 100 * classes["Baseline", variant, year]["A"] / both, "% of both sectors")
+
+# heat used by buildings and industry
+heat_use = defaultdict(float)
+for (path, fuel), tj in model.demand.items():
+    if fuel == "Heat":
+        heat_use["touched" if path.startswith(sens.BUILDINGS + ("Demand\\Industry",)) else "other"] += tj
+part_2024 = heat_use["touched"] / sum(heat_use.values())
+add("readings of heat", "", "", 2024, "part of final heat used by buildings and industry", 100 * part_2024, "%")
+for variant in VARIANTS:
+    for year in (2024, 2050):
+        c, whole = classes["Baseline", variant, year], total["Baseline", variant, year]
+        used = {"touched": 0.0, "other": 0.0}
+        for flow, path, fuel, tj in checks.flows("Baseline", variant, {}, year)[1]:
+            if flow == "final energy use" and fuel == "Heat":
+                used["touched" if path.startswith(sens.BUILDINGS + ("Demand\\Industry",)) else "other"] += tj
+        part = used["touched"] / sum(used.values())
+        for name, value in (("heat counted as covered", c["A"] + c["C"]), ("heat covered in the part used by buildings and industry", c["A"] + part * c["C"]),
+                            ("heat not covered", c["A"])):
+            add("readings of heat", "Baseline", variant, year, f"{name}: sources with a target to 2050", 100 * value / whole, "% of Energy")
+
+# ---- sufficiency -------------------------------------------------------------------------------------------
+for variant in VARIANTS:
+    for year, level in LEVEL.items():
+        process = ippu["Baseline", variant, year]
+        full, base = classes[FULL_NAME, variant, year], classes["Baseline", variant, year]
+        block = "all targets met"
+        if variant == VARIANTS[0]:
+            add(block, "Strategy level, all sectors without land use", "", year, "level", level, MT)
+        for case in CASES:
+            value = total[case, variant, year]
+            add(block, case, variant, year, "Energy", value, MT)
+            add(block, case, variant, year, "Energy above the level", value - level, MT)
+            add(block, case, variant, year, "Energy and IPPU without new measures", value + process, MT)
+            add(block, case, variant, year, "Energy and IPPU above the level", value + process - level, MT)
+        add(block, FULL_NAME, variant, year, "Energy and IPPU in Ambitious", total[FULL_NAME, variant, year] + ippu["Ambitious mitigation", variant, year], MT,
+            "Ambitious rests on the literature, not on official targets")
+        for name, value in full.items():
+            add(block, FULL_NAME, variant, year, f"left in class {name}", value, MT)
+        for reading, functions in (("methane target without coal mines", (methane_without_coal, checks.buildings, checks.industry, checks.coal_exit)),
+                                   ("buildings counted from 2024", (checks.methane, checks.buildings_from_2024, checks.industry, checks.coal_exit)),
+                                   ("buildings per floor area, constant area per person", (checks.methane, checks.buildings_area, checks.industry, checks.coal_exit)),
+                                   ("buildings per floor area, area per person on its trend", (checks.methane, checks.buildings_area_trend, checks.industry, checks.coal_exit)),
+                                   ("without the exit from coal (conditional target)", (checks.methane, checks.buildings, checks.industry))):
+            add(block, FULL_NAME, variant, year, f"Energy: {reading}", checks.changed("Official plans", variant, year, *functions), MT)
+        # sources without a target alone, in the Baseline: does not depend on how strict the targets are
+        block = "remainder without targets"
+        for name, value in (("classes C, D and E", base["C"] + base["D"] + base["E"]), ("classes D and E (heat and methane counted as covered)", base["D"] + base["E"])):
+            add(block, "Baseline", variant, year, f"Energy, {name}", value, MT, "all sources with a target set to zero")
+            add(block, "Baseline", variant, year, f"Energy and IPPU, {name}", value + process, MT, "all sources with a target set to zero")
+
+# ---- robustness ----------------------------------------------------------------------------------------------
+TESTS = [("reference", v, {}) for v in VARIANTS]
+TESTS += [("heat efficiency 75%", v, {"heat_split": 75.0}) for v in VARIANTS]
+TESTS += [("one efficiency for heat and electricity", v, {"heat_split": sens.EQUAL_EFFICIENCY}) for v in VARIANTS]
+TESTS += [(f"elasticity {e}", "low demand", {"elasticity": e / sens.ELASTICITY["low demand"]}) for e in (0.14, 1.08)]
+for label, variant, changes in TESTS:
+    base = {year: by_class(by_source(checks.changed_rows("Baseline", variant, year, changes=changes))) for year in (2024, 2050)}
+    full = checks.changed("Official plans", variant, 2050, *ALL_TARGETS, changes=changes)
+    end = base[2050]
+    for item, value, unit in (
+            ("class A in 2024, share", 100 * base[2024]["A"] / sum(base[2024].values()), "% of Energy"),
+            ("class C (heat) in 2024, share", 100 * base[2024]["C"] / sum(base[2024].values()), "% of Energy"),
+            ("class A in 2050, share", 100 * end["A"] / sum(end.values()), "% of Energy"),
+            ("all targets met in 2050, Energy", full, MT), ("all targets met in 2050, Energy above the level", full - LEVEL[2050], MT),
+            ("classes C, D and E in 2050", end["C"] + end["D"] + end["E"], MT), ("classes D and E in 2050", end["D"] + end["E"], MT)):
+        add("robustness", label, variant if not label.startswith("elasticity") else "low demand path", 2050, item, value, unit)
+
+with COVERAGE.open("w", encoding="utf-8", newline="") as handle:
+    writer = csv.DictWriter(handle, fieldnames=rows[0].keys())
+    writer.writeheader()
+    writer.writerows(rows)
+print(f"Wrote {len(rows)} records to {COVERAGE}")
+
+# ---- do the documents fit together -------------------------------------------------------------------------------
+found = []
+
+
+def put(variant, year, item, value, unit, note=""):
+    found.append({"demand_variant": variant, "year": year, "item": item, "value": f"{value:.4f}", "unit": unit, "note": note})
+
+
+SHARE = {2040: builder.K("K369") / 100, 2050: builder.K("K370") / 100}
+EXIT = {2040: builder.K("K372") / 100, 2050: builder.K("K373") / 100}
+co2, ch4, n2o = model.process_factors[(sens.E, "Coal")]
+COAL_FACTOR = (co2 + (ch4 * model.GWP["ch4"] + n2o * model.GWP["n2o"]) / 1000) / 1e6 * 3600 / (sens.POWER_EFFICIENCY / 100)      # Mt per TWh
+for year in (2040, 2050):
+    for variant in VARIANTS:
+        output = checks.plant_output("Official plans", variant, year)
+        generation, coal = sum(output.values()), output["Coal"]
+        nuclear = builder.mix.nuclear_limit(year, builder.MIX_RULES)
+        goal = SHARE[year] * generation
+        put(variant, year, "generation in Official plans", generation, "TWh", "depends on demand; the documents state shares, capacity or output")
+        put(variant, year, "alternative sources by the official share", goal, "TWh", "30% in 2040, 50% in 2050; read as wind, solar, hydro and nuclear (author reading)")
+        put(variant, year, "nuclear by the official capacity", nuclear, "TWh", "6.0 and 8.4 GW at a capacity factor of 0.9")
+        put(variant, year, "nuclear and hydro together", nuclear + output["Hydro"], "TWh")
+        put(variant, year, "left for wind and solar inside the official share", goal - nuclear - output["Hydro"], "TWh", "negative: nuclear and hydro alone exceed the share")
+        put(variant, year, "wind and solar in Official plans", output["Wind"] + output["Solar"], "TWh")
+        put(variant, year, "all alternative sources in Official plans", sum(output[p] for p in ("Hydro", "Wind", "Solar", "Nuclear")) , "TWh")
+        put(variant, year, "gas by the official share", output["Natural gas"], "TWh", "27%, target of 2029 held")
+        put(variant, year, "coal left by the shares", coal, "TWh")
+        put(variant, year, "coal without CCS after the exit from coal", (1 - EXIT[year]) * coal, "TWh", "50% in 2040 and 80% in 2050, applied to the output left by the shares (author reading)")
+        put(variant, year, "capacity factor of 5.3 GW of new coal units at that output", 100 * (1 - EXIT[year]) * coal / (5.3 * 8.76), "%", "if no other coal plant runs")
+        for capacity in (5.3, 7.8):
+            for load in (0.6, 0.7):
+                need = capacity * 8.76 * load
+                put(variant, year, f"coal project, {capacity} GW at {load}: output", need, "TWh")
+                put(variant, year, f"coal project, {capacity} GW at {load}: emissions at the plants", need * COAL_FACTOR, MT, "efficiency of the model, without coal mining")
+                put(variant, year, f"coal project, {capacity} GW at {load}: output that needs CCS or early closure", max(0.0, need - (1 - EXIT[year]) * coal), "TWh")
+        scenario = checks.changed("Official plans", variant, year)
+        put(variant, year, "emissions of Official plans", scenario, MT)
+        put(variant, year, "emissions if new nuclear output replaces coal and not wind and solar", checks.changed("Official plans", variant, year, checks.earlier_wind_and_solar), MT,
+            "wind and solar as with 2.4 GW of nuclear capacity")
+        put(variant, year, "emissions with the exit from coal", checks.changed("Official plans", variant, year, checks.coal_exit), MT, "sources without emissions in its place")
+with COMPATIBILITY.open("w", encoding="utf-8", newline="") as handle:
+    writer = csv.DictWriter(handle, fieldnames=found[0].keys())
+    writer.writeheader()
+    writer.writerows(found)
+print(f"Wrote {len(found)} records to {COMPATIBILITY}")

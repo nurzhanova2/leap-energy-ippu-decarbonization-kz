@@ -27,7 +27,7 @@ data; Results must be up to date). Writes
 outputs/leap_energy/leap_scenario_reconciliation_2024_2050.csv and prints a
 summary; exits with code 1 when any row is out of tolerance.
 
-Usage: python scripts/reconcile_leap_energy_scenarios.py [--scenario NAME ...]
+Usage: python scripts/reconcile_leap_energy_scenarios.py [--scenario NAME ...] [--output-dir DIR]
 """
 
 import argparse
@@ -43,7 +43,8 @@ from pathlib import Path
 
 RESULTS = Path("data/processed/leap_energy_scenario_results_2024_2050_crt2026.csv")
 ENERGY = Path("data/processed/leap_energy_scenario_energy_2024_2050_crt2026.csv")
-OUT = Path("outputs/leap_energy/leap_scenario_reconciliation_2024_2050.csv")
+OUT_DIR = Path("outputs/leap_energy")
+OUT_NAME = "leap_scenario_reconciliation_2024_2050.csv"
 BRIDGE = os.path.join(os.environ.get("LOCALAPPDATA", ""),
                       "Programs", "LEAP", "LEAPMCPBridge.exe")
 
@@ -194,7 +195,10 @@ def main():
                         help="scenario to check; default: all 14")
     parser.add_argument("--bridge", default=BRIDGE,
                         help="path to LEAPMCPBridge.exe (default: under LOCALAPPDATA)")
+    parser.add_argument("--output-dir", type=Path, default=OUT_DIR,
+                        help="folder for the comparison table (default outputs/leap_energy)")
     options = parser.parse_args()
+    out = options.output_dir / OUT_NAME
     wanted = options.scenario or SCENARIOS
     unknown = [name for name in wanted if name not in SCENARIOS]
     if unknown:
@@ -325,8 +329,8 @@ def main():
 
     bridge.close()
 
-    OUT.parent.mkdir(parents=True, exist_ok=True)
-    with OUT.open("w", encoding="utf-8", newline="") as handle:
+    out.parent.mkdir(parents=True, exist_ok=True)
+    with out.open("w", encoding="utf-8", newline="") as handle:
         writer = csv.DictWriter(handle, fieldnames=rows[0].keys())
         writer.writeheader()
         writer.writerows(rows)
@@ -337,7 +341,7 @@ def main():
             print(f"{row['scenario']}  {row['year']}  Python {row['python']:,.1f}"
                   f"  LEAP {row['leap']:,.1f}  {row['diff_pct']:+.4f}%")
     print(f"\n{len(rows)} comparisons, {len(bad)} out of tolerance ({TOLERANCE}%)"
-          f" -> {OUT}")
+          f" -> {out}")
     if bad:
         worst = sorted(bad, key=lambda r: abs(r["diff_pct"]), reverse=True)[:10]
         for row in worst:

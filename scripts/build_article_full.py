@@ -25,7 +25,7 @@ ORDER = [
     ("2.8", "02_methods_common"),
     ("3.1", "04_ippu"), ("3.2", "03_energy"), ("3.3", "03_energy"), ("3.4", "03_energy"), ("3.5", "04_ippu"),
     ("3.6", "05_strategy_countries"), ("3.7", "05_strategy_countries"), ("3.8", "06_gap"),
-    ("3.9", "07_sensitivity"),
+    ("3.9", "07_sensitivity"), ("3.10", "05_strategy_countries"),
 ]
 CHAPTERS = {
     "ru": {"1": "Введение", "2": "Данные и методы", "3": "Результаты"},
@@ -78,6 +78,7 @@ CITE = {
     "kazakhstan2025btr1": (["Republic of Kazakhstan"], "2025d"),
     "kazakhstan2026crt": (["Republic of Kazakhstan"], "2026a"),
     "kazakhstan2026nid": (["Republic of Kazakhstan"], "2026b"),
+    "kazakhstan2026btr2": (["Republic of Kazakhstan"], "2026c"),
     "bns2025industrial": (["BNS", "Bureau of National Statistics"], "2022–2026"),
     "bns2025balance": (["Bureau of National Statistics"], "2025"),
     "mne2024forecast": (["Ministry of National Economy", "Ministry of National Economy of the Republic of Kazakhstan"], "2024"),
@@ -112,6 +113,8 @@ CITE = {
     "uzbekistan2022pp436": (["President of the Republic of Uzbekistan"], "2022"),
     "kyrgyzstan2025ndc": (["Kyrgyz Republic"], "2025"),
     "madeddu2020electrification": (["Madeddu et al."], "2020"),
+    "fransen2023implementation": (["Fransen et al."], "2023"),
+    "nascimento2022twenty": (["Nascimento et al."], "2022"),
     "laegreid2023coal": (["Lægreid et al."], "2023"),
     "muttitt2023coal": (["Muttitt et al."], "2023"),
 }
@@ -164,7 +167,7 @@ def read_bib() -> dict[str, dict[str, str]]:
 
 
 def clean(s: str) -> str:
-    s = s.replace('{\\"U}', "Ü").replace('{\\"u}', "ü").replace("{\\ae}", "æ")
+    s = s.replace('{\\"U}', "Ü").replace('{\\"u}', "ü").replace("{\\ae}", "æ").replace('{\\"o}', "ö")
     s = s.replace("\\&", "&").replace("\\_", "_").replace("---", "—").replace("--", "–")
     s = s.replace("``", "“").replace("''", "”")
     return re.sub(r"\s+", " ", re.sub(r"[{}]", "", s)).strip()

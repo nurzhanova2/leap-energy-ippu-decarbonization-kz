@@ -61,6 +61,7 @@ builder, model, summary = without_writing(["build_leap_energy_scenario_parameter
                                            "analyze_leap_energy_scenario_summary"])
 
 OUTPUT = Path("data/processed/energy_scenario_sensitivity_2030_2050_crt2026.csv")
+mix = builder.mix
 FIGURE = Path("figures/figure_15_energy_scenario_sensitivity_2050_crt2026.png")
 SCENARIOS, SHOWN = summary.SCENARIOS, ("Baseline", "Official plans", "Combined")
 VARIANTS = ("low demand", "high demand")
@@ -77,6 +78,12 @@ CUT_2050 = builder.N("N300")                 # 22% over 2022-2060
 OIL_INDEX = {year: model.interpolate(builder.oil, year, 1.0) for year in ALL_YEARS}
 LOW_CARBON = ("Low-carbon power", "Combined")
 
+# fuel of the plants in 2024 (TJ of output / percent) and the efficiency that heat and electricity would share
+THERMAL_OUTPUT = {module: sum(tj for process, tj in model.process_output[module].items() if (module, process) in model.THERMAL) for module in (E, H)}
+POWER_EFFICIENCY, HEAT_EFFICIENCY = model.base_efficiency[(E, "Coal")], model.base_efficiency[(H, "Coal")]
+PLANT_FUEL = THERMAL_OUTPUT[E] / POWER_EFFICIENCY + THERMAL_OUTPUT[H] / HEAT_EFFICIENCY
+EQUAL_EFFICIENCY = sum(THERMAL_OUTPUT.values()) / PLANT_FUEL
+
 # ---- assumptions ---------------------------------------------------------------------
 # key: (label, unit, reference, lower, upper, bounds of the search, basis of the range)
 ILL = "illustrative author assumption"
@@ -91,9 +98,10 @@ A = {
                 ILL + "; one-sided"),
     "oil": ("Oil production index in 2050 (2024 = 1)", "index", OIL_INDEX[LAST], 0.95, 1.45, (0.0, 3.0), ILL),
     "coal_link": ("Share of coal mining emissions that follows coal use in the model", "share", 0.7252, 0.5, 1.0, (0.0, 1.0), ILL),
-    "efficiency": ("Efficiency of thermal plants in 2050", "%", 44.7478, 50.0, 40.0, (30.0, 60.0), ILL),
-    "heat_split": ("Efficiency given to heat when plant fuel of 2024 is split between heat and electricity", "%", 44.7478, 75.0, 44.7478, (36.0, 90.0),
-                   "75%: average boiler efficiency in the Electricity Concept 2023-2029, section 2.5 (K210); one-sided"),
+    "efficiency": ("Efficiency of thermal plants in 2050 (multiple of the 2024 value, electricity and heat alike)", "multiple", 1.0, 1.12, 0.89, (0.67, 1.34), ILL),
+    "heat_split": ("Efficiency given to heat when plant fuel of 2024 is split between heat and electricity", "%", HEAT_EFFICIENCY, 75.0, EQUAL_EFFICIENCY,
+                   (36.0, 90.0), "75%: average boiler efficiency in the Electricity Concept 2023-2029, section 2.5 (K210); "
+                   "other end: the same efficiency for heat and electricity"),
     "heat_losses": ("Heat network losses in 2050", "%", 7.9693, 5.0, 17.0, (0.0, 42.0),
                     "upper: official statistics as cited by IEA (2022), p. 81 (K284); lower: " + ILL),
     "power_losses": ("Electricity network losses in 2050", "%", 8.563, 5.0, 12.0, (0.0, 30.0), ILL),
@@ -103,9 +111,13 @@ A = {
     "official_alternative": ("Official plans: alternative sources in 2050", "%", 50.0, 65.0, 35.0, (20.0, 73.0), ILL),
     "official_heat": ("Official plans: gas share of heat in 2050 (no heat measure in the scenario)", "%", builder.heat_share["Natural gas"], 61.712473,
                       builder.heat_share["Natural gas"], (0.0, 96.55), "gas share of the scenario Coal to gas; one-sided"),
-    "nuclear": ("Nuclear share of generation (multiple of the scenario value)", "multiple", 1.0, 1.2, 0.0, (0.0, 1.5),
-                ILL + "; 0 = no nuclear output by 2050, replaced mainly by coal"),
-    "nuclear_cover": ("Share of gas in what replaces nuclear output before 2035", "share", 0.0, 1.0, 0.0, (0.0, 1.0), ILL + "; one-sided"),
+    "nuclear": ("Nuclear output (multiple of the scenario value)", "multiple", 1.0, 1.2, 0.0, (0.0, 1.5),
+                ILL + "; 0 = no nuclear output, replaced mainly by coal; wind and solar keep the scenario share"),
+    "nuclear_cover": ("Combined and Low-carbon power: share of gas in what covers missing nuclear, hydro and hydrogen output before 2035", "share",
+                      0.0, 1.0, 0.0, (0.0, 1.0), ILL + "; coal covers the rest; one-sided"),
+    "cover_after": ("Combined and Low-carbon power: share of gas in what covers missing nuclear, hydro and hydrogen output from 2035", "share",
+                    1.0, 1.0, 0.0, (0.0, 1.0), ILL + "; coal covers the rest; one-sided"),
+    "hydro_limit": ("Combined and Low-carbon power: limit of hydro output (multiple of the scenario value)", "multiple", 1.0, 1.2, 0.8, (0.0, 2.0), ILL),
     "renewables": ("Combined and Low-carbon power: wind and solar share in 2050", "%", 28.474441, 38.5, 18.5, (0.0, 60.0), ILL + " (10 percentage points)"),
     "coal_left": ("Combined and Low-carbon power: coal share in 2050 (gas takes the rest)", "%", 1.517572, 0.0, 15.0, (0.0, 34.0), ILL),
     "hydrogen": ("Combined and Low-carbon power: share of the hydrogen output that is realised", "share", 1.0, 1.0, 0.0, (0.0, 1.0),
@@ -145,7 +157,6 @@ for scenario in SCENARIOS:
 
 official_gdp = {side: [builder.K(f"K{first + i:03d}") / 100 for i in range(5)] for side, first in ((-1, 65), (0, 55), (1, 60))}
 nze = {year: builder.N(lever) / 100 for year, lever in ((2030, "N084"), (2035, "N085"), (2050, "N086"))}
-source_nuclear = {year: 100 * builder.N(a) / builder.N(b) for year, a, b in ((2030, "N216", "N276"), (2040, "N217", "N277"))}
 
 
 def linear(start, end, year, first=BASE):
@@ -178,6 +189,27 @@ def road_fraction(delay):
             return points[earlier]
         return points[earlier] + (points[later] - points[earlier]) * (year - earlier) / (later - earlier)
     return at
+
+
+def generation(out, ratios, years=ALL_YEARS):
+    """Electricity output that the series of a scenario require, TWh."""
+    return mix.generation_twh(out, ratios, builder.BASE_DEMAND, builder.LOSSES, builder.NET_IMPORTS, years)
+
+
+def set_power_mix(out, ratios, scenario, v=None):
+    """Find the shares again for the demand in the series: nuclear is set in GW and hydro in TWh, not in percent."""
+    v = {**REFERENCE, **(v or {})}
+    rules = {**builder.MIX_RULES, "official_res_2030": v["official_res_2030"], "official_alternative": v["official_alternative"],
+             "gas_fill_before": v["nuclear_cover"], "gas_fill_after": v["cover_after"],
+             "hydro_twh": {y: x * (v["hydro_limit"] if y > BASE else 1.0) for y, x in builder.MIX_RULES["hydro_twh"].items()}}
+    if scenario == "Official plans":
+        shares = mix.official_mix(generation(out, ratios), builder.base_share, rules)
+    elif scenario in LOW_CARBON:
+        shares = mix.low_carbon_mix(generation(out, ratios), builder.base_share, builder.SOURCE_SHARE, rules)[0]
+    else:
+        return
+    for process, series in shares.items():
+        out[("process_share", f"{E}\\{process}", "", "")] = series
 
 
 def build(scenario, variant, changes):
@@ -232,12 +264,10 @@ def build(scenario, variant, changes):
     # plants and networks --------------------------------------------------------
     if "efficiency" in changes or "heat_split" in changes:
         # another split keeps the plant fuel and the emissions of 2024: electricity gets the fuel that heat does not
-        thermal = {module: sum(tj for process, tj in model.process_output[module].items() if (module, process) in model.THERMAL) for module in (E, H)}
-        fuel = sum(thermal.values()) / REFERENCE["efficiency"]
-        base = {H: v["heat_split"], E: thermal[E] / (fuel - thermal[H] / v["heat_split"])}
+        base = {H: v["heat_split"], E: THERMAL_OUTPUT[E] / (PLANT_FUEL - THERMAL_OUTPUT[H] / v["heat_split"])}
         for module in (E, H):
             out[("efficiency", module, "", "")] = {
-                y: base[module] * linear(1.0, v["efficiency"] / REFERENCE["efficiency"], y) for y in ALL_YEARS}
+                y: base[module] * linear(1.0, v["efficiency"], y) for y in ALL_YEARS}
     for parameter, carrier in (("heat_losses", "Heat"), ("power_losses", "Electricity")):
         if parameter in changes:
             out[("losses", carrier, "", "")] = {y: linear(REFERENCE[parameter], v[parameter], y) for y in ALL_YEARS}
@@ -276,18 +306,12 @@ def build(scenario, variant, changes):
                     year: linear(builder.heat_share[process], end, year) for year in ALL_YEARS}
 
     # power mix ----------------------------------------------------------------------
+    if changes:
+        set_power_mix(out, ratios, scenario, v)
     if scenario == "Official plans":
         if "official_gas" in changes:
             for year in range(2030, LAST + 1):
                 share(E, "Natural gas")[year] = linear(27.0, v["official_gas"], year, 2029)
-        if "official_res_2030" in changes or "official_alternative" in changes:
-            for process in ("Wind", "Solar"):
-                part = builder.base_share[process] / (builder.base_share["Wind"] + builder.base_share["Solar"])
-                end = reference[name][("process_share", f"{E}\\{process}", "", "")][LAST] + (v["official_alternative"] - 50.0) * part
-                middle = v["official_res_2030"] * part
-                for year in ALL_YEARS:
-                    share(E, process)[year] = (linear(middle, end, year, 2030) if year > 2030 else
-                                               builder.base_share[process] + (middle - builder.base_share[process]) * (year - BASE) / 6)
         if "nuclear" in changes:
             for year in ALL_YEARS:
                 share(E, "Nuclear")[year] *= v["nuclear"]
@@ -307,11 +331,6 @@ def build(scenario, variant, changes):
                 coal[year] -= from_coal
                 gas[year] = max(0.0, gas[year] - (points - from_coal))
 
-            if "nuclear_cover" in changes and year < 2035:
-                missing = (source_nuclear[2030] * (year - BASE) / 6 if year <= 2030 else
-                           source_nuclear[2030] + (source_nuclear[2040] - source_nuclear[2030]) * (year - 2030) / 10)
-                coal[year] -= missing * v["nuclear_cover"]
-                gas[year] += missing * v["nuclear_cover"]
             if "coal_left" in changes:
                 moved = max(-coal[year], linear(0.0, v["coal_left"] - REFERENCE["coal_left"], year))
                 coal[year] += moved
@@ -350,7 +369,7 @@ def build(scenario, variant, changes):
 # which scenarios an assumption can change; the others are taken from the reference run
 TOUCHES = {
     **dict.fromkeys(("official_gas", "official_res_2030", "official_alternative", "official_heat"), ("Official plans",)),
-    **dict.fromkeys(("nuclear_cover", "renewables", "coal_left", "hydrogen"), LOW_CARBON),
+    **dict.fromkeys(("nuclear_cover", "cover_after", "hydro_limit", "renewables", "coal_left", "hydrogen"), LOW_CARBON),
     "nuclear": LOW_CARBON + ("Official plans",), "nuclear_gas": LOW_CARBON,
     "heat_gas": ("Coal to gas", "Combined"), "buildings_gas": ("Coal to gas", "Combined"),
     **dict.fromkeys(("retrofit", "industry", "ev_delay", "ev_ratio"), ("Efficiency", "Combined")),
@@ -398,247 +417,254 @@ for scenario in SCENARIOS:
 if worst > 2e-4:
     raise SystemExit(f"Control run differs from the stored results by {worst} Mt")
 
-rows = []
+def main():
+    """All blocks of the output and the figure; other scripts import only the functions above."""
+    rows = []
 
 
-def add(block, assumption, side, value, scenario, variant, year, result, unit, difference="", note=""):
-    label, value_unit, base, *_, basis = A.get(assumption, (assumption, "", "", "", "", "", ""))
-    rows.append({"block": block, "assumption": label, "assumption_unit": value_unit,
-                 "reference_value": round(base, 4) if isinstance(base, float) else base, "side": side,
-                 "tested_value": round(value, 4) if isinstance(value, float) else value,
-                 "scenario": scenario, "demand_variant": variant, "year": year,
-                 "result": round(result, 4) if isinstance(result, float) else result, "result_unit": unit,
-                 "difference_from_reference": round(difference, 4) if isinstance(difference, float) else difference,
-                 "range_basis": basis if block == "one at a time" else "", "note": note})
+    def add(block, assumption, side, value, scenario, variant, year, result, unit, difference="", note=""):
+        label, value_unit, base, *_, basis = A.get(assumption, (assumption, "", "", "", "", "", ""))
+        rows.append({"block": block, "assumption": label, "assumption_unit": value_unit,
+                     "reference_value": round(base, 4) if isinstance(base, float) else base, "side": side,
+                     "tested_value": round(value, 4) if isinstance(value, float) else value,
+                     "scenario": scenario, "demand_variant": variant, "year": year,
+                     "result": round(result, 4) if isinstance(result, float) else result, "result_unit": unit,
+                     "difference_from_reference": round(difference, 4) if isinstance(difference, float) else difference,
+                     "range_basis": basis if block == "one at a time" else "", "note": note})
 
 
-def effects(block, key, side, changes, value):
-    for scenario in SCENARIOS:
-        if scenario not in SHOWN and block != "extreme case":
-            continue
-        for variant in VARIANTS:
-            for year in (2030, 2050):
-                result = total(scenario, variant, changes, year)
-                add(block, key, side, value, scenario, variant, year, result, "Mt CO2eq", result - total(scenario, variant, {}, year))
-
-
-for key, (_, _, base, lower, upper, bounds, _) in A.items():
-    for side, value in (("lowers emissions", lower), ("raises emissions", upper)):
-        effects("one at a time", key, side, {key: value}, value)
-    if key not in UNIFORM_SKIP:
-        for side, factor in (("x 0.8", 0.8), ("x 1.2", 1.2)):
-            value = min(max(base * factor, bounds[0]), bounds[1])
-            effects("uniform 20 percent", key, side, {key: value}, value)
-
-FAVOURABLE = {key: row[3] for key, row in A.items()}
-UNFAVOURABLE = {key: row[4] for key, row in A.items()}
-# Combinations have to respect the 100% limit of the power mix; build() stops if they do not.
-for side, changes in (("favourable", FAVOURABLE), ("unfavourable", UNFAVOURABLE)):
-    effects("extreme case", "all assumptions together", side, changes, "")
-    without_demand = {k: x for k, x in changes.items() if k not in ("elasticity", "gdp_2029", "gdp_after_2035", "residential", "own_use")}
-    effects("extreme case", "all assumptions except demand growth", side, without_demand, "")
-
-# ---- conclusions ---------------------------------------------------------------------------
-base_2024 = summary.total("Combined (low demand)", 2024) / 1000
-
-
-def ranking(variant, changes):
-    values = {scenario: total(scenario, variant, changes, LAST) for scenario in SCENARIOS}
-    return sorted(SCENARIOS, key=values.get)
-
-
-def heat_margin(variant, changes):
-    groups = run("Combined", variant, changes, (LAST,))[LAST]
-    return groups[H] - max(value for group, value in groups.items() if group != H)
-
-
-CONCLUSIONS = {
-    "Full order of the seven scenarios in 2050 is unchanged": lambda d, c: ranking(d, c) == ranking(d, {}),
-    "Combined is the lowest scenario in 2050": lambda d, c: ranking(d, c)[0] == "Combined",
-    "Low-carbon power is the lowest single scenario in 2050": lambda d, c: next(s for s in ranking(d, c) if s != "Combined") == "Low-carbon power",
-    "Official plans in 2050 is above 2024": lambda d, c: total("Official plans", d, c, LAST) > base_2024,
-    "Combined in 2050 is above 135.8 Mt": lambda d, c: total("Combined", d, c, LAST) > LEVEL_2050,
-    "Combined in 2050 is on the same side of 2024": lambda d, c: (total("Combined", d, c, LAST) > base_2024) == (total("Combined", d, {}, LAST) > base_2024),
-    "Heat is the largest group of Combined in 2050": lambda d, c: heat_margin(d, c) > 0,
-}
-
-
-def first_failure(holds, base, end, steps=60):
-    """Value nearest to the reference, on the way to the end, at which the conclusion stops holding."""
-    if abs(end - base) < 1e-12:
-        return None
-    previous = base
-    for i in range(1, steps + 1):
-        value = base + (end - base) * i / steps
-        if not holds(value):
-            for _ in range(25):
-                middle = (previous + value) / 2
-                previous, value = (middle, value) if holds(middle) else (previous, middle)
-            return value
-        previous = value
-    return None
-
-
-failures = {}
-for title, test in CONCLUSIONS.items():
-    for variant in VARIANTS:
-        for key, (_, _, base, lower, upper, bounds, _) in A.items():
-            def holds(value, key=key):
-                return test(variant, {key: value})
-            for side, tested, end in (("lowers emissions", lower, None), ("raises emissions", upper, None)):
-                if abs(tested - base) < 1e-12:
-                    continue
-                add("conclusion", key, side, tested, title, variant, LAST, "holds" if holds(tested) else "does not hold", "")
-            for end in bounds:
-                found = first_failure(holds, base, end)
-                inside = found is not None and min(lower, upper) - 1e-9 <= found <= max(lower, upper) + 1e-9
-                if found is not None:
-                    failures[(title, variant, key, end)] = (found, inside)
-                add("conclusion", key, f"search towards {end:g}", "" if found is None else found, title, variant, LAST,
-                    "holds up to the bound" if found is None else "stops holding", "",
-                    note="" if found is None else ("inside the tested range" if inside else "outside the tested range"))
-        for side, changes in (("favourable", FAVOURABLE), ("unfavourable", UNFAVOURABLE)):
-            add("conclusion", "all assumptions together", side, "", title, variant, LAST, "holds" if test(variant, changes) else "does not hold", "")
-
-# ---- no nuclear output, gas instead of coal in its place ------------------------------------
-for variant in VARIANTS:
-    for cover in (0.0, 1.0):
-        changes = {"nuclear": 0.0, "nuclear_gas": cover}
-        text = "no nuclear output, " + ("gas" if cover else "coal") + " in its place"
-        result = total("Combined", variant, changes, LAST)
-        add("no nuclear output", text, "", "", "Combined", variant, LAST, result, "Mt CO2eq", result - total("Combined", variant, {}, LAST),
-            note=f"heat minus the next largest group: {heat_margin(variant, changes):.4f} Mt")
-
-# ---- heat and electricity of Combined under another split of plant fuel --------------------------
-for variant in VARIANTS:
-    unchanged = run("Combined", variant, {}, (LAST,))[LAST]
-    for value, changes in ((A["heat_split"][2], {}), (75.0, {"heat_split": 75.0})):
-        groups = run("Combined", variant, changes, (LAST,))[LAST]
-        for name, members in (("heat", (H,)), ("electricity", (E,)), ("heat and electricity together", (H, E))):
-            result = sum(groups[g] for g in members)
-            add("fuel split", "heat_split", "", value, f"Combined, {name}", variant, LAST, result, "Mt CO2eq",
-                result - sum(unchanged[g] for g in members))
-
-# ---- later start of nuclear output ------------------------------------------------------------
-YEARS_AHEAD = tuple(range(BASE + 1, LAST + 1))
-for scenario in ("Official plans", "Combined"):
-    for variant in VARIANTS:
-        with_plant = run(scenario, variant, {}, YEARS_AHEAD)
-        without = run(scenario, variant, {"nuclear": 0.0}, YEARS_AHEAD)
-        for start in (2035, 2040, 2045):
-            # until the start year the run without nuclear output applies, afterwards the scenario itself
-            extra = sum(sum(without[y].values()) - sum(with_plant[y].values()) for y in range(2035, start))
-            add("nuclear start", "first year of nuclear output (coal covers it before)", "", start, scenario, variant, "2025-2050",
-                float(extra), "Mt CO2eq, added to cumulative emissions")
-
-# ---- substitution ratios -------------------------------------------------------------------------
-# Road transport by fuel: cars about 70% less energy, heavy trucks 1.6 against 3.5 kWh per km (IEA 2026, PDF p. 106 and 276).
-BY_FUEL = {"Gasoline": 0.30, "LPG": 0.30, "Diesel": 1.6 / 3.5}
-road_use = {fuel: model.demand[(ROAD, fuel)] for fuel in BY_FUEL}
-mixed = sum(BY_FUEL[f] * tj for f, tj in road_use.items()) / sum(road_use.values())
-add("substitution ratio", "road transport, average weighted by the fuel use of 2024", "", "", "", "", 2024, mixed, "electricity per unit of fuel")
-for scenario, variant in ((s, d) for s in ("Efficiency", "Combined") for d in VARIANTS):
-    result = total(scenario, variant, {"ev_ratio": mixed}, LAST)
-    add("substitution ratio", "road transport, ratio by type of vehicle", "", mixed, scenario, variant, LAST, result, "Mt CO2eq",
-        result - total(scenario, variant, {}, LAST))
-
-gap, = without_writing(["analyze_energy_gap_to_strategy"])
-RATIO_SETS = {
-    "ratios of Section 3.8": dict(gap.RATIO),
-    "lower ratios": {gap.HEAT: 0.20, gap.BUILDINGS: 0.20, gap.TRANSPORT: 0.25, gap.INDUSTRY: 0.8, gap.OWN: 0.8},
-    "upper ratios": {gap.HEAT: 0.50, gap.BUILDINGS: 0.50, gap.TRANSPORT: 0.50, gap.INDUSTRY: 1.2, gap.OWN: 1.2},
-    "resistance heating (heat and buildings 1.0)": {**gap.RATIO, gap.HEAT: 1.0, gap.BUILDINGS: 1.0},
-}
-for label, values in RATIO_SETS.items():
-    gap.RATIO.clear()
-    gap.RATIO.update(values)
-    # the scenario already electrifies road transport, so its own ratio moves with the set
-    for key in [key for key in model.ratios if key[0].startswith("Combined (") and key[1][1] == ROAD]:
-        model.ratios[key] = values[gap.TRANSPORT]
-    for variant in VARIANTS:
-        gap.base_runs[(variant, LAST)] = gap.run(f"Combined ({variant})", LAST)
-    for variant in VARIANTS:
-        def equal_cut(x):
-            return gap.total(variant, LAST, dict.fromkeys(gap.GROUPS, x), "electrification")
-        note = "; ".join(f"{group} {ratio}" for group, ratio in values.items())
-        add("substitution ratio", label, "", "", "Combined, equal extra cut of all groups to 135.8 Mt", variant, LAST,
-            100 * gap.bisect(equal_cut, LEVEL_2050, 0.0, 1.0), "% beyond Combined", note=note)
-        base = sum(gap.base_runs[(variant, LAST)][0].values())
-        for group in (gap.HEAT, gap.INDUSTRY):
-            add("substitution ratio", label, "", "", f"Combined, {group} moved fully to electricity", variant, LAST,
-                gap.total(variant, LAST, {group: 1.0}, "electrification") - base, "Mt CO2eq, change", note=note)
-
-with OUTPUT.open("w", encoding="utf-8", newline="") as handle:
-    writer = csv.DictWriter(handle, fieldnames=rows[0].keys())
-    writer.writeheader()
-    writer.writerows(rows)
-print(f"Control: largest difference from the stored results {worst:.6f} Mt")
-print(f"Wrote {len(rows)} records to {OUTPUT}")
-
-# ---- figure -----------------------------------------------------------------------------------------
-SHORT = {
-    "elasticity": "Demand elasticity to GDP", "gdp_2029": "GDP growth, 2025–2029", "gdp_after_2035": "GDP growth after 2035",
-    "residential": "Residential use per person", "own_use": "What own use follows", "oil": "Oil production, 2050",
-    "coal_link": "Mining link to coal use", "efficiency": "Plant efficiency, 2050", "heat_split": "Heat efficiency in fuel split",
-    "heat_losses": "Heat network losses, 2050",
-    "power_losses": "Power network losses, 2050", "official_gas": "Gas share of power, 2050", "official_res_2030": "Wind and solar, 2030",
-    "official_alternative": "Alternative sources, 2050", "official_heat": "Gas share of heat, 2050", "nuclear": "Nuclear share",
-    "nuclear_cover": "Cover before nuclear", "renewables": "Wind and solar share, 2050", "coal_left": "Coal share of power, 2050",
-    "hydrogen": "Hydrogen output", "heat_gas": "Gas share of heat, 2050", "buildings_gas": "Coal to gas in buildings",
-    "retrofit": "Building retrofit rate", "industry": "Industry efficiency gain", "ev_delay": "Road electrification delay",
-    "ev_ratio": "Electricity per motor fuel", "methane": "Depth of methane cuts",
-}
-
-
-PERCENT = ("efficiency", "heat_losses", "power_losses", "official_gas", "official_res_2030", "official_alternative", "official_heat",
-           "renewables", "coal_left", "heat_gas", "industry", "retrofit", "gdp_after_2035", "residential")
-WORDS = {"gdp_2029": ("low", "base", "high forecast"), "own_use": ("oil output", "GDP"), "nuclear": ("×1.2", "×1", "none"),
-         "official_heat": ("62%", "28%"), "heat_split": ("75%", "44.75%")}
-
-
-def tag(key, values):
-    """Tested values as printed under the name of an assumption."""
-    if key in WORDS:
-        return " / ".join(WORDS[key])
-    texts = ["44.75" if value == 44.7478 else f"{value:.1f}".removesuffix(".0").replace("-", "−") if key != "ev_ratio" else f"{value:.2f}" for value in values]
-    return " / ".join(("×" + text) if key == "elasticity" else text + ("%" if key in PERCENT else "") for text in texts)
-
-
-COUNT = 9
-fig, axes = plt.subplots(1, 2, figsize=(7.2, 5.4), sharex=True)
-fig.patch.set_facecolor(summary.SURFACE)
-for ax, scenario in zip(axes, ("Official plans", "Combined")):
-    summary.style_axes(ax, "x")
-    base = total(scenario, "high demand", {}, LAST)
-    bars = []
-    for key, (_, _, ref, lower, upper, _, _) in A.items():
-        low, high = (total(scenario, "high demand", {key: value}, LAST) - base for value in (lower, upper))
-        bars.append((abs(high - low), key, low, high, lower, upper))
-    bars.sort(reverse=True)
-    for i, (_, key, low, high, lower, upper) in enumerate(bars[:COUNT]):
-        for change, value, color in ((low, lower, "#f47230"), (high, upper, "#257de0")):
-            if abs(change) < 0.05:
+    def effects(block, key, side, changes, value):
+        for scenario in SCENARIOS:
+            if scenario not in SHOWN and block != "extreme case":
                 continue
-            ax.barh(i, change, height=0.62, color=color, zorder=3)
-            ax.text(change + (3 if change > 0 else -3), i, f"{change:+.0f}".replace("-", "−"), va="center",
-                    ha="left" if change > 0 else "right", fontsize=8, color=summary.INK, zorder=4)
-    names = []
-    for _, key, low, high, lower, upper in bars[:COUNT]:
-        names.append(f"{SHORT[key]}\n{tag(key, (lower, A[key][2], upper))}")
-    ax.set_yticks(range(COUNT), names, fontsize=7.3)
-    ax.invert_yaxis()
-    ax.axvline(0, color=summary.INK, linewidth=0.9, zorder=5)
-    ax.set_title(f"{scenario}: {base:.1f} Mt", fontsize=9, color=summary.INK, loc="left")
-    ax.set_xlabel("Change, Mt CO$_2$eq (AR5)", color=summary.INK2, fontsize=8.5)
-    ax.set_xlim(-135, 175)
-handles = [plt.Rectangle((0, 0), 1, 1, color=color) for color in ("#f47230", "#257de0")]
-fig.legend(handles, ["Value that lowers emissions", "Value that raises emissions"], loc="upper left", ncol=2, fontsize=8,
-           frameon=False, labelcolor=summary.INK2, bbox_to_anchor=(0.005, 0.965))
-fig.suptitle("Effect of one assumption at a time on Energy emissions in 2050, high demand", x=0.015, ha="left", fontsize=10, color=summary.INK)
-fig.text(0.015, 0.015, "Under each name: value that lowers emissions / reference / value that raises emissions (two values: one-sided test).\n"
-                       "The nine largest effects are shown. Ranges are mostly illustrative author assumptions, not likelihoods.",
-         fontsize=7.5, color=summary.INK2, ha="left", va="bottom", linespacing=1.4)
-fig.tight_layout(rect=(0, 0.085, 1, 0.945))
-fig.savefig(FIGURE, dpi=300, facecolor=summary.SURFACE)
-plt.close(fig)
-print(f"Wrote {FIGURE}")
+            for variant in VARIANTS:
+                for year in (2030, 2050):
+                    result = total(scenario, variant, changes, year)
+                    add(block, key, side, value, scenario, variant, year, result, "Mt CO2eq", result - total(scenario, variant, {}, year))
+
+
+    for key, (_, _, base, lower, upper, bounds, _) in A.items():
+        for side, value in (("lowers emissions", lower), ("raises emissions", upper)):
+            effects("one at a time", key, side, {key: value}, value)
+        if key not in UNIFORM_SKIP:
+            for side, factor in (("x 0.8", 0.8), ("x 1.2", 1.2)):
+                value = min(max(base * factor, bounds[0]), bounds[1])
+                effects("uniform 20 percent", key, side, {key: value}, value)
+
+    FAVOURABLE = {key: row[3] for key, row in A.items()}
+    UNFAVOURABLE = {key: row[4] for key, row in A.items()}
+    # Combinations have to respect the 100% limit of the power mix; build() stops if they do not.
+    for side, changes in (("favourable", FAVOURABLE), ("unfavourable", UNFAVOURABLE)):
+        effects("extreme case", "all assumptions together", side, changes, "")
+        without_demand = {k: x for k, x in changes.items() if k not in ("elasticity", "gdp_2029", "gdp_after_2035", "residential", "own_use")}
+        effects("extreme case", "all assumptions except demand growth", side, without_demand, "")
+
+    # ---- conclusions ---------------------------------------------------------------------------
+    base_2024 = summary.total("Combined (low demand)", 2024) / 1000
+
+
+    def ranking(variant, changes):
+        values = {scenario: total(scenario, variant, changes, LAST) for scenario in SCENARIOS}
+        return sorted(SCENARIOS, key=values.get)
+
+
+    def heat_margin(variant, changes):
+        groups = run("Combined", variant, changes, (LAST,))[LAST]
+        return groups[H] - max(value for group, value in groups.items() if group != H)
+
+
+    CONCLUSIONS = {
+        "Full order of the seven scenarios in 2050 is unchanged": lambda d, c: ranking(d, c) == ranking(d, {}),
+        "Combined is the lowest scenario in 2050": lambda d, c: ranking(d, c)[0] == "Combined",
+        "Low-carbon power is the lowest single scenario in 2050": lambda d, c: next(s for s in ranking(d, c) if s != "Combined") == "Low-carbon power",
+        "Official plans in 2050 is above 2024": lambda d, c: total("Official plans", d, c, LAST) > base_2024,
+        "Combined in 2050 is above 135.8 Mt": lambda d, c: total("Combined", d, c, LAST) > LEVEL_2050,
+        "Combined in 2050 is on the same side of 2024": lambda d, c: (total("Combined", d, c, LAST) > base_2024) == (total("Combined", d, {}, LAST) > base_2024),
+        "Heat is the largest group of Combined in 2050": lambda d, c: heat_margin(d, c) > 0,
+    }
+
+
+    def first_failure(holds, base, end, steps=60):
+        """Value nearest to the reference, on the way to the end, at which the conclusion stops holding."""
+        if abs(end - base) < 1e-12:
+            return None
+        previous = base
+        for i in range(1, steps + 1):
+            value = base + (end - base) * i / steps
+            if not holds(value):
+                for _ in range(25):
+                    middle = (previous + value) / 2
+                    previous, value = (middle, value) if holds(middle) else (previous, middle)
+                return value
+            previous = value
+        return None
+
+
+    failures = {}
+    for title, test in CONCLUSIONS.items():
+        for variant in VARIANTS:
+            for key, (_, _, base, lower, upper, bounds, _) in A.items():
+                def holds(value, key=key):
+                    return test(variant, {key: value})
+                for side, tested, end in (("lowers emissions", lower, None), ("raises emissions", upper, None)):
+                    if abs(tested - base) < 1e-12:
+                        continue
+                    add("conclusion", key, side, tested, title, variant, LAST, "holds" if holds(tested) else "does not hold", "")
+                for end in bounds:
+                    found = first_failure(holds, base, end)
+                    inside = found is not None and min(lower, upper) - 1e-9 <= found <= max(lower, upper) + 1e-9
+                    if found is not None:
+                        failures[(title, variant, key, end)] = (found, inside)
+                    add("conclusion", key, f"search towards {end:g}", "" if found is None else found, title, variant, LAST,
+                        "holds up to the bound" if found is None else "stops holding", "",
+                        note="" if found is None else ("inside the tested range" if inside else "outside the tested range"))
+            for side, changes in (("favourable", FAVOURABLE), ("unfavourable", UNFAVOURABLE)):
+                add("conclusion", "all assumptions together", side, "", title, variant, LAST, "holds" if test(variant, changes) else "does not hold", "")
+
+    # ---- no nuclear output, gas instead of coal in its place ------------------------------------
+    for variant in VARIANTS:
+        for cover in (0.0, 1.0):
+            changes = {"nuclear": 0.0, "nuclear_gas": cover}
+            text = "no nuclear output, " + ("gas" if cover else "coal") + " in its place"
+            result = total("Combined", variant, changes, LAST)
+            add("no nuclear output", text, "", "", "Combined", variant, LAST, result, "Mt CO2eq", result - total("Combined", variant, {}, LAST),
+                note=f"heat minus the next largest group: {heat_margin(variant, changes):.4f} Mt")
+
+    # ---- heat and electricity of Combined under another split of plant fuel --------------------------
+    for variant in VARIANTS:
+        unchanged = run("Combined", variant, {}, (LAST,))[LAST]
+        for value, changes in ((HEAT_EFFICIENCY, {}), (75.0, {"heat_split": 75.0}), (EQUAL_EFFICIENCY, {"heat_split": EQUAL_EFFICIENCY})):
+            groups = run("Combined", variant, changes, (LAST,))[LAST]
+            for name, members in (("heat", (H,)), ("electricity", (E,)), ("heat and electricity together", (H, E))):
+                result = sum(groups[g] for g in members)
+                add("fuel split", "heat_split", "", value, f"Combined, {name}", variant, LAST, result, "Mt CO2eq",
+                    result - sum(unchanged[g] for g in members))
+
+    # ---- later start of nuclear output ------------------------------------------------------------
+    YEARS_AHEAD = tuple(range(BASE + 1, LAST + 1))
+    for scenario in ("Official plans", "Combined"):
+        for variant in VARIANTS:
+            with_plant = run(scenario, variant, {}, YEARS_AHEAD)
+            without = run(scenario, variant, {"nuclear": 0.0}, YEARS_AHEAD)
+            for start in (2035, 2040, 2045):
+                # until the start year the run without nuclear output applies, afterwards the scenario itself
+                extra = sum(sum(without[y].values()) - sum(with_plant[y].values()) for y in range(2035, start))
+                add("nuclear start", "first year of nuclear output (coal covers it before)", "", start, scenario, variant, "2025-2050",
+                    float(extra), "Mt CO2eq, added to cumulative emissions")
+
+    # ---- substitution ratios -------------------------------------------------------------------------
+    # Road transport by fuel: cars about 70% less energy, heavy trucks 1.6 against 3.5 kWh per km (IEA 2026, PDF p. 106 and 276).
+    BY_FUEL = {"Gasoline": 0.30, "LPG": 0.30, "Diesel": 1.6 / 3.5}
+    road_use = {fuel: model.demand[(ROAD, fuel)] for fuel in BY_FUEL}
+    mixed = sum(BY_FUEL[f] * tj for f, tj in road_use.items()) / sum(road_use.values())
+    add("substitution ratio", "road transport, average weighted by the fuel use of 2024", "", "", "", "", 2024, mixed, "electricity per unit of fuel")
+    for scenario, variant in ((s, d) for s in ("Efficiency", "Combined") for d in VARIANTS):
+        result = total(scenario, variant, {"ev_ratio": mixed}, LAST)
+        add("substitution ratio", "road transport, ratio by type of vehicle", "", mixed, scenario, variant, LAST, result, "Mt CO2eq",
+            result - total(scenario, variant, {}, LAST))
+
+    gap, = without_writing(["analyze_energy_gap_to_strategy"])
+    RATIO_SETS = {
+        "ratios of Section 3.8": dict(gap.RATIO),
+        "lower ratios": {gap.HEAT: 0.20, gap.BUILDINGS: 0.20, gap.TRANSPORT: 0.25, gap.INDUSTRY: 0.8, gap.OWN: 0.8},
+        "upper ratios": {gap.HEAT: 0.50, gap.BUILDINGS: 0.50, gap.TRANSPORT: 0.50, gap.INDUSTRY: 1.2, gap.OWN: 1.2},
+        "resistance heating (heat and buildings 1.0)": {**gap.RATIO, gap.HEAT: 1.0, gap.BUILDINGS: 1.0},
+    }
+    for label, values in RATIO_SETS.items():
+        gap.RATIO.clear()
+        gap.RATIO.update(values)
+        # the scenario already electrifies road transport, so its own ratio moves with the set
+        for key in [key for key in model.ratios if key[0].startswith("Combined (") and key[1][1] == ROAD]:
+            model.ratios[key] = values[gap.TRANSPORT]
+        for variant in VARIANTS:
+            gap.base_runs[(variant, LAST)] = gap.with_cuts(variant, LAST, {}, "electrification")
+        for variant in VARIANTS:
+            def equal_cut(x):
+                return gap.total(variant, LAST, dict.fromkeys(gap.GROUPS, x), "electrification")
+            note = "; ".join(f"{group} {ratio}" for group, ratio in values.items())
+            add("substitution ratio", label, "", "", "Combined, equal extra cut of all groups to 135.8 Mt", variant, LAST,
+                100 * gap.bisect(equal_cut, LEVEL_2050, 0.0, 1.0), "% beyond Combined", note=note)
+            base = sum(gap.base_runs[(variant, LAST)][0].values())
+            for group in (gap.HEAT, gap.INDUSTRY):
+                add("substitution ratio", label, "", "", f"Combined, {group} moved fully to electricity", variant, LAST,
+                    gap.total(variant, LAST, {group: 1.0}, "electrification") - base, "Mt CO2eq, change", note=note)
+
+    with OUTPUT.open("w", encoding="utf-8", newline="") as handle:
+        writer = csv.DictWriter(handle, fieldnames=rows[0].keys())
+        writer.writeheader()
+        writer.writerows(rows)
+    print(f"Control: largest difference from the stored results {worst:.6f} Mt")
+    print(f"Wrote {len(rows)} records to {OUTPUT}")
+
+    # ---- figure -----------------------------------------------------------------------------------------
+    SHORT = {
+        "elasticity": "Demand elasticity to GDP", "gdp_2029": "GDP growth, 2025–2029", "gdp_after_2035": "GDP growth after 2035",
+        "residential": "Residential use per person", "own_use": "What own use follows", "oil": "Oil production, 2050",
+        "coal_link": "Mining link to coal use", "efficiency": "Plant efficiency, 2050", "heat_split": "Heat efficiency in fuel split",
+        "heat_losses": "Heat network losses, 2050",
+        "power_losses": "Power network losses, 2050", "official_gas": "Gas share of power, 2050", "official_res_2030": "Wind and solar, 2030",
+        "official_alternative": "Alternative sources, 2050", "official_heat": "Gas share of heat, 2050", "nuclear": "Nuclear output",
+        "nuclear_cover": "Cover before 2035", "cover_after": "Cover from 2035", "hydro_limit": "Limit of hydro output", "renewables": "Wind and solar share, 2050", "coal_left": "Coal share of power, 2050",
+        "hydrogen": "Hydrogen output", "heat_gas": "Gas share of heat, 2050", "buildings_gas": "Coal to gas in buildings",
+        "retrofit": "Building retrofit rate", "industry": "Industry efficiency gain", "ev_delay": "Road electrification delay",
+        "ev_ratio": "Electricity per motor fuel", "methane": "Depth of methane cuts",
+    }
+
+
+    PERCENT = ("heat_losses", "power_losses", "official_gas", "official_res_2030", "official_alternative", "official_heat",
+               "renewables", "coal_left", "heat_gas", "industry", "retrofit", "gdp_after_2035", "residential")
+    WORDS = {"gdp_2029": ("low", "base", "high forecast"), "own_use": ("oil output", "GDP"), "nuclear": ("×1.2", "×1", "none"),
+             "official_heat": ("62%", "28%"), "heat_split": ("75%", "49%", "45%"), "cover_after": ("gas", "coal"), "nuclear_cover": ("gas", "coal"),
+             "efficiency": ("×1.12", "×1", "×0.89")}
+
+
+    def tag(key, values):
+        """Tested values as printed under the name of an assumption."""
+        if key in WORDS:
+            return " / ".join(WORDS[key])
+        texts = [f"{value:.1f}".removesuffix(".0").replace("-", "−") if key != "ev_ratio" else f"{value:.2f}" for value in values]
+        return " / ".join(("×" + text) if key == "elasticity" else text + ("%" if key in PERCENT else "") for text in texts)
+
+
+    COUNT = 9
+    fig, axes = plt.subplots(1, 2, figsize=(7.2, 5.4), sharex=True)
+    fig.patch.set_facecolor(summary.SURFACE)
+    for ax, scenario in zip(axes, ("Official plans", "Combined")):
+        summary.style_axes(ax, "x")
+        base = total(scenario, "high demand", {}, LAST)
+        bars = []
+        for key, (_, _, ref, lower, upper, _, _) in A.items():
+            low, high = (total(scenario, "high demand", {key: value}, LAST) - base for value in (lower, upper))
+            bars.append((abs(high - low), key, low, high, lower, upper))
+        bars.sort(reverse=True)
+        for i, (_, key, low, high, lower, upper) in enumerate(bars[:COUNT]):
+            for change, value, color in ((low, lower, "#f47230"), (high, upper, "#257de0")):
+                if abs(change) < 0.05:
+                    continue
+                ax.barh(i, change, height=0.62, color=color, zorder=3)
+                ax.text(change + (3 if change > 0 else -3), i, f"{change:+.0f}".replace("-", "−"), va="center",
+                        ha="left" if change > 0 else "right", fontsize=8, color=summary.INK, zorder=4)
+        names = []
+        for _, key, low, high, lower, upper in bars[:COUNT]:
+            names.append(f"{SHORT[key]}\n{tag(key, (lower, A[key][2], upper))}")
+        ax.set_yticks(range(COUNT), names, fontsize=7.3)
+        ax.invert_yaxis()
+        ax.axvline(0, color=summary.INK, linewidth=0.9, zorder=5)
+        ax.set_title(f"{scenario}: {base:.1f} Mt", fontsize=9, color=summary.INK, loc="left")
+        ax.set_xlabel("Change, Mt CO$_2$eq (AR5)", color=summary.INK2, fontsize=8.5)
+        ax.set_xlim(-135, 175)
+    handles = [plt.Rectangle((0, 0), 1, 1, color=color) for color in ("#f47230", "#257de0")]
+    fig.legend(handles, ["Value that lowers emissions", "Value that raises emissions"], loc="upper left", ncol=2, fontsize=8,
+               frameon=False, labelcolor=summary.INK2, bbox_to_anchor=(0.005, 0.965))
+    fig.suptitle("Effect of one assumption at a time on Energy emissions in 2050, high demand", x=0.015, ha="left", fontsize=10, color=summary.INK)
+    fig.text(0.015, 0.015, "Under each name: value that lowers emissions / reference / value that raises emissions (two values: one-sided test).\n"
+                           "The nine largest effects are shown. Ranges are mostly illustrative author assumptions, not likelihoods.",
+             fontsize=7.5, color=summary.INK2, ha="left", va="bottom", linespacing=1.4)
+    fig.tight_layout(rect=(0, 0.085, 1, 0.945))
+    fig.savefig(FIGURE, dpi=300, facecolor=summary.SURFACE)
+    plt.close(fig)
+    print(f"Wrote {FIGURE}")
+
+
+if __name__ == "__main__":
+    main()
